@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:07:19+00:00",
+  "generated_at": "2026-11-28T20:11:18+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,23 +10,23 @@
     "rss"
   ],
   "totals": {
-    "items": 141,
+    "items": 140,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 21,
+      "github": 20,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 21,
+      "github_sec": 20,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
-      "security": 111,
+      "security": 110,
       "ai": 74,
       "dev": 58,
       "hardware": 15,
@@ -37,7 +37,7 @@
     "top_domains": [
       [
         "github.com",
-        53
+        52
       ],
       [
         "thehackernews.com",
@@ -222,7 +222,7 @@
       "author": "@waline/client",
       "summary": "Severity: critical. ### Summary\n\n`@waline/client` renders the comment editor's live preview with `marked` and no sanitizer (`utils/markdown.ts`), and the preview is injected with `v-html`.\n\nWhen a comment is edited, the editor is seeded with the comment's raw, un-sanitized body (`orig`).\n\nOnly administrators and the co",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "dev",
@@ -328,12 +328,12 @@
       "title": "1Password Security Incident",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "ts": 1795627106.0,
-      "points": 1706,
-      "comments": 726,
+      "points": 1712,
+      "comments": 732,
       "author": "lxhrstn",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 3914,
+      "buzz": 3918,
       "topics": [
         "dev",
         "security"
@@ -424,7 +424,7 @@
       "author": "fulgur",
       "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.4.4 up to (but not\nincluding) the patched release, the CSS `string-set` named-string values\nresolved from a document were accumulated per element with no memory budge",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -444,7 +444,7 @@
       "author": "power-components/livewire-powergrid",
       "summary": "Severity: high. ## [Description]\n\nThe public Livewire property `sortDirection` is interpolated **verbatim** into a\nraw SQL `ORDER BY` clause and is not restricted to `asc`/`desc`, allowing arbitrary\nSQL injection through `POST /livewire/update`.\n\n**Data flow**\n\n- **Source** — `src/Concerns/Sorting.php`: `public str",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "security"
       ],
@@ -1024,7 +1024,7 @@
       "author": "petebishwhip/laradocs",
       "summary": "Severity: medium. ### Summary\nLocal command injection (CWE-78) in server-side KaTeX rendering via an unescaped Node.js binary path in a `proc_open()` command string.\n\n### Affected versions\n>= 0.4.0, < 1.0.0\n\n### Patched versions\n>= 1.0.0 (fixed in commit `100cb1e`)\n\n### Impact\nWhen rendering KaTeX math **server-side*",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev",
         "science",
@@ -1350,6 +1350,25 @@
       "date": "2019-12-11"
     },
     {
+      "uid": "gh:erkamyaman/safe-anything",
+      "source": "github",
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "ts": 1795365850.0,
+      "points": 850,
+      "comments": 101,
+      "author": "erkamyaman",
+      "summary": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+      "recipe": "github_sec",
+      "buzz": 1163,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-22"
+    },
+    {
       "uid": "hn:639976",
       "source": "hn",
       "title": "How I Hacked Hacker News (with arc security advisory)",
@@ -1368,25 +1387,6 @@
         "hardware"
       ],
       "date": "2009-06-03"
-    },
-    {
-      "uid": "gh:erkamyaman/safe-anything",
-      "source": "github",
-      "title": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "ts": 1795365850.0,
-      "points": 842,
-      "comments": 99,
-      "author": "erkamyaman",
-      "summary": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "recipe": "github_sec",
-      "buzz": 1149,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-22"
     },
     {
       "uid": "hn:12140477",
@@ -1412,12 +1412,12 @@
       "title": "sresarehumantoo/ARTEX-CC",
       "url": "https://github.com/sresarehumantoo/ARTEX-CC",
       "ts": 1795276774.0,
-      "points": 284,
-      "comments": 92,
+      "points": 339,
+      "comments": 113,
       "author": "sresarehumantoo",
       "summary": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "recipe": "github_sec",
-      "buzz": 570,
+      "buzz": 678,
       "topics": [
         "dev"
       ],
@@ -1429,12 +1429,12 @@
       "title": "vulnix0x4/a-better-antivirus",
       "url": "https://github.com/vulnix0x4/a-better-antivirus",
       "ts": 1794885574.0,
-      "points": 232,
+      "points": 235,
       "comments": 15,
       "author": "vulnix0x4",
       "summary": "Catches infostealers in the act on Windows: plants fake passwords, wallets and app data that only malware would read, and freezes whatever touches them.",
       "recipe": "github_sec",
-      "buzz": 277,
+      "buzz": 280,
       "topics": [
         "security"
       ],
@@ -1456,17 +1456,34 @@
       "date": "2026-11-16"
     },
     {
+      "uid": "gh:kolline17-cell/noid-privacy-hardening-tool",
+      "source": "github",
+      "title": "kolline17-cell/noid-privacy-hardening-tool",
+      "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
+      "ts": 1795733273.0,
+      "points": 213,
+      "comments": 0,
+      "author": "kolline17-cell",
+      "summary": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
+      "recipe": "github_sec",
+      "buzz": 243,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-11-26"
+    },
+    {
       "uid": "gh:RobustaStudio/semsec",
       "source": "github",
       "title": "RobustaStudio/semsec",
       "url": "https://github.com/RobustaStudio/semsec",
       "ts": 1795605022.0,
-      "points": 167,
-      "comments": 11,
+      "points": 169,
+      "comments": 12,
       "author": "RobustaStudio",
       "summary": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
       "recipe": "github_sec",
-      "buzz": 230,
+      "buzz": 215,
       "topics": [
         "ai",
         "dev",
@@ -1475,21 +1492,22 @@
       "date": "2026-11-25"
     },
     {
-      "uid": "gh:testcompupa-sketch/avast-premium-security-fadalan",
+      "uid": "gh:CybeDefend/cybedefend",
       "source": "github",
-      "title": "testcompupa-sketch/avast-premium-security-fadalan",
-      "url": "https://github.com/testcompupa-sketch/avast-premium-security-fadalan",
-      "ts": 1795792476.0,
-      "points": 118,
-      "comments": 0,
-      "author": "testcompupa-sketch",
-      "summary": "Deploy Avast Premium Security Fadalan, then document configuration and runtime status.",
+      "title": "CybeDefend/cybedefend",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "ts": 1795448166.0,
+      "points": 146,
+      "comments": 16,
+      "author": "CybeDefend",
+      "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
       "recipe": "github_sec",
-      "buzz": 198,
+      "buzz": 204,
       "topics": [
+        "ai",
         "security"
       ],
-      "date": "2026-11-27"
+      "date": "2026-11-23"
     },
     {
       "uid": "gh:agivanttechnologies/SlopSquatShield",
@@ -1510,69 +1528,17 @@
       "date": "2026-11-22"
     },
     {
-      "uid": "gh:kolline17-cell/noid-privacy-hardening-tool",
-      "source": "github",
-      "title": "kolline17-cell/noid-privacy-hardening-tool",
-      "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
-      "ts": 1795733273.0,
-      "points": 158,
-      "comments": 0,
-      "author": "kolline17-cell",
-      "summary": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
-      "recipe": "github_sec",
-      "buzz": 188,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "gh:CybeDefend/cybedefend",
-      "source": "github",
-      "title": "CybeDefend/cybedefend",
-      "url": "https://github.com/CybeDefend/cybedefend",
-      "ts": 1795448166.0,
-      "points": 128,
-      "comments": 14,
-      "author": "CybeDefend",
-      "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
-      "recipe": "github_sec",
-      "buzz": 180,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-23"
-    },
-    {
-      "uid": "gh:balikunsh-bot/keepassxc-talroora",
-      "source": "github",
-      "title": "balikunsh-bot/keepassxc-talroora",
-      "url": "https://github.com/balikunsh-bot/keepassxc-talroora",
-      "ts": 1795032603.0,
-      "points": 158,
-      "comments": 0,
-      "author": "balikunsh-bot",
-      "summary": "Keepassxc Talroora organizes credential records and manages encrypted password databases.",
-      "recipe": "github_sec",
-      "buzz": 158,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-11-18"
-    },
-    {
       "uid": "gh:spatie/laravel-suspicious-login",
       "source": "github",
       "title": "spatie/laravel-suspicious-login",
       "url": "https://github.com/spatie/laravel-suspicious-login",
       "ts": 1794917088.0,
-      "points": 77,
+      "points": 79,
       "comments": 2,
       "author": "spatie",
       "summary": "Detect suspicious logins in your Laravel app",
       "recipe": "github_sec",
-      "buzz": 83,
+      "buzz": 85,
       "topics": [],
       "date": "2026-11-17"
     },
@@ -1595,23 +1561,6 @@
       "date": "2026-11-27"
     },
     {
-      "uid": "rss:a3bf705fdb15b4",
-      "source": "rss",
-      "title": "Recent Outages Have Economic Causes",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "ts": 1795780969.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy\">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href=\"https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html\">We Get the Infrastructure We Pay For</a>.&#8221;</em></p> <p>It&#8217;s been a ba",
-      "recipe": "schneier",
-      "buzz": 80,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-11-27"
-    },
-    {
       "uid": "rss:2642cf4872460b",
       "source": "rss",
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -1630,90 +1579,17 @@
       "date": "2026-11-28"
     },
     {
-      "uid": "rss:d64780eb0377ba",
-      "source": "rss",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "ts": 1795797371.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:3a3c26de87b9ce",
-      "source": "rss",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "ts": 1795780174.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:9c0c1b12fdb994",
-      "source": "rss",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "ts": 1795775538.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:e612ed6ea17872",
-      "source": "rss",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "ts": 1795771770.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
       "uid": "gh:peleda-app/favicons",
       "source": "github",
       "title": "peleda-app/favicons",
       "url": "https://github.com/peleda-app/favicons",
       "ts": 1795122395.0,
-      "points": 70,
+      "points": 79,
       "comments": 0,
       "author": "peleda-app",
       "summary": "Free, privacy-first favicon & logo API: any site's icon as a clean, sandboxed SVG with light/dark theme colours. One Rust binary, self-hostable.",
       "recipe": "github_sec",
-      "buzz": 70,
+      "buzz": 79,
       "topics": [
         "dev",
         "security"
@@ -1726,12 +1602,12 @@
       "title": "prepaid-host/hvpatch",
       "url": "https://github.com/prepaid-host/hvpatch",
       "ts": 1795428035.0,
-      "points": 47,
+      "points": 48,
       "comments": 1,
       "author": "prepaid-host",
       "summary": "Kernel livepatching for Proxmox VE hypervisors: klp-build modules checked against the shipped kernel, reviewed CVE catalog, verifying node agent",
       "recipe": "github_sec",
-      "buzz": 60,
+      "buzz": 61,
       "topics": [
         "ai",
         "security"
@@ -1796,12 +1672,12 @@
       "title": "Black-Ghost-Corp/Gaia-harden",
       "url": "https://github.com/Black-Ghost-Corp/Gaia-harden",
       "ts": 1795528541.0,
-      "points": 36,
+      "points": 37,
       "comments": 2,
       "author": "Black-Ghost-Corp",
       "summary": "Harden a fresh Ubuntu/Debian server with one command: admin with SSH keys, locked-down SSH, ufw, fail2ban, security updates, kernel hardening, optional Docker/Caddy. Dry-run, idempotent, JSON report, AI-agent skill. Pure Bash.",
       "recipe": "github_sec",
-      "buzz": 52,
+      "buzz": 53,
       "topics": [
         "ai",
         "dev",
@@ -1809,6 +1685,23 @@
         "hardware"
       ],
       "date": "2026-11-24"
+    },
+    {
+      "uid": "gh:balikunsh-bot/keepassxc-talroora",
+      "source": "github",
+      "title": "balikunsh-bot/keepassxc-talroora",
+      "url": "https://github.com/balikunsh-bot/keepassxc-talroora",
+      "ts": 1795032603.0,
+      "points": 44,
+      "comments": 0,
+      "author": "balikunsh-bot",
+      "summary": "Keepassxc Talroora organizes credential records and manages encrypted password databases.",
+      "recipe": "github_sec",
+      "buzz": 44,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-11-18"
     },
     {
       "uid": "gh:rammahmagdy/Latch",
@@ -1874,22 +1767,94 @@
       "date": "2026-11-20"
     },
     {
-      "uid": "rss:d4ba949bbfe1b1",
+      "uid": "rss:a3bf705fdb15b4",
       "source": "rss",
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "ts": 1795608492.0,
+      "title": "Recent Outages Have Economic Causes",
+      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+      "ts": 1795780969.0,
       "points": 0,
       "comments": 0,
       "author": "Bruce Schneier",
-      "summary": "<p>Daniel Meissler is <a href=\"https://newsletter.danielmiessler.com/p/whos-hacking-with-ai\">tracking</a> incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.</p>",
+      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy\">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href=\"https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html\">We Get the Infrastructure We Pay For</a>.&#8221;</em></p> <p>It&#8217;s been a ba",
       "recipe": "schneier",
       "buzz": 30,
       "topics": [
-        "ai",
-        "dev"
+        "ai"
       ],
-      "date": "2026-11-25"
+      "date": "2026-11-27"
+    },
+    {
+      "uid": "rss:d64780eb0377ba",
+      "source": "rss",
+      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+      "ts": 1795797371.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-11-27"
+    },
+    {
+      "uid": "rss:3a3c26de87b9ce",
+      "source": "rss",
+      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+      "ts": 1795780174.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-11-27"
+    },
+    {
+      "uid": "rss:9c0c1b12fdb994",
+      "source": "rss",
+      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+      "ts": 1795775538.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-11-27"
+    },
+    {
+      "uid": "rss:e612ed6ea17872",
+      "source": "rss",
+      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+      "ts": 1795771770.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-11-27"
     },
     {
       "uid": "rss:0a6f3c178aecde",
@@ -2058,90 +2023,17 @@
       "date": "2026-11-26"
     },
     {
-      "uid": "rss:4024942716e979",
+      "uid": "rss:d4ba949bbfe1b1",
       "source": "rss",
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "ts": 1795610934.0,
+      "title": "Tracking Incidents of Hacking Using AI Tools",
+      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+      "ts": 1795608492.0,
       "points": 0,
       "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-[phone] and CVE-[phone], details of which are below - CVE-[phone] (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:2f5767fb97e065",
-      "source": "rss",
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "ts": 1795609808.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:3c0f3850990d64",
-      "source": "rss",
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "ts": 1795607508.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:b930f12be2f1f8",
-      "source": "rss",
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "ts": 1795605806.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-[phone] aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:5c5f5f47da5187",
-      "source": "rss",
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "ts": 1795603387.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
-      "recipe": "hackersnews",
-      "buzz": 30,
+      "author": "Bruce Schneier",
+      "summary": "<p>Daniel Meissler is <a href=\"https://newsletter.danielmiessler.com/p/whos-hacking-with-ai\">tracking</a> incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.</p>",
+      "recipe": "schneier",
+      "buzz": 10,
       "topics": [
         "ai",
         "dev"
@@ -2183,6 +2075,97 @@
         "ai"
       ],
       "date": "2026-11-23"
+    },
+    {
+      "uid": "rss:4024942716e979",
+      "source": "rss",
+      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "ts": 1795610934.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-[phone] and CVE-[phone], details of which are below - CVE-[phone] (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "uid": "rss:2f5767fb97e065",
+      "source": "rss",
+      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+      "ts": 1795609808.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "uid": "rss:3c0f3850990d64",
+      "source": "rss",
+      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
+      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+      "ts": 1795607508.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "uid": "rss:b930f12be2f1f8",
+      "source": "rss",
+      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+      "ts": 1795605806.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-[phone] aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "uid": "rss:5c5f5f47da5187",
+      "source": "rss",
+      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
+      "ts": 1795603387.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-11-25"
     },
     {
       "uid": "rss:858eff86ddc4f9",
