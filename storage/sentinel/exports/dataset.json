@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:11:18+00:00",
+  "generated_at": "2026-11-29T01:21:40+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,24 +10,24 @@
     "rss"
   ],
   "totals": {
-    "items": 140,
+    "items": 139,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 20,
+      "github": 19,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 20,
+      "github_sec": 19,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
       "security": 110,
-      "ai": 74,
+      "ai": 73,
       "dev": 58,
       "hardware": 15,
       "science": 7,
@@ -37,7 +37,7 @@
     "top_domains": [
       [
         "github.com",
-        52
+        51
       ],
       [
         "thehackernews.com",
@@ -184,7 +184,7 @@
       "author": "tastyigniter/tastyigniter",
       "summary": "Severity: critical. ### Summary\nMedia manager accepts `.htaccess` file which can be used to perform RCE.\n\n### Details\nThe file upload functionality from media manager somehow accepts `.htaccess` file. This file could be used to allow any extension to run PHP command. By doing so, it is possible to perform RCE.\n\n### PoC",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "security"
@@ -202,7 +202,7 @@
       "author": "tastyigniter/tastyigniter",
       "summary": "Severity: critical. ### Summary\n**Where:** `POST /admin/mail_templates/edit/{id}` → body field  \n**Who can trigger:** Any admin user with `Admin.MailTemplates` permission  \n**Impact:** Arbitrary PHP execution on the server — full RCE\n\n### Details\nThe Mail templates is vulnerable to SSTI and did not perform an validatio",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "dev",
@@ -328,12 +328,12 @@
       "title": "1Password Security Incident",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "ts": 1795627106.0,
-      "points": 1712,
+      "points": 1714,
       "comments": 732,
       "author": "lxhrstn",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 3918,
+      "buzz": 3920,
       "topics": [
         "dev",
         "security"
@@ -405,7 +405,7 @@
       "author": "tastyigniter/tastyigniter",
       "summary": "Severity: high. ### Summary\nArbitrary file write outside `media/uploads/`\n\n### Details\nIt is possible to perform Path Traversal in Media Manager file upload function as admin.\n\n\n### PoC\n- login as admin\n- upload a image but in the request, change the path from `/` to `/../../`.\n\nRequest\n```http\nPOST /admin/media_ma",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -1006,7 +1006,7 @@
       "author": "tastyigniter/tastyigniter",
       "summary": "Severity: medium. ### Summary\nStored XSS via uploading SVG files \n\n### Details\nIt is possible to upload SVG files that contains XSS.\n\n### PoC\n\n- login as admin\n- create the following SVG file\n\n```\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"400\" viewBox=\"0 0 124 124\" fill=\"none\">\n<rect width=\"124\" hei",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security"
@@ -1355,12 +1355,12 @@
       "title": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
       "ts": 1795365850.0,
-      "points": 850,
-      "comments": 101,
+      "points": 855,
+      "comments": 102,
       "author": "erkamyaman",
       "summary": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
       "recipe": "github_sec",
-      "buzz": 1163,
+      "buzz": 1171,
       "topics": [
         "ai",
         "dev",
@@ -1412,12 +1412,12 @@
       "title": "sresarehumantoo/ARTEX-CC",
       "url": "https://github.com/sresarehumantoo/ARTEX-CC",
       "ts": 1795276774.0,
-      "points": 339,
-      "comments": 113,
+      "points": 343,
+      "comments": 117,
       "author": "sresarehumantoo",
       "summary": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "recipe": "github_sec",
-      "buzz": 678,
+      "buzz": 694,
       "topics": [
         "dev"
       ],
@@ -1429,12 +1429,12 @@
       "title": "vulnix0x4/a-better-antivirus",
       "url": "https://github.com/vulnix0x4/a-better-antivirus",
       "ts": 1794885574.0,
-      "points": 235,
+      "points": 240,
       "comments": 15,
       "author": "vulnix0x4",
       "summary": "Catches infostealers in the act on Windows: plants fake passwords, wallets and app data that only malware would read, and freezes whatever touches them.",
       "recipe": "github_sec",
-      "buzz": 280,
+      "buzz": 285,
       "topics": [
         "security"
       ],
@@ -1479,11 +1479,11 @@
       "url": "https://github.com/RobustaStudio/semsec",
       "ts": 1795605022.0,
       "points": 169,
-      "comments": 12,
+      "comments": 13,
       "author": "RobustaStudio",
       "summary": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
       "recipe": "github_sec",
-      "buzz": 215,
+      "buzz": 218,
       "topics": [
         "ai",
         "dev",
@@ -1497,12 +1497,12 @@
       "title": "CybeDefend/cybedefend",
       "url": "https://github.com/CybeDefend/cybedefend",
       "ts": 1795448166.0,
-      "points": 146,
-      "comments": 16,
+      "points": 156,
+      "comments": 17,
       "author": "CybeDefend",
       "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
       "recipe": "github_sec",
-      "buzz": 204,
+      "buzz": 217,
       "topics": [
         "ai",
         "security"
@@ -1528,37 +1528,37 @@
       "date": "2026-11-22"
     },
     {
+      "uid": "gh:peleda-app/favicons",
+      "source": "github",
+      "title": "peleda-app/favicons",
+      "url": "https://github.com/peleda-app/favicons",
+      "ts": 1795122395.0,
+      "points": 87,
+      "comments": 0,
+      "author": "peleda-app",
+      "summary": "Free, privacy-first favicon & logo API: any site's icon as a clean, sandboxed SVG with light/dark theme colours. One Rust binary, self-hostable.",
+      "recipe": "github_sec",
+      "buzz": 87,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-19"
+    },
+    {
       "uid": "gh:spatie/laravel-suspicious-login",
       "source": "github",
       "title": "spatie/laravel-suspicious-login",
       "url": "https://github.com/spatie/laravel-suspicious-login",
       "ts": 1794917088.0,
-      "points": 79,
+      "points": 80,
       "comments": 2,
       "author": "spatie",
       "summary": "Detect suspicious logins in your Laravel app",
       "recipe": "github_sec",
-      "buzz": 85,
+      "buzz": 86,
       "topics": [],
       "date": "2026-11-17"
-    },
-    {
-      "uid": "rss:29d02281f8d484",
-      "source": "rss",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "ts": 1795816940.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
-      "recipe": "schneier",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-27"
     },
     {
       "uid": "rss:2642cf4872460b",
@@ -1579,35 +1579,17 @@
       "date": "2026-11-28"
     },
     {
-      "uid": "gh:peleda-app/favicons",
-      "source": "github",
-      "title": "peleda-app/favicons",
-      "url": "https://github.com/peleda-app/favicons",
-      "ts": 1795122395.0,
-      "points": 79,
-      "comments": 0,
-      "author": "peleda-app",
-      "summary": "Free, privacy-first favicon & logo API: any site's icon as a clean, sandboxed SVG with light/dark theme colours. One Rust binary, self-hostable.",
-      "recipe": "github_sec",
-      "buzz": 79,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-19"
-    },
-    {
       "uid": "gh:prepaid-host/hvpatch",
       "source": "github",
       "title": "prepaid-host/hvpatch",
       "url": "https://github.com/prepaid-host/hvpatch",
       "ts": 1795428035.0,
-      "points": 48,
+      "points": 49,
       "comments": 1,
       "author": "prepaid-host",
       "summary": "Kernel livepatching for Proxmox VE hypervisors: klp-build modules checked against the shipped kernel, reviewed CVE catalog, verifying node agent",
       "recipe": "github_sec",
-      "buzz": 61,
+      "buzz": 62,
       "topics": [
         "ai",
         "security"
@@ -1630,23 +1612,6 @@
         "dev"
       ],
       "date": "2026-11-25"
-    },
-    {
-      "uid": "gh:agenticslabs-xyz/lurensic",
-      "source": "github",
-      "title": "agenticslabs-xyz/lurensic",
-      "url": "https://github.com/agenticslabs-xyz/lurensic",
-      "ts": 1794731655.0,
-      "points": 51,
-      "comments": 1,
-      "author": "agenticslabs-xyz",
-      "summary": "Deception-based defence against AI-driven attacks",
-      "recipe": "github_sec",
-      "buzz": 54,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-11-15"
     },
     {
       "uid": "gh:dinosn/CVE-2026-123890",
@@ -1765,6 +1730,24 @@
         "security"
       ],
       "date": "2026-11-20"
+    },
+    {
+      "uid": "rss:29d02281f8d484",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+      "ts": 1795816940.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-11-27"
     },
     {
       "uid": "rss:a3bf705fdb15b4",
