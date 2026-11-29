@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:28:34+00:00",
+  "generated_at": "2026-11-29T22:43:58+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 140,
+    "items": 142,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 20,
+      "github": 22,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 20,
+      "github_sec": 22,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
-      "security": 110,
-      "ai": 74,
+      "security": 112,
+      "ai": 76,
       "dev": 59,
-      "hardware": 15,
+      "hardware": 17,
+      "crypto": 7,
       "science": 7,
-      "crypto": 6,
       "biz": 6
     },
     "top_domains": [
       [
         "github.com",
-        52
+        54
       ],
       [
         "thehackernews.com",
@@ -328,12 +328,12 @@
       "title": "1Password Security Incident",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "ts": 1795627106.0,
-      "points": 1716,
-      "comments": 732,
+      "points": 1717,
+      "comments": 733,
       "author": "lxhrstn",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 3922,
+      "buzz": 3926,
       "topics": [
         "dev",
         "security"
@@ -1333,6 +1333,26 @@
       "date": "2021-03-14"
     },
     {
+      "uid": "gh:erkamyaman/safe-anything",
+      "source": "github",
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "ts": 1795365850.0,
+      "points": 873,
+      "comments": 106,
+      "author": "erkamyaman",
+      "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "recipe": "github_sec",
+      "buzz": 1191,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-11-22"
+    },
+    {
       "uid": "hn:21766137",
       "source": "hn",
       "title": "ACLU sues Homeland Security over 'stingray' cell phone surveillance",
@@ -1348,25 +1368,6 @@
         "security"
       ],
       "date": "2019-12-11"
-    },
-    {
-      "uid": "gh:erkamyaman/safe-anything",
-      "source": "github",
-      "title": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "ts": 1795365850.0,
-      "points": 861,
-      "comments": 103,
-      "author": "erkamyaman",
-      "summary": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "recipe": "github_sec",
-      "buzz": 1180,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-22"
     },
     {
       "uid": "hn:639976",
@@ -1412,12 +1413,12 @@
       "title": "sresarehumantoo/ARTEX-CC",
       "url": "https://github.com/sresarehumantoo/ARTEX-CC",
       "ts": 1795276774.0,
-      "points": 365,
-      "comments": 126,
+      "points": 377,
+      "comments": 133,
       "author": "sresarehumantoo",
       "summary": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "recipe": "github_sec",
-      "buzz": 743,
+      "buzz": 776,
       "topics": [
         "dev"
       ],
@@ -1429,12 +1430,12 @@
       "title": "vulnix0x4/a-better-antivirus",
       "url": "https://github.com/vulnix0x4/a-better-antivirus",
       "ts": 1794885574.0,
-      "points": 311,
-      "comments": 18,
+      "points": 367,
+      "comments": 20,
       "author": "vulnix0x4",
       "summary": "Catches infostealers in the act on Windows: plants fake passwords, wallets and app data that only malware would read, and freezes whatever touches them.",
       "recipe": "github_sec",
-      "buzz": 365,
+      "buzz": 427,
       "topics": [
         "security"
       ],
@@ -1478,12 +1479,12 @@
       "title": "CybeDefend/cybedefend",
       "url": "https://github.com/CybeDefend/cybedefend",
       "ts": 1795448166.0,
-      "points": 164,
+      "points": 167,
       "comments": 18,
       "author": "CybeDefend",
       "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
       "recipe": "github_sec",
-      "buzz": 228,
+      "buzz": 231,
       "topics": [
         "ai",
         "security"
@@ -1496,12 +1497,12 @@
       "title": "RobustaStudio/semsec",
       "url": "https://github.com/RobustaStudio/semsec",
       "ts": 1795605022.0,
-      "points": 169,
+      "points": 171,
       "comments": 14,
       "author": "RobustaStudio",
       "summary": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
       "recipe": "github_sec",
-      "buzz": 221,
+      "buzz": 223,
       "topics": [
         "ai",
         "dev",
@@ -1528,17 +1529,35 @@
       "date": "2026-11-22"
     },
     {
+      "uid": "gh:tornikeo/declaude",
+      "source": "github",
+      "title": "tornikeo/declaude",
+      "url": "https://github.com/tornikeo/declaude",
+      "ts": 1795860571.0,
+      "points": 60,
+      "comments": 3,
+      "author": "tornikeo",
+      "summary": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+      "recipe": "github_sec",
+      "buzz": 99,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-11-28"
+    },
+    {
       "uid": "gh:peleda-app/favicons",
       "source": "github",
       "title": "peleda-app/favicons",
       "url": "https://github.com/peleda-app/favicons",
       "ts": 1795122395.0,
-      "points": 93,
+      "points": 95,
       "comments": 0,
       "author": "peleda-app",
       "summary": "Free, privacy-first favicon & logo API: any site's icon as a clean, sandboxed SVG with light/dark theme colours. One Rust binary, self-hostable.",
       "recipe": "github_sec",
-      "buzz": 93,
+      "buzz": 95,
       "topics": [
         "dev",
         "security"
@@ -1551,32 +1570,14 @@
       "title": "spatie/laravel-suspicious-login",
       "url": "https://github.com/spatie/laravel-suspicious-login",
       "ts": 1794917088.0,
-      "points": 83,
+      "points": 85,
       "comments": 2,
       "author": "spatie",
       "summary": "Detect suspicious logins in your Laravel app",
       "recipe": "github_sec",
-      "buzz": 89,
+      "buzz": 91,
       "topics": [],
       "date": "2026-11-17"
-    },
-    {
-      "uid": "gh:tornikeo/declaude",
-      "source": "github",
-      "title": "tornikeo/declaude",
-      "url": "https://github.com/tornikeo/declaude",
-      "ts": 1795860571.0,
-      "points": 47,
-      "comments": 1,
-      "author": "tornikeo",
-      "summary": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
-      "recipe": "github_sec",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-11-28"
     },
     {
       "uid": "gh:prepaid-host/hvpatch",
@@ -1595,6 +1596,26 @@
         "security"
       ],
       "date": "2026-11-23"
+    },
+    {
+      "uid": "gh:Adjureee/mcp-bench",
+      "source": "github",
+      "title": "Adjureee/mcp-bench",
+      "url": "https://github.com/Adjureee/mcp-bench",
+      "ts": 1795878691.0,
+      "points": 30,
+      "comments": 0,
+      "author": "Adjureee",
+      "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
+      "recipe": "github_sec",
+      "buzz": 60,
+      "topics": [
+        "ai",
+        "crypto",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-11-28"
     },
     {
       "uid": "gh:hyscaler/HyScribe",
@@ -1896,41 +1917,22 @@
       "date": "2026-11-27"
     },
     {
-      "uid": "rss:e197281605052c",
-      "source": "rss",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "ts": 1795721997.0,
-      "points": 0,
+      "uid": "gh:sepiol026-wq/Kestrel",
+      "source": "github",
+      "title": "sepiol026-wq/Kestrel",
+      "url": "https://github.com/sepiol026-wq/Kestrel",
+      "ts": 1795361464.0,
+      "points": 28,
       "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
-      "recipe": "hackersnews",
-      "buzz": 30,
+      "author": "sepiol026-wq",
+      "summary": "Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations.",
+      "recipe": "github_sec",
+      "buzz": 28,
       "topics": [
         "ai",
-        "hardware"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:30a2f68c277b74",
-      "source": "rss",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "ts": 1795706021.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
         "security"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-22"
     },
     {
       "uid": "rss:d4ba949bbfe1b1",
@@ -1985,6 +1987,43 @@
         "ai"
       ],
       "date": "2026-11-23"
+    },
+    {
+      "uid": "rss:e197281605052c",
+      "source": "rss",
+      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+      "ts": 1795721997.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "hardware"
+      ],
+      "date": "2026-11-26"
+    },
+    {
+      "uid": "rss:30a2f68c277b74",
+      "source": "rss",
+      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "ts": 1795706021.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-26"
     },
     {
       "uid": "rss:6318b6c7f69240",
