@@ -5,279 +5,280 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:31:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:17:11 GMT</lastBuildDate>
     <item>
-      <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
-      <link>https://cveradar-ah3.pages.dev/item/critical-erlang-otp-tls-flaw-could-let-attackers-impersonate-ser.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/critical-erlang-otp-tls-flaw-could-let-attackers-impersonate-ser.html</guid>
-      <pubDate>Mon, 30 Nov 2026 05:46:07 GMT</pubDate>
-      <description>A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.1 ou</description>
+      <title>GHSA-cx3c-rmcx-ff35: OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-cx3c-rmcx-ff35-opentelemetry-collector-exporterhelper-metad.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-cx3c-rmcx-ff35-opentelemetry-collector-exporterhelper-metad.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:59:32 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+The exporter queue-batching code builds its per-tenant partition key without clear boundaries between values. Two different sets of client metadata can therefore produce the same key. Their telemetry is then batched together and exported under the first request's metada</description>
     </item>
     <item>
-      <title>pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</title>
-      <link>https://cveradar-ah3.pages.dev/item/pcloud-password-manager-hit-by-cyber-attack-involving-email-addr.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/pcloud-password-manager-hit-by-cyber-attack-involving-email-addr.html</guid>
-      <pubDate>Sat, 28 Nov 2026 08:08:11 GMT</pubDate>
-      <description>Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. "A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in respo</description>
+      <title>CVE-2026-137196: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137196-glob-ignore-patterns-lack-the-braceexpandmax-lim.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137196-glob-ignore-patterns-lack-the-braceexpandmax-lim.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:39:39 GMT</pubDate>
+      <description>Severity: medium. `glob` sets `braceExpandMax: 10_000` when it parses *pattern* patterns, but the `Ignore` class builds its own `minimatch` options and omits `braceExpandMax` entirely, so ignore patterns fall back to minimatch's default of `100_000`. Both paths force `optimizationLevel: 2`, which is</description>
     </item>
     <item>
-      <title>Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign</title>
-      <link>https://cveradar-ah3.pages.dev/item/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-.html</guid>
-      <pubDate>Fri, 27 Nov 2026 16:36:11 GMT</pubDate>
-      <description>A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has b</description>
+      <title>CVE-2026-137190: Vite+: Shell Command Injection via an Unvalidated Registry Version String</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137190-vite-shell-command-injection-via-an-unvalidated-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137190-vite-shell-command-injection-via-an-unvalidated-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:35:46 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+`vp env use` changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code. With no project file selecting a version, Vite+ asks the registry for the latest one, th</description>
     </item>
     <item>
-      <title>Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control</title>
-      <link>https://cveradar-ah3.pages.dev/item/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/microsoft-store-app-found-delivering-vinci-rat-capable-of-remote.html</guid>
-      <pubDate>Fri, 27 Nov 2026 11:49:34 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool ("snipp.code</description>
+      <title>CVE-2026-137191: Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137191-vite-code-execution-via-an-unverified-package-ma.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137191-vite-code-execution-via-an-unverified-package-ma.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:31:44 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+A newly installed or upgraded Vite+ downloads the pnpm build it pins for internal use and executes it without comparing any digest (CWE-494). That happens before anything else, because Vite+ installs its own dependencies first, and it takes its registry from configuration</description>
     </item>
     <item>
-      <title>How to Keep Your Security Picture Current When Attackers Move at AI Speed</title>
-      <link>https://cveradar-ah3.pages.dev/item/how-to-keep-your-security-picture-current-when-attackers-move-at.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/how-to-keep-your-security-picture-current-when-attackers-move-at.html</guid>
-      <pubDate>Fri, 27 Nov 2026 10:32:18 GMT</pubDate>
-      <description>Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone </description>
+      <title>GHSA-8r27-mm5g-38ww: blakesmith/ar: Denial of service through negative archive-member size</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-8r27-mm5g-38ww-blakesmith-ar-denial-of-service-through-nega.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-8r27-mm5g-38ww-blakesmith-ar-denial-of-service-through-nega.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:27:06 GMT</pubDate>
+      <description>Severity: high. Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count, causing the subsequent call to Reader.Read to panic with a slic</description>
     </item>
     <item>
-      <title>Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deli.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-trojanize-official-q-dir-and-desktopok-downloads-to-deli.html</guid>
-      <pubDate>Fri, 27 Nov 2026 09:29:30 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. "Evidence indicates that malicious files were generated not only when users downloaded the programs direct</description>
+      <title>GHSA-q8r2-h7c5-29vp: Go Event Log: Denial of service through unknown event types</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-q8r2-h7c5-29vp-go-event-log-denial-of-service-through-unkno.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-q8r2-h7c5-29vp-go-event-log-denial-of-service-through-unkno.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:24:13 GMT</pubDate>
+      <description>Severity: high. In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.UntrustedType after ParseAndReplay can be tricked by a modified e</description>
     </item>
     <item>
-      <title>Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators</title>
-      <link>https://cveradar-ah3.pages.dev/item/switzerland-confirms-ai-assisted-cyberattacks-breached-critical-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/switzerland-confirms-ai-assisted-cyberattacks-breached-critical-.html</guid>
-      <pubDate>Fri, 27 Nov 2026 06:04:20 GMT</pubDate>
-      <description>Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, w</description>
+      <title>CVE-2026-137188: PinePaper MCP: Server-side request forgery in URL fetching</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137188-pinepaper-mcp-server-side-request-forgery-in-url.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137188-pinepaper-mcp-server-side-request-forgery-in-url.html</guid>
+      <pubDate>Tue, 01 Dec 2026 01:14:38 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+In @pinepaper.studio/mcp-server 1.6.13 through 1.6.21, tools that fetch a URL taken from their arguments did so from the MCP server process without checking the destination. Internal, loopback and link-local addresses were not refused, redirects were followed without r</description>
     </item>
     <item>
-      <title>Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access</title>
-      <link>https://cveradar-ah3.pages.dev/item/unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/unpatched-cacti-zero-day-enables-rce-in-just-four-http-requests-.html</guid>
-      <pubDate>Fri, 27 Nov 2026 05:48:20 GMT</pubDate>
-      <description>Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. "I fo</description>
+      <title>CVE-2026-137187: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137187-zereight-mcp-gitlab-gitlab-api-request-project-a.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137187-zereight-mcp-gitlab-gitlab-api-request-project-a.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:53:25 GMT</pubDate>
+      <description>Severity: medium. gitlab_api_request (tools/gitlab-api-request.ts) is gated by an operator-configured per-project allowlist (allowedProjectIds) intended to restrict which GitLab projects this MCP server's caller can reach via arbitrary /api/v4 paths.
+
+assertProjectAllowlist (tools/gitlab-api-request</description>
     </item>
     <item>
-      <title>ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories</title>
-      <link>https://cveradar-ah3.pages.dev/item/threatsday-10m-nginx-services-at-risk-250-malicious-extensions-a.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/threatsday-10m-nginx-services-at-risk-250-malicious-extensions-a.html</guid>
-      <pubDate>Thu, 26 Nov 2026 19:39:57 GMT</pubDate>
-      <description>A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tel</description>
+      <title>CVE-2026-114499: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114499-codebase-memory-mcp-catastrophic-backtracking-in.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114499-codebase-memory-mcp-catastrophic-backtracking-in.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:49:36 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+The indexer's own `.gitignore` matcher implemented `*` and `**` by backtracking without a bound. A pattern crafted with many wildcards, matched against a long path, made the matcher's work grow exponentially, so a repository could stall discovery indefinitely with a si</description>
     </item>
     <item>
-      <title>North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware</title>
-      <link>https://cveradar-ah3.pages.dev/item/north-korea-linked-polinrider-poisons-over-7-600-github-reposito.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/north-korea-linked-polinrider-poisons-over-7-600-github-reposito.html</guid>
-      <pubDate>Thu, 26 Nov 2026 15:13:41 GMT</pubDate>
-      <description>The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. "These are real developers, not thr</description>
+      <title>CVE-2026-114497: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114497-codebase-memory-mcp-ui-process-kill-route-skippe.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114497-codebase-memory-mcp-ui-process-kill-route-skippe.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:47:36 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+The optional graph UI exposed a `POST /api/process-kill` route to stop indexing jobs it had spawned. On POSIX the handler verified that the target PID belonged to one of its own jobs; on Windows that check was compiled out, so any PID could be passed to `TerminateProce</description>
     </item>
     <item>
-      <title>Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls</title>
-      <link>https://cveradar-ah3.pages.dev/item/most-wanted-the-phishing-kits-and-techniques-getting-past-securi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/most-wanted-the-phishing-kits-and-techniques-getting-past-securi.html</guid>
-      <pubDate>Thu, 26 Nov 2026 10:57:55 GMT</pubDate>
-      <description>Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of </description>
+      <title>CVE-2026-114496: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114496-codebase-memory-mcp-git-option-injection-through.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114496-codebase-memory-mcp-git-option-injection-through.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:41:55 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Before 0.9.0 the `base_branch` argument of the `detect_changes` tool was checked for shell metacharacters but not for a leading dash. The value was placed in the revision position of a `git diff` invocation, so a value shaped like a git option was honoured by git. An o</description>
     </item>
     <item>
-      <title>1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach</title>
-      <link>https://cveradar-ah3.pages.dev/item/1password-hacked-customer-data-and-source-code-stolen-in-github-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/1password-hacked-customer-data-and-source-code-stolen-in-github-.html</guid>
-      <pubDate>Thu, 26 Nov 2026 10:57:25 GMT</pubDate>
-      <description>Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. "While we took immediate steps t</description>
-    </item>
-    <item>
-      <title>Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation</title>
-      <link>https://cveradar-ah3.pages.dev/item/drupal-warns-of-new-highly-critical-site-takeover-vulnerability-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/drupal-warns-of-new-highly-critical-site-takeover-vulnerability-.html</guid>
-      <pubDate>Thu, 26 Nov 2026 07:02:34 GMT</pubDate>
-      <description>Drupal has warned of a new "highly critical" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-[</description>
-    </item>
-    <item>
-      <title>Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-10-vulnerabilities-across-mitel-juniper-vates-an.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-10-vulnerabilities-across-mitel-juniper-vates-an.html</guid>
-      <pubDate>Thu, 26 Nov 2026 06:44:46 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE</description>
-    </item>
-    <item>
-      <title>13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps</title>
-      <link>https://cveradar-ah3.pages.dev/item/13-malicious-nuget-packages-turn-fake-net-job-assessments-into-m.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/13-malicious-nuget-packages-turn-fake-net-job-assessments-into-m.html</guid>
-      <pubDate>Thu, 26 Nov 2026 03:48:52 GMT</pubDate>
-      <description>Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. "Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls," Socket security researcher K</description>
-    </item>
-    <item>
-      <title>CVE-2026-69181: TastyIgniter permits Path Traversal in Media Upload</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-69181-tastyigniter-permits-path-traversal-in-media-uplo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-69181-tastyigniter-permits-path-traversal-in-media-uplo.html</guid>
-      <pubDate>Wed, 25 Nov 2026 22:54:30 GMT</pubDate>
+      <title>CVE-2026-114495: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114495-codebase-memory-mcp-heap-buffer-overflow-on-arti.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114495-codebase-memory-mcp-heap-buffer-overflow-on-arti.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:39:56 GMT</pubDate>
       <description>Severity: high. ### Summary
-Arbitrary file write outside `media/uploads/`
 
-### Details
-It is possible to perform Path Traversal in Media Manager file upload function as admin.
-
-
-### PoC
-- login as admin
-- upload a image but in the request, change the path from `/` to `/../../`.
-
-Request
-```http
-POST</description>
+When a repository contains a `.codebase-memory/` artifact, indexing it imports the artifact automatically. Before 0.9.0 the decompression buffer was allocated with the 64-bit `original_size` from the attacker-controlled `artifact.json`, but the capacity handed to the Zst</description>
     </item>
     <item>
-      <title>CVE-2026-69179: TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-69179-tastyigniter-allows-remote-code-execution-rce-via.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-69179-tastyigniter-allows-remote-code-execution-rce-via.html</guid>
-      <pubDate>Wed, 25 Nov 2026 22:24:36 GMT</pubDate>
+      <title>CVE-2026-114494: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114494-codebase-memory-mcp-stack-out-of-bounds-write-in.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114494-codebase-memory-mcp-stack-out-of-bounds-write-in.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:37:12 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+Before 0.9.0 the Cypher parser did not bound the number of projection items in a `RETURN` or `WITH` clause, while the projection executors indexed fixed 32-element stack arrays with a loop bounded by the parsed count. A query with more than 32 projection items written th</description>
+    </item>
+    <item>
+      <title>GHSA-hrpp-p4fc-wwf8: Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-hrpp-p4fc-wwf8-traefik-forwardauth-authentication-server-co.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-hrpp-p4fc-wwf8-traefik-forwardauth-authentication-server-co.html</guid>
+      <pubDate>Mon, 30 Nov 2026 23:26:38 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+There is a high severity authentication vulnerability in Traefik's ForwardAuth middleware when the authentication server uses a connection-bound scheme such as NTLM or SPNEGO/Kerberos "Negotiate" (for example IIS Windows Authentication). ForwardAuth sends its authenticati</description>
+    </item>
+    <item>
+      <title>CVE-2026-135388: Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-135388-pion-dtls-dtls-handshake-signature-scheme-confus.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-135388-pion-dtls-dtls-handshake-signature-scheme-confus.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:51:12 GMT</pubDate>
       <description>Severity: critical. ### Summary
-Media manager accepts `.htaccess` file which can be used to perform RCE.
 
-### Details
-The file upload functionality from media manager somehow accepts `.htaccess` file. This file could be used to allow any extension to run PHP command. By doing so, it is possible to p</description>
+Pion DTLS did not consistently validate that a handshake signature scheme matched the certificate's public key type and required hash algorithm. An attacker could exploit this mismatch to bypass proof of possession of a certificate's private key and impersonate that </description>
     </item>
     <item>
-      <title>CVE-2026-69178: TastyIgniter mail template editor allows remote code execution via server-side template injection</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-69178-tastyigniter-mail-template-editor-allows-remote-c.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-69178-tastyigniter-mail-template-editor-allows-remote-c.html</guid>
-      <pubDate>Wed, 25 Nov 2026 22:24:13 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-**Where:** `POST /admin/mail_templates/edit/{id}` → body field  
-**Who can trigger:** Any admin user with `Admin.MailTemplates` permission  
-**Impact:** Arbitrary PHP execution on the server — full RCE
-
-### Details
-The Mail templates is vulnerable to SSTI and did not </description>
-    </item>
-    <item>
-      <title>CVE-2026-69177: TastyIgniter allows stored XSS via file upload</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-69177-tastyigniter-allows-stored-xss-via-file-upload.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-69177-tastyigniter-allows-stored-xss-via-file-upload.html</guid>
-      <pubDate>Wed, 25 Nov 2026 21:52:15 GMT</pubDate>
+      <title>GHSA-r73q-gwx2-fpxm: Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-r73q-gwx2-fpxm-hugo-theme-defined-module-replacements-bypas.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-r73q-gwx2-fpxm-hugo-theme-defined-module-replacements-bypas.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:49:32 GMT</pubDate>
       <description>Severity: medium. ### Summary
-Stored XSS via uploading SVG files 
+
+A theme or module could define its own `module.replacements` and mount directories anywhere on the host.
 
 ### Details
-It is possible to upload SVG files that contains XSS.
 
-### PoC
-
-- login as admin
-- create the following SVG file
-
-```
-&lt;svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 124 124" fill="none"&gt;
-&lt;re</description>
+A theme or module could define its own `module.replacements`. If the project didn't set any replacements, Hugo applied the theme's replacements as if </description>
     </item>
     <item>
-      <title>CVE-2026-68539: fulgur allows Unbounded string-set value accumulation causes memory/CPU exhaustion (denial of service)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-68539-fulgur-allows-unbounded-string-set-value-accumula.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-68539-fulgur-allows-unbounded-string-set-value-accumula.html</guid>
-      <pubDate>Wed, 25 Nov 2026 19:46:45 GMT</pubDate>
-      <description>Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that
-processes input supplied by many tenants. In versions from 0.4.4 up to (but not
-including) the patched release, the CSS `string-set` named-string values
-resolved from a document were accumulated per element with</description>
-    </item>
-    <item>
-      <title>CVE-2026-65971: livewire-powergrid: SQL injection via sortDirection in naturalSort queries</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-65971-livewire-powergrid-sql-injection-via-sortdirectio.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-65971-livewire-powergrid-sql-injection-via-sortdirectio.html</guid>
-      <pubDate>Wed, 25 Nov 2026 19:44:57 GMT</pubDate>
-      <description>Severity: high. ## [Description]
-
-The public Livewire property `sortDirection` is interpolated **verbatim** into a
-raw SQL `ORDER BY` clause and is not restricted to `asc`/`desc`, allowing arbitrary
-SQL injection through `POST /livewire/update`.
-
-**Data flow**
-
-- **Source** — `src/Concerns/Sorting.p</description>
-    </item>
-    <item>
-      <title>CVE-2026-65973: laradocs  Command injection via unescaped Node.js binary path in KaTeX SSR</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-65973-laradocs-command-injection-via-unescaped-node-js-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-65973-laradocs-command-injection-via-unescaped-node-js-.html</guid>
-      <pubDate>Wed, 25 Nov 2026 19:41:53 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-Local command injection (CWE-78) in server-side KaTeX rendering via an unescaped Node.js binary path in a `proc_open()` command string.
-
-### Affected versions
-&gt;= 0.4.0, &lt; 1.0.0
-
-### Patched versions
-&gt;= 1.0.0 (fixed in commit `100cb1e`)
-
-### Impact
-When rendering KaTeX m</description>
-    </item>
-    <item>
-      <title>CVE-2026-64670: @waline/client vulnerable to stored XSS through unsanitized comment edit previews</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-64670-waline-client-vulnerable-to-stored-xss-through-un.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-64670-waline-client-vulnerable-to-stored-xss-through-un.html</guid>
-      <pubDate>Wed, 25 Nov 2026 15:26:23 GMT</pubDate>
+      <title>CVE-2026-134019: PyTables: Remote code execution via auto-unpickled HDF5 attributes</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134019-pytables-remote-code-execution-via-auto-unpickle.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134019-pytables-remote-code-execution-via-auto-unpickle.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:47:58 GMT</pubDate>
       <description>Severity: critical. ### Summary
+PyTables stores non-primitive Python objects as pickled HDF5 attributes and, on read, auto-unpickles them using a heuristic (a `numpy.bytes_` scalar whose value ends in `b'.'` is treated as a pickle) with no allowlist and no safe unpickler. As a result, merely opening</description>
+    </item>
+    <item>
+      <title>CVE-2026-94599: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94599-nukeviet-cms-reflected-xss-in-news-module-search-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94599-nukeviet-cms-reflected-xss-in-news-module-search-.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:13:33 GMT</pubDate>
+      <description>Severity: medium. ### Impact
 
-`@waline/client` renders the comment editor's live preview with `marked` and no sanitizer (`utils/markdown.ts`), and the preview is injected with `v-html`.
+This is a reflected Cross-Site Scripting (XSS) vulnerability in the search function of the `news` module.
+It is caused by the search keyword being URL-decoded after it has already been sanitized (CWE-174: Double Decoding of the Same Data).
 
-When a comment is edited, the editor is seeded with the comment's raw, un-sanitized body (`orig`).
+The `q` parameter is read wit</description>
+    </item>
+    <item>
+      <title>CVE-2026-94598: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94598-nukeviet-cms-stored-xss-via-internal-marker-injec.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94598-nukeviet-cms-stored-xss-via-internal-marker-injec.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:09:47 GMT</pubDate>
+      <description>Severity: high. ### Impact
 
-Only admin</description>
+A stored cross-site scripting (XSS) vulnerability exists in the HTML sanitizer of `NukeViet\Core\Request` (`filterTags()` and `filterAttr()`).
+
+When an attribute contains HTML content (the `srcdoc` attribute of `&lt;iframe&gt;`), the sanitizer decodes its value and filters it a</description>
     </item>
     <item>
-      <title>Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-two-geoserver-flaws-as-researchers-warn-of-unaut.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-two-geoserver-flaws-as-researchers-warn-of-unaut.html</guid>
-      <pubDate>Wed, 25 Nov 2026 12:48:54 GMT</pubDate>
-      <description>Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-[phone] and CVE-[phone], details of which are below - CVE-[phone] (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacke</description>
+      <title>CVE-2026-94597: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94597-nukeviet-cms-remote-code-execution-via-image-uplo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94597-nukeviet-cms-remote-code-execution-via-image-uplo.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:05:01 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+This is a Remote Code Execution (RCE) vulnerability (`CWE-434`) reachable through NukeViet's file-upload pipeline (`NukeViet\Files\Upload::save_file()`).
+The pipeline is used by the admin uploader and by user-facing endpoints: avatar, banner, and comment attachments (when</description>
     </item>
     <item>
-      <title>U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion</title>
-      <link>https://cveradar-ah3.pages.dev/item/u-s-treasury-s-financial-crimes-agency-takes-some-systems-offlin.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/u-s-treasury-s-financial-crimes-agency-takes-some-systems-offlin.html</guid>
-      <pubDate>Wed, 25 Nov 2026 12:30:08 GMT</pubDate>
-      <description>The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in "unauthorized access to a limited subset of its systems," the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspici</description>
+      <title>CVE-2026-94567: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94567-nukeviet-cms-stored-xss-via-internal-dtd-entities.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94567-nukeviet-cms-stored-xss-via-internal-dtd-entities.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:03:40 GMT</pubDate>
+      <description>Severity: critical. ### Impact
+
+This is a **stored cross-site scripting (XSS)** vulnerability. An uploaded SVG can carry a `&lt;script&gt;` element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as `image/svg+xml`, so the script </description>
     </item>
     <item>
-      <title>Credential Remediation Is Slow When You Don’t Know What Will Break</title>
-      <link>https://cveradar-ah3.pages.dev/item/credential-remediation-is-slow-when-you-don-t-know-what-will-bre.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/credential-remediation-is-slow-when-you-don-t-know-what-will-bre.html</guid>
-      <pubDate>Wed, 25 Nov 2026 11:51:48 GMT</pubDate>
-      <description>TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact inste</description>
+      <title>CVE-2026-134024: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134024-tastyigniter-unrestricted-outbound-url-fetch-in-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134024-tastyigniter-unrestricted-outbound-url-fetch-in-.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:57:01 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+The framework-level media-attachment helper `Media::addFromUrl()` performs an outbound HTTP GET against a caller-supplied URL with no host/scheme validation — no protection against loopback, link-local/cloud-metadata, or private-network targets. No shipped feature in th</description>
     </item>
     <item>
-      <title>Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation</title>
-      <link>https://cveradar-ah3.pages.dev/item/drupal-fail2install-exploit-details-emerge-as-critical-rce-flaw-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/drupal-fail2install-exploit-details-emerge-as-critical-rce-flaw-.html</guid>
-      <pubDate>Wed, 25 Nov 2026 11:23:26 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-[phone] aka Fail2Install (CVS</description>
+      <title>CVE-2026-134023: TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134023-tastyigniter-password-reset-code-comparison-is-n.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134023-tastyigniter-password-reset-code-comparison-is-n.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:55:51 GMT</pubDate>
+      <description>Severity: high. ### Summary
+The password-reset code verification compares the submitted code to the stored value using PHP's `!=` operator instead of a constant-time comparison function, creating a theoretical timing side-channel on a security-sensitive token comparison.
+
+### Details
+`checkResetPass</description>
     </item>
     <item>
-      <title>Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail</title>
-      <link>https://cveradar-ah3.pages.dev/item/ex-openai-employee-accused-of-bugging-company-offices-granted-1-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ex-openai-employee-accused-of-bugging-company-offices-granted-1-.html</guid>
-      <pubDate>Wed, 25 Nov 2026 10:43:07 GMT</pubDate>
-      <description>A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October</description>
+      <title>CVE-2026-134022: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134022-tastyigniter-password-reset-request-endpoint-lea.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134022-tastyigniter-password-reset-request-endpoint-lea.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:50:44 GMT</pubDate>
+      <description>Severity: low. ### Summary
+While the "forgot password" endpoint returns an identical response body regardless of whether an account exists, it performs measurably more work (a database write plus sending an email) on the "account exists" path than on the "no such account" path, allowing account enum</description>
     </item>
     <item>
-      <title>Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploited-cvss-10-0-hex-pm-rce-flaw-to-compromise-6-pack.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploited-cvss-10-0-hex-pm-rce-flaw-to-compromise-6-pack.html</guid>
-      <pubDate>Wed, 25 Nov 2026 09:06:59 GMT</pubDate>
-      <description>An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had </description>
+      <title>CVE-2026-134021: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134021-tastyigniter-mollie-payment-confirmation-does-no.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134021-tastyigniter-mollie-payment-confirmation-does-no.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:48:51 GMT</pubDate>
+      <description>Severity: high. ### Summary
+The Mollie payment gateway's server-to-server payment confirmation endpoint marks an order as paid based solely on whether a Mollie payment ID is "paid," without verifying that the payment actually belongs to that order or that its amount matches the order total. This all</description>
     </item>
     <item>
-      <title>Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-compromise-24-check-point-management-servers-in-suspecte.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-compromise-24-check-point-management-servers-in-suspecte.html</guid>
-      <pubDate>Wed, 25 Nov 2026 06:50:19 GMT</pubDate>
-      <description>An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13</description>
+      <title>CVE-2026-137184: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137184-powershell-mcp-winrm-credentials-exposed-in-spaw.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137184-powershell-mcp-winrm-credentials-exposed-in-spaw.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:47:44 GMT</pubDate>
+      <description>Severity: high. The winrm_exec tool constructed a PowerShell script containing the caller-supplied WinRM username and plaintext password, then passed that full script as the literal value of the PowerShell -Command process argument. Local users, privileged monitoring agents, process-creation audit l</description>
+    </item>
+    <item>
+      <title>CVE-2026-137189: Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137189-jupyter-mcp-server-host-header-spoof-bypasses-th.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137189-jupyter-mcp-server-host-header-spoof-bypasses-th.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:39:44 GMT</pubDate>
+      <description>Severity: critical. ## Summary
+
+The fix for CVE-[phone]/CVE-[phone] (GHSA-9x8x-crjq-g64h) added a middleware that checks whether `request.url.hostname` is `localhost`/`127.0.0.1`/`::1` before allowing access to the `/api/connect`, `/api/stop`, and `/api/healthz` management routes. That check reads S</description>
+    </item>
+    <item>
+      <title>CVE-2026-94564: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94564-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94564-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:37:39 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+An unauthenticated stored Cross-Site Scripting (XSS) vulnerability exists in the **Contact** module of NukeViet CMS. An anonymous visitor can submit crafted HTML through the message content (`fcon`) field. The payload survives the server-side HTML sanitizer and is later r</description>
+    </item>
+    <item>
+      <title>CVE-2026-94565: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94565-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94565-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:33:42 GMT</pubDate>
+      <description>Severity: critical. ### Summary
+A stored-XSS vulnerability in the Contact module allows any unauthenticated user to inject malicious Javascript.
+
+### Details
+NukeViet's central input filter (`NukeViet\Core\Request::filterTags`), applied to virtually all `POST` data, is a denylist HTML sanitizer. Its</description>
+    </item>
+    <item>
+      <title>CVE-2026-94562: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94562-nukeviet-cms-remote-code-execution-via-unrestrict.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94562-nukeviet-cms-remote-code-execution-via-unrestrict.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:32:58 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+_What kind of vulnerability is it? Who is impacted?_
+
+The `users` module lets an administrator define custom profile fields. When a field uses the `callback` validation type, the supplied function name (`func_callback`) was accepted after only a `function_exists()` check </description>
     </item>
   </channel>
 </rss>
