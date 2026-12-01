@@ -5,280 +5,332 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:17:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:43:58 GMT</lastBuildDate>
     <item>
-      <title>GHSA-cx3c-rmcx-ff35: OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-cx3c-rmcx-ff35-opentelemetry-collector-exporterhelper-metad.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-cx3c-rmcx-ff35-opentelemetry-collector-exporterhelper-metad.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:59:32 GMT</pubDate>
-      <description>Severity: medium. ## Summary
+      <title>CVE-2026-123746: Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-123746-symfony-programmatic-logins-skip-the-checkpostau.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-123746-symfony-programmatic-logins-skip-the-checkpostau.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:45:52 GMT</pubDate>
+      <description>Severity: low. ### Description
 
-The exporter queue-batching code builds its per-tenant partition key without clear boundaries between values. Two different sets of client metadata can therefore produce the same key. Their telemetry is then batched together and exported under the first request's metada</description>
+`Security::login()` and `UserAuthenticatorInterface::authenticateUser()` log a user in programmatically, for example after a password reset or after an email verification link. The fix for CVE-[phone] made `Security::login()` call the `checkPreAuth()` method of the us</description>
     </item>
     <item>
-      <title>CVE-2026-137196: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137196-glob-ignore-patterns-lack-the-braceexpandmax-lim.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137196-glob-ignore-patterns-lack-the-braceexpandmax-lim.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:39:39 GMT</pubDate>
-      <description>Severity: medium. `glob` sets `braceExpandMax: 10_000` when it parses *pattern* patterns, but the `Ignore` class builds its own `minimatch` options and omits `braceExpandMax` entirely, so ignore patterns fall back to minimatch's default of `100_000`. Both paths force `optimizationLevel: 2`, which is</description>
-    </item>
-    <item>
-      <title>CVE-2026-137190: Vite+: Shell Command Injection via an Unvalidated Registry Version String</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137190-vite-shell-command-injection-via-an-unvalidated-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137190-vite-shell-command-injection-via-an-unvalidated-.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:35:46 GMT</pubDate>
-      <description>Severity: high. ## Summary
+      <title>CVE-2026-141530: Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141530-addressable-pure-idna-implementation-skips-the-n.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141530-addressable-pure-idna-implementation-skips-the-n.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:44:23 GMT</pubDate>
+      <description>Severity: low. ### Impact
 
-`vp env use` changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code. With no project file selecting a version, Vite+ asks the registry for the latest one, th</description>
+Nameprep, part of IDNA2003, requires a label with a right-to-left character to have no left-to-right characters, and to start and end with a right-to-left character (Section 6 of RFC 3491 and Section 6 of RFC 3454). Without the rule, two strings with the same characters in</description>
     </item>
     <item>
-      <title>CVE-2026-137191: Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137191-vite-code-execution-via-an-unverified-package-ma.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137191-vite-code-execution-via-an-unverified-package-ma.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:31:44 GMT</pubDate>
-      <description>Severity: high. ## Summary
+      <title>CVE-2026-121949: Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-121949-symfony-htmlsanitizer-does-not-url-sanitize-srcs.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-121949-symfony-htmlsanitizer-does-not-url-sanitize-srcs.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:33:51 GMT</pubDate>
+      <description>Severity: low. ### Description
 
-A newly installed or upgraded Vite+ downloads the pnpm build it pins for internal use and executes it without comparing any digest (CWE-494). That happens before anything else, because Vite+ installs its own dependencies first, and it takes its registry from configuration</description>
+`W3CReference::ATTRIBUTES` marks `srcset` and `imagesrcset` as allowed attributes, but `UrlAttributeSanitizer::getSupportedAttributes()` does not list them, so no URL sanitizer is registered for either. The DOM visitor preserves an attribute value verbatim when no san</description>
     </item>
     <item>
-      <title>GHSA-8r27-mm5g-38ww: blakesmith/ar: Denial of service through negative archive-member size</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-8r27-mm5g-38ww-blakesmith-ar-denial-of-service-through-nega.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-8r27-mm5g-38ww-blakesmith-ar-denial-of-service-through-nega.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:27:06 GMT</pubDate>
-      <description>Severity: high. Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count, causing the subsequent call to Reader.Read to panic with a slic</description>
+      <title>CVE-2026-118517: Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-118517-symfony-htmlsanitizer-allowlinkhosts-allowmediah.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-118517-symfony-htmlsanitizer-allowlinkhosts-allowmediah.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:31:08 GMT</pubDate>
+      <description>Severity: low. ### Description
+
+`UrlSanitizer` parses URLs with `league/uri`, which follows RFC 3986. For a special scheme written with no authority slashes, such as `http:evil.example`, RFC 3986 yields scheme `http`, host `null` and path `evil.example`. The sanitizer then skips the host allow-list </description>
     </item>
     <item>
-      <title>GHSA-q8r2-h7c5-29vp: Go Event Log: Denial of service through unknown event types</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-q8r2-h7c5-29vp-go-event-log-denial-of-service-through-unkno.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-q8r2-h7c5-29vp-go-event-log-denial-of-service-through-unkno.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:24:13 GMT</pubDate>
-      <description>Severity: high. In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.UntrustedType after ParseAndReplay can be tricked by a modified e</description>
+      <title>CVE-2026-121373: Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-121373-symfony-htmlsanitizer-metarefreshattributesaniti.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-121373-symfony-htmlsanitizer-metarefreshattributesaniti.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:30:04 GMT</pubDate>
+      <description>Severity: medium. ### Description
+
+The `MetaRefreshAttributeSanitizer` introduced for CVE-[phone] sanitizes the refresh URL only when the `content` attribute matches:
+
+```php
+/^(\s*\d+\s*[;,]\s*url\s*=\s*)(["\']?)(.+?)\2(\s*)$/i
+```
+
+The browser grammar, the WHATWG shared declarative refresh steps, </description>
     </item>
     <item>
-      <title>CVE-2026-137188: PinePaper MCP: Server-side request forgery in URL fetching</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137188-pinepaper-mcp-server-side-request-forgery-in-url.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137188-pinepaper-mcp-server-side-request-forgery-in-url.html</guid>
-      <pubDate>Tue, 01 Dec 2026 01:14:38 GMT</pubDate>
+      <title>CVE-2026-118513: Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-118513-symfony-x509authenticator-and-x509authentication.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-118513-symfony-x509authenticator-and-x509authentication.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:28:47 GMT</pubDate>
+      <description>Severity: high. ### Description
+
+`X509Authenticator` extracts the user identifier from the Subject DN (Distinguished Name) that the web server passes in `$_SERVER['SSL_CLIENT_S_DN']`. The fix for CVE-[phone] anchored that extraction to an RDN (Relative Distinguished Name) boundary:
+
+```php
+'#(?:^|[,</description>
+    </item>
+    <item>
+      <title>CVE-2026-123125: Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-123125-symfony-ip-constraint-public-private-modes-accep.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-123125-symfony-ip-constraint-public-private-modes-accep.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:26:51 GMT</pubDate>
+      <description>Severity: medium. ### Description
+
+`Symfony\Component\Validator\Constraints\IpValidator` decides the public, private and reserved classification for the `Ip` constraint's filtered modes solely from PHP's `FILTER_FLAG_NO_PRIV_RANGE` and `FILTER_FLAG_NO_RES_RANGE` flags, with no second check.
+
+Those f</description>
+    </item>
+    <item>
+      <title>CVE-2026-121971: Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-121971-symfony-scopinghttpclient-sends-the-credentials-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-121971-symfony-scopinghttpclient-sends-the-credentials-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:25:28 GMT</pubDate>
+      <description>Severity: high. ### Description
+
+`ScopingHttpClient` applies the options of a scope, such as `auth_bearer`, `auth_basic`, `headers` or `local_cert`, to the URLs that match that scope only. A relative URL is resolved against the `base_uri` of the default scope, and the options of that scope were merg</description>
+    </item>
+    <item>
+      <title>CVE-2026-122053: Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-122053-symfony-objectnormalizer-dotted-key-property-pat.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-122053-symfony-objectnormalizer-dotted-key-property-pat.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:24:11 GMT</pubDate>
+      <description>Severity: medium. ### Description
+
+`ObjectNormalizer::isAllowedAttribute()` treats any attribute name containing `.` (and, from 6.4, `[`) as writable, and `setAttributeValue()` hands the name straight to `PropertyAccessor::setValue()`, which parses it as a property path and traverses into the nested</description>
+    </item>
+    <item>
+      <title>CVE-2026-123339: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-123339-symfony-inline-fragments-let-untrusted-forwarded.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-123339-symfony-inline-fragments-let-untrusted-forwarded.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:22:18 GMT</pubDate>
+      <description>Severity: low. ### Description
+
+When a page renders an inline fragment, with `render()` in Twig or with an ESI tag rendered inline because no gateway cache is used, `SubRequestHandler` adds `127.0.0.1` to the trusted proxies while the sub-request runs, with the trusted header set of the application,</description>
+    </item>
+    <item>
+      <title>CVE-2026-123119: Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-123119-symfony-noprivatenetworkhttpclient-does-not-pin-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-123119-symfony-noprivatenetworkhttpclient-does-not-pin-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:00 GMT</pubDate>
+      <description>Severity: low. ### Description
+
+`NoPrivateNetworkHttpClient` resolves the host of each request and checks the IP before connecting. To make the decorated client connect to that same IP, it passes the IP with the `resolve` option. It also caches the IP of each host. But it passed the IP with `resolve</description>
+    </item>
+    <item>
+      <title>CVE-2026-58250: NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-58250-nats-server-denial-of-service-via-repeated-pre-au.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-58250-nats-server-denial-of-service-via-repeated-pre-au.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:20:07 GMT</pubDate>
+      <description>Severity: high. ### Background
+
+NATS.io is a high performance open source pub-sub distributed communication technology, built for the cloud, on-premise, IoT and edge computing.
+
+The NATS Server supports leafnode connections between servers.
+
+### Problem Description
+
+An unauthenticated peer with netw</description>
+    </item>
+    <item>
+      <title>CVE-2026-118515: Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-118515-symfony-the-serializer-builds-uploadedfile-objec.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-118515-symfony-the-serializer-builds-uploadedfile-objec.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:17:23 GMT</pubDate>
+      <description>Severity: high. ### Description
+
+`DataUriNormalizer` builds `\SplFileInfo`, `\SplFileObject` and `Symfony\Component\HttpFoundation\File\File` objects from data URIs, for those exact types only. A property typed with a subclass of them, like `UploadedFile`, was left to `ObjectNormalizer`, which insta</description>
+    </item>
+    <item>
+      <title>CVE-2026-141523: Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141523-ruby-json-out-of-bound-write-in-parser-when-allo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141523-ruby-json-out-of-bound-write-in-parser-when-allo.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:15:43 GMT</pubDate>
       <description>Severity: medium. ### Summary
 
-In @pinepaper.studio/mcp-server 1.6.13 through 1.6.21, tools that fetch a URL taken from their arguments did so from the MCP server process without checking the destination. Internal, loopback and link-local addresses were not refused, redirects were followed without r</description>
-    </item>
-    <item>
-      <title>CVE-2026-137187: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137187-zereight-mcp-gitlab-gitlab-api-request-project-a.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137187-zereight-mcp-gitlab-gitlab-api-request-project-a.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:53:25 GMT</pubDate>
-      <description>Severity: medium. gitlab_api_request (tools/gitlab-api-request.ts) is gated by an operator-configured per-project allowlist (allowedProjectIds) intended to restrict which GitLab projects this MCP server's caller can reach via arbitrary /api/v4 paths.
-
-assertProjectAllowlist (tools/gitlab-api-request</description>
-    </item>
-    <item>
-      <title>CVE-2026-114499: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114499-codebase-memory-mcp-catastrophic-backtracking-in.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114499-codebase-memory-mcp-catastrophic-backtracking-in.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:49:36 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-The indexer's own `.gitignore` matcher implemented `*` and `**` by backtracking without a bound. A pattern crafted with many wildcards, matched against a long path, made the matcher's work grow exponentially, so a repository could stall discovery indefinitely with a si</description>
-    </item>
-    <item>
-      <title>CVE-2026-114497: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114497-codebase-memory-mcp-ui-process-kill-route-skippe.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114497-codebase-memory-mcp-ui-process-kill-route-skippe.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:47:36 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-The optional graph UI exposed a `POST /api/process-kill` route to stop indexing jobs it had spawned. On POSIX the handler verified that the target PID belonged to one of its own jobs; on Windows that check was compiled out, so any PID could be passed to `TerminateProce</description>
-    </item>
-    <item>
-      <title>CVE-2026-114496: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114496-codebase-memory-mcp-git-option-injection-through.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114496-codebase-memory-mcp-git-option-injection-through.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:41:55 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Before 0.9.0 the `base_branch` argument of the `detect_changes` tool was checked for shell metacharacters but not for a leading dash. The value was placed in the revision position of a `git diff` invocation, so a value shaped like a git option was honoured by git. An o</description>
-    </item>
-    <item>
-      <title>CVE-2026-114495: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114495-codebase-memory-mcp-heap-buffer-overflow-on-arti.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114495-codebase-memory-mcp-heap-buffer-overflow-on-arti.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:39:56 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-When a repository contains a `.codebase-memory/` artifact, indexing it imports the artifact automatically. Before 0.9.0 the decompression buffer was allocated with the 64-bit `original_size` from the attacker-controlled `artifact.json`, but the capacity handed to the Zst</description>
-    </item>
-    <item>
-      <title>CVE-2026-114494: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-114494-codebase-memory-mcp-stack-out-of-bounds-write-in.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-114494-codebase-memory-mcp-stack-out-of-bounds-write-in.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:37:12 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-Before 0.9.0 the Cypher parser did not bound the number of projection items in a `RETURN` or `WITH` clause, while the projection executors indexed fixed 32-element stack arrays with a loop bounded by the parsed count. A query with more than 32 projection items written th</description>
-    </item>
-    <item>
-      <title>GHSA-hrpp-p4fc-wwf8: Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-hrpp-p4fc-wwf8-traefik-forwardauth-authentication-server-co.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-hrpp-p4fc-wwf8-traefik-forwardauth-authentication-server-co.html</guid>
-      <pubDate>Mon, 30 Nov 2026 23:26:38 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-There is a high severity authentication vulnerability in Traefik's ForwardAuth middleware when the authentication server uses a connection-bound scheme such as NTLM or SPNEGO/Kerberos "Negotiate" (for example IIS Windows Authentication). ForwardAuth sends its authenticati</description>
-    </item>
-    <item>
-      <title>CVE-2026-135388: Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-135388-pion-dtls-dtls-handshake-signature-scheme-confus.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-135388-pion-dtls-dtls-handshake-signature-scheme-confus.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:51:12 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-
-Pion DTLS did not consistently validate that a handshake signature scheme matched the certificate's public key type and required hash algorithm. An attacker could exploit this mismatch to bypass proof of possession of a certificate's private key and impersonate that </description>
-    </item>
-    <item>
-      <title>GHSA-r73q-gwx2-fpxm: Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-r73q-gwx2-fpxm-hugo-theme-defined-module-replacements-bypas.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-r73q-gwx2-fpxm-hugo-theme-defined-module-replacements-bypas.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:49:32 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-A theme or module could define its own `module.replacements` and mount directories anywhere on the host.
+Parsing invalid JSON with the `allow_control_characters: true` option enabled can result in an out of bound write, potentially corrupting the heap, but more likely a VM crash.
 
 ### Details
 
-A theme or module could define its own `module.replacements`. If the project didn't set any replacements, Hugo applied the theme's replacements as if </description>
+If an ASCI control character is preceded by a backslash, the bound checks can b</description>
     </item>
     <item>
-      <title>CVE-2026-134019: PyTables: Remote code execution via auto-unpickled HDF5 attributes</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134019-pytables-remote-code-execution-via-auto-unpickle.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134019-pytables-remote-code-execution-via-auto-unpickle.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:47:58 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-PyTables stores non-primitive Python objects as pickled HDF5 attributes and, on read, auto-unpickles them using a heuristic (a `numpy.bytes_` scalar whose value ends in `b'.'` is treated as a pickle) with no allowlist and no safe unpickler. As a result, merely opening</description>
+      <title>CVE-2026-118516: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-118516-symfony-host-placeholders-can-match-the-start-of.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-118516-symfony-host-placeholders-can-match-the-start-of.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:13:26 GMT</pubDate>
+      <description>Severity: medium. ### Description
+
+For routes that have a host, `CompiledUrlMatcher` matches the string `$host.'.'.$pathinfo` against the host regexp followed by the path regexp. A host placeholder could match `/`, so it could eat the start of the path, while `UrlMatcher` matches the host and the pa</description>
     </item>
     <item>
-      <title>CVE-2026-94599: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94599-nukeviet-cms-reflected-xss-in-news-module-search-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94599-nukeviet-cms-reflected-xss-in-news-module-search-.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:13:33 GMT</pubDate>
+      <title>CVE-2026-140252: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140252-node-tar-unpacksync-never-completes-sync-stream-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140252-node-tar-unpacksync-never-completes-sync-stream-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:27:34 GMT</pubDate>
+      <description>Severity: high. ### Summary
+When node-tar's synchronous stream extraction (`tar.x({ sync: true })` without the `file` option, or a directly-constructed `UnpackSync` stream) processes any archive entry that fails, the stream never emits `end`, `finish`, or `close`. A single failing entry, for example</description>
+    </item>
+    <item>
+      <title>CVE-2026-140015: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140015-websocket-driver-memory-exhaustion-triggered-by-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140015-websocket-driver-memory-exhaustion-triggered-by-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:12:57 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+A WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.
+
+###</description>
+    </item>
+    <item>
+      <title>CVE-2026-140001: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140001-websocket-driver-memory-exhaustion-triggered-by-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140001-websocket-driver-memory-exhaustion-triggered-by-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:12:33 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+A server accepting WebSocket connections using `websocket-driver` can be made to run out of memory by a client sending an indefinite stream of zero-length fragmented message frames.
+
+### Details
+
+The WebSocket protocol allows messages to be delivered as a series of "frag</description>
+    </item>
+    <item>
+      <title>CVE-2026-140002: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140002-websocket-driver-memory-exhaustion-triggered-by-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140002-websocket-driver-memory-exhaustion-triggered-by-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:10:56 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+A WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.
+
+###</description>
+    </item>
+    <item>
+      <title>CVE-2026-140095: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140095-python-semver-super-quadratic-redos-in-last-numb.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140095-python-semver-super-quadratic-redos-in-last-numb.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:08:01 GMT</pubDate>
+      <description>Severity: high. ## Summary
+`python-semver/python-semver` is the Python Semantic Versioning library published on PyPI as `semver`. At `src/semver/version.py:95` it defines:
+
+```python
+_LAST_NUMBER = re.compile(r"(?:[^\d]*(\d+)[^\d]*)+")
+```
+
+The pattern is used by `bump_build()` to find and increment</description>
+    </item>
+    <item>
+      <title>CVE-2026-140098: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140098-vite-beta-only-files-otuside-server-fs-allow-and.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140098-vite-beta-only-files-otuside-server-fs-allow-and.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:02:48 GMT</pubDate>
+      <description>Severity: medium. &gt; [!IMPORTANT]
+&gt; **This advisory only affects beta versions.**
+
+### Summary
+
+With 8.4.0-beta.1, the contents of files that are outside [`server.fs.allow`](https://vite.dev/config/server-options#server-fs-allow) and not included in [`server.fs.deny`](https://vite.dev/config/server-o</description>
+    </item>
+    <item>
+      <title>CVE-2026-140014: cookie: Private cookie nonces can repeat in processes that fork</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140014-cookie-private-cookie-nonces-can-repeat-in-proce.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140014-cookie-private-cookie-nonces-can-repeat-in-proce.html</guid>
+      <pubDate>Tue, 01 Dec 2026 19:00:12 GMT</pubDate>
+      <description>Severity: medium. ## Who is affected
+
+Only applications that call `fork()` and then add private (encrypted) cookies on the thread that forked, in more than one of the resulting processes. This is an uncommon way to deploy a Rust web application. In particular:
+
+ * **Rocket is not affected.**
+ * **ax</description>
+    </item>
+    <item>
+      <title>CVE-2026-140099: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140099-forge-rsa-multi-prime-private-keys-are-read-as-t.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140099-forge-rsa-multi-prime-private-keys-are-read-as-t.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:42:05 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+`pki.privateKeyFromPem()` and `pki.privateKeyFromAsn1()` ignore the RSAPrivateKey version and the otherPrimeInfos field, so a multi-prime RSA key is read with only its first two primes. Signatures made with such a key are invalid, and each one reveals a factor of the modu</description>
+    </item>
+    <item>
+      <title>CVE-2026-140102: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140102-http-proxy-middleware-unauthenticated-remote-gat.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140102-http-proxy-middleware-unauthenticated-remote-gat.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:41:09 GMT</pubDate>
+      <description>Severity: high. ### Proof of concept
+
+1. run `gateway.js`
+```js
+import http from "http";
+import { createProxyMiddleware } from "http-proxy-middleware";
+
+const neverTrigger = () =&gt; console.log("neverTrigger");
+
+const proxy = createProxyMiddleware({
+  target: "http://example.com",
+  pathFilter: "/ws",</description>
+    </item>
+    <item>
+      <title>GHSA-955h-xwp6-26x3: SiYuan Publish service exposes block memos to Readers</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-955h-xwp6-26x3-siyuan-publish-service-exposes-block-memos-t.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-955h-xwp6-26x3-siyuan-publish-service-exposes-block-memos-t.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:39:28 GMT</pubDate>
       <description>Severity: medium. ### Impact
 
-This is a reflected Cross-Site Scripting (XSS) vulnerability in the search function of the `news` module.
-It is caused by the search keyword being URL-decoded after it has already been sanitized (CWE-174: Double Decoding of the Same Data).
-
-The `q` parameter is read wit</description>
+The SiYuan Publish service could include editor-authored block memos in rendered block responses sent to Readers. Visitors could also receive those memos when Publish authentication was disabled. This exposed private memo text associated with blocks the visitor could al</description>
     </item>
     <item>
-      <title>CVE-2026-94598: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94598-nukeviet-cms-stored-xss-via-internal-marker-injec.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94598-nukeviet-cms-stored-xss-via-internal-marker-injec.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:09:47 GMT</pubDate>
-      <description>Severity: high. ### Impact
+      <title>CVE-2026-140012: Terser: Input sourcemap sourcesContent leaks, revealing input source code</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140012-terser-input-sourcemap-sourcescontent-leaks-reve.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140012-terser-input-sourcemap-sourcescontent-leaks-reve.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:35:11 GMT</pubDate>
+      <description>Severity: medium. ### Impact
 
-A stored cross-site scripting (XSS) vulnerability exists in the HTML sanitizer of `NukeViet\Core\Request` (`filterTags()` and `filterAttr()`).
+Leakage of user source code, which may include comments, constants with secret tokens, etc.
 
-When an attribute contains HTML content (the `srcdoc` attribute of `&lt;iframe&gt;`), the sanitizer decodes its value and filters it a</description>
+When using Terser with an input sourcemap (sourceMap.content), and this input sourcemap has original source information (`sourcesContent`), Terser leaks this `sourcesContent` in</description>
     </item>
     <item>
-      <title>CVE-2026-94597: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94597-nukeviet-cms-remote-code-execution-via-image-uplo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94597-nukeviet-cms-remote-code-execution-via-image-uplo.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:05:01 GMT</pubDate>
-      <description>Severity: high. ### Impact
+      <title>CVE-2026-139998: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-139998-react-router-polynomial-time-redos-in-matchpath-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-139998-react-router-polynomial-time-redos-in-matchpath-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:28:24 GMT</pubDate>
+      <description>Severity: high. A vulnerability in React Router’s route matching may cause excessive CPU consumption when processing specially crafted paths, potentially resulting in denial of service.
 
-This is a Remote Code Execution (RCE) vulnerability (`CWE-434`) reachable through NukeViet's file-upload pipeline (`NukeViet\Files\Upload::save_file()`).
-The pipeline is used by the admin uploader and by user-facing endpoints: avatar, banner, and comment attachments (when</description>
-    </item>
-    <item>
-      <title>CVE-2026-94567: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94567-nukeviet-cms-stored-xss-via-internal-dtd-entities.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94567-nukeviet-cms-stored-xss-via-internal-dtd-entities.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:03:40 GMT</pubDate>
-      <description>Severity: critical. ### Impact
+**Affected Modes:** Declarative, Data, Framework, RSC Data (unstable), and RSC Framework (unstable).
 
-This is a **stored cross-site scripting (XSS)** vulnerability. An uploaded SVG can carry a `&lt;script&gt;` element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as `image/svg+xml`, so the script </description>
+Impact may </description>
     </item>
     <item>
-      <title>CVE-2026-134024: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134024-tastyigniter-unrestricted-outbound-url-fetch-in-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134024-tastyigniter-unrestricted-outbound-url-fetch-in-.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:57:01 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-The framework-level media-attachment helper `Media::addFromUrl()` performs an outbound HTTP GET against a caller-supplied URL with no host/scheme validation — no protection against loopback, link-local/cloud-metadata, or private-network targets. No shipped feature in th</description>
+      <title>CVE-2026-139999: React Router: Cross-scheme CSRF bypass in Origin validation</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-139999-react-router-cross-scheme-csrf-bypass-in-origin-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-139999-react-router-cross-scheme-csrf-bypass-in-origin-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:27:30 GMT</pubDate>
+      <description>Severity: medium. A flaw in React Router’s server-side origin validation may allow cross-site request forgery under certain deployment and session configurations, potentially enabling unauthorized actions on behalf of authenticated users.
+
+**Affected Modes:** Framework, RSC Data (unstable), and RSC </description>
     </item>
     <item>
-      <title>CVE-2026-134023: TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134023-tastyigniter-password-reset-code-comparison-is-n.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134023-tastyigniter-password-reset-code-comparison-is-n.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:55:51 GMT</pubDate>
+      <title>CVE-2026-139997: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-139997-react-router-open-redirect-via-tab-character-in-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-139997-react-router-open-redirect-via-tab-character-in-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:25:22 GMT</pubDate>
+      <description>Severity: medium. Improper redirect URL handling in React Router may allow applications using untrusted redirect destinations to send users to attacker-controlled websites, potentially facilitating phishing attacks.
+
+**Affected Modes:** Data, Framework, RSC Data (unstable), and RSC Framework (unstab</description>
+    </item>
+    <item>
+      <title>CVE-2026-140003: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140003-websocket-driver-denial-of-service-triggered-by-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140003-websocket-driver-denial-of-service-triggered-by-.html</guid>
+      <pubDate>Tue, 01 Dec 2026 18:23:50 GMT</pubDate>
       <description>Severity: high. ### Summary
-The password-reset code verification compares the submitted code to the stored value using PHP's `!=` operator instead of a constant-time comparison function, creating a theoretical timing side-channel on a security-sensitive token comparison.
+
+An unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket draft76 handshake with specially crafted headers.
 
 ### Details
-`checkResetPass</description>
-    </item>
-    <item>
-      <title>CVE-2026-134022: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134022-tastyigniter-password-reset-request-endpoint-lea.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134022-tastyigniter-password-reset-request-endpoint-lea.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:50:44 GMT</pubDate>
-      <description>Severity: low. ### Summary
-While the "forgot password" endpoint returns an identical response body regardless of whether an account exists, it performs measurably more work (a database write plus sending an email) on the "account exists" path than on the "no such account" path, allowing account enum</description>
-    </item>
-    <item>
-      <title>CVE-2026-134021: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134021-tastyigniter-mollie-payment-confirmation-does-no.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134021-tastyigniter-mollie-payment-confirmation-does-no.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:48:51 GMT</pubDate>
-      <description>Severity: high. ### Summary
-The Mollie payment gateway's server-to-server payment confirmation endpoint marks an order as paid based solely on whether a Mollie payment ID is "paid," without verifying that the payment actually belongs to that order or that its amount matches the order total. This all</description>
-    </item>
-    <item>
-      <title>CVE-2026-137184: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137184-powershell-mcp-winrm-credentials-exposed-in-spaw.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137184-powershell-mcp-winrm-credentials-exposed-in-spaw.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:47:44 GMT</pubDate>
-      <description>Severity: high. The winrm_exec tool constructed a PowerShell script containing the caller-supplied WinRM username and plaintext password, then passed that full script as the literal value of the PowerShell -Command process argument. Local users, privileged monitoring agents, process-creation audit l</description>
-    </item>
-    <item>
-      <title>CVE-2026-137189: Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137189-jupyter-mcp-server-host-header-spoof-bypasses-th.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137189-jupyter-mcp-server-host-header-spoof-bypasses-th.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:39:44 GMT</pubDate>
-      <description>Severity: critical. ## Summary
 
-The fix for CVE-[phone]/CVE-[phone] (GHSA-9x8x-crjq-g64h) added a middleware that checks whether `request.url.hostname` is `localhost`/`127.0.0.1`/`::1` before allowing access to the `/api/connect`, `/api/stop`, and `/api/healthz` management routes. That check reads S</description>
-    </item>
-    <item>
-      <title>CVE-2026-94564: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94564-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94564-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:37:39 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-An unauthenticated stored Cross-Site Scripting (XSS) vulnerability exists in the **Contact** module of NukeViet CMS. An anonymous visitor can submit crafted HTML through the message content (`fcon`) field. The payload survives the server-side HTML sanitizer and is later r</description>
-    </item>
-    <item>
-      <title>CVE-2026-94565: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94565-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94565-nukeviet-cms-unauthenticated-stored-xss-in-the-co.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:33:42 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-A stored-XSS vulnerability in the Contact module allows any unauthenticated user to inject malicious Javascript.
-
-### Details
-NukeViet's central input filter (`NukeViet\Core\Request::filterTags`), applied to virtually all `POST` data, is a denylist HTML sanitizer. Its</description>
-    </item>
-    <item>
-      <title>CVE-2026-94562: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-94562-nukeviet-cms-remote-code-execution-via-unrestrict.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-94562-nukeviet-cms-remote-code-execution-via-unrestrict.html</guid>
-      <pubDate>Mon, 30 Nov 2026 20:32:58 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-_What kind of vulnerability is it? Who is impacted?_
-
-The `users` module lets an administrator define custom profile fields. When a field uses the `callback` validation type, the supplied function name (`func_callback`) was accepted after only a `function_exists()` check </description>
+The `websocket-driver` library supports earlier versions of the WebSocket protocol from before the R</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:17:39+00:00",
+  "generated_at": "2026-12-01T22:44:23+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 145,
+    "items": 147,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 25,
+      "github": 27,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 25,
+      "github_sec": 27,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
-      "security": 114,
-      "ai": 80,
-      "dev": 60,
-      "hardware": 20,
-      "crypto": 11,
-      "biz": 5,
-      "science": 4
+      "security": 116,
+      "ai": 85,
+      "dev": 59,
+      "hardware": 24,
+      "crypto": 15,
+      "biz": 7,
+      "science": 6
     },
     "top_domains": [
       [
         "github.com",
-        57
+        59
       ],
       [
         "thehackernews.com",
@@ -174,99 +174,6 @@
       "date": "2025-03-24"
     },
     {
-      "uid": "cve:GHSA-7c2r-jhm9-43vf",
-      "source": "cve",
-      "title": "CVE-2026-135388: Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf",
-      "ts": 1796075472.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "github.com/pion/dtls/v3",
-      "summary": "Severity: critical. ### Summary\n\nPion DTLS did not consistently validate that a handshake signature scheme matched the certificate's public key type and required hash algorithm. An attacker could exploit this mismatch to bypass proof of possession of a certificate's private key and impersonate that certificate's owner.",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-3r7g-mq96-7hhc",
-      "source": "cve",
-      "title": "CVE-2026-134019: PyTables: Remote code execution via auto-unpickled HDF5 attributes",
-      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc",
-      "ts": 1796075278.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "tables",
-      "summary": "Severity: critical. ### Summary\nPyTables stores non-primitive Python objects as pickled HDF5 attributes and, on read, auto-unpickles them using a heuristic (a `numpy.bytes_` scalar whose value ends in `b'.'` is treated as a pickle) with no allowlist and no safe unpickler. As a result, merely opening a malicious `.h5` f",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-cp55-wmv6-wxpp",
-      "source": "cve",
-      "title": "CVE-2026-94567: NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
-      "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp",
-      "ts": 1796072620.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: critical. ### Impact\n\nThis is a **stored cross-site scripting (XSS)** vulnerability. An uploaded SVG can carry a `<script>` element hidden inside an internal DTD entity; the server-side sanitizer never sees it, stores the file byte-for-byte, and serves it as `image/svg+xml`, so the script executes in the site",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-f8rf-rcrx-h6r9",
-      "source": "cve",
-      "title": "CVE-2026-137189: Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
-      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
-      "ts": 1796071184.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "jupyter-mcp-server",
-      "summary": "Severity: critical. ## Summary\n\nThe fix for CVE-[phone]/CVE-[phone] (GHSA-9x8x-crjq-g64h) added a middleware that checks whether `request.url.hostname` is `localhost`/`127.0.0.1`/`::1` before allowing access to the `/api/connect`, `/api/stop`, and `/api/healthz` management routes. That check reads Starlette's par",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-662q-v5rm-78gm",
-      "source": "cve",
-      "title": "CVE-2026-94565: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
-      "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm",
-      "ts": 1796070822.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: critical. ### Summary\nA stored-XSS vulnerability in the Contact module allows any unauthenticated user to inject malicious Javascript.\n\n### Details\nNukeViet's central input filter (`NukeViet\\Core\\Request::filterTags`), applied to virtually all `POST` data, is a denylist HTML sanitizer. Its most important rule",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
       "uid": "hn:48997548",
       "source": "hn",
       "title": "OpenAI and Hugging Face address security incident during model evaluation",
@@ -326,12 +233,12 @@
       "title": "1Password Security Incident",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "ts": 1795627106.0,
-      "points": 1722,
-      "comments": 735,
+      "points": 1724,
+      "comments": 738,
       "author": "lxhrstn",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 3937,
+      "buzz": 3948,
       "topics": [
         "dev",
         "security"
@@ -376,85 +283,35 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-p79r-mf8q-r78h",
+      "uid": "cve:GHSA-5w3m-mfwg-9f8r",
       "source": "cve",
-      "title": "CVE-2026-137190: Vite+: Shell Command Injection via an Unvalidated Registry Version String",
-      "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
-      "ts": 1796088946.0,
+      "title": "CVE-2026-118513: Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
+      "url": "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r",
+      "ts": 1796160527.0,
       "points": 3500,
       "comments": 0,
-      "author": "vite-plus",
-      "summary": "Severity: high. ## Summary\n\n`vp env use` changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code. With no project file selecting a version, Vite+ asks the registry for the latest one, the registry comes",
+      "author": "symfony/security-http",
+      "summary": "Severity: high. ### Description\n\n`X509Authenticator` extracts the user identifier from the Subject DN (Distinguished Name) that the web server passes in `$_SERVER['SSL_CLIENT_S_DN']`. The fix for CVE-[phone] anchored that extraction to an RDN (Relative Distinguished Name) boundary:\n\n```php\n'#(?:^|[,/])\\s*(?:emai",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
+        "ai",
         "dev",
-        "security"
+        "security",
+        "hardware"
       ],
       "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-5qr3-w62x-jmwx",
+      "uid": "cve:GHSA-gq53-v8w2-gjhj",
       "source": "cve",
-      "title": "CVE-2026-137191: Vite+: Code Execution via an Unverified Package Manager Download from a Repository-Named Registry",
-      "url": "https://github.com/advisories/GHSA-5qr3-w62x-jmwx",
-      "ts": 1796088704.0,
+      "title": "CVE-2026-121971: Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+      "url": "https://github.com/advisories/GHSA-gq53-v8w2-gjhj",
+      "ts": 1796160328.0,
       "points": 3500,
       "comments": 0,
-      "author": "vite-plus",
-      "summary": "Severity: high. ## Summary\n\nA newly installed or upgraded Vite+ downloads the pnpm build it pins for internal use and executes it without comparing any digest (CWE-494). That happens before anything else, because Vite+ installs its own dependencies first, and it takes its registry from configuration inside the proj",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-8r27-mm5g-38ww",
-      "source": "cve",
-      "title": "GHSA-8r27-mm5g-38ww: blakesmith/ar: Denial of service through negative archive-member size",
-      "url": "https://github.com/advisories/GHSA-8r27-mm5g-38ww",
-      "ts": 1796088426.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "github.com/blakesmith/ar",
-      "summary": "Severity: high. Reader.Next parses the 10-byte decimal size field of an archive member header with strconv.ParseInt without rejecting negative values. A header with a negative size leaves the reader with a negative remaining byte count, causing the subsequent call to Reader.Read to panic with a slice bounds out of",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-q8r2-h7c5-29vp",
-      "source": "cve",
-      "title": "GHSA-q8r2-h7c5-29vp: Go Event Log: Denial of service through unknown event types",
-      "url": "https://github.com/advisories/GHSA-q8r2-h7c5-29vp",
-      "ts": 1796088253.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "github.com/google/go-eventlog",
-      "summary": "Severity: high. In github.com/google/go-eventlog/tcg, Event exposes UntrustedType, which returns the raw event type header from the TCG event log without verifying that the event data matches its digest. Callers that dispatch on Event.UntrustedType after ParseAndReplay can be tricked by a modified event type field",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-8xwq-xv2x-853r",
-      "source": "cve",
-      "title": "CVE-2026-114495: codebase-memory-mcp: Heap buffer overflow on artifact import via int-truncated decompression capacity",
-      "url": "https://github.com/advisories/GHSA-8xwq-xv2x-853r",
-      "ts": 1796085596.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "codebase-memory-mcp",
-      "summary": "Severity: high. ### Summary\n\nWhen a repository contains a `.codebase-memory/` artifact, indexing it imports the artifact automatically. Before 0.9.0 the decompression buffer was allocated with the 64-bit `original_size` from the attacker-controlled `artifact.json`, but the capacity handed to the Zstandard decompres",
+      "author": "symfony/http-client",
+      "summary": "Severity: high. ### Description\n\n`ScopingHttpClient` applies the options of a scope, such as `auth_bearer`, `auth_basic`, `headers` or `local_cert`, to the URLs that match that scope only. A relative URL is resolved against the `base_uri` of the default scope, and the options of that scope were merged before the UR",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -464,143 +321,168 @@
       "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-vpgh-g3jg-ggx9",
+      "uid": "cve:GHSA-3g5q-cfh2-cq67",
       "source": "cve",
-      "title": "CVE-2026-114494: codebase-memory-mcp: Stack out-of-bounds write in query_graph via a RETURN or WITH clause with more than 32 items",
-      "url": "https://github.com/advisories/GHSA-vpgh-g3jg-ggx9",
-      "ts": 1796085432.0,
+      "title": "CVE-2026-58250: NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
+      "url": "https://github.com/advisories/GHSA-3g5q-cfh2-cq67",
+      "ts": 1796160007.0,
       "points": 3500,
       "comments": 0,
-      "author": "codebase-memory-mcp",
-      "summary": "Severity: high. ### Summary\n\nBefore 0.9.0 the Cypher parser did not bound the number of projection items in a `RETURN` or `WITH` clause, while the projection executors indexed fixed 32-element stack arrays with a loop bounded by the parsed count. A query with more than 32 projection items written through the `query",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-hrpp-p4fc-wwf8",
-      "source": "cve",
-      "title": "GHSA-hrpp-p4fc-wwf8: Traefik: ForwardAuth authentication-server connection reuse allows cross-client NTLM/Negotiate impersonation",
-      "url": "https://github.com/advisories/GHSA-hrpp-p4fc-wwf8",
-      "ts": 1796081198.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "github.com/traefik/traefik/v2",
-      "summary": "Severity: high. ## Summary\n\nThere is a high severity authentication vulnerability in Traefik's ForwardAuth middleware when the authentication server uses a connection-bound scheme such as NTLM or SPNEGO/Kerberos \"Negotiate\" (for example IIS Windows Authentication). ForwardAuth sends its authentication subrequests t",
+      "author": "github.com/nats-io/nats-server/v2",
+      "summary": "Severity: high. ### Background\n\nNATS.io is a high performance open source pub-sub distributed communication technology, built for the cloud, on-premise, IoT and edge computing.\n\nThe NATS Server supports leafnode connections between servers.\n\n### Problem Description\n\nAn unauthenticated peer with network access to a",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "security",
         "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-p7cw-whjw-crcm",
+      "uid": "cve:GHSA-h38r-xrmh-cwhr",
       "source": "cve",
-      "title": "CVE-2026-94598: NukeViet CMS: Stored XSS via internal marker injection in iframe srcdoc sanitization",
-      "url": "https://github.com/advisories/GHSA-p7cw-whjw-crcm",
-      "ts": 1796072987.0,
+      "title": "CVE-2026-118515: Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
+      "url": "https://github.com/advisories/GHSA-h38r-xrmh-cwhr",
+      "ts": 1796159843.0,
       "points": 3500,
       "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: high. ### Impact\n\nA stored cross-site scripting (XSS) vulnerability exists in the HTML sanitizer of `NukeViet\\Core\\Request` (`filterTags()` and `filterAttr()`).\n\nWhen an attribute contains HTML content (the `srcdoc` attribute of `<iframe>`), the sanitizer decodes its value and filters it again with `filte",
+      "author": "symfony/serializer",
+      "summary": "Severity: high. ### Description\n\n`DataUriNormalizer` builds `\\SplFileInfo`, `\\SplFileObject` and `Symfony\\Component\\HttpFoundation\\File\\File` objects from data URIs, for those exact types only. A property typed with a subclass of them, like `UploadedFile`, was left to `ObjectNormalizer`, which instantiated it throu",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-25mm-r35j-6hgm",
+      "source": "cve",
+      "title": "CVE-2026-140252: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
+      "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm",
+      "ts": 1796153254.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\nWhen node-tar's synchronous stream extraction (`tar.x({ sync: true })` without the `file` option, or a directly-constructed `UnpackSync` stream) processes any archive entry that fails, the stream never emits `end`, `finish`, or `close`. A single failing entry, for example a hardlink whos",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-2cvj-x8hg-6wcq",
+      "uid": "cve:GHSA-7c6x-34q5-4g2j",
       "source": "cve",
-      "title": "CVE-2026-94597: NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)",
-      "url": "https://github.com/advisories/GHSA-2cvj-x8hg-6wcq",
-      "ts": 1796072701.0,
+      "title": "CVE-2026-140015: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+      "url": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j",
+      "ts": 1796152377.0,
       "points": 3500,
       "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: high. ### Impact\n\nThis is a Remote Code Execution (RCE) vulnerability (`CWE-434`) reachable through NukeViet's file-upload pipeline (`NukeViet\\Files\\Upload::save_file()`).\nThe pipeline is used by the admin uploader and by user-facing endpoints: avatar, banner, and comment attachments (when enabled).\n\nAn a",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-46f8-hgf3-9p6m",
-      "source": "cve",
-      "title": "CVE-2026-134023: TastyIgniter: Password reset code comparison is not constant-time (timing side-channel)",
-      "url": "https://github.com/advisories/GHSA-46f8-hgf3-9p6m",
-      "ts": 1796072151.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tastyigniter/ti-ext-user",
-      "summary": "Severity: high. ### Summary\nThe password-reset code verification compares the submitted code to the stored value using PHP's `!=` operator instead of a constant-time comparison function, creating a theoretical timing side-channel on a security-sensitive token comparison.\n\n### Details\n`checkResetPasswordCode()` (`sr",
+      "author": "websocket-driver",
+      "summary": "Severity: high. ### Summary\n\nA WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.\n\n### Details\n\nWhen u",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
         "dev",
         "crypto",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-whc7-2g23-hfwj",
-      "source": "cve",
-      "title": "CVE-2026-134021: TastyIgniter: Mollie payment confirmation does not verify payment-to-order binding or amount, allowing order status forgery",
-      "url": "https://github.com/advisories/GHSA-whc7-2g23-hfwj",
-      "ts": 1796071731.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tastyigniter/ti-ext-payregister",
-      "summary": "Severity: high. ### Summary\nThe Mollie payment gateway's server-to-server payment confirmation endpoint marks an order as paid based solely on whether a Mollie payment ID is \"paid,\" without verifying that the payment actually belongs to that order or that its amount matches the order total. This allows a customer t",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
         "security",
         "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-mf4q-589h-8gwx",
+      "uid": "cve:GHSA-7487-9gcw-9w8w",
       "source": "cve",
-      "title": "CVE-2026-137184: PowerShell MCP: WinRM credentials exposed in spawned PowerShell command line",
-      "url": "https://github.com/advisories/GHSA-mf4q-589h-8gwx",
-      "ts": 1796071664.0,
+      "title": "CVE-2026-140001: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+      "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w",
+      "ts": 1796152353.0,
       "points": 3500,
       "comments": 0,
-      "author": "@imrrd/powershell-mcp",
-      "summary": "Severity: high. The winrm_exec tool constructed a PowerShell script containing the caller-supplied WinRM username and plaintext password, then passed that full script as the literal value of the PowerShell -Command process argument. Local users, privileged monitoring agents, process-creation audit logs, EDR, or SIE",
+      "author": "websocket-driver",
+      "summary": "Severity: high. ### Summary\n\nA server accepting WebSocket connections using `websocket-driver` can be made to run out of memory by a client sending an indefinite stream of zero-length fragmented message frames.\n\n### Details\n\nThe WebSocket protocol allows messages to be delivered as a series of \"fragment\" frames. `w",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
-        "security"
+        "crypto",
+        "security",
+        "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-7pv3-g7fw-7xhq",
+      "uid": "cve:GHSA-v674-7268-hvqh",
       "source": "cve",
-      "title": "CVE-2026-94564: NukeViet CMS: Unauthenticated Stored XSS in the Contact Module via HTML Sanitizer Bypass",
-      "url": "https://github.com/advisories/GHSA-7pv3-g7fw-7xhq",
-      "ts": 1796071059.0,
+      "title": "CVE-2026-140002: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+      "url": "https://github.com/advisories/GHSA-v674-7268-hvqh",
+      "ts": 1796152256.0,
       "points": 3500,
       "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: high. ## Summary\n\nAn unauthenticated stored Cross-Site Scripting (XSS) vulnerability exists in the **Contact** module of NukeViet CMS. An anonymous visitor can submit crafted HTML through the message content (`fcon`) field. The payload survives the server-side HTML sanitizer and is later rendered in the a",
+      "author": "websocket-driver",
+      "summary": "Severity: high. ### Summary\n\nA WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.\n\n### Details\n\nWhen u",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-3qgw-g8j9-rcg4",
+      "source": "cve",
+      "title": "CVE-2026-140095: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+      "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4",
+      "ts": 1796152081.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "semver",
+      "summary": "Severity: high. ## Summary\n`python-semver/python-semver` is the Python Semantic Versioning library published on PyPI as `semver`. At `src/semver/version.py:95` it defines:\n\n```python\n_LAST_NUMBER = re.compile(r\"(?:[^\\d]*(\\d+)[^\\d]*)+\")\n```\n\nThe pattern is used by `bump_build()` to find and increment the last numeri",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-hvp5-3mrg-q5hg",
+      "source": "cve",
+      "title": "CVE-2026-140102: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+      "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg",
+      "ts": 1796150469.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "http-proxy-middleware",
+      "summary": "Severity: high. ### Proof of concept\n\n1. run `gateway.js`\n```js\nimport http from \"http\";\nimport { createProxyMiddleware } from \"http-proxy-middleware\";\n\nconst neverTrigger = () => console.log(\"neverTrigger\");\n\nconst proxy = createProxyMiddleware({\n  target: \"http://example.com\",\n  pathFilter: \"/ws\",\n  ws: true,\n  o",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-x8j4-g9rr-8j87",
+      "source": "cve",
+      "title": "CVE-2026-139998: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+      "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+      "ts": 1796149704.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "react-router",
+      "summary": "Severity: high. A vulnerability in React Router’s route matching may cause excessive CPU consumption when processing specially crafted paths, potentially resulting in denial of service.\n\n**Affected Modes:** Declarative, Data, Framework, RSC Data (unstable), and RSC Framework (unstable).\n\nImpact may occur in the bro",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -609,25 +491,26 @@
         "security",
         "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-hjxg-4v29-j33c",
+      "uid": "cve:GHSA-c4gv-fww2-jp3r",
       "source": "cve",
-      "title": "CVE-2026-94562: NukeViet CMS: Remote Code Execution via unrestricted custom field validation callback in the `users` module",
-      "url": "https://github.com/advisories/GHSA-hjxg-4v29-j33c",
-      "ts": 1796070778.0,
+      "title": "CVE-2026-140003: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+      "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
+      "ts": 1796149430.0,
       "points": 3500,
       "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: high. ### Impact\n\n_What kind of vulnerability is it? Who is impacted?_\n\nThe `users` module lets an administrator define custom profile fields. When a field uses the `callback` validation type, the supplied function name (`func_callback`) was accepted after only a `function_exists()` check — with **no allo",
+      "author": "websocket-driver",
+      "summary": "Severity: high. ### Summary\n\nAn unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket draft76 handshake with specially crafted headers.\n\n### Details\n\nThe `websocket-driver` library supports earlier versions of the WebSocket protocol from before the RFC was standardi",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
-        "crypto",
+        "ai",
+        "dev",
         "security"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
       "uid": "hn:50172041",
@@ -940,106 +823,198 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-cx3c-rmcx-ff35",
+      "uid": "cve:GHSA-wm2w-4mgj-vw33",
       "source": "cve",
-      "title": "GHSA-cx3c-rmcx-ff35: OpenTelemetry Collector: exporterhelper metadata partition-key collisions allow cross-tenant telemetry mixture",
-      "url": "https://github.com/advisories/GHSA-cx3c-rmcx-ff35",
-      "ts": 1796090372.0,
+      "title": "CVE-2026-121373: Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
+      "url": "https://github.com/advisories/GHSA-wm2w-4mgj-vw33",
+      "ts": 1796160604.0,
       "points": 1800,
       "comments": 0,
-      "author": "go.opentelemetry.io/collector/exporter/exporterhelper",
-      "summary": "Severity: medium. ## Summary\n\nThe exporter queue-batching code builds its per-tenant partition key without clear boundaries between values. Two different sets of client metadata can therefore produce the same key. Their telemetry is then batched together and exported under the first request's metadata. This can misat",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-qxr8-q827-836c",
-      "source": "cve",
-      "title": "CVE-2026-137196: Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
-      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
-      "ts": 1796089179.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "glob",
-      "summary": "Severity: medium. `glob` sets `braceExpandMax: 10_000` when it parses *pattern* patterns, but the `Ignore` class builds its own `minimatch` options and omits `braceExpandMax` entirely, so ignore patterns fall back to minimatch's default of `100_000`. Both paths force `optimizationLevel: 2`, which is the exact precond",
+      "author": "symfony/html-sanitizer",
+      "summary": "Severity: medium. ### Description\n\nThe `MetaRefreshAttributeSanitizer` introduced for CVE-[phone] sanitizes the refresh URL only when the `content` attribute matches:\n\n```php\n/^(\\s*\\d+\\s*[;,]\\s*url\\s*=\\s*)([\"\\']?)(.+?)\\2(\\s*)$/i\n```\n\nThe browser grammar, the WHATWG shared declarative refresh steps, is broader: the",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
+        "ai",
         "security"
       ],
       "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-r32g-3hfv-h4jj",
+      "uid": "cve:GHSA-4qpf-57w4-m3wc",
       "source": "cve",
-      "title": "CVE-2026-137188: PinePaper MCP: Server-side request forgery in URL fetching",
-      "url": "https://github.com/advisories/GHSA-r32g-3hfv-h4jj",
-      "ts": 1796087678.0,
+      "title": "CVE-2026-123125: Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
+      "url": "https://github.com/advisories/GHSA-4qpf-57w4-m3wc",
+      "ts": 1796160411.0,
       "points": 1800,
       "comments": 0,
-      "author": "@pinepaper.studio/mcp-server",
-      "summary": "Severity: medium. ### Summary\n\nIn @pinepaper.studio/mcp-server 1.6.13 through 1.6.21, tools that fetch a URL taken from their arguments did so from the MCP server process without checking the destination. Internal, loopback and link-local addresses were not refused, redirects were followed without re-checking each ho",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-5xhm-p3jx-2fmc",
-      "source": "cve",
-      "title": "CVE-2026-137187: @zereight/mcp-gitlab gitlab_api_request: Project allowlist is silently skipped for any GitLab API path that has no parseable project ID",
-      "url": "https://github.com/advisories/GHSA-5xhm-p3jx-2fmc",
-      "ts": 1796086405.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@zereight/mcp-gitlab",
-      "summary": "Severity: medium. gitlab_api_request (tools/gitlab-api-request.ts) is gated by an operator-configured per-project allowlist (allowedProjectIds) intended to restrict which GitLab projects this MCP server's caller can reach via arbitrary /api/v4 paths.\n\nassertProjectAllowlist (tools/gitlab-api-request.ts:184-204) calls",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-cjhf-76h2-4hwg",
-      "source": "cve",
-      "title": "CVE-2026-114499: codebase-memory-mcp: Catastrophic backtracking in .gitignore glob matching lets a repository stall the indexer",
-      "url": "https://github.com/advisories/GHSA-cjhf-76h2-4hwg",
-      "ts": 1796086176.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "codebase-memory-mcp",
-      "summary": "Severity: medium. ### Summary\n\nThe indexer's own `.gitignore` matcher implemented `*` and `**` by backtracking without a bound. A pattern crafted with many wildcards, matched against a long path, made the matcher's work grow exponentially, so a repository could stall discovery indefinitely with a single ignore rule.",
+      "author": "symfony/symfony",
+      "summary": "Severity: medium. ### Description\n\n`Symfony\\Component\\Validator\\Constraints\\IpValidator` decides the public, private and reserved classification for the `Ip` constraint's filtered modes solely from PHP's `FILTER_FLAG_NO_PRIV_RANGE` and `FILTER_FLAG_NO_RES_RANGE` flags, with no second check.\n\nThose flags are an incomp",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
         "dev",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-hqp2-7rr8-hf26",
+      "source": "cve",
+      "title": "CVE-2026-122053: Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
+      "url": "https://github.com/advisories/GHSA-hqp2-7rr8-hf26",
+      "ts": 1796160251.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "symfony/serializer",
+      "summary": "Severity: medium. ### Description\n\n`ObjectNormalizer::isAllowedAttribute()` treats any attribute name containing `.` (and, from 6.4, `[`) as writable, and `setAttributeValue()` hands the name straight to `PropertyAccessor::setValue()`, which parses it as a property path and traverses into the nested object.\n\nA payloa",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-cjpr-jw2g-fw99",
+      "source": "cve",
+      "title": "CVE-2026-141523: Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled",
+      "url": "https://github.com/advisories/GHSA-cjpr-jw2g-fw99",
+      "ts": 1796159743.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "json",
+      "summary": "Severity: medium. ### Summary\n\nParsing invalid JSON with the `allow_control_characters: true` option enabled can result in an out of bound write, potentially corrupting the heap, but more likely a VM crash.\n\n### Details\n\nIf an ASCI control character is preceded by a backslash, the bound checks can be defeated.\n\nOrigi",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-xqw3-x93m-887x",
+      "source": "cve",
+      "title": "CVE-2026-118516: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+      "url": "https://github.com/advisories/GHSA-xqw3-x93m-887x",
+      "ts": 1796159606.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "symfony/routing",
+      "summary": "Severity: medium. ### Description\n\nFor routes that have a host, `CompiledUrlMatcher` matches the string `$host.'.'.$pathinfo` against the host regexp followed by the path regexp. A host placeholder could match `/`, so it could eat the start of the path, while `UrlMatcher` matches the host and the path separately and",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-qppr-rxr4-jjq2",
+      "source": "cve",
+      "title": "CVE-2026-140098: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
+      "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2",
+      "ts": 1796151768.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "vite",
+      "summary": "Severity: medium. > [!IMPORTANT]\n> **This advisory only affects beta versions.**\n\n### Summary\n\nWith 8.4.0-beta.1, the contents of files that are outside [`server.fs.allow`](https://vite.dev/config/server-options#server-fs-allow) and not included in [`server.fs.deny`](https://vite.dev/config/server-options#server-fs-d",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-8wcq-xq25-7fhm",
+      "source": "cve",
+      "title": "CVE-2026-140014: cookie: Private cookie nonces can repeat in processes that fork",
+      "url": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm",
+      "ts": 1796151612.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "cookie",
+      "summary": "Severity: medium. ## Who is affected\n\nOnly applications that call `fork()` and then add private (encrypted) cookies on the thread that forked, in more than one of the resulting processes. This is an uncommon way to deploy a Rust web application. In particular:\n\n * **Rocket is not affected.**\n * **axum is not affected",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-955h-xwp6-26x3",
+      "source": "cve",
+      "title": "GHSA-955h-xwp6-26x3: SiYuan Publish service exposes block memos to Readers",
+      "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3",
+      "ts": 1796150368.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/siyuan-note/siyuan/kernel",
+      "summary": "Severity: medium. ### Impact\n\nThe SiYuan Publish service could include editor-authored block memos in rendered block responses sent to Readers. Visitors could also receive those memos when Publish authentication was disabled. This exposed private memo text associated with blocks the visitor could already read.\n\n### A",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-6jpm-p5cq-9q44",
+      "source": "cve",
+      "title": "CVE-2026-140012: Terser: Input sourcemap sourcesContent leaks, revealing input source code",
+      "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44",
+      "ts": 1796150111.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "terser",
+      "summary": "Severity: medium. ### Impact\n\nLeakage of user source code, which may include comments, constants with secret tokens, etc.\n\nWhen using Terser with an input sourcemap (sourceMap.content), and this input sourcemap has original source information (`sourcesContent`), Terser leaks this `sourcesContent` into the output, eve",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
         "crypto",
         "security"
       ],
       "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-r2qv-x3rg-p49m",
+      "uid": "cve:GHSA-8wpx-2pj4-ggvx",
       "source": "cve",
-      "title": "CVE-2026-114497: codebase-memory-mcp: UI process-kill route skipped the ownership check on Windows, allowing termination of arbitrary processes",
-      "url": "https://github.com/advisories/GHSA-r2qv-x3rg-p49m",
-      "ts": 1796086056.0,
+      "title": "CVE-2026-139999: React Router: Cross-scheme CSRF bypass in Origin validation",
+      "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx",
+      "ts": 1796149650.0,
       "points": 1800,
       "comments": 0,
-      "author": "codebase-memory-mcp",
-      "summary": "Severity: medium. ### Summary\n\nThe optional graph UI exposed a `POST /api/process-kill` route to stop indexing jobs it had spawned. On POSIX the handler verified that the target PID belonged to one of its own jobs; on Windows that check was compiled out, so any PID could be passed to `TerminateProcess`.\n\n### Impact",
+      "author": "react-router",
+      "summary": "Severity: medium. A flaw in React Router’s server-side origin validation may allow cross-site request forgery under certain deployment and session configurations, potentially enabling unauthorized actions on behalf of authenticated users.\n\n**Affected Modes:** Framework, RSC Data (unstable), and RSC Framework (unstabl",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-7m2v-44vx-v55w",
+      "source": "cve",
+      "title": "CVE-2026-139997: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+      "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+      "ts": 1796149522.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "react-router",
+      "summary": "Severity: medium. Improper redirect URL handling in React Router may allow applications using untrusted redirect destinations to send users to attacker-controlled websites, potentially facilitating phishing attacks.\n\n**Affected Modes:** Data, Framework, RSC Data (unstable), and RSC Framework (unstable).\n\nExploitation",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
@@ -1047,80 +1022,6 @@
         "security"
       ],
       "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-2vj2-hwgx-6f23",
-      "source": "cve",
-      "title": "CVE-2026-114496: codebase-memory-mcp: git option injection through base_branch in detect_changes allows writing a file outside the project",
-      "url": "https://github.com/advisories/GHSA-2vj2-hwgx-6f23",
-      "ts": 1796085715.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "codebase-memory-mcp",
-      "summary": "Severity: medium. ### Summary\n\nBefore 0.9.0 the `base_branch` argument of the `detect_changes` tool was checked for shell metacharacters but not for a leading dash. The value was placed in the revision position of a `git diff` invocation, so a value shaped like a git option was honoured by git. An option such as `--o",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-r73q-gwx2-fpxm",
-      "source": "cve",
-      "title": "GHSA-r73q-gwx2-fpxm: Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js read sandbox",
-      "url": "https://github.com/advisories/GHSA-r73q-gwx2-fpxm",
-      "ts": 1796075372.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/gohugoio/hugo",
-      "summary": "Severity: medium. ### Summary\n\nA theme or module could define its own `module.replacements` and mount directories anywhere on the host.\n\n### Details\n\nA theme or module could define its own `module.replacements`. If the project didn't set any replacements, Hugo applied the theme's replacements as if the project had se",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-3q6c-wfxw-7hj6",
-      "source": "cve",
-      "title": "CVE-2026-94599: NukeViet CMS: Reflected XSS in news module search via double URL decoding of the q parameter",
-      "url": "https://github.com/advisories/GHSA-3q6c-wfxw-7hj6",
-      "ts": 1796073213.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "nukeviet/nukeviet",
-      "summary": "Severity: medium. ### Impact\n\nThis is a reflected Cross-Site Scripting (XSS) vulnerability in the search function of the `news` module.\nIt is caused by the search keyword being URL-decoded after it has already been sanitized (CWE-174: Double Decoding of the Same Data).\n\nThe `q` parameter is read with `$nv_Request->ge",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "cve:GHSA-rfq9-vxwf-vmg8",
-      "source": "cve",
-      "title": "CVE-2026-134024: TastyIgniter: Unrestricted outbound URL fetch in Media::addFromUrl() is a latent SSRF gadget",
-      "url": "https://github.com/advisories/GHSA-rfq9-vxwf-vmg8",
-      "ts": 1796072221.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "tastyigniter/core",
-      "summary": "Severity: medium. ### Summary\nThe framework-level media-attachment helper `Media::addFromUrl()` performs an outbound HTTP GET against a caller-supplied URL with no host/scheme validation — no protection against loopback, link-local/cloud-metadata, or private-network targets. No shipped feature in the current codebase",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-30"
     },
     {
       "uid": "hn:48166459",
@@ -1257,6 +1158,26 @@
       "date": "2018-08-17"
     },
     {
+      "uid": "gh:erkamyaman/safe-anything",
+      "source": "github",
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "ts": 1795365850.0,
+      "points": 954,
+      "comments": 119,
+      "author": "erkamyaman",
+      "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "recipe": "github_sec",
+      "buzz": 1311,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-11-22"
+    },
+    {
       "uid": "hn:43600192",
       "source": "hn",
       "title": "The “S” in MCP Stands for Security",
@@ -1272,26 +1193,6 @@
         "security"
       ],
       "date": "2025-04-06"
-    },
-    {
-      "uid": "gh:erkamyaman/safe-anything",
-      "source": "github",
-      "title": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "ts": 1795365850.0,
-      "points": 934,
-      "comments": 114,
-      "author": "erkamyaman",
-      "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-      "recipe": "github_sec",
-      "buzz": 1276,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-22"
     },
     {
       "uid": "hn:5863353",
@@ -1388,27 +1289,45 @@
       "title": "sresarehumantoo/ARTEX-CC",
       "url": "https://github.com/sresarehumantoo/ARTEX-CC",
       "ts": 1795276774.0,
-      "points": 400,
-      "comments": 156,
+      "points": 416,
+      "comments": 164,
       "author": "sresarehumantoo",
-      "summary": "Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+      "summary": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "recipe": "github_sec",
-      "buzz": 868,
+      "buzz": 908,
       "topics": [
         "dev"
       ],
       "date": "2026-11-21"
     },
     {
-      "uid": "cve:GHSA-w5x6-r6v9-m8mg",
+      "uid": "cve:GHSA-8f57-m8wj-x65w",
       "source": "cve",
-      "title": "CVE-2026-134022: TastyIgniter: Password-reset request endpoint leaks account existence via response-time side channel",
-      "url": "https://github.com/advisories/GHSA-w5x6-r6v9-m8mg",
-      "ts": 1796071844.0,
+      "title": "CVE-2026-123746: Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
+      "url": "https://github.com/advisories/GHSA-8f57-m8wj-x65w",
+      "ts": 1796161552.0,
       "points": 700,
       "comments": 0,
-      "author": "tastyigniter/ti-ext-user",
-      "summary": "Severity: low. ### Summary\nWhile the \"forgot password\" endpoint returns an identical response body regardless of whether an account exists, it performs measurably more work (a database write plus sending an email) on the \"account exists\" path than on the \"no such account\" path, allowing account enumeration via res",
+      "author": "symfony/security-http",
+      "summary": "Severity: low. ### Description\n\n`Security::login()` and `UserAuthenticatorInterface::authenticateUser()` log a user in programmatically, for example after a password reset or after an email verification link. The fix for CVE-[phone] made `Security::login()` call the `checkPreAuth()` method of the user checker o",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-fccw-gx6q-mh6c",
+      "source": "cve",
+      "title": "CVE-2026-141530: Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
+      "url": "https://github.com/advisories/GHSA-fccw-gx6q-mh6c",
+      "ts": 1796161463.0,
+      "points": 700,
+      "comments": 0,
+      "author": "addressable",
+      "summary": "Severity: low. ### Impact\n\nNameprep, part of IDNA2003, requires a label with a right-to-left character to have no left-to-right characters, and to start and end with a right-to-left character (Section 6 of RFC 3491 and Section 6 of RFC 3454). Without the rule, two strings with the same characters in a different or",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
@@ -1416,7 +1335,97 @@
         "dev",
         "security"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-q8jq-xrf4-v5j8",
+      "source": "cve",
+      "title": "CVE-2026-121949: Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
+      "url": "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8",
+      "ts": 1796160831.0,
+      "points": 700,
+      "comments": 0,
+      "author": "symfony/html-sanitizer",
+      "summary": "Severity: low. ### Description\n\n`W3CReference::ATTRIBUTES` marks `srcset` and `imagesrcset` as allowed attributes, but `UrlAttributeSanitizer::getSupportedAttributes()` does not list them, so no URL sanitizer is registered for either. The DOM visitor preserves an attribute value verbatim when no sanitizer handles",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-c76g-9c4c-gxrw",
+      "source": "cve",
+      "title": "CVE-2026-118517: Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
+      "url": "https://github.com/advisories/GHSA-c76g-9c4c-gxrw",
+      "ts": 1796160668.0,
+      "points": 700,
+      "comments": 0,
+      "author": "symfony/html-sanitizer",
+      "summary": "Severity: low. ### Description\n\n`UrlSanitizer` parses URLs with `league/uri`, which follows RFC 3986. For a special scheme written with no authority slashes, such as `http:evil.example`, RFC 3986 yields scheme `http`, host `null` and path `evil.example`. The sanitizer then skips the host allow-list check because t",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-wg5q-m2ww-f3c9",
+      "source": "cve",
+      "title": "CVE-2026-123339: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
+      "url": "https://github.com/advisories/GHSA-wg5q-m2ww-f3c9",
+      "ts": 1796160138.0,
+      "points": 700,
+      "comments": 0,
+      "author": "symfony/http-kernel",
+      "summary": "Severity: low. ### Description\n\nWhen a page renders an inline fragment, with `render()` in Twig or with an ESI tag rendered inline because no gateway cache is used, `SubRequestHandler` adds `127.0.0.1` to the trusted proxies while the sub-request runs, with the trusted header set of the application, so that the in",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-c7hm-wqwp-f9v8",
+      "source": "cve",
+      "title": "CVE-2026-123119: Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
+      "url": "https://github.com/advisories/GHSA-c7hm-wqwp-f9v8",
+      "ts": 1796160060.0,
+      "points": 700,
+      "comments": 0,
+      "author": "symfony/http-client",
+      "summary": "Severity: low. ### Description\n\n`NoPrivateNetworkHttpClient` resolves the host of each request and checks the IP before connecting. To make the decorated client connect to that same IP, it passes the IP with the `resolve` option. It also caches the IP of each host. But it passed the IP with `resolve` only when it",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "cve:GHSA-w73w-hhm4-q25p",
+      "source": "cve",
+      "title": "CVE-2026-140099: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
+      "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p",
+      "ts": 1796150525.0,
+      "points": 700,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\n\n`pki.privateKeyFromPem()` and `pki.privateKeyFromAsn1()` ignore the RSAPrivateKey version and the otherPrimeInfos field, so a multi-prime RSA key is read with only its first two primes. Signatures made with such a key are invalid, and each one reveals a factor of the modulus to anyone w",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-01"
     },
     {
       "uid": "gh:CybeDefend/cybedefend",
@@ -1424,12 +1433,12 @@
       "title": "CybeDefend/cybedefend",
       "url": "https://github.com/CybeDefend/cybedefend",
       "ts": 1795448166.0,
-      "points": 196,
-      "comments": 19,
+      "points": 217,
+      "comments": 23,
       "author": "CybeDefend",
       "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
       "recipe": "github_sec",
-      "buzz": 253,
+      "buzz": 286,
       "topics": [
         "ai",
         "security"
@@ -1442,12 +1451,12 @@
       "title": "RobustaStudio/semsec",
       "url": "https://github.com/RobustaStudio/semsec",
       "ts": 1795605022.0,
-      "points": 175,
+      "points": 180,
       "comments": 14,
       "author": "RobustaStudio",
       "summary": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
       "recipe": "github_sec",
-      "buzz": 227,
+      "buzz": 232,
       "topics": [
         "ai",
         "dev",
@@ -1456,34 +1465,17 @@
       "date": "2026-11-25"
     },
     {
-      "uid": "gh:kolline17-cell/noid-privacy-hardening-tool",
-      "source": "github",
-      "title": "kolline17-cell/noid-privacy-hardening-tool",
-      "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
-      "ts": 1795733273.0,
-      "points": 213,
-      "comments": 0,
-      "author": "kolline17-cell",
-      "summary": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
-      "recipe": "github_sec",
-      "buzz": 223,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
       "uid": "gh:agivanttechnologies/SlopSquatShield",
       "source": "github",
       "title": "agivanttechnologies/SlopSquatShield",
       "url": "https://github.com/agivanttechnologies/SlopSquatShield",
       "ts": 1795348235.0,
-      "points": 72,
-      "comments": 43,
+      "points": 84,
+      "comments": 45,
       "author": "agivanttechnologies",
-      "summary": "SlopSquatShield checks the packages that you or your AI coding agent install, and blocks names that don't exist or look like slopsquatting traps. It supports npm, PyPI and Maven, and it runs in your terminal, in AI agent hooks, on git commit and in your IDE.",
+      "summary": "SlopSquatShield checks the packages that you or your AI coding agent install, and blocks packages that don't exist or look like slopsquatting traps. It supports npm, PyPI and Maven, and it runs in your terminal, in AI agent hooks, on git commit and in your IDE.",
       "recipe": "github_sec",
-      "buzz": 201,
+      "buzz": 219,
       "topics": [
         "ai",
         "dev"
@@ -1496,16 +1488,33 @@
       "title": "testcompupa-sketch/avast-premium-security-fadalan",
       "url": "https://github.com/testcompupa-sketch/avast-premium-security-fadalan",
       "ts": 1795792476.0,
-      "points": 177,
+      "points": 176,
       "comments": 0,
       "author": "testcompupa-sketch",
       "summary": "Deploy Avast Premium Security Fadalan, then document configuration and runtime status.",
       "recipe": "github_sec",
-      "buzz": 187,
+      "buzz": 186,
       "topics": [
         "security"
       ],
       "date": "2026-11-27"
+    },
+    {
+      "uid": "gh:kolline17-cell/noid-privacy-hardening-tool",
+      "source": "github",
+      "title": "kolline17-cell/noid-privacy-hardening-tool",
+      "url": "https://github.com/kolline17-cell/noid-privacy-hardening-tool",
+      "ts": 1795733273.0,
+      "points": 166,
+      "comments": 0,
+      "author": "kolline17-cell",
+      "summary": "Hardening Tool: Windows 11 Security Configuration and Hardening Modules",
+      "recipe": "github_sec",
+      "buzz": 176,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-11-26"
     },
     {
       "uid": "gh:Mingo07-dev/Clean_your_phone",
@@ -1513,12 +1522,12 @@
       "title": "Mingo07-dev/Clean_your_phone",
       "url": "https://github.com/Mingo07-dev/Clean_your_phone",
       "ts": 1795989965.0,
-      "points": 78,
-      "comments": 6,
+      "points": 116,
+      "comments": 8,
       "author": "Mingo07-dev",
       "summary": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
       "recipe": "github_sec",
-      "buzz": 126,
+      "buzz": 170,
       "topics": [
         "ai",
         "dev",
@@ -1527,22 +1536,25 @@
       "date": "2026-11-29"
     },
     {
-      "uid": "gh:tornikeo/declaude",
+      "uid": "gh:Spemakqy10k/Schemagate",
       "source": "github",
-      "title": "tornikeo/declaude",
-      "url": "https://github.com/tornikeo/declaude",
-      "ts": 1795860571.0,
-      "points": 69,
-      "comments": 3,
-      "author": "tornikeo",
-      "summary": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+      "title": "Spemakqy10k/Schemagate",
+      "url": "https://github.com/Spemakqy10k/Schemagate",
+      "ts": 1796138422.0,
+      "points": 38,
+      "comments": 12,
+      "author": "Spemakqy10k",
+      "summary": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
       "recipe": "github_sec",
-      "buzz": 108,
+      "buzz": 154,
       "topics": [
         "ai",
-        "dev"
+        "dev",
+        "crypto",
+        "security",
+        "hardware"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-01"
     },
     {
       "uid": "gh:peleda-app/favicons",
@@ -1550,12 +1562,12 @@
       "title": "peleda-app/favicons",
       "url": "https://github.com/peleda-app/favicons",
       "ts": 1795122395.0,
-      "points": 104,
+      "points": 112,
       "comments": 0,
       "author": "peleda-app",
       "summary": "Free, privacy-first favicon & logo API: any site's icon as a clean, sandboxed SVG with light/dark theme colours. One Rust binary, self-hostable.",
       "recipe": "github_sec",
-      "buzz": 104,
+      "buzz": 112,
       "topics": [
         "dev",
         "security"
@@ -1568,16 +1580,51 @@
       "title": "UseKuriko/kuriko",
       "url": "https://github.com/UseKuriko/kuriko",
       "ts": 1795773899.0,
-      "points": 51,
+      "points": 62,
       "comments": 7,
       "author": "UseKuriko",
       "summary": "Say yes to non-technical employees building useful internal tools with AI. Set it up once, and manage policies as code. They build from whatever builder they want.",
       "recipe": "github_sec",
-      "buzz": 82,
+      "buzz": 93,
       "topics": [
         "ai"
       ],
       "date": "2026-11-27"
+    },
+    {
+      "uid": "gh:tornikeo/declaude",
+      "source": "github",
+      "title": "tornikeo/declaude",
+      "url": "https://github.com/tornikeo/declaude",
+      "ts": 1795860571.0,
+      "points": 72,
+      "comments": 3,
+      "author": "tornikeo",
+      "summary": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
+      "recipe": "github_sec",
+      "buzz": 91,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-11-28"
+    },
+    {
+      "uid": "rss:d3ee03e284b31f",
+      "source": "rss",
+      "title": "A Three-Point Plan for AI Regulation",
+      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "ts": 1796126576.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan\">The Guardian</a>.</em></p> <p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-01"
     },
     {
       "uid": "rss:aa264be3daeb3f",
@@ -1599,128 +1646,110 @@
       "date": "2026-12-01"
     },
     {
-      "uid": "rss:49fc8f56df35d2",
+      "uid": "rss:78f9e8b0af9b57",
       "source": "rss",
-      "title": "Reclaiming AI for the Public Good",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "ts": 1796040235.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p> <p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p> <p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither g",
-      "recipe": "schneier",
-      "buzz": 80,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "rss:827ea25f9a875e",
-      "source": "rss",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "ts": 1796061221.0,
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "ts": 1796143826.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:b81d9e880c6da1",
+      "source": "rss",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "ts": 1796142705.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-[phone], allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:04c77934206c56",
+      "source": "rss",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "ts": 1796139623.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "ai",
         "dev",
-        "crypto",
-        "security"
+        "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:d93dac41f39650",
+      "uid": "rss:2b4395aaae065d",
       "source": "rss",
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "ts": 1796056732.0,
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "ts": 1796128587.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "ai",
         "dev",
+        "science",
         "security"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:f9c37ddf7cc190",
+      "uid": "rss:9b49492f06fbc1",
       "source": "rss",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "ts": 1796054576.0,
+      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "ts": 1796124810.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "ai",
-        "dev",
-        "security"
+        "biz",
+        "security",
+        "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:1c7e87289499fd",
+      "uid": "rss:ba93c11d1cb0b9",
       "source": "rss",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "ts": 1796051798.0,
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "ts": 1796120607.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "rss:110f649f6bff31",
-      "source": "rss",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "ts": 1796041382.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-11-30"
-    },
-    {
-      "uid": "rss:48ccadbdcdbf58",
-      "source": "rss",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "ts": 1796040254.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
@@ -1728,84 +1757,137 @@
         "dev",
         "security"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:0036d039836f9c",
+      "uid": "rss:44555b78be61e6",
       "source": "rss",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "ts": 1796035394.0,
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "ts": 1796117821.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:83d0161500a85f",
+      "source": "rss",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "ts": 1796110705.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "ai",
         "dev"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:e20229643bfeda",
+      "uid": "rss:a5260e01d0a984",
       "source": "rss",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "ts": 1796028671.0,
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "ts": 1796106408.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "ai",
-        "dev",
-        "crypto",
         "security"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:4067a117bcc963",
+      "uid": "rss:2ba0141b10b02e",
       "source": "rss",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "ts": 1796017567.0,
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "ts": 1796106022.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-[phone], is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:f24ff1a3293b28",
+      "source": "rss",
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "ts": 1796102851.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:cad4d955c412cf",
+      "source": "rss",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "ts": 1796101824.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-[phone] (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "dev",
+        "crypto",
+        "science",
         "security",
         "hardware"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     },
     {
-      "uid": "gh:Adjureee/mcp-bench",
-      "source": "github",
-      "title": "Adjureee/mcp-bench",
-      "url": "https://github.com/Adjureee/mcp-bench",
-      "ts": 1795878691.0,
-      "points": 45,
+      "uid": "rss:0309449e69c000",
+      "source": "rss",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "ts": 1796092187.0,
+      "points": 0,
       "comments": 0,
-      "author": "Adjureee",
-      "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
-      "recipe": "github_sec",
-      "buzz": 75,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+      "recipe": "hackersnews",
+      "buzz": 80,
       "topics": [
         "ai",
         "crypto",
-        "security",
-        "hardware"
+        "science"
       ],
-      "date": "2026-11-28"
+      "date": "2026-12-01"
     },
     {
       "uid": "gh:sepiol026-wq/Kestrel",
@@ -1813,12 +1895,12 @@
       "title": "sepiol026-wq/Kestrel",
       "url": "https://github.com/sepiol026-wq/Kestrel",
       "ts": 1795361464.0,
-      "points": 56,
-      "comments": 4,
+      "points": 61,
+      "comments": 5,
       "author": "sepiol026-wq",
       "summary": "Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations.",
       "recipe": "github_sec",
-      "buzz": 68,
+      "buzz": 76,
       "topics": [
         "ai",
         "security"
@@ -1826,24 +1908,24 @@
       "date": "2026-11-22"
     },
     {
-      "uid": "gh:Black-Ghost-Corp/Gaia-harden",
+      "uid": "gh:Adjureee/mcp-bench",
       "source": "github",
-      "title": "Black-Ghost-Corp/Gaia-harden",
-      "url": "https://github.com/Black-Ghost-Corp/Gaia-harden",
-      "ts": 1795528541.0,
-      "points": 38,
-      "comments": 3,
-      "author": "Black-Ghost-Corp",
-      "summary": "Harden a fresh Ubuntu/Debian server with one command: admin with SSH keys, locked-down SSH, ufw, fail2ban, security updates, kernel hardening, optional Docker/Caddy. Dry-run, idempotent, JSON report, AI-agent skill. Pure Bash.",
+      "title": "Adjureee/mcp-bench",
+      "url": "https://github.com/Adjureee/mcp-bench",
+      "ts": 1795878691.0,
+      "points": 48,
+      "comments": 0,
+      "author": "Adjureee",
+      "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
       "recipe": "github_sec",
-      "buzz": 57,
+      "buzz": 58,
       "topics": [
         "ai",
-        "dev",
+        "crypto",
         "security",
         "hardware"
       ],
-      "date": "2026-11-24"
+      "date": "2026-11-28"
     },
     {
       "uid": "gh:hyscaler/HyScribe",
@@ -1868,12 +1950,12 @@
       "title": "prepaid-host/hvpatch",
       "url": "https://github.com/prepaid-host/hvpatch",
       "ts": 1795428035.0,
-      "points": 51,
+      "points": 52,
       "comments": 1,
       "author": "prepaid-host",
       "summary": "Kernel livepatching for Proxmox VE hypervisors: klp-build modules checked against the shipped kernel, reviewed CVE catalog, verifying node agent",
       "recipe": "github_sec",
-      "buzz": 54,
+      "buzz": 55,
       "topics": [
         "ai",
         "security"
@@ -1897,6 +1979,43 @@
         "security"
       ],
       "date": "2026-11-23"
+    },
+    {
+      "uid": "gh:Black-Ghost-Corp/Gaia-harden",
+      "source": "github",
+      "title": "Black-Ghost-Corp/Gaia-harden",
+      "url": "https://github.com/Black-Ghost-Corp/Gaia-harden",
+      "ts": 1795528541.0,
+      "points": 38,
+      "comments": 3,
+      "author": "Black-Ghost-Corp",
+      "summary": "Harden a fresh Ubuntu/Debian server with one command: admin with SSH keys, locked-down SSH, ufw, fail2ban, security updates, kernel hardening, optional Docker/Caddy. Dry-run, idempotent, JSON report, AI-agent skill. Pure Bash.",
+      "recipe": "github_sec",
+      "buzz": 47,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-11-24"
+    },
+    {
+      "uid": "gh:Aqr325/BaiZe",
+      "source": "github",
+      "title": "Aqr325/BaiZe",
+      "url": "https://github.com/Aqr325/BaiZe",
+      "ts": 1795348890.0,
+      "points": 23,
+      "comments": 8,
+      "author": "Aqr325",
+      "summary": "白泽 BaiZe — AI 自主渗透测试系统：多 Agent 自主推进 · 双图架构 · 全程证据留痕 · 人在环路纠偏；基于 RuoJi6/ARTEX 的增强分支（记忆系统、子代理委派、群聊、Fence 授权），AGPL-3.0。",
+      "recipe": "github_sec",
+      "buzz": 47,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-11-22"
     },
     {
       "uid": "gh:balikunsh-bot/keepassxc-talroora",
@@ -1931,39 +2050,19 @@
       "date": "2026-11-18"
     },
     {
-      "uid": "gh:Aqr325/BaiZe",
+      "uid": "gh:Azzurriii/egron",
       "source": "github",
-      "title": "Aqr325/BaiZe",
-      "url": "https://github.com/Aqr325/BaiZe",
-      "ts": 1795348890.0,
-      "points": 22,
-      "comments": 7,
-      "author": "Aqr325",
-      "summary": "白泽 BaiZe — AI 自主渗透测试系统：多 Agent 自主推进 · 双图架构 · 全程证据留痕 · 人在环路纠偏；基于 RuoJi6/ARTEX 的增强分支（记忆系统、子代理委派、群聊、Fence 授权），AGPL-3.0。",
+      "title": "Azzurriii/egron",
+      "url": "https://github.com/Azzurriii/egron",
+      "ts": 1795701877.0,
+      "points": 30,
+      "comments": 0,
+      "author": "Azzurriii",
+      "summary": "An open source application firewall and network monitor for macOS.",
       "recipe": "github_sec",
-      "buzz": 43,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-11-22"
-    },
-    {
-      "uid": "gh:streichsbaer/tldrcve",
-      "source": "github",
-      "title": "streichsbaer/tldrcve",
-      "url": "https://github.com/streichsbaer/tldrcve",
-      "ts": 1795141659.0,
-      "points": 24,
-      "comments": 4,
-      "author": "streichsbaer",
-      "summary": "The vulnerabilities everyone's talking about, in plain English. Are you affected, and what should you do?",
-      "recipe": "github_sec",
-      "buzz": 36,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-20"
+      "buzz": 40,
+      "topics": [],
+      "date": "2026-11-26"
     },
     {
       "uid": "gh:kimineechan/LazaScope",
@@ -1971,16 +2070,52 @@
       "title": "kimineechan/LazaScope",
       "url": "https://github.com/kimineechan/LazaScope",
       "ts": 1795578353.0,
-      "points": 23,
-      "comments": 1,
+      "points": 24,
+      "comments": 2,
       "author": "kimineechan",
       "summary": "Portable Windows utility that shows what a PC is doing (start-up items, running programs, connections, protections) and explains anything worth a second look in plain English. Read-only.",
       "recipe": "github_sec",
-      "buzz": 36,
+      "buzz": 40,
       "topics": [
         "ai"
       ],
       "date": "2026-11-25"
+    },
+    {
+      "uid": "gh:streichsbaer/tldrcve",
+      "source": "github",
+      "title": "streichsbaer/tldrcve",
+      "url": "https://github.com/streichsbaer/tldrcve",
+      "ts": 1795141659.0,
+      "points": 25,
+      "comments": 4,
+      "author": "streichsbaer",
+      "summary": "The vulnerabilities everyone's talking about, in plain English. Are you affected, and what should you do?",
+      "recipe": "github_sec",
+      "buzz": 37,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-11-20"
+    },
+    {
+      "uid": "gh:augenthere/Rea-Android",
+      "source": "github",
+      "title": "augenthere/Rea-Android",
+      "url": "https://github.com/augenthere/Rea-Android",
+      "ts": 1795790842.0,
+      "points": 21,
+      "comments": 1,
+      "author": "augenthere",
+      "summary": "AndroidHarness x REA Android - The most complete Reverse Engineering toolkit for Android. Requires AndroidHarness by Sanu (https://github.com/Sanuu7/AndroidHarness). Fully offline, 200+ tools, Ghidra + rizin + JADX, MCP server, web dashboard.",
+      "recipe": "github_sec",
+      "buzz": 34,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-11-27"
     },
     {
       "uid": "gh:hertzurchincutters/VaultAuth-Desktop2FATOTP",
@@ -2013,37 +2148,193 @@
       "date": "2026-11-23"
     },
     {
-      "uid": "gh:Azzurriii/egron",
-      "source": "github",
-      "title": "Azzurriii/egron",
-      "url": "https://github.com/Azzurriii/egron",
-      "ts": 1795701877.0,
-      "points": 22,
+      "uid": "rss:49fc8f56df35d2",
+      "source": "rss",
+      "title": "Reclaiming AI for the Public Good",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "ts": 1796040235.0,
+      "points": 0,
       "comments": 0,
-      "author": "Azzurriii",
-      "summary": "An open source application firewall and network monitor for macOS.",
-      "recipe": "github_sec",
-      "buzz": 32,
-      "topics": [],
-      "date": "2026-11-26"
+      "author": "Bruce Schneier",
+      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p> <p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p> <p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither g",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-11-30"
     },
     {
-      "uid": "rss:2642cf4872460b",
+      "uid": "rss:827ea25f9a875e",
       "source": "rss",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "ts": 1795853291.0,
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "ts": 1796061221.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:d93dac41f39650",
+      "source": "rss",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "ts": 1796056732.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:f9c37ddf7cc190",
+      "source": "rss",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "ts": 1796054576.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:1c7e87289499fd",
+      "source": "rss",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "ts": 1796051798.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:110f649f6bff31",
+      "source": "rss",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "ts": 1796041382.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:48ccadbdcdbf58",
+      "source": "rss",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "ts": 1796040254.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:0036d039836f9c",
+      "source": "rss",
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "ts": 1796035394.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
       "recipe": "hackersnews",
       "buzz": 30,
       "topics": [
         "ai",
         "dev"
       ],
-      "date": "2026-11-28"
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:e20229643bfeda",
+      "source": "rss",
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "ts": 1796028671.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-11-30"
+    },
+    {
+      "uid": "rss:4067a117bcc963",
+      "source": "rss",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "ts": 1796017567.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-11-30"
     },
     {
       "uid": "rss:29d02281f8d484",
@@ -2099,23 +2390,22 @@
       "date": "2026-11-25"
     },
     {
-      "uid": "rss:ac5a917a6d460b",
+      "uid": "rss:2642cf4872460b",
       "source": "rss",
-      "title": "We Get the Infrastructure We Pay For",
-      "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-      "ts": 1795522014.0,
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "ts": 1795853291.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared as part of a <a href=\"https://www.thefp.com/p/cybersecurity-terrorism-iran-china-russia-apocalypse\">round table</a> in <cite>The Free Press</cite> entitled &#8220;Is America’s Infrastructure Under Attack?&#8221;</em></p> <p>Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem,",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
+      "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
         "ai",
-        "science",
-        "security"
+        "dev"
       ],
-      "date": "2026-11-24"
+      "date": "2026-11-28"
     },
     {
       "uid": "rss:d64780eb0377ba",
@@ -2245,246 +2535,6 @@
         "hardware"
       ],
       "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:30a2f68c277b74",
-      "source": "rss",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-      "ts": 1795706021.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:6318b6c7f69240",
-      "source": "rss",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-      "ts": 1795690675.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user. How an",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:a37df458e204b2",
-      "source": "rss",
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "ts": 1795690645.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:c6ac5ef89ac91a",
-      "source": "rss",
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "ts": 1795676554.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-[phone] aka Fail2Install in that it addresses remaining vulnerable installation states",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:4d0181698ad051",
-      "source": "rss",
-      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-      "ts": 1795675486.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-[phone] (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:661925b8f8d6c7",
-      "source": "rss",
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-      "ts": 1795664932.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher Kush Pandya said in a technical write-up. \"In the versions we analyzed, building or running a",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-26"
-    },
-    {
-      "uid": "rss:4024942716e979",
-      "source": "rss",
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "ts": 1795610934.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-[phone] and CVE-[phone], details of which are below - CVE-[phone] (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:2f5767fb97e065",
-      "source": "rss",
-      "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
-      "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
-      "ts": 1795609808.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:3c0f3850990d64",
-      "source": "rss",
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "ts": 1795607508.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:b930f12be2f1f8",
-      "source": "rss",
-      "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "ts": 1795605806.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-[phone] aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:5c5f5f47da5187",
-      "source": "rss",
-      "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-      "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-      "ts": 1795603387.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:858eff86ddc4f9",
-      "source": "rss",
-      "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-      "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-      "ts": 1795597619.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-25"
-    },
-    {
-      "uid": "rss:cb8d1c0913cff9",
-      "source": "rss",
-      "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-      "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-      "ts": 1795589419.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-25"
     },
     {
       "uid": "rss:5e6da20d451a8e",
@@ -2677,6 +2727,25 @@
       "date": "2026-10-13"
     },
     {
+      "uid": "rss:ac5a917a6d460b",
+      "source": "rss",
+      "title": "We Get the Infrastructure We Pay For",
+      "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+      "ts": 1795522014.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><em>This essay originally appeared as part of a <a href=\"https://www.thefp.com/p/cybersecurity-terrorism-iran-china-russia-apocalypse\">round table</a> in <cite>The Free Press</cite> entitled &#8220;Is America’s Infrastructure Under Attack?&#8221;</em></p> <p>Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem,",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "ai",
+        "science",
+        "security"
+      ],
+      "date": "2026-11-24"
+    },
+    {
       "uid": "rss:dcb1e49d6f398d",
       "source": "rss",
       "title": "Humans Have Rights. Machines Do Not.",
@@ -2725,24 +2794,6 @@
       "buzz": 0,
       "topics": [],
       "date": "2026-11-20"
-    },
-    {
-      "uid": "rss:0a25269fdcdc3c",
-      "source": "rss",
-      "title": "France Is Blaming Iran for the Fridge Cyberattack",
-      "url": "https://www.schneier.com/blog/archives/2026/11/france-is-blaming-iran-for-the-fridge-cyberattack.html",
-      "ts": 1795058104.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><a href=\"https://www.nytimes.com/2026/11/09/world/europe/france-iran-refrigerators-cyberattack.html\">Interesting</a>:</p> <blockquote><p>U.S. intelligence agencies have recently reached a &#8220;low confidence&#8221; assessment that Iran was responsible for the attacks in France, according to three U.S. officials who spoke on the condition of anonymity to discuss sensitive intelligence. A &#822",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-11-19"
     }
   ]
 }
