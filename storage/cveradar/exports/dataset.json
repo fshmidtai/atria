@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:43:58+00:00",
+  "generated_at": "2026-12-02T21:39:41+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,12 +18,12 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 51,
-      "ai": 45,
-      "dev": 33,
-      "hardware": 15,
-      "crypto": 10,
-      "science": 5,
+      "security": 50,
+      "ai": 43,
+      "dev": 36,
+      "hardware": 8,
+      "science": 6,
+      "crypto": 5,
       "biz": 2
     },
     "top_domains": [
@@ -39,263 +39,449 @@
   },
   "items": [
     {
-      "uid": "cve:GHSA-5w3m-mfwg-9f8r",
+      "uid": "cve:GHSA-8jw7-8qw5-gqr3",
       "source": "cve",
-      "title": "CVE-2026-118513: Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Value as RDN Boundaries",
-      "url": "https://github.com/advisories/GHSA-5w3m-mfwg-9f8r",
-      "ts": 1796160527.0,
+      "title": "CVE-2026-85400: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler",
+      "url": "https://github.com/advisories/GHSA-8jw7-8qw5-gqr3",
+      "ts": 1796246496.0,
       "points": 3500,
       "comments": 0,
-      "author": "symfony/security-http",
-      "summary": "Severity: high. ### Description\n\n`X509Authenticator` extracts the user identifier from the Subject DN (Distinguished Name) that the web server passes in `$_SERVER['SSL_CLIENT_S_DN']`. The fix for CVE-[phone] anchored that extraction to an RDN (Relative Distinguished Name) boundary:\n\n```php\n'#(?:^|[,/])\\s*(?:emai",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-gq53-v8w2-gjhj",
-      "source": "cve",
-      "title": "CVE-2026-121971: Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
-      "url": "https://github.com/advisories/GHSA-gq53-v8w2-gjhj",
-      "ts": 1796160328.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "symfony/http-client",
-      "summary": "Severity: high. ### Description\n\n`ScopingHttpClient` applies the options of a scope, such as `auth_bearer`, `auth_basic`, `headers` or `local_cert`, to the URLs that match that scope only. A relative URL is resolved against the `base_uri` of the default scope, and the options of that scope were merged before the UR",
+      "author": "typo3/cms-lowlevel",
+      "summary": "Severity: high. ### Problem\nBackend administrators without system maintainer privileges were able to schedule any of the configuration:remove, configuration:set, and configuration:show commands. This allowed them to modify arbitrary system configuration, which is normally limited to system maintainers. As a consequ",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-3g5q-cfh2-cq67",
+      "uid": "cve:GHSA-c3rg-jwq9-3233",
       "source": "cve",
-      "title": "CVE-2026-58250: NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages",
-      "url": "https://github.com/advisories/GHSA-3g5q-cfh2-cq67",
-      "ts": 1796160007.0,
+      "title": "CVE-2026-141544: Convex Auth: Sign-in rate limiting bypass allows verification code brute force",
+      "url": "https://github.com/advisories/GHSA-c3rg-jwq9-3233",
+      "ts": 1796246058.0,
       "points": 3500,
       "comments": 0,
-      "author": "github.com/nats-io/nats-server/v2",
-      "summary": "Severity: high. ### Background\n\nNATS.io is a high performance open source pub-sub distributed communication technology, built for the cloud, on-premise, IoT and edge computing.\n\nThe NATS Server supports leafnode connections between servers.\n\n### Problem Description\n\nAn unauthenticated peer with network access to a",
+      "author": "@convex-dev/auth",
+      "summary": "Severity: high. ### Impact\nApps using an Email or Phone OTP provider could allow an unauthenticated caller unlimited attempts at guessing a verification code.\n\nExposure depends on the length of the code the provider generates. Short numeric codes (fewer than 8 digits) are reachable by brute force within their lifet",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
-        "security",
-        "hardware"
+        "ai",
+        "dev",
+        "science",
+        "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-h38r-xrmh-cwhr",
+      "uid": "cve:GHSA-m6xr-c2x3-g93f",
       "source": "cve",
-      "title": "CVE-2026-118515: Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server File",
-      "url": "https://github.com/advisories/GHSA-h38r-xrmh-cwhr",
-      "ts": 1796159843.0,
+      "title": "GHSA-m6xr-c2x3-g93f: Malicious code in mrbios (PyPI)",
+      "url": "https://github.com/advisories/GHSA-m6xr-c2x3-g93f",
+      "ts": 1796245544.0,
       "points": 3500,
       "comments": 0,
-      "author": "symfony/serializer",
-      "summary": "Severity: high. ### Description\n\n`DataUriNormalizer` builds `\\SplFileInfo`, `\\SplFileObject` and `Symfony\\Component\\HttpFoundation\\File\\File` objects from data URIs, for those exact types only. A property typed with a subclass of them, like `UploadedFile`, was left to `ObjectNormalizer`, which instantiated it throu",
+      "author": "mrbios",
+      "summary": "Severity: high. Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of mrbios were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and attem",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
-        "security",
-        "hardware"
+        "ai"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-25mm-r35j-6hgm",
+      "uid": "cve:GHSA-298x-3jqf-3wvc",
       "source": "cve",
-      "title": "CVE-2026-140252: node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance)",
-      "url": "https://github.com/advisories/GHSA-25mm-r35j-6hgm",
-      "ts": 1796153254.0,
+      "title": "GHSA-298x-3jqf-3wvc: Malicious code in magique-ai (PyPI)",
+      "url": "https://github.com/advisories/GHSA-298x-3jqf-3wvc",
+      "ts": 1796245480.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "magique-ai",
+      "summary": "Severity: high. Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique-ai were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and a",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-qmjc-65wp-7v34",
+      "source": "cve",
+      "title": "GHSA-qmjc-65wp-7v34: Malicious code in magique (PyPI)",
+      "url": "https://github.com/advisories/GHSA-qmjc-65wp-7v34",
+      "ts": 1796244499.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "magique",
+      "summary": "Severity: high. Part of the \"Hades\" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates credentials and atte",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-xm6h-2993-3ch9",
+      "source": "cve",
+      "title": "CVE-2026-140230: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+      "url": "https://github.com/advisories/GHSA-xm6h-2993-3ch9",
+      "ts": 1796236393.0,
       "points": 3500,
       "comments": 0,
       "author": "tar",
-      "summary": "Severity: high. ### Summary\nWhen node-tar's synchronous stream extraction (`tar.x({ sync: true })` without the `file` option, or a directly-constructed `UnpackSync` stream) processes any archive entry that fails, the stream never emits `end`, `finish`, or `close`. A single failing entry, for example a hardlink whos",
+      "summary": "Severity: high. ### Summary\n\nnode-tar's PathReservations.getDirs() materializes every parent-directory prefix of a given path as individual strings — an O(N²) operation. The existing maxDepth guard applies only to entry.path, not to entry.linkpath. A crafted archive with a shallow entry.path and a deeply-nested lin",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-9hmx-4f52-v64x",
+      "source": "cve",
+      "title": "CVE-2026-140231: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+      "url": "https://github.com/advisories/GHSA-9hmx-4f52-v64x",
+      "ts": 1796236108.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nThe GHSA-23hp-3jrh-7fp fix (7.5.19, commit 2812e93) aborts when the total decompressed size exceeds `maxDecompressionRatio` times the compressed size. That limits total work, not how much is held in memory at once. When reading from a file, each read chunk is inflated synchronously and",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-wpwg-r92p-fjjh",
+      "source": "cve",
+      "title": "CVE-2026-140234: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+      "url": "https://github.com/advisories/GHSA-wpwg-r92p-fjjh",
+      "ts": 1796175920.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nNames are cut at the first NUL with `.replace(/\\0.*/, '')`. Without the `s` flag, `.` doesn't match `\\n`, `\\r`, U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NUL remains. The GHSA-gvwx-54wh-qm9j fix (7.5.17, commit 7a635c2) added this regex",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-7c6x-34q5-4g2j",
+      "uid": "cve:GHSA-rgjp-p5j7-w36x",
       "source": "cve",
-      "title": "CVE-2026-140015: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-      "url": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j",
-      "ts": 1796152377.0,
+      "title": "CVE-2026-140235: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+      "url": "https://github.com/advisories/GHSA-rgjp-p5j7-w36x",
+      "ts": 1796175529.0,
       "points": 3500,
       "comments": 0,
-      "author": "websocket-driver",
-      "summary": "Severity: high. ### Summary\n\nA WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.\n\n### Details\n\nWhen u",
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\nnode-tar parses POSIX pax extended headers by splitting the header body on every newline and validating each resulting line's length prefix, instead of consuming length-delimited records as the format specifies. A record whose value contains a newline (which occurs legitimately whenever",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
         "dev",
-        "crypto",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-qv2w-fc3h-pm27",
+      "source": "cve",
+      "title": "CVE-2026-140236: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+      "url": "https://github.com/advisories/GHSA-qv2w-fc3h-pm27",
+      "ts": 1796175489.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nThe GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped `Header.decode` from applying extended-header values to non-file blocks. `ReadEntry`, however, still copies the PAX `size` onto meta entries (GNU long-name/long-link and PAX headers), and the parser uses that value to decide how many by",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-mpg7-vg3p-wc3m",
+      "source": "cve",
+      "title": "CVE-2026-140238: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+      "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
+      "ts": 1796174778.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nnode-tar's PAX extended-header **record framing is not enforced by byte length**, so a newline embedded in any PAX value is reinterpreted on extraction as a record boundary. This lets an attacker forge arbitrary PAX records (`path`, `linkpath`, `size`, `uid`, ...) for an entry, overridi",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-ffhw-4r4q-5cwv",
+      "source": "cve",
+      "title": "CVE-2026-140239: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+      "url": "https://github.com/advisories/GHSA-ffhw-4r4q-5cwv",
+      "ts": 1796174707.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\n\nA tar archive with a **Global Extended Header** (PAX type `g`) with a `linkpath` field injects that value into every entry returned by `tar.Parser` , including plain `File` and `Directory` entries, with **zero warnings under `strict: true`**. This happens because `header.js`'s `#slurp()`",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-7c32-79xj-j3jp",
+      "source": "cve",
+      "title": "CVE-2026-140240: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+      "url": "https://github.com/advisories/GHSA-7c32-79xj-j3jp",
+      "ts": 1796174590.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nThe GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of `entry.path` with `maxDepth`. The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with the number of components multiplied by the path length. That bound doesn't apply",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
         "security",
         "hardware"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-7487-9gcw-9w8w",
+      "uid": "cve:GHSA-72fp-85cc-g945",
       "source": "cve",
-      "title": "CVE-2026-140001: websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
-      "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w",
-      "ts": 1796152353.0,
+      "title": "CVE-2026-140241: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd",
+      "url": "https://github.com/advisories/GHSA-72fp-85cc-g945",
+      "ts": 1796174155.0,
       "points": 3500,
       "comments": 0,
-      "author": "websocket-driver",
-      "summary": "Severity: high. ### Summary\n\nA server accepting WebSocket connections using `websocket-driver` can be made to run out of memory by a client sending an indefinite stream of zero-length fragmented message frames.\n\n### Details\n\nThe WebSocket protocol allows messages to be delivered as a series of \"fragment\" frames. `w",
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\nAn unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which satisfy the pac",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-ph3c-p786-j4rp",
+      "source": "cve",
+      "title": "CVE-2026-140242: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+      "url": "https://github.com/advisories/GHSA-ph3c-p786-j4rp",
+      "ts": 1796174072.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\n\n`tar` (node-tar) does not validate that a numeric `size` value supplied through a PAX extended header (typeflag `x`) is finite before it is applied to the following archive entry. A PAX record such as `17 size=Infinity\\n` is coerced to the JavaScript number `Infinity` and accepted, becau",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-mhqm-9wj8-w7r4",
+      "source": "cve",
+      "title": "CVE-2026-140244: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+      "url": "https://github.com/advisories/GHSA-mhqm-9wj8-w7r4",
+      "ts": 1796173855.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nnode-tar checks that a symlink's target stays inside `cwd`, but the check is lexical. It runs `path.resolve(dirname, linkpath)`, which collapses `..` without following symlinks. Entry 1 `s1 -> .` is accepted because its target is cwd. Entry 2 `s2 -> s1/../secret.txt` resolves lexically",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
-        "crypto",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-jmj2-9c5q-vw73",
+      "source": "cve",
+      "title": "CVE-2026-140245: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'",
+      "url": "https://github.com/advisories/GHSA-jmj2-9c5q-vw73",
+      "ts": 1796173778.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nA relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is absorbed by the check and the link still escapes the extraction directory, with",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-hqgx-p3r3-2cfg",
+      "source": "cve",
+      "title": "CVE-2026-140246: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+      "url": "https://github.com/advisories/GHSA-hqgx-p3r3-2cfg",
+      "ts": 1796173747.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nOn a non-Windows host, extracting a crafted tar with default options makes node-tar (<= 7.5.22, current latest) create a SymbolicLink whose target resolves OUTSIDE the extraction directory, breaking the documented guarantee that \"Link and SymbolicLink entries are not allowed to target l",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-gvrf-jx37-rjv5",
+      "source": "cve",
+      "title": "CVE-2026-140247: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+      "url": "https://github.com/advisories/GHSA-gvrf-jx37-rjv5",
+      "ts": 1796173319.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\nWith default options, `tar.x()` / `Unpack` / `UnpackSync` can be made to create `SymbolicLink` entries whose targets resolve outside the extraction directory, although the README states that \"`Link` and `SymbolicLink` entries are not allowed to target locations outside of the extraction f",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-6wwr-g865-f46r",
+      "source": "cve",
+      "title": "CVE-2026-140248: node-tar: Nested symlink target can escape node-tar extraction root",
+      "url": "https://github.com/advisories/GHSA-6wwr-g865-f46r",
+      "ts": 1796173098.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\n\nWith default `preservePaths: false`, `tar` 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root symlink and then a second symlink whose target contains that symlink followed by `..`. The containment che",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-4pf9-5fpx-xmr6",
+      "source": "cve",
+      "title": "CVE-2026-140249: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain",
+      "url": "https://github.com/advisories/GHSA-4pf9-5fpx-xmr6",
+      "ts": 1796173064.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nSummary\nWith default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a directory and two symlinks. This breaks the README's listed protection that \"Link",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-3wwj-8j6r-q339",
+      "source": "cve",
+      "title": "CVE-2026-140250: node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5)",
+      "url": "https://github.com/advisories/GHSA-3wwj-8j6r-q339",
+      "ts": 1796172848.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nWith default options, `tar.x()` in `tar@7.5.22` (and every release since 7.5.5) extracts a symbolic link that resolves outside the extraction directory when the link target passes through another symlink from the same archive and then uses `..` — for example `sub/up -> ..` followed by `",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-98v3-7xjr-fg83",
+      "source": "cve",
+      "title": "CVE-2026-140251: node-tar async extraction deadlocks permanently when an entry's linkpath is a hierarchical relative of its own path",
+      "url": "https://github.com/advisories/GHSA-98v3-7xjr-fg83",
+      "ts": 1796172620.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\nAn unauthenticated remote-input denial of service allows a crafted tar archive of about 1.5 KB to permanently and silently hang node-tar's default asynchronous extraction. When a `Link` or `SymbolicLink` entry has a `linkpath` that is an ancestor (or descendant) directory of the entry's",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "cve:GHSA-6v6c-4cxg-cc93",
+      "source": "cve",
+      "title": "CVE-2026-64858: vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler",
+      "url": "https://github.com/advisories/GHSA-6v6c-4cxg-cc93",
+      "ts": 1796245629.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/ckotzbauer/vulnerability-operator",
+      "summary": "Severity: medium. ### Summary\nAn unauthenticated information-disclosure vulnerability exposes all vulnerability scan reports served by the operator. The /report/ HTTP endpoint mounts a raw http.FileServer over the reports directory (default /reports) with no authentication, authorization, or middleware. Any client th",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
         "security",
         "hardware"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-v674-7268-hvqh",
+      "uid": "cve:GHSA-p96f-8xj2-g85p",
       "source": "cve",
-      "title": "CVE-2026-140002: websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
-      "url": "https://github.com/advisories/GHSA-v674-7268-hvqh",
-      "ts": 1796152256.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "websocket-driver",
-      "summary": "Severity: high. ### Summary\n\nA WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues to send more data over the connection.\n\n### Details\n\nWhen u",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-3qgw-g8j9-rcg4",
-      "source": "cve",
-      "title": "CVE-2026-140095: python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
-      "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4",
-      "ts": 1796152081.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "semver",
-      "summary": "Severity: high. ## Summary\n`python-semver/python-semver` is the Python Semantic Versioning library published on PyPI as `semver`. At `src/semver/version.py:95` it defines:\n\n```python\n_LAST_NUMBER = re.compile(r\"(?:[^\\d]*(\\d+)[^\\d]*)+\")\n```\n\nThe pattern is used by `bump_build()` to find and increment the last numeri",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-hvp5-3mrg-q5hg",
-      "source": "cve",
-      "title": "CVE-2026-140102: http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
-      "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg",
-      "ts": 1796150469.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "http-proxy-middleware",
-      "summary": "Severity: high. ### Proof of concept\n\n1. run `gateway.js`\n```js\nimport http from \"http\";\nimport { createProxyMiddleware } from \"http-proxy-middleware\";\n\nconst neverTrigger = () => console.log(\"neverTrigger\");\n\nconst proxy = createProxyMiddleware({\n  target: \"http://example.com\",\n  pathFilter: \"/ws\",\n  ws: true,\n  o",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-x8j4-g9rr-8j87",
-      "source": "cve",
-      "title": "CVE-2026-139998: React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
-      "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
-      "ts": 1796149704.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "react-router",
-      "summary": "Severity: high. A vulnerability in React Router’s route matching may cause excessive CPU consumption when processing specially crafted paths, potentially resulting in denial of service.\n\n**Affected Modes:** Declarative, Data, Framework, RSC Data (unstable), and RSC Framework (unstable).\n\nImpact may occur in the bro",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-c4gv-fww2-jp3r",
-      "source": "cve",
-      "title": "CVE-2026-140003: websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
-      "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
-      "ts": 1796149430.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "websocket-driver",
-      "summary": "Severity: high. ### Summary\n\nAn unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket draft76 handshake with specially crafted headers.\n\n### Details\n\nThe `websocket-driver` library supports earlier versions of the WebSocket protocol from before the RFC was standardi",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-wm2w-4mgj-vw33",
-      "source": "cve",
-      "title": "CVE-2026-121373: Symfony: HtmlSanitizer MetaRefreshAttributeSanitizer Matches Only a Narrow Subset of the Browser Refresh Grammar: Incomplete Fix for CVE-2026-48761",
-      "url": "https://github.com/advisories/GHSA-wm2w-4mgj-vw33",
-      "ts": 1796160604.0,
+      "title": "CVE-2026-140237: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling",
+      "url": "https://github.com/advisories/GHSA-p96f-8xj2-g85p",
+      "ts": 1796175194.0,
       "points": 1800,
       "comments": 0,
-      "author": "symfony/html-sanitizer",
-      "summary": "Severity: medium. ### Description\n\nThe `MetaRefreshAttributeSanitizer` introduced for CVE-[phone] sanitizes the refresh URL only when the `content` attribute matches:\n\n```php\n/^(\\s*\\d+\\s*[;,]\\s*url\\s*=\\s*)([\"\\']?)(.+?)\\2(\\s*)$/i\n```\n\nThe browser grammar, the WHATWG shared declarative refresh steps, is broader: the",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-4qpf-57w4-m3wc",
-      "source": "cve",
-      "title": "CVE-2026-123125: Symfony: Ip Constraint public/private Modes Accept IPv4-Mapped and IPv4-Compatible IPv6 Addresses: SSRF Filter Bypass",
-      "url": "https://github.com/advisories/GHSA-4qpf-57w4-m3wc",
-      "ts": 1796160411.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "symfony/symfony",
-      "summary": "Severity: medium. ### Description\n\n`Symfony\\Component\\Validator\\Constraints\\IpValidator` decides the public, private and reserved classification for the `Ip` constraint's filtered modes solely from PHP's `FILTER_FLAG_NO_PRIV_RANGE` and `FILTER_FLAG_NO_RES_RANGE` flags, with no second check.\n\nThose flags are an incomp",
+      "author": "tar",
+      "summary": "Severity: medium. ### Summary\n\nA crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as a real filesystem entry. Under default options, both `tar.list()` and `tar.extract()` expose the hidden entry, and extraction can truncate an existing file inside t",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
@@ -303,259 +489,95 @@
         "dev",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-hqp2-7rr8-hf26",
+      "uid": "cve:GHSA-pj28-6c95-2682",
       "source": "cve",
-      "title": "CVE-2026-122053: Symfony: ObjectNormalizer Dotted-Key Property-Path Traversal Bypasses #[Ignore] on Nested Objects",
-      "url": "https://github.com/advisories/GHSA-hqp2-7rr8-hf26",
-      "ts": 1796160251.0,
+      "title": "CVE-2026-141468: Bootstrap: The Toggler plugin turns sanitizer-approved `data-*` attributes into an executable inline event handler",
+      "url": "https://github.com/advisories/GHSA-pj28-6c95-2682",
+      "ts": 1796172497.0,
       "points": 1800,
       "comments": 0,
-      "author": "symfony/serializer",
-      "summary": "Severity: medium. ### Description\n\n`ObjectNormalizer::isAllowedAttribute()` treats any attribute name containing `.` (and, from 6.4, `[`) as writable, and `setAttributeValue()` hands the name straight to `PropertyAccessor::setValue()`, which parses it as a property path and traverses into the nested object.\n\nA payloa",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-cjpr-jw2g-fw99",
-      "source": "cve",
-      "title": "CVE-2026-141523: Ruby JSON: Out of Bound Write in parser when `allow_control_characters: true` is enabled",
-      "url": "https://github.com/advisories/GHSA-cjpr-jw2g-fw99",
-      "ts": 1796159743.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "json",
-      "summary": "Severity: medium. ### Summary\n\nParsing invalid JSON with the `allow_control_characters: true` option enabled can result in an out of bound write, potentially corrupting the heap, but more likely a VM crash.\n\n### Details\n\nIf an ASCI control character is preceded by a backslash, the bound checks can be defeated.\n\nOrigi",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-xqw3-x93m-887x",
-      "source": "cve",
-      "title": "CVE-2026-118516: Symfony: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
-      "url": "https://github.com/advisories/GHSA-xqw3-x93m-887x",
-      "ts": 1796159606.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "symfony/routing",
-      "summary": "Severity: medium. ### Description\n\nFor routes that have a host, `CompiledUrlMatcher` matches the string `$host.'.'.$pathinfo` against the host regexp followed by the path regexp. A host placeholder could match `/`, so it could eat the start of the path, while `UrlMatcher` matches the host and the path separately and",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-qppr-rxr4-jjq2",
-      "source": "cve",
-      "title": "CVE-2026-140098: Vite [beta only]: files otuside `server.fs.allow` and not included in `server.fs.deny` can be served by two requests using `?worker`",
-      "url": "https://github.com/advisories/GHSA-qppr-rxr4-jjq2",
-      "ts": 1796151768.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "vite",
-      "summary": "Severity: medium. > [!IMPORTANT]\n> **This advisory only affects beta versions.**\n\n### Summary\n\nWith 8.4.0-beta.1, the contents of files that are outside [`server.fs.allow`](https://vite.dev/config/server-options#server-fs-allow) and not included in [`server.fs.deny`](https://vite.dev/config/server-options#server-fs-d",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-8wcq-xq25-7fhm",
-      "source": "cve",
-      "title": "CVE-2026-140014: cookie: Private cookie nonces can repeat in processes that fork",
-      "url": "https://github.com/advisories/GHSA-8wcq-xq25-7fhm",
-      "ts": 1796151612.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "cookie",
-      "summary": "Severity: medium. ## Who is affected\n\nOnly applications that call `fork()` and then add private (encrypted) cookies on the thread that forked, in more than one of the resulting processes. This is an uncommon way to deploy a Rust web application. In particular:\n\n * **Rocket is not affected.**\n * **axum is not affected",
+      "author": "bootstrap",
+      "summary": "Severity: medium. ## Summary\n\n[Bootstrap](https://github.com/twbs/bootstrap)'s new Toggler plugin (Bootstrap 6) rejects only the attribute name `id` and then calls `setAttribute(attribute, value)` for any other attribute named by `data-bs-attribute`, with the value taken from `data-bs-value`.\nAn application that rend",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-955h-xwp6-26x3",
+      "uid": "cve:GHSA-hhp5-vh47-5858",
       "source": "cve",
-      "title": "GHSA-955h-xwp6-26x3: SiYuan Publish service exposes block memos to Readers",
-      "url": "https://github.com/advisories/GHSA-955h-xwp6-26x3",
-      "ts": 1796150368.0,
+      "title": "CVE-2026-141416: Bootstrap: Datepicker data API turns a sanitizer-preserved `data-bs-vcp-options` attribute into executable calendar HTML",
+      "url": "https://github.com/advisories/GHSA-hhp5-vh47-5858",
+      "ts": 1796171438.0,
       "points": 1800,
       "comments": 0,
-      "author": "github.com/siyuan-note/siyuan/kernel",
-      "summary": "Severity: medium. ### Impact\n\nThe SiYuan Publish service could include editor-authored block memos in rendered block responses sent to Readers. Visitors could also receive those memos when Publish authentication was disabled. This exposed private memo text associated with blocks the visitor could already read.\n\n### A",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-6jpm-p5cq-9q44",
-      "source": "cve",
-      "title": "CVE-2026-140012: Terser: Input sourcemap sourcesContent leaks, revealing input source code",
-      "url": "https://github.com/advisories/GHSA-6jpm-p5cq-9q44",
-      "ts": 1796150111.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "terser",
-      "summary": "Severity: medium. ### Impact\n\nLeakage of user source code, which may include comments, constants with secret tokens, etc.\n\nWhen using Terser with an input sourcemap (sourceMap.content), and this input sourcemap has original source information (`sourcesContent`), Terser leaks this `sourcesContent` into the output, eve",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-8wpx-2pj4-ggvx",
-      "source": "cve",
-      "title": "CVE-2026-139999: React Router: Cross-scheme CSRF bypass in Origin validation",
-      "url": "https://github.com/advisories/GHSA-8wpx-2pj4-ggvx",
-      "ts": 1796149650.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "react-router",
-      "summary": "Severity: medium. A flaw in React Router’s server-side origin validation may allow cross-site request forgery under certain deployment and session configurations, potentially enabling unauthorized actions on behalf of authenticated users.\n\n**Affected Modes:** Framework, RSC Data (unstable), and RSC Framework (unstabl",
+      "author": "bootstrap",
+      "summary": "Severity: medium. ## Summary\n\n[Bootstrap](https://github.com/twbs/bootstrap)'s new Datepicker plugin (Bootstrap 6) is documented to take any Vanilla Calendar Pro setting through the data attribute `data-bs-vcp-options`, holding a JSON object.\nBootstrap's data API JSON-decodes that attribute, and the Datepicker spread",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
         "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-7m2v-44vx-v55w",
-      "source": "cve",
-      "title": "CVE-2026-139997: React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
-      "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
-      "ts": 1796149522.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "react-router",
-      "summary": "Severity: medium. Improper redirect URL handling in React Router may allow applications using untrusted redirect destinations to send users to attacker-controlled websites, potentially facilitating phishing attacks.\n\n**Affected Modes:** Data, Framework, RSC Data (unstable), and RSC Framework (unstable).\n\nExploitation",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-8f57-m8wj-x65w",
+      "uid": "cve:GHSA-h359-45mw-f872",
       "source": "cve",
-      "title": "CVE-2026-123746: Symfony: Programmatic Logins Skip the checkPostAuth() Method of User Checkers",
-      "url": "https://github.com/advisories/GHSA-8f57-m8wj-x65w",
-      "ts": 1796161552.0,
+      "title": "CVE-2026-14967: BBOT workflow downloads can write outside of the configured output directory",
+      "url": "https://github.com/advisories/GHSA-h359-45mw-f872",
+      "ts": 1796245880.0,
       "points": 700,
       "comments": 0,
-      "author": "symfony/security-http",
-      "summary": "Severity: low. ### Description\n\n`Security::login()` and `UserAuthenticatorInterface::authenticateUser()` log a user in programmatically, for example after a password reset or after an email verification link. The fix for CVE-[phone] made `Security::login()` call the `checkPreAuth()` method of the user checker o",
+      "author": "bbot",
+      "summary": "Severity: low. BBOT's `github_workflows` module could be induced to write a downloaded artifact outside its configured output directory: its path-containment check did not resolve `..`, so a crafted `CODE_REPOSITORY` URL could traverse out of the intended folder. The write is bounded to two directory levels above",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
         "ai",
+        "dev",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-fccw-gx6q-mh6c",
+      "uid": "cve:GHSA-cwmp-x65r-27fv",
       "source": "cve",
-      "title": "CVE-2026-141530: Addressable pure IDNA implementation skips the nameprep bidi rule, so hosts under different domains can display identically",
-      "url": "https://github.com/advisories/GHSA-fccw-gx6q-mh6c",
-      "ts": 1796161463.0,
+      "title": "CVE-2026-141532: Addressable URI#origin= takes the host from the userinfo",
+      "url": "https://github.com/advisories/GHSA-cwmp-x65r-27fv",
+      "ts": 1796171301.0,
       "points": 700,
       "comments": 0,
       "author": "addressable",
-      "summary": "Severity: low. ### Impact\n\nNameprep, part of IDNA2003, requires a label with a right-to-left character to have no left-to-right characters, and to start and end with a right-to-left character (Section 6 of RFC 3491 and Section 6 of RFC 3454). Without the rule, two strings with the same characters in a different or",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-q8jq-xrf4-v5j8",
-      "source": "cve",
-      "title": "CVE-2026-121949: Symfony: HtmlSanitizer Does Not URL-Sanitize srcset and imagesrcset Leading to Media Scheme and Host Allow-List Bypass",
-      "url": "https://github.com/advisories/GHSA-q8jq-xrf4-v5j8",
-      "ts": 1796160831.0,
-      "points": 700,
-      "comments": 0,
-      "author": "symfony/html-sanitizer",
-      "summary": "Severity: low. ### Description\n\n`W3CReference::ATTRIBUTES` marks `srcset` and `imagesrcset` as allowed attributes, but `UrlAttributeSanitizer::getSupportedAttributes()` does not list them, so no URL sanitizer is registered for either. The DOM visitor preserves an attribute value verbatim when no sanitizer handles",
+      "summary": "Severity: low. ### Impact\n\n`Addressable::URI#origin=` extracts the host from the assigned origin with a pattern that stops at the first `:`. When the assigned value contains userinfo with a colon, the host is taken from the userinfo instead of the authority. `Addressable::URI.parse` reads the same string correctly",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-c76g-9c4c-gxrw",
+      "uid": "cve:GHSA-qg8x-qm93-fw27",
       "source": "cve",
-      "title": "CVE-2026-118517: Symfony: HtmlSanitizer allowLinkHosts() / allowMediaHosts() Bypass via URLs Without a Well-Formed Authority: Incomplete Fix for CVE-2026-45066",
-      "url": "https://github.com/advisories/GHSA-c76g-9c4c-gxrw",
-      "ts": 1796160668.0,
+      "title": "CVE-2026-141536: Addressable URI#request_uri returns control characters unencoded with possible HTTP request splitting",
+      "url": "https://github.com/advisories/GHSA-qg8x-qm93-fw27",
+      "ts": 1796169358.0,
       "points": 700,
       "comments": 0,
-      "author": "symfony/html-sanitizer",
-      "summary": "Severity: low. ### Description\n\n`UrlSanitizer` parses URLs with `league/uri`, which follows RFC 3986. For a special scheme written with no authority slashes, such as `http:evil.example`, RFC 3986 yields scheme `http`, host `null` and path `evil.example`. The sanitizer then skips the host allow-list check because t",
+      "author": "addressable",
+      "summary": "Severity: low. ### Impact\n\n`Addressable::URI#request_uri` returns the path and query as stored, including carriage returns, line feeds, other control characters and spaces. `#request_uri` was designed to be written into an HTTP request line, so a client that does that with a URI built from untrusted input could ha",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "cve:GHSA-wg5q-m2ww-f3c9",
-      "source": "cve",
-      "title": "CVE-2026-123339: Symfony: Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
-      "url": "https://github.com/advisories/GHSA-wg5q-m2ww-f3c9",
-      "ts": 1796160138.0,
-      "points": 700,
-      "comments": 0,
-      "author": "symfony/http-kernel",
-      "summary": "Severity: low. ### Description\n\nWhen a page renders an inline fragment, with `render()` in Twig or with an ESI tag rendered inline because no gateway cache is used, `SubRequestHandler` adds `127.0.0.1` to the trusted proxies while the sub-request runs, with the trusted header set of the application, so that the in",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
         "dev",
         "science",
         "security"
@@ -563,38 +585,117 @@
       "date": "2026-12-01"
     },
     {
-      "uid": "cve:GHSA-c7hm-wqwp-f9v8",
-      "source": "cve",
-      "title": "CVE-2026-123119: Symfony: NoPrivateNetworkHttpClient Does Not Pin the Checked IP of Cached Hosts, Letting DNS Rebinding Enumerate Internal Ports: Incomplete Fix for CVE-2024-50342",
-      "url": "https://github.com/advisories/GHSA-c7hm-wqwp-f9v8",
-      "ts": 1796160060.0,
-      "points": 700,
+      "uid": "rss:108f6e8e555387",
+      "source": "rss",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "ts": 1796225443.0,
+      "points": 0,
       "comments": 0,
-      "author": "symfony/http-client",
-      "summary": "Severity: low. ### Description\n\n`NoPrivateNetworkHttpClient` resolves the host of each request and checks the IP before connecting. To make the decorated client connect to that same IP, it passes the IP with the `resolve` option. It also caches the IP of each host. But it passed the IP with `resolve` only when it",
-      "recipe": "gh_advisories",
-      "buzz": 780,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
+        "dev",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     {
-      "uid": "cve:GHSA-w73w-hhm4-q25p",
-      "source": "cve",
-      "title": "CVE-2026-140099: Forge: RSA multi-prime private keys are read as two-prime keys, and signatures leak a factor of the modulus",
-      "url": "https://github.com/advisories/GHSA-w73w-hhm4-q25p",
-      "ts": 1796150525.0,
-      "points": 700,
+      "uid": "rss:68afd69bd3b0d3",
+      "source": "rss",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "ts": 1796223424.0,
+      "points": 0,
       "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: low. ### Summary\n\n`pki.privateKeyFromPem()` and `pki.privateKeyFromAsn1()` ignore the RSAPrivateKey version and the otherPrimeInfos field, so a multi-prime RSA key is read with only its first two primes. Signatures made with such a key are invalid, and each one reveals a factor of the modulus to anyone w",
-      "recipe": "gh_advisories",
-      "buzz": 780,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
+        "dev",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "rss:517f9a6c518a30",
+      "source": "rss",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "ts": 1796218223.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "rss:d9603825920d4b",
+      "source": "rss",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "ts": 1796211000.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "rss:4fbf7d425aa49f",
+      "source": "rss",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "ts": 1796203577.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-02"
+    },
+    {
+      "uid": "rss:f2ee4c686804ea",
+      "source": "rss",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "ts": 1796192532.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-02"
     },
     {
       "uid": "rss:78f9e8b0af9b57",
@@ -607,7 +708,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "dev",
         "security"
@@ -625,7 +726,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-[phone], allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "security"
@@ -643,7 +744,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -662,7 +763,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -682,7 +783,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "biz",
@@ -702,7 +803,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -721,7 +822,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -741,7 +842,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev"
@@ -759,7 +860,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "security"
@@ -777,7 +878,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-[phone], is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "security"
       ],
@@ -794,7 +895,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai"
       ],
@@ -811,7 +912,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-[phone] (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "dev",
         "crypto",
@@ -832,7 +933,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "crypto",
@@ -1046,118 +1147,6 @@
         "ai"
       ],
       "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:3a3c26de87b9ce",
-      "source": "rss",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "ts": 1795780174.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:9c0c1b12fdb994",
-      "source": "rss",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "ts": 1795775538.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:e612ed6ea17872",
-      "source": "rss",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "ts": 1795771770.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:0a6f3c178aecde",
-      "source": "rss",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "ts": 1795759460.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:2c58dff3b66325",
-      "source": "rss",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "ts": 1795758500.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:e197281605052c",
-      "source": "rss",
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "ts": 1795721997.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "hardware"
-      ],
-      "date": "2026-11-26"
     }
   ]
 }
