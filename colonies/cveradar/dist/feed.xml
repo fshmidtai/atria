@@ -5,253 +5,286 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:39:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:09:13 GMT</lastBuildDate>
     <item>
-      <title>CVE-2026-85400: TYPO3 CMS Lowlevel permits unauthorized configuration changes through Scheduler</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85400-typo3-cms-lowlevel-permits-unauthorized-configura.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85400-typo3-cms-lowlevel-permits-unauthorized-configura.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:21:36 GMT</pubDate>
-      <description>Severity: high. ### Problem
-Backend administrators without system maintainer privileges were able to schedule any of the configuration:remove, configuration:set, and configuration:show commands. This allowed them to modify arbitrary system configuration, which is normally limited to system maintaine</description>
-    </item>
-    <item>
-      <title>CVE-2026-141544: Convex Auth: Sign-in rate limiting bypass allows verification code brute force</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141544-convex-auth-sign-in-rate-limiting-bypass-allows-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141544-convex-auth-sign-in-rate-limiting-bypass-allows-.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:14:18 GMT</pubDate>
+      <title>CVE-2026-137198: cross-spawn: Argument injection on Windows via backslashes before a double quote</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137198-cross-spawn-argument-injection-on-windows-via-ba.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137198-cross-spawn-argument-injection-on-windows-via-ba.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:14:09 GMT</pubDate>
       <description>Severity: high. ### Impact
-Apps using an Email or Phone OTP provider could allow an unauthenticated caller unlimited attempts at guessing a verification code.
 
-Exposure depends on the length of the code the provider generates. Short numeric codes (fewer than 8 digits) are reachable by brute force wi</description>
-    </item>
-    <item>
-      <title>CVE-2026-14967: BBOT workflow downloads can write outside of the configured output directory</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-14967-bbot-workflow-downloads-can-write-outside-of-the-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-14967-bbot-workflow-downloads-can-write-outside-of-the-.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:11:20 GMT</pubDate>
-      <description>Severity: low. BBOT's `github_workflows` module could be induced to write a downloaded artifact outside its configured output directory: its path-containment check did not resolve `..`, so a crafted `CODE_REPOSITORY` URL could traverse out of the intended folder. The write is bounded to two director</description>
-    </item>
-    <item>
-      <title>CVE-2026-64858: vulnerability-operator IDOR exposes vulnerability reports via unauthenticated Report Handler</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-64858-vulnerability-operator-idor-exposes-vulnerability.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-64858-vulnerability-operator-idor-exposes-vulnerability.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:07:09 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-An unauthenticated information-disclosure vulnerability exposes all vulnerability scan reports served by the operator. The /report/ HTTP endpoint mounts a raw http.FileServer over the reports directory (default /reports) with no authentication, authorization, or middlew</description>
-    </item>
-    <item>
-      <title>GHSA-m6xr-c2x3-g93f: Malicious code in mrbios (PyPI)</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-m6xr-c2x3-g93f-malicious-code-in-mrbios-pypi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-m6xr-c2x3-g93f-malicious-code-in-mrbios-pypi.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:05:44 GMT</pubDate>
-      <description>Severity: high. Part of the "Hades" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of mrbios were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates crede</description>
-    </item>
-    <item>
-      <title>GHSA-298x-3jqf-3wvc: Malicious code in magique-ai (PyPI)</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-298x-3jqf-3wvc-malicious-code-in-magique-ai-pypi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-298x-3jqf-3wvc-malicious-code-in-magique-ai-pypi.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:04:40 GMT</pubDate>
-      <description>Severity: high. Part of the "Hades" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique-ai were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates c</description>
-    </item>
-    <item>
-      <title>GHSA-qmjc-65wp-7v34: Malicious code in magique (PyPI)</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-qmjc-65wp-7v34-malicious-code-in-magique-pypi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-qmjc-65wp-7v34-malicious-code-in-magique-pypi.html</guid>
-      <pubDate>Wed, 02 Dec 2026 20:48:19 GMT</pubDate>
-      <description>Severity: high. Part of the "Hades" wave of the Shai-Hulud supply-chain campaign. On 2026-06-08, malicious phantom releases of magique were published to PyPI using stolen credentials. The package executes a bundled JavaScript payload (via the Bun runtime) on import that harvests and exfiltrates cred</description>
-    </item>
-    <item>
-      <title>CVE-2026-140230: node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140230-node-tar-pathreservations-getdirs-quadratic-memo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140230-node-tar-pathreservations-getdirs-quadratic-memo.html</guid>
-      <pubDate>Wed, 02 Dec 2026 18:33:13 GMT</pubDate>
-      <description>Severity: high. ### Summary
+On Windows, when `cross-spawn` runs a command through `cmd.exe`, it quotes each argument and doubles the backslashes that precede a double quote or the end of the argument, so that they aren't taken as escaping the quote.
 
-node-tar's PathReservations.getDirs() materializes every parent-directory prefix of a given path as individual strings — an O(N²) operation. The existing maxDepth guard applies only to entry.path, not to entry.linkpath. A crafted archive with a shallow entry.path and a d</description>
+Since `7.0.4`, `7.0.5` and `6.0.6`, which changed</description>
     </item>
     <item>
-      <title>CVE-2026-140231: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140231-node-tar-decompression-within-the-ratio-limit-is.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140231-node-tar-decompression-within-the-ratio-limit-is.html</guid>
-      <pubDate>Wed, 02 Dec 2026 18:28:28 GMT</pubDate>
-      <description>Severity: high. ### Summary
+      <title>CVE-2026-142610: Laravel: Numeric validation can exhaust resources via extreme exponent input</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142610-laravel-numeric-validation-can-exhaust-resources.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142610-laravel-numeric-validation-can-exhaust-resources.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:07:19 GMT</pubDate>
+      <description>Severity: high. ### Impact
 
-The GHSA-23hp-3jrh-7fp fix (7.5.19, commit 2812e93) aborts when the total decompressed size exceeds `maxDecompressionRatio` times the compressed size. That limits total work, not how much is held in memory at once. When reading from a file, each read chunk is inflated sy</description>
+The `multiple_of` validation rule, and the `gt`, `gte`, `lt` and `lte` rules when they compare against another numeric field, expand numeric input using arbitrary-precision arithmetic without bounding its exponent. A request containing a very small or very large exponent </description>
     </item>
     <item>
-      <title>Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</title>
-      <link>https://cveradar-ah3.pages.dev/item/google-fixes-android-video-decoder-and-ims-flaws-that-could-allo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/google-fixes-android-video-decoder-and-ims-flaws-that-could-allo.html</guid>
-      <pubDate>Wed, 02 Dec 2026 15:30:43 GMT</pubDate>
-      <description>Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is prote</description>
-    </item>
-    <item>
-      <title>HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access</title>
-      <link>https://cveradar-ah3.pages.dev/item/hpe-patches-two-10-0-rated-flaws-that-could-allow-full-appliance.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hpe-patches-two-10-0-rated-flaws-that-could-allow-full-appliance.html</guid>
-      <pubDate>Wed, 02 Dec 2026 14:57:04 GMT</pubDate>
-      <description>Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed</description>
-    </item>
-    <item>
-      <title>New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation</title>
-      <link>https://cveradar-ah3.pages.dev/item/new-django4shell-vulnerability-enables-django-rce-via-geodjango-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-django4shell-vulnerability-enables-django-rce-via-geodjango-.html</guid>
-      <pubDate>Wed, 02 Dec 2026 13:30:23 GMT</pubDate>
-      <description>The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.0), has been codenamed Django4shell b</description>
-    </item>
-    <item>
-      <title>Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI</title>
-      <link>https://cveradar-ah3.pages.dev/item/foundational-doesn-t-mean-easy-the-security-questions-business-l.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/foundational-doesn-t-mean-easy-the-security-questions-business-l.html</guid>
-      <pubDate>Wed, 02 Dec 2026 11:30:00 GMT</pubDate>
-      <description>Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin</description>
-    </item>
-    <item>
-      <title>New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens</title>
-      <link>https://cveradar-ah3.pages.dev/item/new-tzrat-android-malware-silently-hijacks-phones-and-streams-vi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-tzrat-android-malware-silently-hijacks-phones-and-streams-vi.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:26:17 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow</description>
-    </item>
-    <item>
-      <title>Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes</title>
-      <link>https://cveradar-ah3.pages.dev/item/microsoft-details-ai-assisted-isp-attack-that-compromised-three-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/microsoft-details-ai-assisted-isp-attack-that-compromised-three-.html</guid>
-      <pubDate>Wed, 02 Dec 2026 06:22:12 GMT</pubDate>
-      <description>Microsoft has disclosed details of a "rapid, adaptive intrusion" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. "The techniques were largely familiar, but the operation placed PHP shell</description>
-    </item>
-    <item>
-      <title>CVE-2026-140234: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140234-node-tar-incomplete-nul-byte-truncation-in-ustar.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140234-node-tar-incomplete-nul-byte-truncation-in-ustar.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:45:20 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-Names are cut at the first NUL with `.replace(/\0.*/, '')`. Without the `s` flag, `.` doesn't match `\n`, `\r`, U+2028 or U+2029. If one of these follows the NUL, only part of the name is removed, and the NUL remains. The GHSA-gvwx-54wh-qm9j fix (7.5.17, commit 7a635c2) </description>
-    </item>
-    <item>
-      <title>CVE-2026-140235: node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140235-node-tar-parses-pax-extended-headers-by-newline-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140235-node-tar-parses-pax-extended-headers-by-newline-.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:38:49 GMT</pubDate>
-      <description>Severity: high. ### Summary
-node-tar parses POSIX pax extended headers by splitting the header body on every newline and validating each resulting line's length prefix, instead of consuming length-delimited records as the format specifies. A record whose value contains a newline (which occurs legiti</description>
-    </item>
-    <item>
-      <title>CVE-2026-140236: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140236-node-tar-archive-framing-differential-from-pax-s.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140236-node-tar-archive-framing-differential-from-pax-s.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:38:09 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-The GHSA-vmf3 fix (7.5.16, commit 21a8220) stopped `Header.decode` from applying extended-header values to non-file blocks. `ReadEntry`, however, still copies the PAX `size` onto meta entries (GNU long-name/long-link and PAX headers), and the parser uses that value to de</description>
-    </item>
-    <item>
-      <title>CVE-2026-140237: node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140237-node-tar-readentry-pending-pax-size-reapplicatio.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140237-node-tar-readentry-pending-pax-size-reapplicatio.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:33:14 GMT</pubDate>
+      <title>CVE-2026-142595: Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142595-mongoose-sanitizefilter-bypass-via-mongodb-inter.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142595-mongoose-sanitizefilter-bypass-via-mongodb-inter.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:05:04 GMT</pubDate>
       <description>Severity: medium. ### Summary
 
-A crafted tar archive containing consecutive PAX headers can make node-tar interpret a block inside a PAX metadata body as a real filesystem entry. Under default options, both `tar.list()` and `tar.extract()` expose the hidden entry, and extraction can truncate an exis</description>
+Mongoose's `sanitizeFilter` option is meant to block query selector injection. Before this fix, it only refused four top-level operators by name: `$jsonSchema`, `$where`, `$expr` and `$text`. Any other top-level `$` operator was passed to MongoDB unchanged. That includ</description>
     </item>
     <item>
-      <title>CVE-2026-140238: node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140238-node-tar-newline-injection-in-pax-extended-heade.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140238-node-tar-newline-injection-in-pax-extended-heade.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:26:18 GMT</pubDate>
+      <title>CVE-2026-142596: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142596-mongoose-sanitizeprojection-can-be-bypassed-to-i.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142596-mongoose-sanitizeprojection-can-be-bypassed-to-i.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:02:36 GMT</pubDate>
       <description>Severity: high. ### Summary
 
-node-tar's PAX extended-header **record framing is not enforced by byte length**, so a newline embedded in any PAX value is reinterpreted on extraction as a record boundary. This lets an attacker forge arbitrary PAX records (`path`, `linkpath`, `size`, `uid`, ...) for an</description>
+Since Mongoose 8.5.0, the `sanitizeProjection` option prevents untrusted projections from including fields that the schema deselects with `select: false`, like password hashes and reset tokens. Several projection forms got around that check, so a user-controlled projecti</description>
     </item>
     <item>
-      <title>CVE-2026-140239: node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140239-node-tar-global-pax-extended-header-injects-atta.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140239-node-tar-global-pax-extended-header-injects-atta.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:25:07 GMT</pubDate>
+      <title>CVE-2026-144292: DOMPurify SAFE_FOR_TEMPLATES bypass: nested &lt;form&gt; makes a template expression reassemble when sanitized output is reparsed</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144292-dompurify-safe-for-templates-bypass-nested-form-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144292-dompurify-safe-for-templates-bypass-nested-form-.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:56:52 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+With `SAFE_FOR_TEMPLATES: true`, DOMPurify 3.4.18 returns a string that contains no `{{` or `}}`, yet becomes a live `{{…}}` expression as soon as it is assigned to `innerHTML`. A template engine that compiles that DOM (verified with Vue 3 in-DOM templates and AngularJS </description>
+    </item>
+    <item>
+      <title>CVE-2026-142592: Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142592-rack-multipart-parser-searches-the-load-path-for.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142592-rack-multipart-parser-searches-the-load-path-for.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:55:28 GMT</pubDate>
       <description>Severity: high. ## Summary
 
-A tar archive with a **Global Extended Header** (PAX type `g`) with a `linkpath` field injects that value into every entry returned by `tar.Parser` , including plain `File` and `Directory` entries, with **zero warnings under `strict: true`**. This happens because `header.</description>
+`Rack::Multipart::Parser#tag_multipart_encoding` calls `Encoding.find` once for every `charset` parameter in the `Content-Type` header of a multipart part. When the name is not a known encoding, Ruby's `Encoding.find` attempts to load an encoding library of that name, whi</description>
     </item>
     <item>
-      <title>CVE-2026-140240: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140240-node-tar-a-small-archive-exhausts-memory-or-cpu-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140240-node-tar-a-small-archive-exhausts-memory-or-cpu-.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:23:10 GMT</pubDate>
-      <description>Severity: high. ### Summary
+      <title>CVE-2026-142591: Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&amp;`, allowing denial of service via memory amplification</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142591-rack-rack-queryparser-separator-pattern-allocate.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142591-rack-rack-queryparser-separator-pattern-allocate.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:54:47 GMT</pubDate>
+      <description>Severity: medium. ## Summary
 
-The GHSA-f5x3-32g6-xq36 fix bounded the depth (component count) of `entry.path` with `maxDepth`. The path-reservation code still computes every ancestor prefix of each reserved path, and its cost grows with the number of components multiplied by the path length. That bou</description>
+`Rack::QueryParser` splits query strings and `application/x-www-form-urlencoded` bodies on the regular expression `/&amp; */n`, which also consumes spaces following each `&amp;`. Matching a long run of spaces with this pattern makes Ruby's regular expression engine allocate abo</description>
     </item>
     <item>
-      <title>CVE-2026-140241: node-tar crashes the process with an uncaught exception on a 4-byte zstd magic header when the Node runtime lacks native zstd</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140241-node-tar-crashes-the-process-with-an-uncaught-ex.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140241-node-tar-crashes-the-process-with-an-uncaught-ex.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:15:55 GMT</pubDate>
-      <description>Severity: high. ### Summary
-An unauthenticated remote-input denial of service allows a four-byte file to crash any process that lists or extracts it with node-tar's asynchronous file API, on any Node runtime without native zlib zstd support (Node 18.x, 20.x, 21.x, 22.0-22.14, 23.0-23.7, all of which</description>
-    </item>
-    <item>
-      <title>CVE-2026-140242: node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140242-node-tar-non-finite-pax-size-infinity-bypasses-v.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140242-node-tar-non-finite-pax-size-infinity-bypasses-v.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:14:32 GMT</pubDate>
-      <description>Severity: high. ## Summary
+      <title>GHSA-xj2x-f8qw-37mr: bcrypt: Non-ASCII hash input can cause verification panic</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-xj2x-f8qw-37mr-bcrypt-non-ascii-hash-input-can-cause-verifi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-xj2x-f8qw-37mr-bcrypt-non-ascii-hash-input-can-cause-verifi.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:53:37 GMT</pubDate>
+      <description>Severity: medium. `bcrypt::verify(password, hash)` and `HashParts::from_str(hash)` panic in `str::slice_error_fail` when given a 60-byte `&amp;str` containing a multi-byte UTF-8 character at certain byte positions.
 
-`tar` (node-tar) does not validate that a numeric `size` value supplied through a PAX extended header (typeflag `x`) is finite before it is applied to the following archive entry. A PAX record such as `17 size=Infinity\n` is coerced to the JavaScript number `Infinity` and</description>
-    </item>
-    <item>
-      <title>CVE-2026-140244: node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140244-node-tar-symlink-containment-bypass-via-nested-s.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140244-node-tar-symlink-containment-bypass-via-nested-s.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:10:55 GMT</pubDate>
-      <description>Severity: high. ### Summary
+## Impact
 
-node-tar checks that a symlink's target stays inside `cwd`, but the check is lexical. It runs `path.resolve(dirname, linkpath)`, which collapses `..` without following symlinks. Entry 1 `s1 -&gt; .` is accepted because its target is cwd. Entry 2 `s2 -&gt; s1/../secret.txt` res</description>
+Any Rust code that calls `bcrypt::verify` (or `HashParts::from_str`) with an </description>
     </item>
     <item>
-      <title>CVE-2026-140245: node-tar: Symlink linkpath containment bypass via entry paths ending in '/.'</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140245-node-tar-symlink-linkpath-containment-bypass-via.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140245-node-tar-symlink-linkpath-containment-bypass-via.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:09:38 GMT</pubDate>
-      <description>Severity: high. ### Summary
+      <title>CVE-2026-142593: Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142593-rack-rack-directory-lists-directories-outside-th.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142593-rack-rack-directory-lists-directories-outside-th.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:44:42 GMT</pubDate>
+      <description>Severity: medium. ## Summary
 
-A relative symlink linkpath is validated against path.posix.dirname(entry.path) but created at path.resolve(cwd, entry.path). An entry named 'x/.' shifts the check's base one level shallower, so one '..' is absorbed by the check and the link still escapes the extraction </description>
+`Rack::Directory#get` decides whether a request path containing `..` stays inside the root by expanding it lexically with `File.expand_path`, but then joins the original, unnormalized path onto the root and passes it to `File.stat` and `Dir.foreach`. The operating syste</description>
     </item>
     <item>
-      <title>CVE-2026-140246: node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140246-node-tar-symboliclink-extraction-escapes-the-ext.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140246-node-tar-symboliclink-extraction-escapes-the-ext.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:09:07 GMT</pubDate>
-      <description>Severity: high. ### Summary
+      <title>CVE-2026-142622: Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142622-laravel-cross-origin-auth-token-leakage-through-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142622-laravel-cross-origin-auth-token-leakage-through-.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:03:14 GMT</pubDate>
+      <description>Severity: low. ### Summary
 
-On a non-Windows host, extracting a crafted tar with default options makes node-tar (&lt;= 7.5.22, current latest) create a SymbolicLink whose target resolves OUTSIDE the extraction directory, breaking the documented guarantee that "Link and SymbolicLink entries are not all</description>
+The Pusher and Reverb broadcasters answered the `/broadcasting/auth` endpoint with a JSONP response when a `callback` parameter was present. The endpoint also accepts GET requests without CSRF protection. A malicious page could therefore load the endpoint as a script and </description>
     </item>
     <item>
-      <title>CVE-2026-140247: node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140247-node-tar-symlink-linkpath-escape-check-is-lexica.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140247-node-tar-symlink-linkpath-escape-check-is-lexica.html</guid>
-      <pubDate>Wed, 02 Dec 2026 01:01:59 GMT</pubDate>
-      <description>Severity: high. ## Summary
-With default options, `tar.x()` / `Unpack` / `UnpackSync` can be made to create `SymbolicLink` entries whose targets resolve outside the extraction directory, although the README states that "`Link` and `SymbolicLink` entries are not allowed to target locations outside of </description>
-    </item>
-    <item>
-      <title>CVE-2026-140248: node-tar: Nested symlink target can escape node-tar extraction root</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140248-node-tar-nested-symlink-target-can-escape-node-t.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140248-node-tar-nested-symlink-target-can-escape-node-t.html</guid>
-      <pubDate>Wed, 02 Dec 2026 00:58:18 GMT</pubDate>
-      <description>Severity: high. ## Summary
+      <title>CVE-2026-142637: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142637-laravel-fluent-rule-exists-and-rule-unique-where.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142637-laravel-fluent-rule-exists-and-rule-unique-where.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:00:40 GMT</pubDate>
+      <description>Severity: medium. ### Impact
 
-With default `preservePaths: false`, `tar` 7.5.22 can extract a symbolic link whose effective target is outside the extraction directory. A crafted archive first creates one in-root symlink and then a second symlink whose target contains that symlink followed by `..`. The</description>
+When `Rule::exists()` or `Rule::unique()` is scoped with the fluent `where()` method, the condition is serialized into the string rule format and parsed again. A scalar value of `NULL`, `NOT_NULL`, or one starting with `!` could be evaluated as an IS NULL, IS NOT NULL, </description>
     </item>
     <item>
-      <title>CVE-2026-140249: node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140249-node-tar-symlink-target-escapes-the-extraction-d.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140249-node-tar-symlink-target-escapes-the-extraction-d.html</guid>
-      <pubDate>Wed, 02 Dec 2026 00:57:44 GMT</pubDate>
-      <description>Severity: high. ### Summary
+      <title>CVE-2026-74870: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-74870-openssl-encrypt-hsm-diagnostics-and-debug-logging.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-74870-openssl-encrypt-hsm-diagnostics-and-debug-logging.html</guid>
+      <pubDate>Thu, 03 Dec 2026 22:59:52 GMT</pubDate>
+      <description>Severity: low. The 'openssl-encrypt hsm fido2-test' and 'hsm onlykey-test' diagnostic commands unconditionally print the full derived hardware pepper as hex to the terminal (openssl_encrypt/modules/crypt_cli.py, handle_hsm_command). An earlier fix for this finding (H1 [HSM-1], 2026-07-07) landed in </description>
+    </item>
+    <item>
+      <title>CVE-2026-74871: openssl-encrypt sequential XOR cancels the last key-derivation stage</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-74871-openssl-encrypt-sequential-xor-cancels-the-last-k.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-74871-openssl-encrypt-sequential-xor-cancels-the-last-k.html</guid>
+      <pubDate>Thu, 03 Dec 2026 22:52:57 GMT</pubDate>
+      <description>Severity: medium. ## Summary
 
-Summary
-With default options, tar.x() in tar 7.5.5 through 7.5.23 (the latest release) creates a symbolic link that points outside the extraction directory, and raises no warning. The archive needs only a directory and two symlinks. This breaks the README's listed protec</description>
+Files encrypted in **sequential XOR** composition mode (`--xor` / `--use-xor-composition`, on-disk `format_version` 8 or 10) derive a key in which the **last stage cancels out**. The weakness is only security-relevant for a **specific, non-default configuration** (see E</description>
+    </item>
+    <item>
+      <title>CVE-2026-91111: silverstripe/userforms allows cross-site scripting through uploaded XML-based files</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-91111-silverstripe-userforms-allows-cross-site-scriptin.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-91111-silverstripe-userforms-allows-cross-site-scriptin.html</guid>
+      <pubDate>Thu, 03 Dec 2026 22:32:00 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+A file containing script could be uploaded through a user-defined form file-upload field under an XML-based file extension. The file was served inline, so the script ran in the browser of a CMS user who opened the uploaded file.
+
+### Reported by
+Jack Wallace from Bastion</description>
+    </item>
+    <item>
+      <title>CVE-2026-91110: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-91110-silverstripe-framework-allows-stored-cross-site-s.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-91110-silverstripe-framework-allows-stored-cross-site-s.html</guid>
+      <pubDate>Thu, 03 Dec 2026 22:25:48 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+The HTML sanitiser did not remove javascript: URLs preceded by certain control bytes. A CMS author could store content that runs JavaScript in the browser of another user who views it.
+
+### Reported by
+Jack Wallace from Bastion Security</description>
+    </item>
+    <item>
+      <title>CVE-2026-88992: silverstripe/userforms exposes restricted uploaded files through CSV export</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-88992-silverstripe-userforms-exposes-restricted-uploade.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-88992-silverstripe-userforms-exposes-restricted-uploade.html</guid>
+      <pubDate>Thu, 03 Dec 2026 22:05:47 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+Exporting user-defined form submissions to CSV gave the exporting user access to uploaded files that they did not have permission to view.
+
+### Reported by
+Will Frame (wpf.nz)</description>
+    </item>
+    <item>
+      <title>GHSA-6ppq-9x26-5r92: OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-6ppq-9x26-5r92-ots-expire-override-allows-creation-of-non-e.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-6ppq-9x26-5r92-ots-expire-override-allows-creation-of-non-e.html</guid>
+      <pubDate>Thu, 03 Dec 2026 21:32:59 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+OTS allows clients to override the configured secret expiry through the `expire` query parameter on the secret creation endpoint. When a server is configured with a positive `SECRET_EXPIRY` value, sending `expire=0` bypasses the configured maximum TTL and creates a sec</description>
+    </item>
+    <item>
+      <title>GHSA-92r4-rpw3-7cwm: OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-92r4-rpw3-7cwm-ots-redis-storage-backend-allows-non-atomic-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-92r4-rpw3-7cwm-ots-redis-storage-backend-allows-non-atomic-.html</guid>
+      <pubDate>Thu, 03 Dec 2026 21:31:42 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+The Redis storage backend performs secret retrieval and deletion as two separate operations (`GET` followed by `DEL`). Under highly concurrent access to the same secret ID, more than one request may read the secret before it is deleted. This can violate the intended on</description>
+    </item>
+    <item>
+      <title>CVE-2026-142644: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142644-laravel-quadratic-regex-backtracking-in-the-deci.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142644-laravel-quadratic-regex-backtracking-in-the-deci.html</guid>
+      <pubDate>Thu, 03 Dec 2026 21:08:03 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+The `decimal` validation rule counts decimal places with a regular expression that backtracks quadratically on certain input. A very long run of digits followed by an exponent (for example, a value ending in `e5`) passes the rule's `is_numeric()` check and then forces e</description>
+    </item>
+    <item>
+      <title>CVE-2026-142649: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142649-laravel-in-rule-in-validation-rule-bypass-via-lo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142649-laravel-in-rule-in-validation-rule-bypass-via-lo.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:54:45 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+The `in` validation rule (and `Rule::in`, and `not_in` via the same code) compares
+the scalar input to the allowlist with a **non-strict** `in_array()`. PHP 8 then
+compares numeric strings numerically, so many values that are **not literally in
+the list** pass validatio</description>
+    </item>
+    <item>
+      <title>CVE-2026-142643: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142643-laravel-validation-exists-rule-can-be-bypassed-w.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142643-laravel-validation-exists-rule-can-be-bypassed-w.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:54:21 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+The `exists` and `unique` validation rules passed integer and boolean values from the request unchanged to the database query. On MySQL and MariaDB, comparing a string column with an integer casts the column to a number. As a result, JSON input such as `0`, `false` or `</description>
+    </item>
+    <item>
+      <title>CVE-2026-142624:  Laravel: Nested sometimes validation rules skipped when value is __missing__</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142624-laravel-nested-sometimes-validation-rules-skippe.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142624-laravel-nested-sometimes-validation-rules-skippe.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:53:55 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+When an attribute is nested or uses a wildcard (for example `profile.age` or `items.*.quantity`) and is validated with the `sometimes` rule, submitting the literal string `__missing__` as its value causes the attribute to be treated as absent. All of its rules are skipp</description>
+    </item>
+    <item>
+      <title>CVE-2026-142623: Laravel: Unbounded $ref chain resolution in Illuminate\JsonSchema\Deserializer allows denial of service</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142623-laravel-unbounded-ref-chain-resolution-in-illumi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142623-laravel-unbounded-ref-chain-resolution-in-illumi.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:53:09 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+`Illuminate\JsonSchema\Deserializer` resolved chained local `$ref` pointers recursively without limiting the depth of the chain. Applications that pass attacker-influenced JSON Schema data to `JsonSchema::fromArray()` or `Deserializer::deserialize()` could be sent a cra</description>
+    </item>
+    <item>
+      <title>CVE-2026-142642: Laravel: XSS via unescaped Stringable values in Blade component attribute bag</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142642-laravel-xss-via-unescaped-stringable-values-in-b.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142642-laravel-xss-via-unescaped-stringable-values-in-b.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:52:18 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+Blade component attribute bags did not HTML-escape non-`Htmlable` object values, such as `Illuminate\Support\Stringable`, passed to `ComponentAttributeBag::merge()` or `prepends()`. Applications that place user-controlled `Stringable` values (for example, the result of </description>
+    </item>
+    <item>
+      <title>CVE-2026-142641: Laravel: File validation bypass via empty input field colliding with an upload in Request::all()</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142641-laravel-file-validation-bypass-via-empty-input-f.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142641-laravel-file-validation-bypass-via-empty-input-f.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:50:55 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+In Laravel 13.x, `Request::all()` let a text input with the same name as an uploaded file take precedence over the file. If an attacker submitted an empty value alongside the file, request validation (including `FormRequest` validation) saw the empty value instead of th</description>
+    </item>
+    <item>
+      <title>CVE-2026-142638: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142638-laravel-unescaped-bound-attributes-on-blade-dyna.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142638-laravel-unescaped-bound-attributes-on-blade-dyna.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:45:06 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+Blade's `&lt;x-dynamic-component&gt;` did not HTML-escape bound attributes (`:attr="$value"`) when the target resolved to a class-based component. If user-controlled data was bound to an attribute that is not a constructor parameter and the component outputs `{{ $attributes }</description>
+    </item>
+    <item>
+      <title>CVE-2026-142648: Laravel: Storage Signed URL Mode Confusion</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142648-laravel-storage-signed-url-mode-confusion.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142648-laravel-storage-signed-url-mode-confusion.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:42:12 GMT</pubDate>
+      <description>Severity: medium. A temporary signed read URL for a private local-storage object can be replayed as a `PUT` upload to the same URL path. The route signature authenticates only the URL and query string, while the read/write mode is determined later from request input. 
+
+### Impact
+This vulnerability </description>
+    </item>
+    <item>
+      <title>Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
+      <link>https://cveradar-ah3.pages.dev/item/critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass-fir.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass-fir.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:23:43 GMT</pubDate>
+      <description>A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-[phone], is rated 9.1 out of 10 by Red Hat and requires no credentials or user inte</description>
+    </item>
+    <item>
+      <title>CVE-2026-142625: Laravel: Denial of service in email validation via oversized Unicode domains</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142625-laravel-denial-of-service-in-email-validation-vi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142625-laravel-denial-of-service-in-email-validation-vi.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:20:42 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+Applications using the default Laravel email validation rule on untrusted input can be exposed to excessive CPU and memory consumption when validating oversized email addresses with specially crafted non-ASCII domains. The reported attack triggers expensive Unicode norm</description>
+    </item>
+    <item>
+      <title>CVE-2026-142650: Laravel: SQL Injection in Laravel PostgreSQL Query Grammar</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142650-laravel-sql-injection-in-laravel-postgresql-quer.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142650-laravel-sql-injection-in-laravel-postgresql-quer.html</guid>
+      <pubDate>Thu, 03 Dec 2026 18:19:30 GMT</pubDate>
+      <description>Severity: medium. Laravel's PostgreSQL Query Grammar does not escape embedded single quotes in JSON path attributes when compiling non-raw Query Builder APIs.
+
+A user-influenced JSON path / identifier segment can break out of the single-quoted SQL string literal context used by PostgreSQL JSON opera</description>
     </item>
   </channel>
 </rss>
