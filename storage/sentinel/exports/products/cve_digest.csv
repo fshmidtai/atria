@@ -1,31 +1,31 @@
 cve_id,severity,package,title,url,date
-CVE-2026-137198,high,cross-spawn,CVE-2026-137198: cross-spawn: Argument injection on Windows via backslashes before a double quote,https://github.com/advisories/GHSA-m6qr-m48x-3xhh,2026-12-04
-CVE-2026-142610,high,laravel/framework,CVE-2026-142610: Laravel: Numeric validation can exhaust resources via extreme exponent input,https://github.com/advisories/GHSA-c25c-x5r7-2v5m,2026-12-04
-CVE-2026-142596,high,mongoose,CVE-2026-142596: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`,https://github.com/advisories/GHSA-xfcm-rmv3-crmq,2026-12-04
-CVE-2026-144292,high,dompurify,CVE-2026-144292: DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed,https://github.com/advisories/GHSA-hrxw-jjj6-2g2j,2026-12-03
-CVE-2026-142592,high,rack,"CVE-2026-142592: Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",https://github.com/advisories/GHSA-58mf-c3jj-277p,2026-12-03
-CVE-2026-142595,medium,mongoose,CVE-2026-142595: Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`,https://github.com/advisories/GHSA-25v4-hrwm-qj9f,2026-12-04
-CVE-2026-142591,medium,rack,"CVE-2026-142591: Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",https://github.com/advisories/GHSA-f7cc-57h7-qrcg,2026-12-03
-GHSA-xj2x-f8qw-37mr,medium,bcrypt,GHSA-xj2x-f8qw-37mr: bcrypt: Non-ASCII hash input can cause verification panic,https://github.com/advisories/GHSA-xj2x-f8qw-37mr,2026-12-03
-CVE-2026-142593,medium,rack,CVE-2026-142593: Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link,https://github.com/advisories/GHSA-mhj6-xc86-54m8,2026-12-03
-CVE-2026-142637,medium,laravel/framework,CVE-2026-142637: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values,https://github.com/advisories/GHSA-ch34-gjmh-c4hp,2026-12-03
-CVE-2026-74871,medium,openssl_encrypt,CVE-2026-74871: openssl-encrypt sequential XOR cancels the last key-derivation stage,https://github.com/advisories/GHSA-vxf9-vwp6-2w43,2026-12-03
-CVE-2026-91111,medium,silverstripe/userforms,CVE-2026-91111: silverstripe/userforms allows cross-site scripting through uploaded XML-based files,https://github.com/advisories/GHSA-xp2r-69xx-wgx3,2026-12-03
-CVE-2026-91110,medium,silverstripe/framework,CVE-2026-91110: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes,https://github.com/advisories/GHSA-m5w3-5gq7-2crg,2026-12-03
-CVE-2026-88992,medium,silverstripe/userforms,CVE-2026-88992: silverstripe/userforms exposes restricted uploaded files through CSV export,https://github.com/advisories/GHSA-c7hh-3mcg-3rjx,2026-12-03
-GHSA-6ppq-9x26-5r92,medium,github.com/Luzifer/ots,GHSA-6ppq-9x26-5r92: OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL,https://github.com/advisories/GHSA-6ppq-9x26-5r92,2026-12-03
-GHSA-92r4-rpw3-7cwm,medium,github.com/Luzifer/ots,GHSA-92r4-rpw3-7cwm: OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests,https://github.com/advisories/GHSA-92r4-rpw3-7cwm,2026-12-03
-CVE-2026-142644,medium,laravel/framework,CVE-2026-142644: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service,https://github.com/advisories/GHSA-h84h-g58v-xg2h,2026-12-03
-CVE-2026-142649,medium,laravel/framework,CVE-2026-142649: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison,https://github.com/advisories/GHSA-h2hg-mfj4-rg7q,2026-12-03
-CVE-2026-142643,medium,laravel/framework,CVE-2026-142643: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB,https://github.com/advisories/GHSA-wwq3-m3j5-wv66,2026-12-03
-CVE-2026-142624,medium,laravel/framework,CVE-2026-142624:  Laravel: Nested sometimes validation rules skipped when value is __missing__,https://github.com/advisories/GHSA-f3ph-5p6j-34xr,2026-12-03
-CVE-2026-142623,medium,laravel/framework,CVE-2026-142623: Laravel: Unbounded $ref chain resolution in Illuminate\JsonSchema\Deserializer allows denial of service,https://github.com/advisories/GHSA-cgwv-q695-mj8g,2026-12-03
-CVE-2026-142642,medium,laravel/framework,CVE-2026-142642: Laravel: XSS via unescaped Stringable values in Blade component attribute bag,https://github.com/advisories/GHSA-hv67-wfqj-w9xv,2026-12-03
-CVE-2026-142641,medium,laravel/framework,CVE-2026-142641: Laravel: File validation bypass via empty input field colliding with an upload in Request::all(),https://github.com/advisories/GHSA-hxc4-wvjf-r59p,2026-12-03
-CVE-2026-142638,medium,laravel/framework,CVE-2026-142638: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components,https://github.com/advisories/GHSA-9966-43cq-4mpr,2026-12-03
-CVE-2026-142648,medium,laravel/framework,CVE-2026-142648: Laravel: Storage Signed URL Mode Confusion,https://github.com/advisories/GHSA-gvpq-g4gw-8p4x,2026-12-03
-CVE-2026-142625,medium,laravel/framework,CVE-2026-142625: Laravel: Denial of service in email validation via oversized Unicode domains,https://github.com/advisories/GHSA-cvfq-f547-rv2g,2026-12-03
-CVE-2026-142650,medium,laravel/framework,CVE-2026-142650: Laravel: SQL Injection in Laravel PostgreSQL Query Grammar,https://github.com/advisories/GHSA-hmj2-jgmw-v4m4,2026-12-03
-CVE-2026-142635,medium,laravel/framework,CVE-2026-142635: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection,https://github.com/advisories/GHSA-559m-v249-7qw2,2026-12-03
-CVE-2026-142622,low,laravel/framework,CVE-2026-142622: Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback,https://github.com/advisories/GHSA-ww2c-pqp9-rvrq,2026-12-03
-CVE-2026-74870,low,openssl-encrypt,CVE-2026-74870: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data,https://github.com/advisories/GHSA-p9g8-wvh4-2jmx,2026-12-03
+CVE-2026-145366,high,istio.io/istio,CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer,https://github.com/advisories/GHSA-jjv7-h974-mjch,2026-12-04
+CVE-2026-145371,high,istio.io/istio,CVE-2026-145371: Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint,https://github.com/advisories/GHSA-g435-phf9-7g5m,2026-12-04
+CVE-2026-145368,high,istio.io/istio,CVE-2026-145368: Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type,https://github.com/advisories/GHSA-r567-vfff-9c27,2026-12-04
+CVE-2026-145372,high,istio.io/istio,CVE-2026-145372: istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled,https://github.com/advisories/GHSA-vwc3-94w5-r373,2026-12-04
+CVE-2026-145370,high,istio.io/istio,CVE-2026-145370: Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`,https://github.com/advisories/GHSA-7vw6-2xxx-fch6,2026-12-04
+CVE-2026-145367,medium,istio.io/istio,CVE-2026-145367: Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions,https://github.com/advisories/GHSA-2crx-44xc-8wq7,2026-12-04
+CVE-2026-145369,medium,istio.io/istio,CVE-2026-145369: Istio Gateway can bypass strict gateway merging via internal annotations,https://github.com/advisories/GHSA-94hp-7c48-x2x3,2026-12-04
+CVE-2026-144334,medium,filelock,CVE-2026-144334: filelock: Planted Windows path prevents private soft-lock recovery,https://github.com/advisories/GHSA-fmp2-7mgr-gp5h,2026-12-04
+CVE-2026-144395,medium,filelock,CVE-2026-144395: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap,https://github.com/advisories/GHSA-22wc-j8c9-7gxg,2026-12-04
+CVE-2026-144342,low,filelock,CVE-2026-144342: filelock: Read-only local account can stall strict lock acquisition on Windows,https://github.com/advisories/GHSA-jcqr-c9r9-vgjh,2026-12-04
+CVE-2026-144338,low,filelock,CVE-2026-144338: filelock: Shared-directory entries delay read-write locks beyond timeout,https://github.com/advisories/GHSA-5qxg-3g64-7g62,2026-12-04
+CVE-2026-144341,low,filelock,CVE-2026-144341: filelock: Readable database oplock delays async cancellation on Windows,https://github.com/advisories/GHSA-x9cq-qqfm-8972,2026-12-04
+CVE-2026-144382,low,filelock,CVE-2026-144382: filelock: Linux overflow UID can admit attacker-owned lock trees,https://github.com/advisories/GHSA-7mx6-8qvh-pvc4,2026-12-04
+CVE-2026-144381,low,filelock,CVE-2026-144381: filelock: Strict soft lock can chmod unrelated directory,https://github.com/advisories/GHSA-gqj6-5294-r46r,2026-12-04
+CVE-2026-144353,low,filelock,CVE-2026-144353: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal,https://github.com/advisories/GHSA-hjx8-83j4-9x3q,2026-12-04
+CVE-2026-144386,low,filelock,CVE-2026-144386: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse,https://github.com/advisories/GHSA-x3f4-g3q6-f985,2026-12-04
+CVE-2026-144351,low,filelock,CVE-2026-144351: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record,https://github.com/advisories/GHSA-69rv-9gxw-r2jh,2026-12-04
+CVE-2026-144350,low,filelock,CVE-2026-144350: filelock: SoftFileLock recovery can admit two holders through a live break name,https://github.com/advisories/GHSA-gvhc-qmqx-22pq,2026-12-04
+CVE-2026-144385,low,filelock,CVE-2026-144385: filelock: ReadWriteLock write holds overlap after WAL header race,https://github.com/advisories/GHSA-vggp-mrgc-7g8j,2026-12-04
+CVE-2026-144387,low,filelock,CVE-2026-144387: filelock: SoftReadWriteLock timeout overrun on growing generation log,https://github.com/advisories/GHSA-j77v-qg7h-37qr,2026-12-04
+CVE-2026-144352,low,filelock,CVE-2026-144352: filelock: ReadWriteLock write holds overlap on read-only SQLite header,https://github.com/advisories/GHSA-v72p-9mx4-gh3c,2026-12-04
+CVE-2026-144384,low,filelock,CVE-2026-144384: filelock: Soft locks admit overlapping holders with a foreign procfs mount,https://github.com/advisories/GHSA-h4mc-mqxc-5vrm,2026-12-04
+CVE-2026-144389,low,filelock,CVE-2026-144389: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout,https://github.com/advisories/GHSA-6hxh-7x44-pwfg,2026-12-04
+CVE-2026-144388,low,filelock,CVE-2026-144388: filelock: Temporary-directory exhaustion can expose files through strict lock publication,https://github.com/advisories/GHSA-8f2v-28m2-26xx,2026-12-04
+CVE-2026-144392,low,filelock,CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout,https://github.com/advisories/GHSA-f37p-fqrx-f498,2026-12-04
+CVE-2026-144391,low,filelock,CVE-2026-144391: filelock: Writable strict sentinel can admit a soft lock beside its holder,https://github.com/advisories/GHSA-q5j8-xrw5-8mhf,2026-12-04
+CVE-2026-144383,low,filelock,CVE-2026-144383: filelock: Failed async release can unlock under a later holder,https://github.com/advisories/GHSA-8gxc-gmm5-cjc4,2026-12-04
+CVE-2026-144393,low,filelock,CVE-2026-144393: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree,https://github.com/advisories/GHSA-jw9g-h6rh-jp8v,2026-12-04
+CVE-2026-144403,low,filelock,CVE-2026-144403: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal,https://github.com/advisories/GHSA-6w8w-m5rc-xhvp,2026-12-04
+CVE-2026-144394,low,filelock,CVE-2026-144394: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse,https://github.com/advisories/GHSA-fff3-xpx8-wvvv,2026-12-04

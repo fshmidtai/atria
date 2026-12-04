@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:55:19+00:00",
+  "generated_at": "2026-12-04T23:19:03+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,29 +10,29 @@
     "rss"
   ],
   "totals": {
-    "items": 149,
+    "items": 148,
     "by_source": {
       "hn": 40,
       "cve": 30,
       "github": 29,
-      "rss": 50
+      "rss": 49
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
       "github_sec": 29,
-      "schneier": 10,
-      "krebs": 10
+      "krebs": 10,
+      "schneier": 9
     },
     "by_topic": {
-      "security": 117,
-      "ai": 78,
-      "dev": 65,
-      "hardware": 22,
-      "crypto": 13,
-      "biz": 7,
-      "science": 7
+      "security": 120,
+      "ai": 75,
+      "dev": 66,
+      "hardware": 20,
+      "biz": 14,
+      "science": 11,
+      "crypto": 9
     },
     "top_domains": [
       [
@@ -49,7 +49,7 @@
       ],
       [
         "schneier.com",
-        10
+        9
       ],
       [
         "news.ycombinator.com",
@@ -283,33 +283,52 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-m6qr-m48x-3xhh",
+      "uid": "cve:GHSA-jjv7-h974-mjch",
       "source": "cve",
-      "title": "CVE-2026-137198: cross-spawn: Argument injection on Windows via backslashes before a double quote",
-      "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
-      "ts": 1796343249.0,
+      "title": "CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
+      "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
+      "ts": 1796425274.0,
       "points": 3500,
       "comments": 0,
-      "author": "cross-spawn",
-      "summary": "Severity: high. ### Impact\n\nOn Windows, when `cross-spawn` runs a command through `cmd.exe`, it quotes each argument and doubles the backslashes that precede a double quote or the end of the argument, so that they aren't taken as escaping the quote.\n\nSince `7.0.4`, `7.0.5` and `6.0.6`, which changed the regular exp",
+      "author": "istio.io/istio",
+      "summary": "Severity: high. ### Summary\n\nA URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` ([san.go](https://github.com/istio/istio/blob/1.32.0/security/pkg/pki/util/san.go#L149-L194)) matched on the tag number alone, ignoring the ASN.1 class and the constru",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "dev",
+        "science",
         "security"
       ],
       "date": "2026-12-04"
     },
     {
-      "uid": "cve:GHSA-c25c-x5r7-2v5m",
+      "uid": "cve:GHSA-g435-phf9-7g5m",
       "source": "cve",
-      "title": "CVE-2026-142610: Laravel: Numeric validation can exhaust resources via extreme exponent input",
-      "url": "https://github.com/advisories/GHSA-c25c-x5r7-2v5m",
-      "ts": 1796342839.0,
+      "title": "CVE-2026-145371: Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
+      "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
+      "ts": 1796425158.0,
       "points": 3500,
       "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: high. ### Impact\n\nThe `multiple_of` validation rule, and the `gt`, `gte`, `lt` and `lte` rules when they compare against another numeric field, expand numeric input using arbitrary-precision arithmetic without bounding its exponent. A request containing a very small or very large exponent value, such as o",
+      "author": "istio.io/istio",
+      "summary": "Severity: high. ### Summary\n\nIn ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry that is enrolled in a waypoint but resolves to no endpoints makes istiod panic with a nil pointer dereference while generating the waypoint's inbound clusters. Any user who can create a ServiceEntry in a namespace that uses a waypoi",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "science",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-r567-vfff-9c27",
+      "source": "cve",
+      "title": "CVE-2026-145368: Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
+      "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
+      "ts": 1796425073.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "istio.io/istio",
+      "summary": "Severity: high. ### Summary\n\nA discovery request with error_detail set (an xDS NACK) for a resource type the stream never subscribed to makes istiod dereference a nil pointer and exit. Both the state-of-the-world and delta ADS paths are affected. The plaintext xDS port 15010 requires no authentication, so any workl",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -319,60 +338,40 @@
       "date": "2026-12-04"
     },
     {
-      "uid": "cve:GHSA-xfcm-rmv3-crmq",
+      "uid": "cve:GHSA-vwc3-94w5-r373",
       "source": "cve",
-      "title": "CVE-2026-142596: Mongoose: sanitizeProjection can be bypassed to include fields deselected with `select: false`",
-      "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
-      "ts": 1796342556.0,
+      "title": "CVE-2026-145372: istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
+      "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
+      "ts": 1796424845.0,
       "points": 3500,
       "comments": 0,
-      "author": "mongoose",
-      "summary": "Severity: high. ### Summary\n\nSince Mongoose 8.5.0, the `sanitizeProjection` option prevents untrusted projections from including fields that the schema deselects with `select: false`, like password hashes and reset tokens. Several projection forms got around that check, so a user-controlled projection could still r",
+      "author": "istio.io/istio",
+      "summary": "Severity: high. ### Summary\n\nWhen Kubernetes Gateway API support is disabled (`PILOT_ENABLE_GATEWAY_API=false`), istiod can be made to panic with a nil pointer dereference through either of two paths:\n\n1. adding the `gateway.networking.k8s.io/gateway-name` label to an injected workload pod (panic while generating t",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "dev",
-        "crypto",
+        "science",
         "security"
       ],
       "date": "2026-12-04"
     },
     {
-      "uid": "cve:GHSA-hrxw-jjj6-2g2j",
+      "uid": "cve:GHSA-7vw6-2xxx-fch6",
       "source": "cve",
-      "title": "CVE-2026-144292: DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
-      "url": "https://github.com/advisories/GHSA-hrxw-jjj6-2g2j",
-      "ts": 1796342212.0,
+      "title": "CVE-2026-145370: Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
+      "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
+      "ts": 1796424775.0,
       "points": 3500,
       "comments": 0,
-      "author": "dompurify",
-      "summary": "Severity: high. ### Summary\n\nWith `SAFE_FOR_TEMPLATES: true`, DOMPurify 3.4.18 returns a string that contains no `{{` or `}}`, yet becomes a live `{{…}}` expression as soon as it is assigned to `innerHTML`. A template engine that compiles that DOM (verified with Vue 3 in-DOM templates and AngularJS 1.8.3) evaluates",
+      "author": "istio.io/istio",
+      "summary": "Severity: high. ### Summary\n\nistiod's JWKS resolver reads remote JWKS and OpenID discovery HTTP responses with no size limit. A principal able to create or update a `RequestAuthentication` can point `jwksUri` (or `issuer`, for OpenID discovery) at an endpoint that returns an arbitrarily large response, causing isti",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
-        "ai",
         "security"
       ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-58mf-c3jj-277p",
-      "source": "cve",
-      "title": "CVE-2026-142592: Rack: Multipart parser searches the load path for every unknown part `charset`, allowing denial of service via CPU exhaustion",
-      "url": "https://github.com/advisories/GHSA-58mf-c3jj-277p",
-      "ts": 1796342128.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "rack",
-      "summary": "Severity: high. ## Summary\n\n`Rack::Multipart::Parser#tag_multipart_encoding` calls `Encoding.find` once for every `charset` parameter in the `Content-Type` header of a multipart part. When the name is not a known encoding, Ruby's `Encoding.find` attempts to load an encoding library of that name, which searches ever",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
       "uid": "hn:50172041",
@@ -685,420 +684,76 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-25v4-hrwm-qj9f",
+      "uid": "cve:GHSA-2crx-44xc-8wq7",
       "source": "cve",
-      "title": "CVE-2026-142595: Mongoose: `sanitizeFilter` bypass via MongoDB internal top-level query operators such as `$_internalSchemaXor`",
-      "url": "https://github.com/advisories/GHSA-25v4-hrwm-qj9f",
-      "ts": 1796342704.0,
+      "title": "CVE-2026-145367: Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
+      "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
+      "ts": 1796425204.0,
       "points": 1800,
       "comments": 0,
-      "author": "mongoose",
-      "summary": "Severity: medium. ### Summary\n\nMongoose's `sanitizeFilter` option is meant to block query selector injection. Before this fix, it only refused four top-level operators by name: `$jsonSchema`, `$where`, `$expr` and `$text`. Any other top-level `$` operator was passed to MongoDB unchanged. That includes undocumented in",
+      "author": "istio.io/istio",
+      "summary": "Severity: medium. ### Summary\n\nIn ambient mode, `istiod` does not correctly convert the `trustDomains` and `notTrustDomains` source fields, or the `source.trustDomain` condition, of an `AuthorizationPolicy` into the policy that ztunnel enforces. As a result, a `DENY` rule that relies on them can have no effect, and a",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-94hp-7c48-x2x3",
+      "source": "cve",
+      "title": "CVE-2026-145369: Istio Gateway can bypass strict gateway merging via internal annotations",
+      "url": "https://github.com/advisories/GHSA-94hp-7c48-x2x3",
+      "ts": 1796424810.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "istio.io/istio",
+      "summary": "Severity: medium. ### Summary\n\nIstio validation rejects the internal annotations `internal.istio.io/parent-namespace` and `internal.istio.io/parents` when users set them, but it does not reject `internal.istio.io/gateway-semantics` and `internal.istio.io/service-account-name`. A user who can create an Istio `Gateway`",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "science",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-fmp2-7mgr-gp5h",
+      "source": "cve",
+      "title": "CVE-2026-144334: filelock: Planted Windows path prevents private soft-lock recovery",
+      "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
+      "ts": 1796424691.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: medium. ## Impact\n\nOn Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by `SoftFileLock` and `MarkerSoftFileLock`, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-22wc-j8c9-7gxg",
+      "source": "cve",
+      "title": "CVE-2026-144395: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
+      "url": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
+      "ts": 1796422758.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: medium. ## Impact\n\nOn POSIX, another account with rename access in a shared, non-sticky lock directory can redirect a SQLite-backed `ReadWriteLock` operation to a file writable by the locking process. A cross-account overwrite was confirmed on Linux. The affected setup also required a victim-owned directory",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "security"
       ],
       "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-f7cc-57h7-qrcg",
-      "source": "cve",
-      "title": "CVE-2026-142591: Rack: `Rack::QueryParser` separator pattern allocates ~48 bytes per space after `&`, allowing denial of service via memory amplification",
-      "url": "https://github.com/advisories/GHSA-f7cc-57h7-qrcg",
-      "ts": 1796342087.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "rack",
-      "summary": "Severity: medium. ## Summary\n\n`Rack::QueryParser` splits query strings and `application/x-www-form-urlencoded` bodies on the regular expression `/& */n`, which also consumes spaces following each `&`. Matching a long run of spaces with this pattern makes Ruby's regular expression engine allocate about 48 bytes of bac",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-xj2x-f8qw-37mr",
-      "source": "cve",
-      "title": "GHSA-xj2x-f8qw-37mr: bcrypt: Non-ASCII hash input can cause verification panic",
-      "url": "https://github.com/advisories/GHSA-xj2x-f8qw-37mr",
-      "ts": 1796342017.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "bcrypt",
-      "summary": "Severity: medium. `bcrypt::verify(password, hash)` and `HashParts::from_str(hash)` panic in `str::slice_error_fail` when given a 60-byte `&str` containing a multi-byte UTF-8 character at certain byte positions.\n\n## Impact\n\nAny Rust code that calls `bcrypt::verify` (or `HashParts::from_str`) with an attacker-controlle",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-mhj6-xc86-54m8",
-      "source": "cve",
-      "title": "CVE-2026-142593: Rack: `Rack::Directory` lists directories outside the root when `..` follows a symbolic link",
-      "url": "https://github.com/advisories/GHSA-mhj6-xc86-54m8",
-      "ts": 1796341482.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "rack",
-      "summary": "Severity: medium. ## Summary\n\n`Rack::Directory#get` decides whether a request path containing `..` stays inside the root by expanding it lexically with `File.expand_path`, but then joins the original, unnormalized path onto the root and passes it to `File.stat` and `Dir.foreach`. The operating system resolves a symbo",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-ch34-gjmh-c4hp",
-      "source": "cve",
-      "title": "CVE-2026-142637: Laravel: Fluent Rule::exists() and Rule::unique() where() values can be interpreted as reserved predicates instead of literal values",
-      "url": "https://github.com/advisories/GHSA-ch34-gjmh-c4hp",
-      "ts": 1796338840.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nWhen `Rule::exists()` or `Rule::unique()` is scoped with the fluent `where()` method, the condition is serialized into the string rule format and parsed again. A scalar value of `NULL`, `NOT_NULL`, or one starting with `!` could be evaluated as an IS NULL, IS NOT NULL, or not-equal predi",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-vxf9-vwp6-2w43",
-      "source": "cve",
-      "title": "CVE-2026-74871: openssl-encrypt sequential XOR cancels the last key-derivation stage",
-      "url": "https://github.com/advisories/GHSA-vxf9-vwp6-2w43",
-      "ts": 1796338377.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "openssl_encrypt",
-      "summary": "Severity: medium. ## Summary\n\nFiles encrypted in **sequential XOR** composition mode (`--xor` / `--use-xor-composition`, on-disk `format_version` 8 or 10) derive a key in which the **last stage cancels out**. The weakness is only security-relevant for a **specific, non-default configuration** (see Exploitability belo",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-xp2r-69xx-wgx3",
-      "source": "cve",
-      "title": "CVE-2026-91111: silverstripe/userforms allows cross-site scripting through uploaded XML-based files",
-      "url": "https://github.com/advisories/GHSA-xp2r-69xx-wgx3",
-      "ts": 1796337120.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "silverstripe/userforms",
-      "summary": "Severity: medium. ### Impact\nA file containing script could be uploaded through a user-defined form file-upload field under an XML-based file extension. The file was served inline, so the script ran in the browser of a CMS user who opened the uploaded file.\n\n### Reported by\nJack Wallace from Bastion Security",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-m5w3-5gq7-2crg",
-      "source": "cve",
-      "title": "CVE-2026-91110: silverstripe/framework allows stored cross-site scripting through control bytes in URL schemes",
-      "url": "https://github.com/advisories/GHSA-m5w3-5gq7-2crg",
-      "ts": 1796336748.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "silverstripe/framework",
-      "summary": "Severity: medium. ### Impact\nThe HTML sanitiser did not remove javascript: URLs preceded by certain control bytes. A CMS author could store content that runs JavaScript in the browser of another user who views it.\n\n### Reported by\nJack Wallace from Bastion Security",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-c7hh-3mcg-3rjx",
-      "source": "cve",
-      "title": "CVE-2026-88992: silverstripe/userforms exposes restricted uploaded files through CSV export",
-      "url": "https://github.com/advisories/GHSA-c7hh-3mcg-3rjx",
-      "ts": 1796335547.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "silverstripe/userforms",
-      "summary": "Severity: medium. ### Impact\nExporting user-defined form submissions to CSV gave the exporting user access to uploaded files that they did not have permission to view.\n\n### Reported by\nWill Frame (wpf.nz)",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-6ppq-9x26-5r92",
-      "source": "cve",
-      "title": "GHSA-6ppq-9x26-5r92: OTS Expire override allows creation of non-expiring secrets despite configured maximum TTL",
-      "url": "https://github.com/advisories/GHSA-6ppq-9x26-5r92",
-      "ts": 1796333579.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/Luzifer/ots",
-      "summary": "Severity: medium. ### Summary\n\nOTS allows clients to override the configured secret expiry through the `expire` query parameter on the secret creation endpoint. When a server is configured with a positive `SECRET_EXPIRY` value, sending `expire=0` bypasses the configured maximum TTL and creates a secret without an exp",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-92r4-rpw3-7cwm",
-      "source": "cve",
-      "title": "GHSA-92r4-rpw3-7cwm: OTS Redis storage backend allows non-atomic one-time secret retrieval under concurrent requests",
-      "url": "https://github.com/advisories/GHSA-92r4-rpw3-7cwm",
-      "ts": 1796333502.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/Luzifer/ots",
-      "summary": "Severity: medium. ### Summary\n\nThe Redis storage backend performs secret retrieval and deletion as two separate operations (`GET` followed by `DEL`). Under highly concurrent access to the same secret ID, more than one request may read the secret before it is deleted. This can violate the intended one-time-read proper",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-h84h-g58v-xg2h",
-      "source": "cve",
-      "title": "CVE-2026-142644: Laravel: Quadratic regex backtracking in the decimal validation rule can cause denial of service",
-      "url": "https://github.com/advisories/GHSA-h84h-g58v-xg2h",
-      "ts": 1796332083.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nThe `decimal` validation rule counts decimal places with a regular expression that backtracks quadratically on certain input. A very long run of digits followed by an exponent (for example, a value ending in `e5`) passes the rule's `is_numeric()` check and then forces excessive regex bac",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-h2hg-mfj4-rg7q",
-      "source": "cve",
-      "title": "CVE-2026-142649: Laravel: `in` / `Rule::in` validation rule bypass via loose comparison",
-      "url": "https://github.com/advisories/GHSA-h2hg-mfj4-rg7q",
-      "ts": 1796324085.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ## Summary\n\nThe `in` validation rule (and `Rule::in`, and `not_in` via the same code) compares\nthe scalar input to the allowlist with a **non-strict** `in_array()`. PHP 8 then\ncompares numeric strings numerically, so many values that are **not literally in\nthe list** pass validation — including whit",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-wwq3-m3j5-wv66",
-      "source": "cve",
-      "title": "CVE-2026-142643: Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB",
-      "url": "https://github.com/advisories/GHSA-wwq3-m3j5-wv66",
-      "ts": 1796324061.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nThe `exists` and `unique` validation rules passed integer and boolean values from the request unchanged to the database query. On MySQL and MariaDB, comparing a string column with an integer casts the column to a number. As a result, JSON input such as `0`, `false` or `[0]` could satisfy",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-f3ph-5p6j-34xr",
-      "source": "cve",
-      "title": "CVE-2026-142624:  Laravel: Nested sometimes validation rules skipped when value is __missing__",
-      "url": "https://github.com/advisories/GHSA-f3ph-5p6j-34xr",
-      "ts": 1796324035.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nWhen an attribute is nested or uses a wildcard (for example `profile.age` or `items.*.quantity`) and is validated with the `sometimes` rule, submitting the literal string `__missing__` as its value causes the attribute to be treated as absent. All of its rules are skipped, the request pa",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-cgwv-q695-mj8g",
-      "source": "cve",
-      "title": "CVE-2026-142623: Laravel: Unbounded $ref chain resolution in Illuminate\\JsonSchema\\Deserializer allows denial of service",
-      "url": "https://github.com/advisories/GHSA-cgwv-q695-mj8g",
-      "ts": 1796323989.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\n`Illuminate\\JsonSchema\\Deserializer` resolved chained local `$ref` pointers recursively without limiting the depth of the chain. Applications that pass attacker-influenced JSON Schema data to `JsonSchema::fromArray()` or `Deserializer::deserialize()` could be sent a crafted schema contai",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-hv67-wfqj-w9xv",
-      "source": "cve",
-      "title": "CVE-2026-142642: Laravel: XSS via unescaped Stringable values in Blade component attribute bag",
-      "url": "https://github.com/advisories/GHSA-hv67-wfqj-w9xv",
-      "ts": 1796323938.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nBlade component attribute bags did not HTML-escape non-`Htmlable` object values, such as `Illuminate\\Support\\Stringable`, passed to `ComponentAttributeBag::merge()` or `prepends()`. Applications that place user-controlled `Stringable` values (for example, the result of `request()->string",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-hxc4-wvjf-r59p",
-      "source": "cve",
-      "title": "CVE-2026-142641: Laravel: File validation bypass via empty input field colliding with an upload in Request::all()",
-      "url": "https://github.com/advisories/GHSA-hxc4-wvjf-r59p",
-      "ts": 1796323855.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nIn Laravel 13.x, `Request::all()` let a text input with the same name as an uploaded file take precedence over the file. If an attacker submitted an empty value alongside the file, request validation (including `FormRequest` validation) saw the empty value instead of the upload. Rules su",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-9966-43cq-4mpr",
-      "source": "cve",
-      "title": "CVE-2026-142638: Laravel: Unescaped bound attributes on Blade dynamic components that resolve to class-based components",
-      "url": "https://github.com/advisories/GHSA-9966-43cq-4mpr",
-      "ts": 1796323506.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nBlade's `<x-dynamic-component>` did not HTML-escape bound attributes (`:attr=\"$value\"`) when the target resolved to a class-based component. If user-controlled data was bound to an attribute that is not a constructor parameter and the component outputs `{{ $attributes }}`, the value coul",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-gvpq-g4gw-8p4x",
-      "source": "cve",
-      "title": "CVE-2026-142648: Laravel: Storage Signed URL Mode Confusion",
-      "url": "https://github.com/advisories/GHSA-gvpq-g4gw-8p4x",
-      "ts": 1796323332.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. A temporary signed read URL for a private local-storage object can be replayed as a `PUT` upload to the same URL path. The route signature authenticates only the URL and query string, while the read/write mode is determined later from request input. \n\n### Impact\nThis vulnerability allows overwrite o",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-cvfq-f547-rv2g",
-      "source": "cve",
-      "title": "CVE-2026-142625: Laravel: Denial of service in email validation via oversized Unicode domains",
-      "url": "https://github.com/advisories/GHSA-cvfq-f547-rv2g",
-      "ts": 1796322042.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Impact\n\nApplications using the default Laravel email validation rule on untrusted input can be exposed to excessive CPU and memory consumption when validating oversized email addresses with specially crafted non-ASCII domains. The reported attack triggers expensive Unicode normalization during n",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-hmj2-jgmw-v4m4",
-      "source": "cve",
-      "title": "CVE-2026-142650: Laravel: SQL Injection in Laravel PostgreSQL Query Grammar",
-      "url": "https://github.com/advisories/GHSA-hmj2-jgmw-v4m4",
-      "ts": 1796321970.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. Laravel's PostgreSQL Query Grammar does not escape embedded single quotes in JSON path attributes when compiling non-raw Query Builder APIs.\n\nA user-influenced JSON path / identifier segment can break out of the single-quoted SQL string literal context used by PostgreSQL JSON operators. \n\n### Impact",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "cve:GHSA-559m-v249-7qw2",
-      "source": "cve",
-      "title": "CVE-2026-142635: Laravel: IP Spoofing via Host Header in TrustProxies Middleware Forge/Vapor Auto-Detection",
-      "url": "https://github.com/advisories/GHSA-559m-v249-7qw2",
-      "ts": 1796321874.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: medium. ### Summary\n\nOn applications with no trusted proxies configured, Laravel could treat a request as coming through a trusted Forge or Vapor proxy based on a header the visitor controls. An attacker could use this to fake their IP address and make an insecure request look like HTTPS.\n\nThis can let an a",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
     },
     {
       "uid": "hn:48166459",
@@ -1240,12 +895,12 @@
       "title": "erkamyaman/safe-anything",
       "url": "https://github.com/erkamyaman/safe-anything",
       "ts": 1795365850.0,
-      "points": 995,
-      "comments": 127,
+      "points": 1006,
+      "comments": 128,
       "author": "erkamyaman",
       "summary": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
       "recipe": "github_sec",
-      "buzz": 1376,
+      "buzz": 1390,
       "topics": [
         "ai",
         "dev",
@@ -1366,52 +1021,407 @@
       "title": "sresarehumantoo/ARTEX-CC",
       "url": "https://github.com/sresarehumantoo/ARTEX-CC",
       "ts": 1795276774.0,
-      "points": 437,
-      "comments": 177,
+      "points": 438,
+      "comments": 176,
       "author": "sresarehumantoo",
       "summary": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
       "recipe": "github_sec",
-      "buzz": 968,
+      "buzz": 966,
       "topics": [
         "dev"
       ],
       "date": "2026-11-21"
     },
     {
-      "uid": "cve:GHSA-ww2c-pqp9-rvrq",
+      "uid": "cve:GHSA-jcqr-c9r9-vgjh",
       "source": "cve",
-      "title": "CVE-2026-142622: Laravel: Cross-Origin Auth Token Leakage Through Broadcasting JSONP Callback",
-      "url": "https://github.com/advisories/GHSA-ww2c-pqp9-rvrq",
-      "ts": 1796338994.0,
+      "title": "CVE-2026-144342: filelock: Read-only local account can stall strict lock acquisition on Windows",
+      "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
+      "ts": 1796424740.0,
       "points": 700,
       "comments": 0,
-      "author": "laravel/framework",
-      "summary": "Severity: low. ### Summary\n\nThe Pusher and Reverb broadcasters answered the `/broadcasting/auth` endpoint with a JSONP response when a `callback` parameter was present. The endpoint also accepts GET requests without CSRF protection. A malicious page could therefore load the endpoint as a script and read the channe",
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a shared strict-lock claims directory can delay a later `StrictSoftFileLock` acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition.\n\n## Affected",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
-        "crypto",
+        "ai",
+        "biz",
         "security"
       ],
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
-      "uid": "cve:GHSA-p9g8-wvh4-2jmx",
+      "uid": "cve:GHSA-5qxg-3g64-7g62",
       "source": "cve",
-      "title": "CVE-2026-74870: openssl-encrypt HSM diagnostics and debug logging expose hardware-derived data",
-      "url": "https://github.com/advisories/GHSA-p9g8-wvh4-2jmx",
-      "ts": 1796338792.0,
+      "title": "CVE-2026-144338: filelock: Shared-directory entries delay read-write locks beyond timeout",
+      "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
+      "ts": 1796424718.0,
       "points": 700,
       "comments": 0,
-      "author": "openssl-encrypt",
-      "summary": "Severity: low. The 'openssl-encrypt hsm fido2-test' and 'hsm onlykey-test' diagnostic commands unconditionally print the full derived hardware pepper as hex to the terminal (openssl_encrypt/modules/crypt_cli.py, handle_hsm_command). An earlier fix for this finding (H1 [HSM-1], 2026-07-07) landed in modules/hsm_cli",
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn POSIX, another account with write access to the parent directory of a SQLite lock database can make `ReadWriteLock` initialization and acquisition run past their requested timeout, even when the lock is free. `AsyncReadWriteLock` constructs the same backend on the event-loop thread, so",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-x9cq-qqfm-8972",
+      "source": "cve",
+      "title": "CVE-2026-144341: filelock: Readable database oplock delays async cancellation on Windows",
+      "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
+      "ts": 1796424661.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Windows, another local account with read access to a SQLite lock database can delay cancellation of an `AsyncReadWriteLock` acquisition. The task and application shutdown can wait past the task deadline, up to the lock's own timeout. Older databases and deliberately shared databases ma",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-7mx6-8qvh-pvc4",
+      "source": "cve",
+      "title": "CVE-2026-144382: filelock: Linux overflow UID can admit attacker-owned lock trees",
+      "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
+      "ts": 1796424636.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nA Linux user namespace can report the same overflow UID for unrelated host accounts. When the namespace shares a sticky lock directory with the host, `SoftReadWriteLock` can accept another account's protocol tree as trusted and admit a reader while a writer holds the lock.\n\n## Affected ve",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-gqj6-5294-r46r",
+      "source": "cve",
+      "title": "CVE-2026-144381: filelock: Strict soft lock can chmod unrelated directory",
+      "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
+      "ts": 1796424604.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nIn a group-writable directory without the sticky bit, `StrictSoftFileLock` can mistake an unrelated directory owned by the locking account for its coordination directory. It can change that directory's permissions and create a claims directory inside it, disrupting access for other users.",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-hjx8-83j4-9x3q",
+      "source": "cve",
+      "title": "CVE-2026-144353: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
+      "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
+      "ts": 1796424243.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nA `ReadWriteLock` database can retain an untrusted SQLite journal after its directory changes from shared to private. Opening the database can delete an unrelated file that the locking account has permission to read and remove. Changing directory permissions does not remove existing journ",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-x3f4-g3q6-f985",
+      "source": "cve",
+      "title": "CVE-2026-144386: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
+      "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
+      "ts": 1796424194.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nA `SoftReadWriteLock` heartbeat can overwrite the beginning of an unrelated file with holder-record data. This requires a shared directory where another account can rename entries and a filesystem that reuses inode numbers. The overwrite was confirmed on ext4.\n\n## Affected versions and fi",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-69rv-9gxw-r2jh",
+      "source": "cve",
+      "title": "CVE-2026-144351: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
+      "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
+      "ts": 1796424171.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nDuring stale-marker recovery, `SoftFileLock` can admit two holders if another account can create entries in a shared sticky lock directory. This requires a POSIX filesystem that supports atomic name exchange. An affected caller can enter a critical section while its peer still holds the l",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-gvhc-qmqx-22pq",
+      "source": "cve",
+      "title": "CVE-2026-144350: filelock: SoftFileLock recovery can admit two holders through a live break name",
+      "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
+      "ts": 1796424132.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn POSIX filesystems with atomic name exchange, `SoftFileLock` can misidentify an active recovery record as abandoned. If another local account can create markers in the shared sticky lock directory, racing recoveries can let two holders enter the same critical section.\n\n## Affected versi",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-03"
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-vggp-mrgc-7g8j",
+      "source": "cve",
+      "title": "CVE-2026-144385: filelock: ReadWriteLock write holds overlap after WAL header race",
+      "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
+      "ts": 1796424068.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nTwo `ReadWriteLock` callers can both enter write critical sections if another account can modify their shared SQLite lock database. The overlap can occur when the database changes to write-ahead logging (WAL) while acquisition is waiting.\n\n## Affected versions and fix\n\nThe confirmed affec",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-j77v-qg7h-37qr",
+      "source": "cve",
+      "title": "CVE-2026-144387: filelock: SoftReadWriteLock timeout overrun on growing generation log",
+      "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
+      "ts": 1796424047.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nAn account with write access to a `SoftReadWriteLock` generation directory can keep an acquisition scanning beyond its timeout and consume CPU. The overrun was confirmed during write acquisition.\n\n## Affected versions and fix\n\nThe confirmed affected version is 4.2.12. Upgrade to filelock",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "science",
+        "biz",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-v72p-9mx4-gh3c",
+      "source": "cve",
+      "title": "CVE-2026-144352: filelock: ReadWriteLock write holds overlap on read-only SQLite header",
+      "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
+      "ts": 1796424023.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nTwo `ReadWriteLock` callers can both acquire a write lock if the shared SQLite database advertises a write format that SQLite treats as read-only. Another account needs write access to the lock database.\n\n## Affected versions and fix\n\nThe confirmed affected version is 4.2.12. Upgrade to f",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-h4mc-mqxc-5vrm",
+      "source": "cve",
+      "title": "CVE-2026-144384: filelock: Soft locks admit overlapping holders with a foreign procfs mount",
+      "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
+      "ts": 1796423957.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Linux, a soft lock can mistake a live holder for a stale one when the locking processes see a `/proc` mount from a different PID namespace. If the same numeric PID identifies an unrelated process in that namespace, changes to that process can allow two holders into the protected sectio",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-6hxh-7x44-pwfg",
+      "source": "cve",
+      "title": "CVE-2026-144389: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
+      "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
+      "ts": 1796423912.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects `SoftFileLock`, `MarkerSoftFileLock` and `SoftFileLease` when another process holds a read-handle opportunistic lock on the stale marker.\n\n## A",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-8f2v-28m2-26xx",
+      "source": "cve",
+      "title": "CVE-2026-144388: filelock: Temporary-directory exhaustion can expose files through strict lock publication",
+      "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
+      "ts": 1796422952.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Unix, temporary-directory exhaustion during filelock import can disable a safeguard in `StrictSoftFileLock` publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confirmed case involv",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-f37p-fqrx-f498",
+      "source": "cve",
+      "title": "CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout",
+      "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
+      "ts": 1796422922.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to an idle `StrictSoftFileLock` sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during a nonblocking",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-q5j8-xrw5-8mhf",
+      "source": "cve",
+      "title": "CVE-2026-144391: filelock: Writable strict sentinel can admit a soft lock beside its holder",
+      "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
+      "ts": 1796422895.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn POSIX, a new `StrictSoftFileLock` sentinel can inherit group or other write permission. An account with that access can change the sentinel so that a `SoftFileLock` client enters the protected section while the strict lock remains held. This affects applications sharing a path between",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-8gxc-gmm5-cjc4",
+      "source": "cve",
+      "title": "CVE-2026-144383: filelock: Failed async release can unlock under a later holder",
+      "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
+      "ts": 1796422871.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nAn async lock can lose mutual exclusion after executor submission raises during release. A thread pool may already have queued the release. If the application reuses the same lock instance, that release can run during a later hold and allow another process to enter. On Linux, a local acco",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-jw9g-h6rh-jp8v",
+      "source": "cve",
+      "title": "CVE-2026-144393: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
+      "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
+      "ts": 1796422830.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn POSIX, `SoftReadWriteLock` can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently without a comp",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-6w8w-m5rc-xhvp",
+      "source": "cve",
+      "title": "CVE-2026-144403: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
+      "url": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
+      "ts": 1796422800.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn POSIX, a `StrictSoftFileLock` holder and a soft-lock client using the same path could both enter their critical sections if another account owned the sentinel in a shared sticky directory. This compromises mutual exclusion during a mixed-client migration. The report established overlap",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "cve:GHSA-fff3-xpx8-wvvv",
+      "source": "cve",
+      "title": "CVE-2026-144394: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
+      "url": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv",
+      "ts": 1796422781.0,
+      "points": 700,
+      "comments": 0,
+      "author": "filelock",
+      "summary": "Severity: low. ## Impact\n\nOn Linux, two processes can both hold a `SoftReadWriteLock` write lock after its protocol directory is removed while a lock instance remains alive. This requires another account able to replace directories in the shared location and filesystem reuse of a previously trusted inode number. T",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
     },
     {
       "uid": "gh:AvalancheTurkey/Claude-BugHunter-Lite",
@@ -1434,12 +1444,12 @@
       "title": "hyscaler/HyScribe",
       "url": "https://github.com/hyscaler/HyScribe",
       "ts": 1795580911.0,
-      "points": 308,
-      "comments": 12,
+      "points": 360,
+      "comments": 13,
       "author": "hyscaler",
       "summary": "HyScribe: Drop-in WordPress Rust replacement",
       "recipe": "github_sec",
-      "buzz": 344,
+      "buzz": 399,
       "topics": [
         "dev"
       ],
@@ -1451,12 +1461,12 @@
       "title": "CybeDefend/cybedefend",
       "url": "https://github.com/CybeDefend/cybedefend",
       "ts": 1795448166.0,
-      "points": 251,
-      "comments": 26,
+      "points": 254,
+      "comments": 27,
       "author": "CybeDefend",
       "summary": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
       "recipe": "github_sec",
-      "buzz": 329,
+      "buzz": 335,
       "topics": [
         "ai",
         "security"
@@ -1469,12 +1479,12 @@
       "title": "RobustaStudio/semsec",
       "url": "https://github.com/RobustaStudio/semsec",
       "ts": 1795605022.0,
-      "points": 187,
+      "points": 189,
       "comments": 15,
       "author": "RobustaStudio",
       "summary": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
       "recipe": "github_sec",
-      "buzz": 232,
+      "buzz": 234,
       "topics": [
         "ai",
         "dev",
@@ -1506,12 +1516,12 @@
       "title": "Mingo07-dev/Clean_your_phone",
       "url": "https://github.com/Mingo07-dev/Clean_your_phone",
       "ts": 1795989965.0,
-      "points": 151,
+      "points": 169,
       "comments": 11,
       "author": "Mingo07-dev",
       "summary": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
       "recipe": "github_sec",
-      "buzz": 194,
+      "buzz": 212,
       "topics": [
         "ai",
         "dev",
@@ -1525,12 +1535,12 @@
       "title": "testcompupa-sketch/avast-premium-security-fadalan",
       "url": "https://github.com/testcompupa-sketch/avast-premium-security-fadalan",
       "ts": 1795792476.0,
-      "points": 175,
+      "points": 174,
       "comments": 0,
       "author": "testcompupa-sketch",
       "summary": "Deploy Avast Premium Security Fadalan, then document configuration and runtime status.",
       "recipe": "github_sec",
-      "buzz": 185,
+      "buzz": 174,
       "topics": [
         "security"
       ],
@@ -1559,37 +1569,16 @@
       "title": "svespalec/OutsideIn",
       "url": "https://github.com/svespalec/OutsideIn",
       "ts": 1795662251.0,
-      "points": 77,
+      "points": 85,
       "comments": 10,
       "author": "svespalec",
       "summary": "PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process without a driver",
       "recipe": "github_sec",
-      "buzz": 107,
+      "buzz": 115,
       "topics": [
         "dev"
       ],
       "date": "2026-11-26"
-    },
-    {
-      "uid": "gh:Spemakqy10k/Schemagate",
-      "source": "github",
-      "title": "Spemakqy10k/Schemagate",
-      "url": "https://github.com/Spemakqy10k/Schemagate",
-      "ts": 1796138422.0,
-      "points": 38,
-      "comments": 12,
-      "author": "Spemakqy10k",
-      "summary": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
-      "recipe": "github_sec",
-      "buzz": 104,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
     },
     {
       "uid": "gh:tornikeo/declaude",
@@ -1597,12 +1586,12 @@
       "title": "tornikeo/declaude",
       "url": "https://github.com/tornikeo/declaude",
       "ts": 1795860571.0,
-      "points": 81,
-      "comments": 3,
+      "points": 84,
+      "comments": 5,
       "author": "tornikeo",
       "summary": "Agent skill and read-only forensic scanner to find and fix silent overrides, planted rules, hidden denials, ML sabotage, and secret leaks left behind by Claude. Run with Gemini Neon, Codex, or open models, not Claude.",
       "recipe": "github_sec",
-      "buzz": 100,
+      "buzz": 109,
       "topics": [
         "ai",
         "dev"
@@ -1615,12 +1604,12 @@
       "title": "UseKuriko/kuriko",
       "url": "https://github.com/UseKuriko/kuriko",
       "ts": 1795773899.0,
-      "points": 73,
+      "points": 74,
       "comments": 7,
       "author": "UseKuriko",
       "summary": "Say yes to non-technical employees building useful internal tools with AI. Set it up once, and manage policies as code. They build from whatever builder they want.",
       "recipe": "github_sec",
-      "buzz": 94,
+      "buzz": 95,
       "topics": [
         "ai"
       ],
@@ -1632,17 +1621,36 @@
       "title": "joshuavanderpoll/CVE-2026-124827",
       "url": "https://github.com/joshuavanderpoll/CVE-2026-124827",
       "ts": 1796226732.0,
-      "points": 29,
-      "comments": 9,
+      "points": 32,
+      "comments": 10,
       "author": "joshuavanderpoll",
       "summary": "CVE-[phone] (Django4Shell): Arbitrary file write to RCE via GeoDjango RasterField. PoC exploit, Nmap NSE, Nuclei template, Docker lab.",
       "recipe": "github_sec",
-      "buzz": 86,
+      "buzz": 92,
       "topics": [
         "dev",
         "security"
       ],
       "date": "2026-12-02"
+    },
+    {
+      "uid": "gh:mroyyan/josjis",
+      "source": "github",
+      "title": "mroyyan/josjis",
+      "url": "https://github.com/mroyyan/josjis",
+      "ts": 1796116891.0,
+      "points": 62,
+      "comments": 6,
+      "author": "mroyyan",
+      "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "recipe": "github_sec",
+      "buzz": 90,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-01"
     },
     {
       "uid": "gh:Raven-Gt/ai-agent-attack-signatures",
@@ -1663,23 +1671,61 @@
       "date": "2026-11-26"
     },
     {
-      "uid": "gh:mroyyan/josjis",
+      "uid": "gh:Spemakqy10k/Schemagate",
       "source": "github",
-      "title": "mroyyan/josjis",
-      "url": "https://github.com/mroyyan/josjis",
-      "ts": 1796116891.0,
-      "points": 55,
-      "comments": 6,
-      "author": "mroyyan",
-      "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "title": "Spemakqy10k/Schemagate",
+      "url": "https://github.com/Spemakqy10k/Schemagate",
+      "ts": 1796138422.0,
+      "points": 38,
+      "comments": 12,
+      "author": "Spemakqy10k",
+      "summary": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
       "recipe": "github_sec",
-      "buzz": 83,
+      "buzz": 84,
       "topics": [
+        "ai",
         "dev",
+        "crypto",
         "security",
         "hardware"
       ],
       "date": "2026-12-01"
+    },
+    {
+      "uid": "gh:sepiol026-wq/Kestrel",
+      "source": "github",
+      "title": "sepiol026-wq/Kestrel",
+      "url": "https://github.com/sepiol026-wq/Kestrel",
+      "ts": 1795361464.0,
+      "points": 65,
+      "comments": 6,
+      "author": "sepiol026-wq",
+      "summary": "Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations.",
+      "recipe": "github_sec",
+      "buzz": 83,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-11-22"
+    },
+    {
+      "uid": "rss:ed84e53885a702",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "ts": 1796421805.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-04"
     },
     {
       "uid": "rss:97c6aebe6fa5b4",
@@ -1701,24 +1747,22 @@
       "date": "2026-12-04"
     },
     {
-      "uid": "rss:52abcc55ce7b6b",
+      "uid": "rss:ac906b9be65d44",
       "source": "rss",
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "ts": 1796317839.0,
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "ts": 1796400971.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p> <blockquote><p>Frontier SI companies have engag",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
-        "dev",
-        "crypto",
-        "science",
+        "ai",
         "security"
       ],
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     {
       "uid": "rss:1d199ebd69fcc9",
@@ -1852,133 +1896,24 @@
       "date": "2026-12-04"
     },
     {
-      "uid": "rss:3244b5bb7f5d6c",
-      "source": "rss",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "ts": 1796322223.0,
-      "points": 0,
+      "uid": "gh:Adjureee/mcp-bench",
+      "source": "github",
+      "title": "Adjureee/mcp-bench",
+      "url": "https://github.com/Adjureee/mcp-bench",
+      "ts": 1795878691.0,
+      "points": 59,
       "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-[phone], is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-      "recipe": "hackersnews",
-      "buzz": 80,
+      "author": "Adjureee",
+      "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
+      "recipe": "github_sec",
+      "buzz": 69,
       "topics": [
         "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:a0b156d0c223b7",
-      "source": "rss",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "ts": 1796319935.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:70b6e59aeb8d1f",
-      "source": "rss",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "ts": 1796319790.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:d2ba7c15056120",
-      "source": "rss",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "ts": 1796318681.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:c40fd3a553a867",
-      "source": "rss",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "ts": 1796317489.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
         "crypto",
         "security",
         "hardware"
       ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:0a6803ffcc67b3",
-      "source": "rss",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "ts": 1796307189.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "gh:sepiol026-wq/Kestrel",
-      "source": "github",
-      "title": "sepiol026-wq/Kestrel",
-      "url": "https://github.com/sepiol026-wq/Kestrel",
-      "ts": 1795361464.0,
-      "points": 62,
-      "comments": 5,
-      "author": "sepiol026-wq",
-      "summary": "Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse engineering and systems operations.",
-      "recipe": "github_sec",
-      "buzz": 77,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-11-22"
+      "date": "2026-11-28"
     },
     {
       "uid": "gh:Aqr325/BaiZe",
@@ -1996,26 +1931,6 @@
         "ai"
       ],
       "date": "2026-11-22"
-    },
-    {
-      "uid": "gh:Adjureee/mcp-bench",
-      "source": "github",
-      "title": "Adjureee/mcp-bench",
-      "url": "https://github.com/Adjureee/mcp-bench",
-      "ts": 1795878691.0,
-      "points": 58,
-      "comments": 0,
-      "author": "Adjureee",
-      "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
-      "recipe": "github_sec",
-      "buzz": 68,
-      "topics": [
-        "ai",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-28"
     },
     {
       "uid": "gh:prepaid-host/hvpatch",
@@ -2089,24 +2004,6 @@
       "date": "2026-11-26"
     },
     {
-      "uid": "gh:augenthere/Rea-Android",
-      "source": "github",
-      "title": "augenthere/Rea-Android",
-      "url": "https://github.com/augenthere/Rea-Android",
-      "ts": 1795790842.0,
-      "points": 24,
-      "comments": 1,
-      "author": "augenthere",
-      "summary": "AndroidHarness x REA Android - The most complete Reverse Engineering toolkit for Android. Requires AndroidHarness by Sanu (https://github.com/Sanuu7/AndroidHarness). Fully offline, 200+ tools, Ghidra + rizin + JADX, MCP server, web dashboard.",
-      "recipe": "github_sec",
-      "buzz": 37,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-11-27"
-    },
-    {
       "uid": "gh:hertzurchincutters/VaultAuth-Desktop2FATOTP",
       "source": "github",
       "title": "hertzurchincutters/VaultAuth-Desktop2FATOTP",
@@ -2137,21 +2034,22 @@
       "date": "2026-11-23"
     },
     {
-      "uid": "gh:kimineechan/LazaScope",
+      "uid": "gh:augenthere/Rea-Android",
       "source": "github",
-      "title": "kimineechan/LazaScope",
-      "url": "https://github.com/kimineechan/LazaScope",
-      "ts": 1795578353.0,
+      "title": "augenthere/Rea-Android",
+      "url": "https://github.com/augenthere/Rea-Android",
+      "ts": 1795790842.0,
       "points": 25,
       "comments": 2,
-      "author": "kimineechan",
-      "summary": "Portable Windows utility that shows what a PC is doing (start-up items, running programs, connections, protections) and explains anything worth a second look in plain English. Read-only.",
+      "author": "augenthere",
+      "summary": "AndroidHarness x REA Android - The most complete Reverse Engineering toolkit for Android. Requires AndroidHarness by Sanu (https://github.com/Sanuu7/AndroidHarness). Fully offline, 200+ tools, Ghidra + rizin + JADX, MCP server, web dashboard.",
       "recipe": "github_sec",
       "buzz": 31,
       "topics": [
-        "ai"
+        "dev",
+        "hardware"
       ],
-      "date": "2026-11-25"
+      "date": "2026-11-27"
     },
     {
       "uid": "rss:5ab87fbfce9cd7",
@@ -2171,6 +2069,26 @@
         "security"
       ],
       "date": "2026-12-02"
+    },
+    {
+      "uid": "rss:52abcc55ce7b6b",
+      "source": "rss",
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "ts": 1796317839.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p> <blockquote><p>Frontier SI companies have engag",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-03"
     },
     {
       "uid": "rss:eeb1143a7cd2bb",
@@ -2207,6 +2125,134 @@
         "science"
       ],
       "date": "2026-12-02"
+    },
+    {
+      "uid": "gh:kimineechan/LazaScope",
+      "source": "github",
+      "title": "kimineechan/LazaScope",
+      "url": "https://github.com/kimineechan/LazaScope",
+      "ts": 1795578353.0,
+      "points": 24,
+      "comments": 2,
+      "author": "kimineechan",
+      "summary": "Portable Windows utility that shows what a PC is doing (start-up items, running programs, connections, protections) and explains anything worth a second look in plain English. Read-only.",
+      "recipe": "github_sec",
+      "buzz": 30,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-11-25"
+    },
+    {
+      "uid": "rss:3244b5bb7f5d6c",
+      "source": "rss",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "ts": 1796322223.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-[phone], is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "uid": "rss:a0b156d0c223b7",
+      "source": "rss",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "ts": 1796319935.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "uid": "rss:70b6e59aeb8d1f",
+      "source": "rss",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "ts": 1796319790.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [],
+      "date": "2026-12-03"
+    },
+    {
+      "uid": "rss:d2ba7c15056120",
+      "source": "rss",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "ts": 1796318681.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "uid": "rss:c40fd3a553a867",
+      "source": "rss",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "ts": 1796317489.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "uid": "rss:0a6803ffcc67b3",
+      "source": "rss",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "ts": 1796307189.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-03"
     },
     {
       "uid": "rss:3acda164699b2d",
@@ -2452,72 +2498,17 @@
       "date": "2026-12-02"
     },
     {
-      "uid": "rss:78f9e8b0af9b57",
-      "source": "rss",
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "ts": 1796143826.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "rss:b81d9e880c6da1",
-      "source": "rss",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "ts": 1796142705.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-[phone], allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "rss:04c77934206c56",
-      "source": "rss",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "ts": 1796139623.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
       "uid": "gh:jmmana/sqlguardllm",
       "source": "github",
       "title": "jmmana/sqlguardllm",
       "url": "https://github.com/jmmana/sqlguardllm",
       "ts": 1795639200.0,
-      "points": 22,
+      "points": 23,
       "comments": 1,
       "author": "jmmana",
       "summary": "Policy-based SQL firewall for LLM agents and Text-to-SQL. Validates and rewrites generated SQL before execution. Includes a read-only MCP server.",
       "recipe": "github_sec",
-      "buzz": 25,
+      "buzz": 26,
       "topics": [
         "ai",
         "science",
@@ -2579,40 +2570,57 @@
       "date": "2026-11-30"
     },
     {
-      "uid": "rss:29d02281f8d484",
+      "uid": "rss:78f9e8b0af9b57",
       "source": "rss",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
-      "ts": 1795816940.0,
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "ts": 1796143826.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:b81d9e880c6da1",
+      "source": "rss",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "ts": 1796142705.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-[phone], allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+      "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-11-27"
+      "date": "2026-12-01"
     },
     {
-      "uid": "rss:2b4395aaae065d",
+      "uid": "rss:04c77934206c56",
       "source": "rss",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "ts": 1796128587.0,
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "ts": 1796139623.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
       "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
         "ai",
         "dev",
-        "science",
-        "security"
+        "hardware"
       ],
       "date": "2026-12-01"
     },
@@ -2805,24 +2813,6 @@
         "ai"
       ],
       "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:d4ba949bbfe1b1",
-      "source": "rss",
-      "title": "Tracking Incidents of Hacking Using AI Tools",
-      "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
-      "ts": 1795608492.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Daniel Meissler is <a href=\"https://newsletter.danielmiessler.com/p/whos-hacking-with-ai\">tracking</a> incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.</p>",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-11-25"
     }
   ]
 }

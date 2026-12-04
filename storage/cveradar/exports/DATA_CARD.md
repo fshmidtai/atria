@@ -5,7 +5,7 @@ pretty_name: Phosphor Tech Buzz Radar
 task_categories: [text-classification, summarization]
 ---
 
-# Phosphor — Tech Buzz Radar (2026-12-04T13:54:51+00:00)
+# Phosphor — Tech Buzz Radar (2026-12-04T23:18:38+00:00)
 
 Ежедневный снимок резонансных публикаций tech-экосистемы:
 
