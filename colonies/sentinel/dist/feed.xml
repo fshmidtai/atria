@@ -5,7 +5,35 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:56:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:16:44 GMT</lastBuildDate>
+    <item>
+      <title>mogons/post-quantum-cryptography-rs</title>
+      <link>https://sentinel-post.pages.dev/item/mogons-post-quantum-cryptography-rs.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/mogons-post-quantum-cryptography-rs.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:20:47 GMT</pubDate>
+      <description>Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels</description>
+    </item>
+    <item>
+      <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
+      <link>https://sentinel-post.pages.dev/item/google-chrome-to-distrust-p-256-ca-keys-in-march-2027-amid-growi.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/google-chrome-to-distrust-p-256-ca-keys-in-march-2027-amid-growi.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:17:01 GMT</pubDate>
+      <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se</description>
+    </item>
+    <item>
+      <title>The State of Cybersecurity in the Age of AI</title>
+      <link>https://sentinel-post.pages.dev/item/the-state-of-cybersecurity-in-the-age-of-ai.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/the-state-of-cybersecurity-in-the-age-of-ai.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:16:48 GMT</pubDate>
+      <description>Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to</description>
+    </item>
+    <item>
+      <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
+      <link>https://sentinel-post.pages.dev/item/hackers-exploit-10-veeam-and-openemr-vulnerabilities-in-active-c.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-10-veeam-and-openemr-vulnerabilities-in-active-c.html</guid>
+      <pubDate>Sat, 05 Dec 2026 11:04:59 GMT</pubDate>
+      <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-[phone] (CVSS s</description>
+    </item>
     <item>
       <title>Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
       <link>https://sentinel-post.pages.dev/item/commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-ap.html</link>
@@ -254,42 +282,6 @@ On Windows, a local account with read access to a stale soft-lock marker can del
       <description>Severity: low. ## Impact
 
 On Unix, temporary-directory exhaustion during filelock import can disable a safeguard in `StrictSoftFileLock` publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confir</description>
-    </item>
-    <item>
-      <title>CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144392-filelock-read-only-oplock-can-hold-strict-lock-a.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144392-filelock-read-only-oplock-can-hold-strict-lock-a.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:22:02 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On Windows, a local account with read access to an idle `StrictSoftFileLock` sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during</description>
-    </item>
-    <item>
-      <title>CVE-2026-144391: filelock: Writable strict sentinel can admit a soft lock beside its holder</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144391-filelock-writable-strict-sentinel-can-admit-a-so.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144391-filelock-writable-strict-sentinel-can-admit-a-so.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:21:35 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On POSIX, a new `StrictSoftFileLock` sentinel can inherit group or other write permission. An account with that access can change the sentinel so that a `SoftFileLock` client enters the protected section while the strict lock remains held. This affects applications sharing </description>
-    </item>
-    <item>
-      <title>CVE-2026-144383: filelock: Failed async release can unlock under a later holder</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144383-filelock-failed-async-release-can-unlock-under-a.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144383-filelock-failed-async-release-can-unlock-under-a.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:21:11 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-An async lock can lose mutual exclusion after executor submission raises during release. A thread pool may already have queued the release. If the application reuses the same lock instance, that release can run during a later hold and allow another process to enter. On Linu</description>
-    </item>
-    <item>
-      <title>CVE-2026-144393: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144393-filelock-softreadwritelock-admits-overlapping-wr.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144393-filelock-softreadwritelock-admits-overlapping-wr.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:20:30 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On POSIX, `SoftReadWriteLock` can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently</description>
     </item>
   </channel>
 </rss>
