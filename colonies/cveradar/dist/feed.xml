@@ -5,7 +5,30 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:54:55 GMT</lastBuildDate>
+    <item>
+      <title>Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
+      <link>https://cveradar-ah3.pages.dev/item/commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-ap.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/commercial-iphone-spyware-ultramob-went-undetected-on-apple-s-ap.html</guid>
+      <pubDate>Sat, 05 Dec 2026 05:55:22 GMT</pubDate>
+      <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th</description>
+    </item>
+    <item>
+      <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
+      <link>https://cveradar-ah3.pages.dev/item/cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cisa-warns-of-3-critical-pingidm-and-azure-api-management-flaws-.html</guid>
+      <pubDate>Sat, 05 Dec 2026 05:51:09 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,</description>
+    </item>
+    <item>
+      <title>CVE-2026-140229: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140229-node-tar-denial-of-service-via-unbounded-memory-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140229-node-tar-denial-of-service-via-unbounded-memory-.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:16:01 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+The `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand `tar.t()`/`tar.x()` an a</description>
+    </item>
     <item>
       <title>CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer</title>
       <link>https://cveradar-ah3.pages.dev/item/cve-2026-145366-istio-workload-identity-impersonation-via-a-mis-.html</link>
@@ -267,33 +290,6 @@ An async lock can lose mutual exclusion after executor submission raises during 
       <description>Severity: low. ## Impact
 
 On POSIX, `SoftReadWriteLock` can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently</description>
-    </item>
-    <item>
-      <title>CVE-2026-144403: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144403-filelock-mixed-strict-and-soft-locks-can-overlap.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144403-filelock-mixed-strict-and-soft-locks-can-overlap.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:20:00 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On POSIX, a `StrictSoftFileLock` holder and a soft-lock client using the same path could both enter their critical sections if another account owned the sentinel in a shared sticky directory. This compromises mutual exclusion during a mixed-client migration. The report esta</description>
-    </item>
-    <item>
-      <title>CVE-2026-144394: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144394-filelock-softreadwritelock-admits-overlapping-wr.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144394-filelock-softreadwritelock-admits-overlapping-wr.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:19:41 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On Linux, two processes can both hold a `SoftReadWriteLock` write lock after its protocol directory is removed while a lock instance remains alive. This requires another account able to replace directories in the shared location and filesystem reuse of a previously trusted </description>
-    </item>
-    <item>
-      <title>CVE-2026-144395: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144395-filelock-readwritelock-can-overwrite-victim-owne.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144395-filelock-readwritelock-can-overwrite-victim-owne.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:19:18 GMT</pubDate>
-      <description>Severity: medium. ## Impact
-
-On POSIX, another account with rename access in a shared, non-sticky lock directory can redirect a SQLite-backed `ReadWriteLock` operation to a file writable by the locking process. A cross-account overwrite was confirmed on Linux. The affected setup also required a vict</description>
     </item>
   </channel>
 </rss>

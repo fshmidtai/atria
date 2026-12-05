@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:18:38+00:00",
+  "generated_at": "2026-12-05T07:54:55+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -19,11 +19,11 @@
     },
     "by_topic": {
       "security": 55,
-      "ai": 36,
-      "dev": 35,
-      "science": 8,
-      "biz": 8,
-      "hardware": 8,
+      "dev": 36,
+      "ai": 35,
+      "science": 9,
+      "biz": 9,
+      "hardware": 7,
       "crypto": 3
     },
     "top_domains": [
@@ -38,6 +38,24 @@
     ]
   },
   "items": [
+    {
+      "uid": "cve:GHSA-9239-v992-p74f",
+      "source": "cve",
+      "title": "CVE-2026-140229: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+      "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
+      "ts": 1796429761.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nThe `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand `tar.t()`/`tar.x()` an archive can deny",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "science",
+        "security"
+      ],
+      "date": "2026-12-05"
+    },
     {
       "uid": "cve:GHSA-jjv7-h974-mjch",
       "source": "cve",
@@ -180,23 +198,6 @@
       "buzz": 1880,
       "topics": [
         "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-22wc-j8c9-7gxg",
-      "source": "cve",
-      "title": "CVE-2026-144395: filelock: ReadWriteLock can overwrite victim-owned files through a directory swap",
-      "url": "https://github.com/advisories/GHSA-22wc-j8c9-7gxg",
-      "ts": 1796422758.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: medium. ## Impact\n\nOn POSIX, another account with rename access in a shared, non-sticky lock directory can redirect a SQLite-backed `ReadWriteLock` operation to a file writable by the locking process. A cross-account overwrite was confirmed on Linux. The affected setup also required a victim-owned directory",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
         "security"
       ],
       "date": "2026-12-04"
@@ -593,6 +594,43 @@
       "date": "2026-12-04"
     },
     {
+      "uid": "rss:32abeccd9cd634",
+      "source": "rss",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "ts": 1796450122.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "biz"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:4a597a9aac73c9",
+      "source": "rss",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "ts": 1796449869.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.3)",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-05"
+    },
+    {
       "uid": "rss:ac906b9be65d44",
       "source": "rss",
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -696,7 +734,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -715,7 +753,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "dev",
         "security"
@@ -733,7 +771,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-[phone] (CVSS score: 7.5), has been",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -1086,7 +1124,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -1110,43 +1148,6 @@
       "topics": [
         "dev",
         "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "rss:b81d9e880c6da1",
-      "source": "rss",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "ts": 1796142705.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-[phone], allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "rss:04c77934206c56",
-      "source": "rss",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "ts": 1796139623.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "hardware"
       ],
       "date": "2026-12-01"
     }
