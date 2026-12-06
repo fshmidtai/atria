@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:16:15+00:00",
+  "generated_at": "2026-12-06T01:44:19+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,13 +18,13 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 55,
-      "dev": 36,
+      "security": 53,
+      "dev": 35,
       "ai": 35,
-      "science": 9,
-      "biz": 9,
-      "hardware": 7,
-      "crypto": 3
+      "science": 10,
+      "biz": 10,
+      "hardware": 6,
+      "crypto": 4
     },
     "top_domains": [
       [
@@ -49,7 +49,7 @@
       "author": "tar",
       "summary": "Severity: high. ### Summary\n\nThe `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand `tar.t()`/`tar.x()` an archive can deny",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "science",
         "security"
@@ -67,7 +67,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nA URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` ([san.go](https://github.com/istio/istio/blob/1.32.0/security/pkg/pki/util/san.go#L149-L194)) matched on the tag number alone, ignoring the ASN.1 class and the constru",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "science",
@@ -86,7 +86,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nIn ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry that is enrolled in a waypoint but resolves to no endpoints makes istiod panic with a nil pointer dereference while generating the waypoint's inbound clusters. Any user who can create a ServiceEntry in a namespace that uses a waypoi",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "science",
         "security"
@@ -104,7 +104,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nA discovery request with error_detail set (an xDS NACK) for a resource type the stream never subscribed to makes istiod dereference a nil pointer and exit. Both the state-of-the-world and delta ADS paths are affected. The plaintext xDS port 15010 requires no authentication, so any workl",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security"
@@ -122,7 +122,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nWhen Kubernetes Gateway API support is disabled (`PILOT_ENABLE_GATEWAY_API=false`), istiod can be made to panic with a nil pointer dereference through either of two paths:\n\n1. adding the `gateway.networking.k8s.io/gateway-name` label to an injected workload pod (panic while generating t",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "science",
@@ -141,7 +141,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nistiod's JWKS resolver reads remote JWKS and OpenID discovery HTTP responses with no size limit. A principal able to create or update a `RequestAuthentication` can point `jwksUri` (or `issuer`, for OpenID discovery) at an endpoint that returns an arbitrarily large response, causing isti",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
@@ -158,7 +158,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: medium. ### Summary\n\nIn ambient mode, `istiod` does not correctly convert the `trustDomains` and `notTrustDomains` source fields, or the `source.trustDomain` condition, of an `AuthorizationPolicy` into the policy that ztunnel enforces. As a result, a `DENY` rule that relies on them can have no effect, and a",
       "recipe": "gh_advisories",
-      "buzz": 1880,
+      "buzz": 1830,
       "topics": [
         "ai",
         "dev",
@@ -177,7 +177,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: medium. ### Summary\n\nIstio validation rejects the internal annotations `internal.istio.io/parent-namespace` and `internal.istio.io/parents` when users set them, but it does not reject `internal.istio.io/gateway-semantics` and `internal.istio.io/service-account-name`. A user who can create an Istio `Gateway`",
       "recipe": "gh_advisories",
-      "buzz": 1880,
+      "buzz": 1830,
       "topics": [
         "science",
         "security"
@@ -195,7 +195,7 @@
       "author": "filelock",
       "summary": "Severity: medium. ## Impact\n\nOn Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by `SoftFileLock` and `MarkerSoftFileLock`, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold",
       "recipe": "gh_advisories",
-      "buzz": 1880,
+      "buzz": 1830,
       "topics": [
         "dev",
         "security"
@@ -213,7 +213,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a shared strict-lock claims directory can delay a later `StrictSoftFileLock` acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition.\n\n## Affected",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "biz",
@@ -232,7 +232,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn POSIX, another account with write access to the parent directory of a SQLite lock database can make `ReadWriteLock` initialization and acquisition run past their requested timeout, even when the lock is free. `AsyncReadWriteLock` constructs the same backend on the event-loop thread, so",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "biz",
@@ -251,7 +251,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Windows, another local account with read access to a SQLite lock database can delay cancellation of an `AsyncReadWriteLock` acquisition. The task and application shutdown can wait past the task deadline, up to the lock's own timeout. Older databases and deliberately shared databases ma",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
@@ -271,7 +271,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nA Linux user namespace can report the same overflow UID for unrelated host accounts. When the namespace shares a sticky lock directory with the host, `SoftReadWriteLock` can accept another account's protocol tree as trusted and admit a reader while a writer holds the lock.\n\n## Affected ve",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "science",
@@ -290,7 +290,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nIn a group-writable directory without the sticky bit, `StrictSoftFileLock` can mistake an unrelated directory owned by the locking account for its coordination directory. It can change that directory's permissions and create a claims directory inside it, disrupting access for other users.",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
@@ -309,7 +309,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nA `ReadWriteLock` database can retain an untrusted SQLite journal after its directory changes from shared to private. Opening the database can delete an unrelated file that the locking account has permission to read and remove. Changing directory permissions does not remove existing journ",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
@@ -328,7 +328,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nA `SoftReadWriteLock` heartbeat can overwrite the beginning of an unrelated file with holder-record data. This requires a shared directory where another account can rename entries and a filesystem that reuses inode numbers. The overwrite was confirmed on ext4.\n\n## Affected versions and fi",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -345,7 +345,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nDuring stale-marker recovery, `SoftFileLock` can admit two holders if another account can create entries in a shared sticky lock directory. This requires a POSIX filesystem that supports atomic name exchange. An affected caller can enter a critical section while its peer still holds the l",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -362,7 +362,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn POSIX filesystems with atomic name exchange, `SoftFileLock` can misidentify an active recovery record as abandoned. If another local account can create markers in the shared sticky lock directory, racing recoveries can let two holders enter the same critical section.\n\n## Affected versi",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "security"
@@ -380,7 +380,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nTwo `ReadWriteLock` callers can both enter write critical sections if another account can modify their shared SQLite lock database. The overlap can occur when the database changes to write-ahead logging (WAL) while acquisition is waiting.\n\n## Affected versions and fix\n\nThe confirmed affec",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
@@ -400,7 +400,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nAn account with write access to a `SoftReadWriteLock` generation directory can keep an acquisition scanning beyond its timeout and consume CPU. The overrun was confirmed during write acquisition.\n\n## Affected versions and fix\n\nThe confirmed affected version is 4.2.12. Upgrade to filelock",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "science",
         "biz",
@@ -420,7 +420,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nTwo `ReadWriteLock` callers can both acquire a write lock if the shared SQLite database advertises a write format that SQLite treats as read-only. Another account needs write access to the lock database.\n\n## Affected versions and fix\n\nThe confirmed affected version is 4.2.12. Upgrade to f",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "security"
@@ -438,7 +438,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Linux, a soft lock can mistake a live holder for a stale one when the locking processes see a `/proc` mount from a different PID namespace. If the same numeric PID identifies an unrelated process in that namespace, changes to that process can allow two holders into the protected sectio",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "science",
@@ -457,7 +457,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects `SoftFileLock`, `MarkerSoftFileLock` and `SoftFileLease` when another process holds a read-handle opportunistic lock on the stale marker.\n\n## A",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "biz",
         "security"
@@ -475,7 +475,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Unix, temporary-directory exhaustion during filelock import can disable a safeguard in `StrictSoftFileLock` publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confirmed case involv",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "security"
@@ -493,7 +493,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to an idle `StrictSoftFileLock` sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during a nonblocking",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
@@ -513,7 +513,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn POSIX, a new `StrictSoftFileLock` sentinel can inherit group or other write permission. An account with that access can change the sentinel so that a `SoftFileLock` client enters the protected section while the strict lock remains held. This affects applications sharing a path between",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
@@ -532,7 +532,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nAn async lock can lose mutual exclusion after executor submission raises during release. A thread pool may already have queued the release. If the application reuses the same lock instance, that release can run during a later hold and allow another process to enter. On Linux, a local acco",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "security"
@@ -550,7 +550,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn POSIX, `SoftReadWriteLock` can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently without a comp",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "security"
@@ -568,7 +568,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn POSIX, a `StrictSoftFileLock` holder and a soft-lock client using the same path could both enter their critical sections if another account owned the sentinel in a shared sticky directory. This compromises mutual exclusion during a mixed-client migration. The report established overlap",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -585,13 +585,51 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Linux, two processes can both hold a `SoftReadWriteLock` write lock after its protocol directory is removed while a lock instance remains alive. This requires another account able to replace directories in the shared location and filesystem reuse of a previously trusted inode number. T",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
       "date": "2026-12-04"
+    },
+    {
+      "uid": "rss:4344bed04501ab",
+      "source": "rss",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "ts": 1796494350.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:25afddad7a3256",
+      "source": "rss",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "ts": 1796491733.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "biz"
+      ],
+      "date": "2026-12-05"
     },
     {
       "uid": "rss:d316b53bdc3a96",
@@ -1109,45 +1147,6 @@
       "topics": [
         "ai",
         "security"
-      ],
-      "date": "2026-12-02"
-    },
-    {
-      "uid": "rss:d9603825920d4b",
-      "source": "rss",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "ts": 1796211000.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-02"
-    },
-    {
-      "uid": "rss:4fbf7d425aa49f",
-      "source": "rss",
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "ts": 1796203577.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
       ],
       "date": "2026-12-02"
     }

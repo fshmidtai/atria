@@ -5,7 +5,21 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:16:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:44:19 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
+      <link>https://cveradar-ah3.pages.dev/item/openai-and-anthropic-confirm-internet-cryptography-weaknesses-fo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/openai-and-anthropic-confirm-internet-cryptography-weaknesses-fo.html</guid>
+      <pubDate>Sat, 05 Dec 2026 18:12:30 GMT</pubDate>
+      <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. "The weakness</description>
+    </item>
+    <item>
+      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+      <link>https://cveradar-ah3.pages.dev/item/fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-a.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-a.html</guid>
+      <pubDate>Sat, 05 Dec 2026 17:28:53 GMT</pubDate>
+      <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom</description>
+    </item>
     <item>
       <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
       <link>https://cveradar-ah3.pages.dev/item/google-chrome-to-distrust-p-256-ca-keys-in-march-2027-amid-growi.html</link>
@@ -266,24 +280,6 @@ On Linux, a soft lock can mistake a live holder for a stale one when the locking
       <description>Severity: low. ## Impact
 
 On Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects `SoftFileLock`, `MarkerSoftFileLock` and `SoftFileLease` when another process holds a read-handle opportunistic lock on the stal</description>
-    </item>
-    <item>
-      <title>CVE-2026-144388: filelock: Temporary-directory exhaustion can expose files through strict lock publication</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144388-filelock-temporary-directory-exhaustion-can-expo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144388-filelock-temporary-directory-exhaustion-can-expo.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:22:32 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On Unix, temporary-directory exhaustion during filelock import can disable a safeguard in `StrictSoftFileLock` publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confir</description>
-    </item>
-    <item>
-      <title>CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144392-filelock-read-only-oplock-can-hold-strict-lock-a.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144392-filelock-read-only-oplock-can-hold-strict-lock-a.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:22:02 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On Windows, a local account with read access to an idle `StrictSoftFileLock` sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during</description>
     </item>
   </channel>
 </rss>

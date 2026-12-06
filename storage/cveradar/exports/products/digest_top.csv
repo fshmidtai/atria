@@ -1,34 +1,36 @@
 uid,source,title,url,buzz,date,topics
-cve:GHSA-9239-v992-p74f,cve,CVE-2026-140229: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio,https://github.com/advisories/GHSA-9239-v992-p74f,3580,2026-12-05,science|security
-cve:GHSA-jjv7-h974-mjch,cve,CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer,https://github.com/advisories/GHSA-jjv7-h974-mjch,3580,2026-12-04,dev|science|security
-cve:GHSA-g435-phf9-7g5m,cve,CVE-2026-145371: Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint,https://github.com/advisories/GHSA-g435-phf9-7g5m,3580,2026-12-04,science|security
-cve:GHSA-r567-vfff-9c27,cve,CVE-2026-145368: Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type,https://github.com/advisories/GHSA-r567-vfff-9c27,3580,2026-12-04,ai|security
-cve:GHSA-vwc3-94w5-r373,cve,CVE-2026-145372: istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled,https://github.com/advisories/GHSA-vwc3-94w5-r373,3580,2026-12-04,dev|science|security
-cve:GHSA-7vw6-2xxx-fch6,cve,CVE-2026-145370: Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`,https://github.com/advisories/GHSA-7vw6-2xxx-fch6,3580,2026-12-04,security
-cve:GHSA-2crx-44xc-8wq7,cve,CVE-2026-145367: Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions,https://github.com/advisories/GHSA-2crx-44xc-8wq7,1880,2026-12-04,ai|dev|security
-cve:GHSA-94hp-7c48-x2x3,cve,CVE-2026-145369: Istio Gateway can bypass strict gateway merging via internal annotations,https://github.com/advisories/GHSA-94hp-7c48-x2x3,1880,2026-12-04,science|security
-cve:GHSA-fmp2-7mgr-gp5h,cve,CVE-2026-144334: filelock: Planted Windows path prevents private soft-lock recovery,https://github.com/advisories/GHSA-fmp2-7mgr-gp5h,1880,2026-12-04,dev|security
-cve:GHSA-jcqr-c9r9-vgjh,cve,CVE-2026-144342: filelock: Read-only local account can stall strict lock acquisition on Windows,https://github.com/advisories/GHSA-jcqr-c9r9-vgjh,780,2026-12-04,ai|biz|security
-cve:GHSA-5qxg-3g64-7g62,cve,CVE-2026-144338: filelock: Shared-directory entries delay read-write locks beyond timeout,https://github.com/advisories/GHSA-5qxg-3g64-7g62,780,2026-12-04,dev|biz|security
-cve:GHSA-x9cq-qqfm-8972,cve,CVE-2026-144341: filelock: Readable database oplock delays async cancellation on Windows,https://github.com/advisories/GHSA-x9cq-qqfm-8972,780,2026-12-04,ai|dev|biz|security
-cve:GHSA-7mx6-8qvh-pvc4,cve,CVE-2026-144382: filelock: Linux overflow UID can admit attacker-owned lock trees,https://github.com/advisories/GHSA-7mx6-8qvh-pvc4,780,2026-12-04,dev|science|security
-cve:GHSA-gqj6-5294-r46r,cve,CVE-2026-144381: filelock: Strict soft lock can chmod unrelated directory,https://github.com/advisories/GHSA-gqj6-5294-r46r,780,2026-12-04,ai|dev|security
-cve:GHSA-hjx8-83j4-9x3q,cve,CVE-2026-144353: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal,https://github.com/advisories/GHSA-hjx8-83j4-9x3q,780,2026-12-04,ai|dev|security
-cve:GHSA-x3f4-g3q6-f985,cve,CVE-2026-144386: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse,https://github.com/advisories/GHSA-x3f4-g3q6-f985,780,2026-12-04,security
-cve:GHSA-69rv-9gxw-r2jh,cve,CVE-2026-144351: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record,https://github.com/advisories/GHSA-69rv-9gxw-r2jh,780,2026-12-04,security
-cve:GHSA-gvhc-qmqx-22pq,cve,CVE-2026-144350: filelock: SoftFileLock recovery can admit two holders through a live break name,https://github.com/advisories/GHSA-gvhc-qmqx-22pq,780,2026-12-04,dev|security
-cve:GHSA-vggp-mrgc-7g8j,cve,CVE-2026-144385: filelock: ReadWriteLock write holds overlap after WAL header race,https://github.com/advisories/GHSA-vggp-mrgc-7g8j,780,2026-12-04,ai|dev|biz|security
-cve:GHSA-j77v-qg7h-37qr,cve,CVE-2026-144387: filelock: SoftReadWriteLock timeout overrun on growing generation log,https://github.com/advisories/GHSA-j77v-qg7h-37qr,780,2026-12-04,science|biz|security|hardware
-cve:GHSA-v72p-9mx4-gh3c,cve,CVE-2026-144352: filelock: ReadWriteLock write holds overlap on read-only SQLite header,https://github.com/advisories/GHSA-v72p-9mx4-gh3c,780,2026-12-04,dev|security
-cve:GHSA-h4mc-mqxc-5vrm,cve,CVE-2026-144384: filelock: Soft locks admit overlapping holders with a foreign procfs mount,https://github.com/advisories/GHSA-h4mc-mqxc-5vrm,780,2026-12-04,dev|science|security
-cve:GHSA-6hxh-7x44-pwfg,cve,CVE-2026-144389: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout,https://github.com/advisories/GHSA-6hxh-7x44-pwfg,780,2026-12-04,biz|security
-cve:GHSA-8f2v-28m2-26xx,cve,CVE-2026-144388: filelock: Temporary-directory exhaustion can expose files through strict lock publication,https://github.com/advisories/GHSA-8f2v-28m2-26xx,780,2026-12-04,ai|security
-cve:GHSA-f37p-fqrx-f498,cve,CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout,https://github.com/advisories/GHSA-f37p-fqrx-f498,780,2026-12-04,ai|dev|biz|security
-cve:GHSA-q5j8-xrw5-8mhf,cve,CVE-2026-144391: filelock: Writable strict sentinel can admit a soft lock beside its holder,https://github.com/advisories/GHSA-q5j8-xrw5-8mhf,780,2026-12-04,ai|dev|security
-cve:GHSA-8gxc-gmm5-cjc4,cve,CVE-2026-144383: filelock: Failed async release can unlock under a later holder,https://github.com/advisories/GHSA-8gxc-gmm5-cjc4,780,2026-12-04,ai|security
-cve:GHSA-jw9g-h6rh-jp8v,cve,CVE-2026-144393: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree,https://github.com/advisories/GHSA-jw9g-h6rh-jp8v,780,2026-12-04,dev|security
-cve:GHSA-6w8w-m5rc-xhvp,cve,CVE-2026-144403: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal,https://github.com/advisories/GHSA-6w8w-m5rc-xhvp,780,2026-12-04,security
-cve:GHSA-fff3-xpx8-wvvv,cve,CVE-2026-144394: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse,https://github.com/advisories/GHSA-fff3-xpx8-wvvv,780,2026-12-04,ai|dev|security
+cve:GHSA-9239-v992-p74f,cve,CVE-2026-140229: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio,https://github.com/advisories/GHSA-9239-v992-p74f,3530,2026-12-05,science|security
+cve:GHSA-jjv7-h974-mjch,cve,CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer,https://github.com/advisories/GHSA-jjv7-h974-mjch,3530,2026-12-04,dev|science|security
+cve:GHSA-g435-phf9-7g5m,cve,CVE-2026-145371: Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint,https://github.com/advisories/GHSA-g435-phf9-7g5m,3530,2026-12-04,science|security
+cve:GHSA-r567-vfff-9c27,cve,CVE-2026-145368: Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type,https://github.com/advisories/GHSA-r567-vfff-9c27,3530,2026-12-04,ai|security
+cve:GHSA-vwc3-94w5-r373,cve,CVE-2026-145372: istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled,https://github.com/advisories/GHSA-vwc3-94w5-r373,3530,2026-12-04,dev|science|security
+cve:GHSA-7vw6-2xxx-fch6,cve,CVE-2026-145370: Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`,https://github.com/advisories/GHSA-7vw6-2xxx-fch6,3530,2026-12-04,security
+cve:GHSA-2crx-44xc-8wq7,cve,CVE-2026-145367: Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions,https://github.com/advisories/GHSA-2crx-44xc-8wq7,1830,2026-12-04,ai|dev|security
+cve:GHSA-94hp-7c48-x2x3,cve,CVE-2026-145369: Istio Gateway can bypass strict gateway merging via internal annotations,https://github.com/advisories/GHSA-94hp-7c48-x2x3,1830,2026-12-04,science|security
+cve:GHSA-fmp2-7mgr-gp5h,cve,CVE-2026-144334: filelock: Planted Windows path prevents private soft-lock recovery,https://github.com/advisories/GHSA-fmp2-7mgr-gp5h,1830,2026-12-04,dev|security
+cve:GHSA-jcqr-c9r9-vgjh,cve,CVE-2026-144342: filelock: Read-only local account can stall strict lock acquisition on Windows,https://github.com/advisories/GHSA-jcqr-c9r9-vgjh,730,2026-12-04,ai|biz|security
+cve:GHSA-5qxg-3g64-7g62,cve,CVE-2026-144338: filelock: Shared-directory entries delay read-write locks beyond timeout,https://github.com/advisories/GHSA-5qxg-3g64-7g62,730,2026-12-04,dev|biz|security
+cve:GHSA-x9cq-qqfm-8972,cve,CVE-2026-144341: filelock: Readable database oplock delays async cancellation on Windows,https://github.com/advisories/GHSA-x9cq-qqfm-8972,730,2026-12-04,ai|dev|biz|security
+cve:GHSA-7mx6-8qvh-pvc4,cve,CVE-2026-144382: filelock: Linux overflow UID can admit attacker-owned lock trees,https://github.com/advisories/GHSA-7mx6-8qvh-pvc4,730,2026-12-04,dev|science|security
+cve:GHSA-gqj6-5294-r46r,cve,CVE-2026-144381: filelock: Strict soft lock can chmod unrelated directory,https://github.com/advisories/GHSA-gqj6-5294-r46r,730,2026-12-04,ai|dev|security
+cve:GHSA-hjx8-83j4-9x3q,cve,CVE-2026-144353: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal,https://github.com/advisories/GHSA-hjx8-83j4-9x3q,730,2026-12-04,ai|dev|security
+cve:GHSA-x3f4-g3q6-f985,cve,CVE-2026-144386: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse,https://github.com/advisories/GHSA-x3f4-g3q6-f985,730,2026-12-04,security
+cve:GHSA-69rv-9gxw-r2jh,cve,CVE-2026-144351: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record,https://github.com/advisories/GHSA-69rv-9gxw-r2jh,730,2026-12-04,security
+cve:GHSA-gvhc-qmqx-22pq,cve,CVE-2026-144350: filelock: SoftFileLock recovery can admit two holders through a live break name,https://github.com/advisories/GHSA-gvhc-qmqx-22pq,730,2026-12-04,dev|security
+cve:GHSA-vggp-mrgc-7g8j,cve,CVE-2026-144385: filelock: ReadWriteLock write holds overlap after WAL header race,https://github.com/advisories/GHSA-vggp-mrgc-7g8j,730,2026-12-04,ai|dev|biz|security
+cve:GHSA-j77v-qg7h-37qr,cve,CVE-2026-144387: filelock: SoftReadWriteLock timeout overrun on growing generation log,https://github.com/advisories/GHSA-j77v-qg7h-37qr,730,2026-12-04,science|biz|security|hardware
+cve:GHSA-v72p-9mx4-gh3c,cve,CVE-2026-144352: filelock: ReadWriteLock write holds overlap on read-only SQLite header,https://github.com/advisories/GHSA-v72p-9mx4-gh3c,730,2026-12-04,dev|security
+cve:GHSA-h4mc-mqxc-5vrm,cve,CVE-2026-144384: filelock: Soft locks admit overlapping holders with a foreign procfs mount,https://github.com/advisories/GHSA-h4mc-mqxc-5vrm,730,2026-12-04,dev|science|security
+cve:GHSA-6hxh-7x44-pwfg,cve,CVE-2026-144389: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout,https://github.com/advisories/GHSA-6hxh-7x44-pwfg,730,2026-12-04,biz|security
+cve:GHSA-8f2v-28m2-26xx,cve,CVE-2026-144388: filelock: Temporary-directory exhaustion can expose files through strict lock publication,https://github.com/advisories/GHSA-8f2v-28m2-26xx,730,2026-12-04,ai|security
+cve:GHSA-f37p-fqrx-f498,cve,CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout,https://github.com/advisories/GHSA-f37p-fqrx-f498,730,2026-12-04,ai|dev|biz|security
+cve:GHSA-q5j8-xrw5-8mhf,cve,CVE-2026-144391: filelock: Writable strict sentinel can admit a soft lock beside its holder,https://github.com/advisories/GHSA-q5j8-xrw5-8mhf,730,2026-12-04,ai|dev|security
+cve:GHSA-8gxc-gmm5-cjc4,cve,CVE-2026-144383: filelock: Failed async release can unlock under a later holder,https://github.com/advisories/GHSA-8gxc-gmm5-cjc4,730,2026-12-04,ai|security
+cve:GHSA-jw9g-h6rh-jp8v,cve,CVE-2026-144393: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree,https://github.com/advisories/GHSA-jw9g-h6rh-jp8v,730,2026-12-04,dev|security
+cve:GHSA-6w8w-m5rc-xhvp,cve,CVE-2026-144403: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal,https://github.com/advisories/GHSA-6w8w-m5rc-xhvp,730,2026-12-04,security
+cve:GHSA-fff3-xpx8-wvvv,cve,CVE-2026-144394: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse,https://github.com/advisories/GHSA-fff3-xpx8-wvvv,730,2026-12-04,ai|dev|security
+rss:4344bed04501ab,rss,OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing,https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html,80,2026-12-05,ai|crypto|science
+rss:25afddad7a3256,rss,FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure,https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html,80,2026-12-05,ai|dev|biz
 rss:d316b53bdc3a96,rss,Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns,https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html,80,2026-12-05,ai|dev|crypto
 rss:0f0dd34bd11ec6,rss,The State of Cybersecurity in the Age of AI,https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html,80,2026-12-05,ai|dev|security
 rss:e1679672df836b,rss,Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks,https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html,80,2026-12-05,dev|security|hardware
@@ -47,5 +49,3 @@ rss:70b6e59aeb8d1f,rss,Critical CODESYS Flaw Lets Hackers Take Over Industrial C
 rss:d2ba7c15056120,rss,8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware,https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html,30,2026-12-03,ai|dev|security
 rss:c40fd3a553a867,rss,Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware,https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html,30,2026-12-03,ai|dev|crypto|security|hardware
 rss:0a6803ffcc67b3,rss,Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension,https://thehackernews.com/2026/12/lunex-stealer-targets-european.html,30,2026-12-03,ai|security
-rss:3acda164699b2d,rss,"How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html,30,2026-12-03,ai|security
-rss:f4b64695140760,rss,"Patches Take Weeks, Here's What to Do Until Then",https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html,30,2026-12-03,ai|biz|security
