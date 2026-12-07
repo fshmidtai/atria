@@ -5,7 +5,28 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:49:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:22:56 GMT</lastBuildDate>
+    <item>
+      <title>New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</title>
+      <link>https://sentinel-post.pages.dev/item/new-microsoft-exchange-zero-day-cve-2026-145693-under-active-att.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-microsoft-exchange-zero-day-cve-2026-145693-under-active-att.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:16:21 GMT</pubDate>
+      <description>Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other inte</description>
+    </item>
+    <item>
+      <title>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned</title>
+      <link>https://sentinel-post.pages.dev/item/apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-.html</guid>
+      <pubDate>Mon, 07 Dec 2026 05:42:14 GMT</pubDate>
+      <description>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.8. It has been described as a case of improper authentica</description>
+    </item>
+    <item>
+      <title>mosyahi/mydevice</title>
+      <link>https://sentinel-post.pages.dev/item/mosyahi-mydevice.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/mosyahi-mydevice.html</guid>
+      <pubDate>Sat, 05 Dec 2026 20:19:41 GMT</pubDate>
+      <description>Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust &amp; Tauri v2</description>
+    </item>
     <item>
       <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
       <link>https://sentinel-post.pages.dev/item/openai-and-anthropic-confirm-internet-cryptography-weaknesses-fo.html</link>
@@ -237,45 +258,6 @@ During stale-marker recovery, `SoftFileLock` can admit two holders if another ac
 On POSIX filesystems with atomic name exchange, `SoftFileLock` can misidentify an active recovery record as abandoned. If another local account can create markers in the shared sticky lock directory, racing recoveries can let two holders enter the same critical section.
 
 ##</description>
-    </item>
-    <item>
-      <title>CVE-2026-144385: filelock: ReadWriteLock write holds overlap after WAL header race</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144385-filelock-readwritelock-write-holds-overlap-after.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144385-filelock-readwritelock-write-holds-overlap-after.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:41:08 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-Two `ReadWriteLock` callers can both enter write critical sections if another account can modify their shared SQLite lock database. The overlap can occur when the database changes to write-ahead logging (WAL) while acquisition is waiting.
-
-## Affected versions and fix
-
-The </description>
-    </item>
-    <item>
-      <title>CVE-2026-144387: filelock: SoftReadWriteLock timeout overrun on growing generation log</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144387-filelock-softreadwritelock-timeout-overrun-on-gr.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144387-filelock-softreadwritelock-timeout-overrun-on-gr.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:40:47 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-An account with write access to a `SoftReadWriteLock` generation directory can keep an acquisition scanning beyond its timeout and consume CPU. The overrun was confirmed during write acquisition.
-
-## Affected versions and fix
-
-The confirmed affected version is 4.2.12. Upgra</description>
-    </item>
-    <item>
-      <title>CVE-2026-144352: filelock: ReadWriteLock write holds overlap on read-only SQLite header</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-144352-filelock-readwritelock-write-holds-overlap-on-re.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-144352-filelock-readwritelock-write-holds-overlap-on-re.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:40:23 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-Two `ReadWriteLock` callers can both acquire a write lock if the shared SQLite database advertises a write format that SQLite treats as read-only. Another account needs write access to the lock database.
-
-## Affected versions and fix
-
-The confirmed affected version is 4.2.1</description>
     </item>
   </channel>
 </rss>

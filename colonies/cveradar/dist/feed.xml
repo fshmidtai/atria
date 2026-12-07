@@ -5,7 +5,21 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:48:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:22:27 GMT</lastBuildDate>
+    <item>
+      <title>New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</title>
+      <link>https://cveradar-ah3.pages.dev/item/new-microsoft-exchange-zero-day-cve-2026-145693-under-active-att.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-microsoft-exchange-zero-day-cve-2026-145693-under-active-att.html</guid>
+      <pubDate>Mon, 07 Dec 2026 06:16:21 GMT</pubDate>
+      <description>Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other inte</description>
+    </item>
+    <item>
+      <title>Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned</title>
+      <link>https://cveradar-ah3.pages.dev/item/apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-.html</guid>
+      <pubDate>Mon, 07 Dec 2026 05:42:14 GMT</pubDate>
+      <description>Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.8. It has been described as a case of improper authentica</description>
+    </item>
     <item>
       <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
       <link>https://cveradar-ah3.pages.dev/item/openai-and-anthropic-confirm-internet-cryptography-weaknesses-fo.html</link>
@@ -262,24 +276,6 @@ Two `ReadWriteLock` callers can both acquire a write lock if the shared SQLite d
 ## Affected versions and fix
 
 The confirmed affected version is 4.2.1</description>
-    </item>
-    <item>
-      <title>CVE-2026-144384: filelock: Soft locks admit overlapping holders with a foreign procfs mount</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144384-filelock-soft-locks-admit-overlapping-holders-wi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144384-filelock-soft-locks-admit-overlapping-holders-wi.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:39:17 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On Linux, a soft lock can mistake a live holder for a stale one when the locking processes see a `/proc` mount from a different PID namespace. If the same numeric PID identifies an unrelated process in that namespace, changes to that process can allow two holders into the p</description>
-    </item>
-    <item>
-      <title>CVE-2026-144389: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144389-filelock-windows-read-handle-oplock-holds-stale-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144389-filelock-windows-read-handle-oplock-holds-stale-.html</guid>
-      <pubDate>Fri, 04 Dec 2026 22:38:32 GMT</pubDate>
-      <description>Severity: low. ## Impact
-
-On Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects `SoftFileLock`, `MarkerSoftFileLock` and `SoftFileLease` when another process holds a read-handle opportunistic lock on the stal</description>
     </item>
   </channel>
 </rss>
