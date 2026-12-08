@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:08:34+00:00",
+  "generated_at": "2026-12-08T15:35:25+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 144,
+    "items": 146,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 25,
-      "rss": 49
+      "github": 26,
+      "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 25,
-      "krebs": 10,
-      "schneier": 9
+      "github_sec": 26,
+      "schneier": 10,
+      "krebs": 10
     },
     "by_topic": {
-      "security": 115,
-      "ai": 73,
-      "dev": 65,
-      "hardware": 23,
-      "crypto": 13,
-      "biz": 13,
+      "security": 114,
+      "ai": 74,
+      "dev": 67,
+      "hardware": 25,
+      "crypto": 12,
+      "biz": 12,
       "science": 12
     },
     "top_domains": [
       [
         "github.com",
-        57
+        58
       ],
       [
         "thehackernews.com",
@@ -49,7 +49,7 @@
       ],
       [
         "schneier.com",
-        9
+        10
       ],
       [
         "news.ycombinator.com",
@@ -486,6 +486,23 @@
       "date": "2026-12-07"
     },
     {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-5qxq-cgm8-6j7r",
       "source": "cve",
       "title": "CVE-2026-140119: node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
@@ -496,7 +513,7 @@
       "author": "tar",
       "summary": "Severity: high. ## Summary\n\nnode-tar's default asynchronous extractor (`tar.extract({file})` and the `Unpack` stream) serializes overlapping filesystem operations through a `PathReservations` system. For a symbolic-link or hardlink entry, the filesystem check reserves both the entry path and its link target (`entry",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security"
@@ -514,28 +531,11 @@
       "author": "tar",
       "summary": "Severity: high. ## Summary\n`tar`'s asynchronous extract path (`tar.x`, `tar.extract`, `new Unpack()`) runs an uncapped, quadratic `PathReservations.getDirs()` over `entry.linkpath`. An attacker who supplies a tar archive with a deeply-nested link target (delivered via a GNU `'K'` long-linkpath meta entry, bounded o",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
       "date": "2026-12-07"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "cve:GHSA-9239-v992-p74f",
@@ -1333,12 +1333,12 @@
       "title": "hyscaler/HyScribe",
       "url": "https://github.com/hyscaler/HyScribe",
       "ts": 1795580911.0,
-      "points": 836,
-      "comments": 28,
+      "points": 850,
+      "comments": 29,
       "author": "hyscaler",
       "summary": "HyScribe: Drop-in WordPress Rust replacement",
       "recipe": "github_sec",
-      "buzz": 920,
+      "buzz": 937,
       "topics": [
         "dev"
       ],
@@ -1423,10 +1423,10 @@
       "title": "mogons/post-quantum-cryptography-rs",
       "url": "https://github.com/mogons/post-quantum-cryptography-rs",
       "ts": 1796469647.0,
-      "points": 194,
-      "comments": 93,
+      "points": 211,
+      "comments": 94,
       "author": "mogons",
-      "summary": "Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
+      "summary": "Post Quantum Engineer, Developer, Quantum Resistance. Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
       "recipe": "github_sec",
       "buzz": 503,
       "topics": [
@@ -1443,12 +1443,12 @@
       "title": "DrCintas/quantum-safe",
       "url": "https://github.com/DrCintas/quantum-safe",
       "ts": 1796445814.0,
-      "points": 234,
-      "comments": 42,
+      "points": 270,
+      "comments": 47,
       "author": "DrCintas",
       "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
       "recipe": "github_sec",
-      "buzz": 390,
+      "buzz": 421,
       "topics": [
         "ai",
         "crypto",
@@ -1462,12 +1462,12 @@
       "title": "Mingo07-dev/Clean_your_phone",
       "url": "https://github.com/Mingo07-dev/Clean_your_phone",
       "ts": 1795989965.0,
-      "points": 229,
-      "comments": 14,
+      "points": 237,
+      "comments": 15,
       "author": "Mingo07-dev",
       "summary": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
       "recipe": "github_sec",
-      "buzz": 271,
+      "buzz": 282,
       "topics": [
         "ai",
         "dev",
@@ -1512,6 +1512,24 @@
       "date": "2026-11-27"
     },
     {
+      "uid": "gh:bts-io/codehawk",
+      "source": "github",
+      "title": "bts-io/codehawk",
+      "url": "https://github.com/bts-io/codehawk",
+      "ts": 1796142181.0,
+      "points": 93,
+      "comments": 22,
+      "author": "bts-io",
+      "summary": "Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own model key.",
+      "recipe": "github_sec",
+      "buzz": 169,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-01"
+    },
+    {
       "uid": "gh:kolline17-cell/noid-privacy-hardening-tool",
       "source": "github",
       "title": "kolline17-cell/noid-privacy-hardening-tool",
@@ -1529,35 +1547,17 @@
       "date": "2026-11-26"
     },
     {
-      "uid": "gh:bts-io/codehawk",
-      "source": "github",
-      "title": "bts-io/codehawk",
-      "url": "https://github.com/bts-io/codehawk",
-      "ts": 1796142181.0,
-      "points": 77,
-      "comments": 18,
-      "author": "bts-io",
-      "summary": "Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own model key.",
-      "recipe": "github_sec",
-      "buzz": 141,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-01"
-    },
-    {
       "uid": "gh:svespalec/OutsideIn",
       "source": "github",
       "title": "svespalec/OutsideIn",
       "url": "https://github.com/svespalec/OutsideIn",
       "ts": 1795662251.0,
-      "points": 94,
+      "points": 95,
       "comments": 13,
       "author": "svespalec",
       "summary": "PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process without a driver",
       "recipe": "github_sec",
-      "buzz": 133,
+      "buzz": 134,
       "topics": [
         "dev"
       ],
@@ -1569,12 +1569,12 @@
       "title": "mroyyan/josjis",
       "url": "https://github.com/mroyyan/josjis",
       "ts": 1796116891.0,
-      "points": 84,
+      "points": 85,
       "comments": 12,
       "author": "mroyyan",
       "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
       "recipe": "github_sec",
-      "buzz": 130,
+      "buzz": 121,
       "topics": [
         "dev",
         "security",
@@ -1588,12 +1588,12 @@
       "title": "441777523/gemini-local-master-hub",
       "url": "https://github.com/441777523/gemini-local-master-hub",
       "ts": 1796189331.0,
-      "points": 71,
+      "points": 77,
       "comments": 9,
       "author": "441777523",
       "summary": "Cross-platform (Win/macOS/Linux) MCP hub (48 tools): Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatch, dual-stack browser, WinRT OCR & fuzzy edits.",
       "recipe": "github_sec",
-      "buzz": 108,
+      "buzz": 114,
       "topics": [
         "ai"
       ],
@@ -1617,6 +1617,24 @@
       "date": "2026-11-27"
     },
     {
+      "uid": "gh:Raven-Gt/ai-agent-attack-signatures",
+      "source": "github",
+      "title": "Raven-Gt/ai-agent-attack-signatures",
+      "url": "https://github.com/Raven-Gt/ai-agent-attack-signatures",
+      "ts": 1795700698.0,
+      "points": 59,
+      "comments": 14,
+      "author": "Raven-Gt",
+      "summary": "Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 frameworks; only 10 leave an attributable fingerprint on the target side.",
+      "recipe": "github_sec",
+      "buzz": 101,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-11-26"
+    },
+    {
       "uid": "gh:tornikeo/declaude",
       "source": "github",
       "title": "tornikeo/declaude",
@@ -1635,35 +1653,17 @@
       "date": "2026-11-28"
     },
     {
-      "uid": "gh:Raven-Gt/ai-agent-attack-signatures",
-      "source": "github",
-      "title": "Raven-Gt/ai-agent-attack-signatures",
-      "url": "https://github.com/Raven-Gt/ai-agent-attack-signatures",
-      "ts": 1795700698.0,
-      "points": 57,
-      "comments": 14,
-      "author": "Raven-Gt",
-      "summary": "Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 frameworks; only 10 leave an attributable fingerprint on the target side.",
-      "recipe": "github_sec",
-      "buzz": 99,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-11-26"
-    },
-    {
       "uid": "gh:mosyahi/mydevice",
       "source": "github",
       "title": "mosyahi/mydevice",
       "url": "https://github.com/mosyahi/mydevice",
       "ts": 1796501981.0,
-      "points": 50,
+      "points": 61,
       "comments": 3,
       "author": "mosyahi",
       "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
       "recipe": "github_sec",
-      "buzz": 89,
+      "buzz": 100,
       "topics": [
         "ai",
         "dev",
@@ -1672,45 +1672,150 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "gh:stephenjc0/Schemagate",
-      "source": "github",
-      "title": "stephenjc0/Schemagate",
-      "url": "https://github.com/stephenjc0/Schemagate",
-      "ts": 1796138422.0,
-      "points": 38,
-      "comments": 12,
-      "author": "stephenjc0",
-      "summary": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
-      "recipe": "github_sec",
-      "buzz": 84,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "rss:58e61b4783c908",
+      "uid": "rss:225a87039ea6f2",
       "source": "rss",
-      "title": "Privacy Violations in LLMs",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "ts": 1796645006.0,
+      "title": "What Apple Knows About Its Users",
+      "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+      "ts": 1796731705.0,
       "points": 0,
       "comments": 0,
       "author": "Bruce Schneier",
-      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p> <blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures",
+      "summary": "<p><a href=\"https://8rank.ai/game/apple-intelligence-personal-knowledge-graph\">Interesting</a>:</p> <blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, wha",
       "recipe": "schneier",
       "buzz": 80,
       "topics": [
         "ai",
-        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:aa264be3daeb3f",
+      "source": "rss",
+      "title": "Will AI Break Cryptography This Week?",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "ts": 1796697873.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.sl",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "ai",
         "crypto",
         "security"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:6a7324ef5546a3",
+      "source": "rss",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "ts": 1796729986.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:fd8e8fc6f008be",
+      "source": "rss",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "ts": 1796728818.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-[phone], was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:2886f282e214da",
+      "source": "rss",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "ts": 1796726953.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:1dbaab4ea82c24",
+      "source": "rss",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "ts": 1796719697.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:38faaecc3ef2a5",
+      "source": "rss",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "ts": 1796715882.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:4f3827b2331458",
+      "source": "rss",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "ts": 1796710257.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-08"
     },
     {
       "uid": "rss:37fa720edbd4a8",
@@ -1753,112 +1858,25 @@
       "date": "2026-12-07"
     },
     {
-      "uid": "rss:b6980308a2bb11",
-      "source": "rss",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "ts": 1796651070.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:f32969307312a1",
-      "source": "rss",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "ts": 1796648186.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "recipe": "hackersnews",
-      "buzz": 80,
+      "uid": "gh:stephenjc0/Schemagate",
+      "source": "github",
+      "title": "stephenjc0/Schemagate",
+      "url": "https://github.com/stephenjc0/Schemagate",
+      "ts": 1796138422.0,
+      "points": 38,
+      "comments": 12,
+      "author": "stephenjc0",
+      "summary": "Text-to-SQL access control: schema selection that gives the LLM only the tables the caller is allowed to read. Row-level-security-aware table pruning for LangChain, MCP and any SQL agent. Postgres, Oracle, MySQL, SQL Server. 75% fewer prompt tokens.",
+      "recipe": "github_sec",
+      "buzz": 74,
       "topics": [
         "ai",
         "dev",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:b12744e7d7036c",
-      "source": "rss",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "ts": 1796643580.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:10502c710e062a",
-      "source": "rss",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "ts": 1796632090.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:29f17c4c7d01af",
-      "source": "rss",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "ts": 1796624181.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-[phone] (CVSS score: 9.3), affects",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
+        "crypto",
         "security",
         "hardware"
       ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:c75e9d75ebe073",
-      "source": "rss",
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "ts": 1796622134.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-07"
+      "date": "2026-12-01"
     },
     {
       "uid": "gh:RK905/baton",
@@ -1879,6 +1897,21 @@
       "date": "2026-12-02"
     },
     {
+      "uid": "gh:Azzurriii/egron",
+      "source": "github",
+      "title": "Azzurriii/egron",
+      "url": "https://github.com/Azzurriii/egron",
+      "ts": 1795701877.0,
+      "points": 63,
+      "comments": 3,
+      "author": "Azzurriii",
+      "summary": "An open source application firewall and network monitor for macOS.",
+      "recipe": "github_sec",
+      "buzz": 72,
+      "topics": [],
+      "date": "2026-11-26"
+    },
+    {
       "uid": "gh:joshuavanderpoll/CVE-2026-124827",
       "source": "github",
       "title": "joshuavanderpoll/CVE-2026-124827",
@@ -1895,21 +1928,6 @@
         "security"
       ],
       "date": "2026-12-02"
-    },
-    {
-      "uid": "gh:Azzurriii/egron",
-      "source": "github",
-      "title": "Azzurriii/egron",
-      "url": "https://github.com/Azzurriii/egron",
-      "ts": 1795701877.0,
-      "points": 59,
-      "comments": 4,
-      "author": "Azzurriii",
-      "summary": "An open source application firewall and network monitor for macOS.",
-      "recipe": "github_sec",
-      "buzz": 71,
-      "topics": [],
-      "date": "2026-11-26"
     },
     {
       "uid": "gh:Adjureee/mcp-bench",
@@ -1930,6 +1948,24 @@
         "hardware"
       ],
       "date": "2026-11-28"
+    },
+    {
+      "uid": "gh:sahenjp/mekiki",
+      "source": "github",
+      "title": "sahenjp/mekiki",
+      "url": "https://github.com/sahenjp/mekiki",
+      "ts": 1796404726.0,
+      "points": 28,
+      "comments": 1,
+      "author": "sahenjp",
+      "summary": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
+      "recipe": "github_sec",
+      "buzz": 41,
+      "topics": [
+        "ai",
+        "hardware"
+      ],
+      "date": "2026-12-04"
     },
     {
       "uid": "gh:kimineechan/LazaScope",
@@ -1965,6 +2001,151 @@
         "hardware"
       ],
       "date": "2026-11-27"
+    },
+    {
+      "uid": "rss:58e61b4783c908",
+      "source": "rss",
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "ts": 1796645006.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p> <blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "gh:ylove/git-bouncer",
+      "source": "github",
+      "title": "ylove/git-bouncer",
+      "url": "https://github.com/ylove/git-bouncer",
+      "ts": 1795811281.0,
+      "points": 21,
+      "comments": 3,
+      "author": "ylove",
+      "summary": "Don't just git clone. A door check for repos you didn't write: ID check, sandboxed pat-down, then a verdict before anything touches your machine.",
+      "recipe": "github_sec",
+      "buzz": 30,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-11-27"
+    },
+    {
+      "uid": "rss:b6980308a2bb11",
+      "source": "rss",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "ts": 1796651070.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:f32969307312a1",
+      "source": "rss",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "ts": 1796648186.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:b12744e7d7036c",
+      "source": "rss",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "ts": 1796643580.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:10502c710e062a",
+      "source": "rss",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "ts": 1796632090.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:29f17c4c7d01af",
+      "source": "rss",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "ts": 1796624181.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-[phone] (CVSS score: 9.3), affects",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:c75e9d75ebe073",
+      "source": "rss",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "ts": 1796622134.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
     },
     {
       "uid": "rss:4344bed04501ab",
@@ -2005,100 +2186,6 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "rss:d316b53bdc3a96",
-      "source": "rss",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "ts": 1796469421.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-12-05"
-    },
-    {
-      "uid": "rss:0f0dd34bd11ec6",
-      "source": "rss",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "ts": 1796469408.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-05"
-    },
-    {
-      "uid": "rss:e1679672df836b",
-      "source": "rss",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "ts": 1796468699.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-[phone] (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-05"
-    },
-    {
-      "uid": "rss:32abeccd9cd634",
-      "source": "rss",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "ts": 1796450122.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "biz"
-      ],
-      "date": "2026-12-05"
-    },
-    {
-      "uid": "rss:4a597a9aac73c9",
-      "source": "rss",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "ts": 1796449869.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.3)",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-05"
-    },
-    {
       "uid": "gh:jmmana/sqlguardllm",
       "source": "github",
       "title": "jmmana/sqlguardllm",
@@ -2116,23 +2203,6 @@
         "hardware"
       ],
       "date": "2026-11-25"
-    },
-    {
-      "uid": "gh:ylove/git-bouncer",
-      "source": "github",
-      "title": "ylove/git-bouncer",
-      "url": "https://github.com/ylove/git-bouncer",
-      "ts": 1795811281.0,
-      "points": 21,
-      "comments": 2,
-      "author": "ylove",
-      "summary": "Don't just git clone. A door check for repos you didn't write: ID check, sandboxed pat-down, then a verdict before anything touches your machine.",
-      "recipe": "github_sec",
-      "buzz": 27,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-11-27"
     },
     {
       "uid": "rss:5ab87fbfce9cd7",
@@ -2247,21 +2317,98 @@
       "date": "2026-12-02"
     },
     {
-      "uid": "rss:d3ee03e284b31f",
+      "uid": "rss:d316b53bdc3a96",
       "source": "rss",
-      "title": "A Three-Point Plan for AI Regulation",
-      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
-      "ts": 1796126576.0,
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "ts": 1796469421.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan\">The Guardian</a>.</em></p> <p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
-        "ai"
+        "ai",
+        "dev",
+        "crypto"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:0f0dd34bd11ec6",
+      "source": "rss",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "ts": 1796469408.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:e1679672df836b",
+      "source": "rss",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "ts": 1796468699.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-[phone] (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:32abeccd9cd634",
+      "source": "rss",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "ts": 1796450122.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "biz"
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:4a597a9aac73c9",
+      "source": "rss",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "ts": 1796449869.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.3)",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-05"
     },
     {
       "uid": "rss:ac906b9be65d44",
@@ -2428,116 +2575,6 @@
         "dev",
         "security",
         "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:70b6e59aeb8d1f",
-      "source": "rss",
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "ts": 1796319790.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:d2ba7c15056120",
-      "source": "rss",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "ts": 1796318681.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:c40fd3a553a867",
-      "source": "rss",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "ts": 1796317489.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:0a6803ffcc67b3",
-      "source": "rss",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "ts": 1796307189.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:3acda164699b2d",
-      "source": "rss",
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "ts": 1796301295.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:f4b64695140760",
-      "source": "rss",
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "ts": 1796299412.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "biz",
-        "security"
       ],
       "date": "2026-12-03"
     },
@@ -2715,21 +2752,19 @@
       "date": "2026-10-14"
     },
     {
-      "uid": "rss:aa264be3daeb3f",
+      "uid": "rss:d3ee03e284b31f",
       "source": "rss",
-      "title": "Will AI Break Cryptography This Week?",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "ts": 1796090485.0,
+      "title": "A Three-Point Plan for AI Regulation",
+      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "ts": 1796126576.0,
       "points": 0,
       "comments": 0,
       "author": "Bruce Schneier",
-      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.sl",
+      "summary": "<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan\">The Guardian</a>.</em></p> <p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t",
       "recipe": "schneier",
       "buzz": 0,
       "topics": [
-        "ai",
-        "crypto",
-        "security"
+        "ai"
       ],
       "date": "2026-12-01"
     },
