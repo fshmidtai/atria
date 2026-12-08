@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:22:56+00:00",
+  "generated_at": "2026-12-08T02:08:34+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -27,12 +27,12 @@
     },
     "by_topic": {
       "security": 115,
-      "ai": 72,
-      "dev": 67,
-      "hardware": 19,
-      "biz": 16,
-      "science": 15,
-      "crypto": 12
+      "ai": 73,
+      "dev": 65,
+      "hardware": 23,
+      "crypto": 13,
+      "biz": 13,
+      "science": 12
     },
     "top_domains": [
       [
@@ -174,6 +174,43 @@
       "date": "2025-03-24"
     },
     {
+      "uid": "cve:GHSA-h9jm-vfr6-ppcp",
+      "source": "cve",
+      "title": "CVE-2026-64854: Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+      "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp",
+      "ts": 1796683728.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "github.com/versity/versitygw",
+      "summary": "Severity: critical. ### Summary\n\nA pre-authentication LDAP filter injection in the LDAP IAM backend allows any unauthenticated network attacker to extract the S3 secret key of any LDAP-backed user (including admin-role users) via a blind boolean oracle, and subsequently authenticate to the gateway as that user with ful",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-rh46-vc3j-w2w3",
+      "source": "cve",
+      "title": "CVE-2026-104088: OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3",
+      "ts": 1796674504.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "github.com/openbao/openbao",
+      "summary": "Severity: critical. ### Impact\n\nOpenBao's request handling mechanism did not validate operation type when non-HTTP API requests were created, such as with inline authentication and workflows. Certain internal operation types would result in token issues when handled as a login request. While these operations would by d",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
       "uid": "hn:48997548",
       "source": "hn",
       "title": "OpenAI and Hugging Face address security incident during model evaluation",
@@ -233,12 +270,12 @@
       "title": "1Password Security Incident",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
       "ts": 1795627106.0,
-      "points": 1727,
-      "comments": 742,
+      "points": 1729,
+      "comments": 743,
       "author": "lxhrstn",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 3953,
+      "buzz": 3958,
       "topics": [
         "dev",
         "security"
@@ -283,6 +320,207 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "cve:GHSA-647v-fx48-f595",
+      "source": "cve",
+      "title": "CVE-2026-84991: whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+      "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
+      "ts": 1796684377.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "whatsapp-api-js",
+      "summary": "Severity: high. ### Summary\nThe `whatsapp-api-js` library's built-in `node:http` and `vercel` webhook middlewares buffer the entire HTTP POST body into server memory before verifying the WhatsApp `x-hub-signature-256` signature. An unauthenticated remote attacker can POST an arbitrarily large body to the webhook en",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-5r4m-2pw8-7gvw",
+      "source": "cve",
+      "title": "CVE-2026-85281: express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+      "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
+      "ts": 1796684325.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "express-restify-mongoose",
+      "summary": "Severity: high. ## Summary\n\nexpress-restify-mongoose accepts arbitrary MongoDB query operators from HTTP query parameters without sanitization. An unauthenticated remote attacker can inject `$where` (or `$function`/`$accumulator` in aggregate contexts) to execute server-side JavaScript on the MongoDB instance, enab",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-374v-j3m9-frpm",
+      "source": "cve",
+      "title": "CVE-2026-81193: phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+      "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm",
+      "ts": 1796684206.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "github.com/nyaruka/phonenumbers",
+      "summary": "Severity: high. ### Summary\n`phonenumbers.Parse()` panics with `slice bounds out of range` when given an RFC3966-style string in which the literal `tel:` appears *after* the `;phone-context=` parameter. `buildNationalNumberForParsing` locates the two markers with independent `strings.Index` calls and then slices `i",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-c57w-9q2x-54pc",
+      "source": "cve",
+      "title": "CVE-2026-77284: Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+      "ts": 1796684138.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "morgan",
+      "summary": "Severity: high. ### Impact\nMorgan's `mirror` command trusts the `filename` and `url` fields returned by a\npackage index without validation. A malicious or compromised index — or a\nnetwork attacker able to tamper with index responses — can supply a filename\ncontaining path separators or `..`, or a non-HTTP download",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-x88r-fhx7-52h6",
+      "source": "cve",
+      "title": "CVE-2026-62970: Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "ts": 1796684058.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "nextcloud-mcp-server",
+      "summary": "Severity: high. ### Summary\nThe management endpoints `PATCH /api/v1/users/{user_id}/scopes` and `GET /api/v1/users/{user_id}/access` authenticate via `_extract_basic_auth`, which validates **only that the Basic-auth username equals the `{user_id}` path segment — the password is never checked**. An attacker who know",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-4j3m-92w4-89g3",
+      "source": "cve",
+      "title": "CVE-2026-64853: Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
+      "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3",
+      "ts": 1796683364.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "github.com/versity/versitygw",
+      "summary": "Severity: high. ## Summary\n\nversitygw validates the `X-Amz-Copy-Source` header with one parser (`utils.ValidateCopySource`) but the POSIX/ScoutFS storage backend re-parses the very same header with a *different* parser (`backend.ParseCopySource`) before joining it onto the on-disk path. The two parsers disagree abo",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-q4wx-wj4j-4657",
+      "source": "cve",
+      "title": "CVE-2026-62375: OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
+      "url": "https://github.com/advisories/GHSA-q4wx-wj4j-4657",
+      "ts": 1796683310.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "org.openidentityplatform.opendj:opendj-server-legacy",
+      "summary": "Severity: high. ## Summary\n\nA VLV by-offset request carries attacker-controlled `beforeCount`, `afterCount` and `offset` integers. `VLVRequestControl.decode` reads them with no range validation, and the by-offset evaluation computes `count = 1 + beforeCount + afterCount` and allocates `new long[count]` without clam",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-2756-j7rr-9464",
+      "source": "cve",
+      "title": "CVE-2026-59972: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
+      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
+      "ts": 1796681544.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "unzipper",
+      "summary": "Severity: high. A path traversal vulnerability exists in `unzipper` (latest version 0.12.3) that allows ZIP archive entries to be written outside the intended extraction directory.\n\nAlthough CVE-[phone] addressed classic `../../` traversal attacks, the current protection relies on a string-prefix check that do",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-grm3-hcqf-hm28",
+      "source": "cve",
+      "title": "CVE-2026-115875: EverOS: Path traversal in the knowledge document upload via unvalidated filename",
+      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+      "ts": 1796674645.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "everos",
+      "summary": "Severity: high. **Action: upgrade to `everos` 1.2.1.** Every release except `1.1.4` is affected — see the table below for the exact ranges.\n\n### Impact\n\nThe knowledge document upload used the client-supplied filename to build the path where the original file is stored, without validating it. A filename containing `",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-5qxq-cgm8-6j7r",
+      "source": "cve",
+      "title": "CVE-2026-140119: node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+      "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
+      "ts": 1796657680.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\n\nnode-tar's default asynchronous extractor (`tar.extract({file})` and the `Unpack` stream) serializes overlapping filesystem operations through a `PathReservations` system. For a symbolic-link or hardlink entry, the filesystem check reserves both the entry path and its link target (`entry",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-343g-5v7x-x325",
+      "source": "cve",
+      "title": "CVE-2026-140118: node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+      "ts": 1796657658.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\n`tar`'s asynchronous extract path (`tar.x`, `tar.extract`, `new Unpack()`) runs an uncapped, quadratic `PathReservations.getDirs()` over `entry.linkpath`. An attacker who supplies a tar archive with a deeply-nested link target (delivered via a GNU `'K'` long-linkpath meta entry, bounded o",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
       "uid": "hn:50172041",
       "source": "hn",
       "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
@@ -310,7 +548,7 @@
       "author": "tar",
       "summary": "Severity: high. ### Summary\n\nThe `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand `tar.t()`/`tar.x()` an archive can deny",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "science",
         "security"
@@ -328,7 +566,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nA URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` ([san.go](https://github.com/istio/istio/blob/1.32.0/security/pkg/pki/util/san.go#L149-L194)) matched on the tag number alone, ignoring the ASN.1 class and the constru",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "science",
@@ -347,7 +585,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nIn ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry that is enrolled in a waypoint but resolves to no endpoints makes istiod panic with a nil pointer dereference while generating the waypoint's inbound clusters. Any user who can create a ServiceEntry in a namespace that uses a waypoi",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "science",
         "security"
@@ -365,7 +603,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nA discovery request with error_detail set (an xDS NACK) for a resource type the stream never subscribed to makes istiod dereference a nil pointer and exit. Both the state-of-the-world and delta ADS paths are affected. The plaintext xDS port 15010 requires no authentication, so any workl",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "security"
@@ -383,7 +621,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nWhen Kubernetes Gateway API support is disabled (`PILOT_ENABLE_GATEWAY_API=false`), istiod can be made to panic with a nil pointer dereference through either of two paths:\n\n1. adding the `gateway.networking.k8s.io/gateway-name` label to an injected workload pod (panic while generating t",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "science",
@@ -402,7 +640,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: high. ### Summary\n\nistiod's JWKS resolver reads remote JWKS and OpenID discovery HTTP responses with no size limit. A principal able to create or update a `RequestAuthentication` can point `jwksUri` (or `issuer`, for OpenID discovery) at an endpoint that returns an arbitrarily large response, causing isti",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "security"
       ],
@@ -702,6 +940,99 @@
       "date": "2020-09-30"
     },
     {
+      "uid": "cve:GHSA-m823-94r5-rmmj",
+      "source": "cve",
+      "title": "CVE-2026-97379: Dragonfly: Content-Disposition CRLF Header Injection",
+      "url": "https://github.com/advisories/GHSA-m823-94r5-rmmj",
+      "ts": 1796684449.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "dragonfly",
+      "summary": "Severity: medium. ### Impact\nMalicious users could potentially upload files with filenames containing `\\r\\n` characters. If Dragonfly happens to be running in a server that is not checking/sanitizing headers for CRLF characters then it could be used to inject new headers, given that responses from Dragonfly include t",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-4h7c-rcfg-mqmw",
+      "source": "cve",
+      "title": "CVE-2026-81492: phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
+      "url": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw",
+      "ts": 1796684270.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/nyaruka/phonenumbers",
+      "summary": "Severity: medium. ### Summary\n`GetNationalSignificantNumber()` allocates a byte slice whose length is taken directly from the `number_of_leading_zeros` field of the `PhoneNumber` protobuf message, with no upper bound. This function is called transitively by `Format`, `FormatByPattern`, `IsValidNumber`, `GetNumberType",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-9cxw-hp3c-637x",
+      "source": "cve",
+      "title": "CVE-2026-63008: Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
+      "url": "https://github.com/advisories/GHSA-9cxw-hp3c-637x",
+      "ts": 1796684111.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "kimai/kimai",
+      "summary": "Severity: medium. ### Summary\n\nThe `SearchHelper` class in Kimai interpolates user-controlled meta-field names from search terms directly into DQL (Doctrine Query Language) queries without sanitization. When a search term is formatted as `FIELDNAME:VALUE`, the `FIELDNAME` portion is parsed by `SearchTermPart` and use",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-qj63-3vrg-vcfx",
+      "source": "cve",
+      "title": "CVE-2026-62373: OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
+      "url": "https://github.com/advisories/GHSA-qj63-3vrg-vcfx",
+      "ts": 1796683285.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.opendj:opendj-server-legacy",
+      "summary": "Severity: medium. ## Summary\n\nThe CVE-[phone] fix scoped its JEP 290 deserialization filter to the JMX authentication credentials only (`jmx.remote.rmi.server.credentials.filter.pattern`). No connector-wide `jmx.remote.rmi.server.serial.filter.pattern` and no JVM-wide `jdk.serialFilter` are configured. As a result",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "cve:GHSA-fpxw-qr53-pxfp",
+      "source": "cve",
+      "title": "CVE-2026-77304: LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
+      "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
+      "ts": 1796683250.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "llm-council-core",
+      "summary": "Severity: medium. ### Impact\n\n`llm-council-core`'s `verify()` assembles a prompt from file contents read out of a git snapshot and sends it to the configured third-party LLM provider(s) (OpenRouter, Anthropic, OpenAI, …). Two independent defects caused **committed credential files to be included in that prompt**, and",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -763,7 +1094,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: medium. ### Summary\n\nIn ambient mode, `istiod` does not correctly convert the `trustDomains` and `notTrustDomains` source fields, or the `source.trustDomain` condition, of an `AuthorizationPolicy` into the policy that ztunnel enforces. As a result, a `DENY` rule that relies on them can have no effect, and a",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -782,7 +1113,7 @@
       "author": "istio.io/istio",
       "summary": "Severity: medium. ### Summary\n\nIstio validation rejects the internal annotations `internal.istio.io/parent-namespace` and `internal.istio.io/parents` when users set them, but it does not reject `internal.istio.io/gateway-semantics` and `internal.istio.io/service-account-name`. A user who can create an Istio `Gateway`",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "science",
         "security"
@@ -800,7 +1131,7 @@
       "author": "filelock",
       "summary": "Severity: medium. ## Impact\n\nOn Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by `SoftFileLock` and `MarkerSoftFileLock`, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev",
         "security"
@@ -1002,12 +1333,12 @@
       "title": "hyscaler/HyScribe",
       "url": "https://github.com/hyscaler/HyScribe",
       "ts": 1795580911.0,
-      "points": 765,
-      "comments": 26,
+      "points": 836,
+      "comments": 28,
       "author": "hyscaler",
       "summary": "HyScribe: Drop-in WordPress Rust replacement",
       "recipe": "github_sec",
-      "buzz": 843,
+      "buzz": 920,
       "topics": [
         "dev"
       ],
@@ -1024,7 +1355,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a shared strict-lock claims directory can delay a later `StrictSoftFileLock` acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition.\n\n## Affected",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "ai",
         "biz",
@@ -1043,7 +1374,7 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn POSIX, another account with write access to the parent directory of a SQLite lock database can make `ReadWriteLock` initialization and acquisition run past their requested timeout, even when the lock is free. `AsyncReadWriteLock` constructs the same backend on the event-loop thread, so",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "dev",
         "biz",
@@ -1062,344 +1393,11 @@
       "author": "filelock",
       "summary": "Severity: low. ## Impact\n\nOn Windows, another local account with read access to a SQLite lock database can delay cancellation of an `AsyncReadWriteLock` acquisition. The task and application shutdown can wait past the task deadline, up to the lock's own timeout. Older databases and deliberately shared databases ma",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "ai",
         "dev",
         "biz",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-7mx6-8qvh-pvc4",
-      "source": "cve",
-      "title": "CVE-2026-144382: filelock: Linux overflow UID can admit attacker-owned lock trees",
-      "url": "https://github.com/advisories/GHSA-7mx6-8qvh-pvc4",
-      "ts": 1796424636.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nA Linux user namespace can report the same overflow UID for unrelated host accounts. When the namespace shares a sticky lock directory with the host, `SoftReadWriteLock` can accept another account's protocol tree as trusted and admit a reader while a writer holds the lock.\n\n## Affected ve",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-gqj6-5294-r46r",
-      "source": "cve",
-      "title": "CVE-2026-144381: filelock: Strict soft lock can chmod unrelated directory",
-      "url": "https://github.com/advisories/GHSA-gqj6-5294-r46r",
-      "ts": 1796424604.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nIn a group-writable directory without the sticky bit, `StrictSoftFileLock` can mistake an unrelated directory owned by the locking account for its coordination directory. It can change that directory's permissions and create a claims directory inside it, disrupting access for other users.",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-hjx8-83j4-9x3q",
-      "source": "cve",
-      "title": "CVE-2026-144353: filelock: ReadWriteLock can delete a private file from a leftover SQLite journal",
-      "url": "https://github.com/advisories/GHSA-hjx8-83j4-9x3q",
-      "ts": 1796424243.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nA `ReadWriteLock` database can retain an untrusted SQLite journal after its directory changes from shared to private. Opening the database can delete an unrelated file that the locking account has permission to read and remove. Changing directory permissions does not remove existing journ",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-x3f4-g3q6-f985",
-      "source": "cve",
-      "title": "CVE-2026-144386: filelock: SoftReadWriteLock heartbeat overwrites victim-owned files after inode reuse",
-      "url": "https://github.com/advisories/GHSA-x3f4-g3q6-f985",
-      "ts": 1796424194.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nA `SoftReadWriteLock` heartbeat can overwrite the beginning of an unrelated file with holder-record data. This requires a shared directory where another account can rename entries and a filesystem that reuses inode numbers. The overwrite was confirmed on ext4.\n\n## Affected versions and fi",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-69rv-9gxw-r2jh",
-      "source": "cve",
-      "title": "CVE-2026-144351: filelock: SoftFileLock recovery can admit two holders through a foreign-owned record",
-      "url": "https://github.com/advisories/GHSA-69rv-9gxw-r2jh",
-      "ts": 1796424171.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nDuring stale-marker recovery, `SoftFileLock` can admit two holders if another account can create entries in a shared sticky lock directory. This requires a POSIX filesystem that supports atomic name exchange. An affected caller can enter a critical section while its peer still holds the l",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-gvhc-qmqx-22pq",
-      "source": "cve",
-      "title": "CVE-2026-144350: filelock: SoftFileLock recovery can admit two holders through a live break name",
-      "url": "https://github.com/advisories/GHSA-gvhc-qmqx-22pq",
-      "ts": 1796424132.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn POSIX filesystems with atomic name exchange, `SoftFileLock` can misidentify an active recovery record as abandoned. If another local account can create markers in the shared sticky lock directory, racing recoveries can let two holders enter the same critical section.\n\n## Affected versi",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-vggp-mrgc-7g8j",
-      "source": "cve",
-      "title": "CVE-2026-144385: filelock: ReadWriteLock write holds overlap after WAL header race",
-      "url": "https://github.com/advisories/GHSA-vggp-mrgc-7g8j",
-      "ts": 1796424068.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nTwo `ReadWriteLock` callers can both enter write critical sections if another account can modify their shared SQLite lock database. The overlap can occur when the database changes to write-ahead logging (WAL) while acquisition is waiting.\n\n## Affected versions and fix\n\nThe confirmed affec",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "dev",
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-j77v-qg7h-37qr",
-      "source": "cve",
-      "title": "CVE-2026-144387: filelock: SoftReadWriteLock timeout overrun on growing generation log",
-      "url": "https://github.com/advisories/GHSA-j77v-qg7h-37qr",
-      "ts": 1796424047.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nAn account with write access to a `SoftReadWriteLock` generation directory can keep an acquisition scanning beyond its timeout and consume CPU. The overrun was confirmed during write acquisition.\n\n## Affected versions and fix\n\nThe confirmed affected version is 4.2.12. Upgrade to filelock",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "science",
-        "biz",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-v72p-9mx4-gh3c",
-      "source": "cve",
-      "title": "CVE-2026-144352: filelock: ReadWriteLock write holds overlap on read-only SQLite header",
-      "url": "https://github.com/advisories/GHSA-v72p-9mx4-gh3c",
-      "ts": 1796424023.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nTwo `ReadWriteLock` callers can both acquire a write lock if the shared SQLite database advertises a write format that SQLite treats as read-only. Another account needs write access to the lock database.\n\n## Affected versions and fix\n\nThe confirmed affected version is 4.2.12. Upgrade to f",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-h4mc-mqxc-5vrm",
-      "source": "cve",
-      "title": "CVE-2026-144384: filelock: Soft locks admit overlapping holders with a foreign procfs mount",
-      "url": "https://github.com/advisories/GHSA-h4mc-mqxc-5vrm",
-      "ts": 1796423957.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Linux, a soft lock can mistake a live holder for a stale one when the locking processes see a `/proc` mount from a different PID namespace. If the same numeric PID identifies an unrelated process in that namespace, changes to that process can allow two holders into the protected sectio",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-6hxh-7x44-pwfg",
-      "source": "cve",
-      "title": "CVE-2026-144389: filelock: Windows read-handle oplock holds stale soft-lock recovery past timeout",
-      "url": "https://github.com/advisories/GHSA-6hxh-7x44-pwfg",
-      "ts": 1796423912.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a stale soft-lock marker can delay recovery beyond the caller’s acquisition timeout. This affects `SoftFileLock`, `MarkerSoftFileLock` and `SoftFileLease` when another process holds a read-handle opportunistic lock on the stale marker.\n\n## A",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-8f2v-28m2-26xx",
-      "source": "cve",
-      "title": "CVE-2026-144388: filelock: Temporary-directory exhaustion can expose files through strict lock publication",
-      "url": "https://github.com/advisories/GHSA-8f2v-28m2-26xx",
-      "ts": 1796422952.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Unix, temporary-directory exhaustion during filelock import can disable a safeguard in `StrictSoftFileLock` publication. A local account with rename access to entries in a shared, non-sticky lock directory can gain read access to a file on the same filesystem. The confirmed case involv",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-f37p-fqrx-f498",
-      "source": "cve",
-      "title": "CVE-2026-144392: filelock: Read-only oplock can hold strict lock acquisition past its timeout",
-      "url": "https://github.com/advisories/GHSA-f37p-fqrx-f498",
-      "ts": 1796422922.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to an idle `StrictSoftFileLock` sentinel can delay acquisition beyond the requested timeout. A Windows opportunistic lock (oplock) on the sentinel can keep the caller’s thread waiting inside the operating system, including during a nonblocking",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "dev",
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-q5j8-xrw5-8mhf",
-      "source": "cve",
-      "title": "CVE-2026-144391: filelock: Writable strict sentinel can admit a soft lock beside its holder",
-      "url": "https://github.com/advisories/GHSA-q5j8-xrw5-8mhf",
-      "ts": 1796422895.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn POSIX, a new `StrictSoftFileLock` sentinel can inherit group or other write permission. An account with that access can change the sentinel so that a `SoftFileLock` client enters the protected section while the strict lock remains held. This affects applications sharing a path between",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-8gxc-gmm5-cjc4",
-      "source": "cve",
-      "title": "CVE-2026-144383: filelock: Failed async release can unlock under a later holder",
-      "url": "https://github.com/advisories/GHSA-8gxc-gmm5-cjc4",
-      "ts": 1796422871.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nAn async lock can lose mutual exclusion after executor submission raises during release. A thread pool may already have queued the release. If the application reuses the same lock instance, that release can run during a later hold and allow another process to enter. On Linux, a local acco",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-jw9g-h6rh-jp8v",
-      "source": "cve",
-      "title": "CVE-2026-144393: filelock: SoftReadWriteLock admits overlapping writers through a moved writable tree",
-      "url": "https://github.com/advisories/GHSA-jw9g-h6rh-jp8v",
-      "ts": 1796422830.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn POSIX, `SoftReadWriteLock` can accept a protocol directory whose owner it trusts but whose permissions allow another account to write. In a shared sticky lock location, an account with control over such a directory can cause two processes to hold write locks concurrently without a comp",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-6w8w-m5rc-xhvp",
-      "source": "cve",
-      "title": "CVE-2026-144403: filelock: Mixed strict and soft locks can overlap after foreign sentinel removal",
-      "url": "https://github.com/advisories/GHSA-6w8w-m5rc-xhvp",
-      "ts": 1796422800.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn POSIX, a `StrictSoftFileLock` holder and a soft-lock client using the same path could both enter their critical sections if another account owned the sentinel in a shared sticky directory. This compromises mutual exclusion during a mixed-client migration. The report established overlap",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-fff3-xpx8-wvvv",
-      "source": "cve",
-      "title": "CVE-2026-144394: filelock: SoftReadWriteLock admits overlapping writers after directory inode reuse",
-      "url": "https://github.com/advisories/GHSA-fff3-xpx8-wvvv",
-      "ts": 1796422781.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Linux, two processes can both hold a `SoftReadWriteLock` write lock after its protocol directory is removed while a lock instance remains alive. This requires another account able to replace directories in the shared location and filesystem reuse of a previously trusted inode number. T",
-      "recipe": "gh_advisories",
-      "buzz": 730,
-      "topics": [
-        "ai",
-        "dev",
         "security"
       ],
       "date": "2026-12-04"
@@ -1410,12 +1408,12 @@
       "title": "AvalancheTurkey/Claude-BugHunter-Lite",
       "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
       "ts": 1796343349.0,
-      "points": 207,
-      "comments": 152,
+      "points": 205,
+      "comments": 150,
       "author": "AvalancheTurkey",
       "summary": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
       "recipe": "github_sec",
-      "buzz": 673,
+      "buzz": 665,
       "topics": [],
       "date": "2026-12-04"
     },
@@ -1425,12 +1423,12 @@
       "title": "mogons/post-quantum-cryptography-rs",
       "url": "https://github.com/mogons/post-quantum-cryptography-rs",
       "ts": 1796469647.0,
-      "points": 172,
+      "points": 194,
       "comments": 93,
       "author": "mogons",
       "summary": "Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
       "recipe": "github_sec",
-      "buzz": 481,
+      "buzz": 503,
       "topics": [
         "dev",
         "crypto",
@@ -1445,12 +1443,12 @@
       "title": "DrCintas/quantum-safe",
       "url": "https://github.com/DrCintas/quantum-safe",
       "ts": 1796445814.0,
-      "points": 171,
-      "comments": 28,
+      "points": 234,
+      "comments": 42,
       "author": "DrCintas",
       "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
       "recipe": "github_sec",
-      "buzz": 285,
+      "buzz": 390,
       "topics": [
         "ai",
         "crypto",
@@ -1464,12 +1462,12 @@
       "title": "Mingo07-dev/Clean_your_phone",
       "url": "https://github.com/Mingo07-dev/Clean_your_phone",
       "ts": 1795989965.0,
-      "points": 223,
+      "points": 229,
       "comments": 14,
       "author": "Mingo07-dev",
       "summary": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
       "recipe": "github_sec",
-      "buzz": 265,
+      "buzz": 271,
       "topics": [
         "ai",
         "dev",
@@ -1483,12 +1481,12 @@
       "title": "RobustaStudio/semsec",
       "url": "https://github.com/RobustaStudio/semsec",
       "ts": 1795605022.0,
-      "points": 190,
+      "points": 192,
       "comments": 15,
       "author": "RobustaStudio",
       "summary": "High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, JavaScript, Java, PHP covering 75 providers. By Robusta Studio.",
       "recipe": "github_sec",
-      "buzz": 235,
+      "buzz": 237,
       "topics": [
         "ai",
         "dev",
@@ -1531,21 +1529,20 @@
       "date": "2026-11-26"
     },
     {
-      "uid": "gh:mroyyan/josjis",
+      "uid": "gh:bts-io/codehawk",
       "source": "github",
-      "title": "mroyyan/josjis",
-      "url": "https://github.com/mroyyan/josjis",
-      "ts": 1796116891.0,
-      "points": 83,
-      "comments": 12,
-      "author": "mroyyan",
-      "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "title": "bts-io/codehawk",
+      "url": "https://github.com/bts-io/codehawk",
+      "ts": 1796142181.0,
+      "points": 77,
+      "comments": 18,
+      "author": "bts-io",
+      "summary": "Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own model key.",
       "recipe": "github_sec",
-      "buzz": 129,
+      "buzz": 141,
       "topics": [
-        "dev",
-        "security",
-        "hardware"
+        "ai",
+        "dev"
       ],
       "date": "2026-12-01"
     },
@@ -1555,34 +1552,52 @@
       "title": "svespalec/OutsideIn",
       "url": "https://github.com/svespalec/OutsideIn",
       "ts": 1795662251.0,
-      "points": 92,
-      "comments": 12,
+      "points": 94,
+      "comments": 13,
       "author": "svespalec",
       "summary": "PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process without a driver",
       "recipe": "github_sec",
-      "buzz": 128,
+      "buzz": 133,
       "topics": [
         "dev"
       ],
       "date": "2026-11-26"
     },
     {
-      "uid": "gh:bts-io/codehawk",
+      "uid": "gh:mroyyan/josjis",
       "source": "github",
-      "title": "bts-io/codehawk",
-      "url": "https://github.com/bts-io/codehawk",
-      "ts": 1796142181.0,
-      "points": 61,
-      "comments": 15,
-      "author": "bts-io",
-      "summary": "Pull request reviews, scans and browser checks for GitHub, run in your own Actions with your own model key.",
+      "title": "mroyyan/josjis",
+      "url": "https://github.com/mroyyan/josjis",
+      "ts": 1796116891.0,
+      "points": 84,
+      "comments": 12,
+      "author": "mroyyan",
+      "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
       "recipe": "github_sec",
-      "buzz": 116,
+      "buzz": 130,
       "topics": [
-        "ai",
-        "dev"
+        "dev",
+        "security",
+        "hardware"
       ],
       "date": "2026-12-01"
+    },
+    {
+      "uid": "gh:441777523/gemini-local-master-hub",
+      "source": "github",
+      "title": "441777523/gemini-local-master-hub",
+      "url": "https://github.com/441777523/gemini-local-master-hub",
+      "ts": 1796189331.0,
+      "points": 71,
+      "comments": 9,
+      "author": "441777523",
+      "summary": "Cross-platform (Win/macOS/Linux) MCP hub (48 tools): Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatch, dual-stack browser, WinRT OCR & fuzzy edits.",
+      "recipe": "github_sec",
+      "buzz": 108,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-02"
     },
     {
       "uid": "gh:UseKuriko/kuriko",
@@ -1590,12 +1605,12 @@
       "title": "UseKuriko/kuriko",
       "url": "https://github.com/UseKuriko/kuriko",
       "ts": 1795773899.0,
-      "points": 81,
+      "points": 82,
       "comments": 8,
       "author": "UseKuriko",
       "summary": "Say yes to non-technical employees building useful internal tools with AI. Set it up once, and manage policies as code. They build from whatever builder they want.",
       "recipe": "github_sec",
-      "buzz": 105,
+      "buzz": 106,
       "topics": [
         "ai"
       ],
@@ -1625,17 +1640,36 @@
       "title": "Raven-Gt/ai-agent-attack-signatures",
       "url": "https://github.com/Raven-Gt/ai-agent-attack-signatures",
       "ts": 1795700698.0,
-      "points": 55,
+      "points": 57,
       "comments": 14,
       "author": "Raven-Gt",
       "summary": "Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited 65 frameworks; only 10 leave an attributable fingerprint on the target side.",
       "recipe": "github_sec",
-      "buzz": 97,
+      "buzz": 99,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-11-26"
+    },
+    {
+      "uid": "gh:mosyahi/mydevice",
+      "source": "github",
+      "title": "mosyahi/mydevice",
+      "url": "https://github.com/mosyahi/mydevice",
+      "ts": 1796501981.0,
+      "points": 50,
+      "comments": 3,
+      "author": "mosyahi",
+      "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
+      "recipe": "github_sec",
+      "buzz": 89,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-05"
     },
     {
       "uid": "gh:stephenjc0/Schemagate",
@@ -1657,6 +1691,136 @@
         "hardware"
       ],
       "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:58e61b4783c908",
+      "source": "rss",
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "ts": 1796645006.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p> <blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:37fa720edbd4a8",
+      "source": "rss",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "ts": 1796665804.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:f9c9f790c3e793",
+      "source": "rss",
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "ts": 1796659962.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:b6980308a2bb11",
+      "source": "rss",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "ts": 1796651070.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:f32969307312a1",
+      "source": "rss",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "ts": 1796648186.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:b12744e7d7036c",
+      "source": "rss",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "ts": 1796643580.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [],
+      "date": "2026-12-07"
+    },
+    {
+      "uid": "rss:10502c710e062a",
+      "source": "rss",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "ts": 1796632090.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-07"
     },
     {
       "uid": "rss:29f17c4c7d01af",
@@ -1702,12 +1866,12 @@
       "title": "RK905/baton",
       "url": "https://github.com/RK905/baton",
       "ts": 1796183253.0,
-      "points": 35,
+      "points": 36,
       "comments": 9,
       "author": "RK905",
       "summary": "Pass the context, not the chat log. Secure, verifiable knowledge handoff between AI agents and teams — MCP server, CLI, team server (SSO/SCIM/RBAC/audit), works with Claude Code, Cursor, Copilot, Codex, Gemini.",
       "recipe": "github_sec",
-      "buzz": 72,
+      "buzz": 73,
       "topics": [
         "ai",
         "hardware"
@@ -1738,33 +1902,14 @@
       "title": "Azzurriii/egron",
       "url": "https://github.com/Azzurriii/egron",
       "ts": 1795701877.0,
-      "points": 58,
-      "comments": 3,
+      "points": 59,
+      "comments": 4,
       "author": "Azzurriii",
       "summary": "An open source application firewall and network monitor for macOS.",
       "recipe": "github_sec",
-      "buzz": 67,
+      "buzz": 71,
       "topics": [],
       "date": "2026-11-26"
-    },
-    {
-      "uid": "gh:mosyahi/mydevice",
-      "source": "github",
-      "title": "mosyahi/mydevice",
-      "url": "https://github.com/mosyahi/mydevice",
-      "ts": 1796501981.0,
-      "points": 29,
-      "comments": 2,
-      "author": "mosyahi",
-      "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
-      "recipe": "github_sec",
-      "buzz": 65,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-05"
     },
     {
       "uid": "gh:Adjureee/mcp-bench",
@@ -1772,12 +1917,12 @@
       "title": "Adjureee/mcp-bench",
       "url": "https://github.com/Adjureee/mcp-bench",
       "ts": 1795878691.0,
-      "points": 61,
+      "points": 65,
       "comments": 0,
       "author": "Adjureee",
       "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
       "recipe": "github_sec",
-      "buzz": 61,
+      "buzz": 65,
       "topics": [
         "ai",
         "crypto",
@@ -1785,26 +1930,6 @@
         "hardware"
       ],
       "date": "2026-11-28"
-    },
-    {
-      "uid": "gh:Black-Ghost-Corp/Gaia-harden",
-      "source": "github",
-      "title": "Black-Ghost-Corp/Gaia-harden",
-      "url": "https://github.com/Black-Ghost-Corp/Gaia-harden",
-      "ts": 1795528541.0,
-      "points": 40,
-      "comments": 3,
-      "author": "Black-Ghost-Corp",
-      "summary": "Harden a fresh Ubuntu/Debian server with one command: admin with SSH keys, locked-down SSH, ufw, fail2ban, security updates, kernel hardening, optional Docker/Caddy. Dry-run, idempotent, JSON report, AI-agent skill. Pure Bash.",
-      "recipe": "github_sec",
-      "buzz": 49,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-11-24"
     },
     {
       "uid": "gh:kimineechan/LazaScope",
@@ -1840,43 +1965,6 @@
         "hardware"
       ],
       "date": "2026-11-27"
-    },
-    {
-      "uid": "rss:ed84e53885a702",
-      "source": "rss",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "ts": 1796421805.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
-      "recipe": "schneier",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:97c6aebe6fa5b4",
-      "source": "rss",
-      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "ts": 1796385774.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p> <blockquote><p>More details from the dev:</p> <p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be",
-      "recipe": "schneier",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-04"
     },
     {
       "uid": "rss:4344bed04501ab",
@@ -2011,91 +2099,17 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "rss:ac906b9be65d44",
-      "source": "rss",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "ts": 1796400971.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:1d199ebd69fcc9",
-      "source": "rss",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "ts": 1796385724.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:80629beb89c5ff",
-      "source": "rss",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "ts": 1796384174.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:967c26e48b199f",
-      "source": "rss",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "ts": 1796382107.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
       "uid": "gh:jmmana/sqlguardllm",
       "source": "github",
       "title": "jmmana/sqlguardllm",
       "url": "https://github.com/jmmana/sqlguardllm",
       "ts": 1795639200.0,
-      "points": 25,
+      "points": 26,
       "comments": 1,
       "author": "jmmana",
       "summary": "Policy-based SQL firewall for LLM agents and Text-to-SQL. Validates and rewrites generated SQL before execution. Includes a read-only MCP server.",
       "recipe": "github_sec",
-      "buzz": 28,
+      "buzz": 29,
       "topics": [
         "ai",
         "science",
@@ -2138,6 +2152,43 @@
         "security"
       ],
       "date": "2026-12-02"
+    },
+    {
+      "uid": "rss:ed84e53885a702",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "ts": 1796421805.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
+      "recipe": "schneier",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "rss:97c6aebe6fa5b4",
+      "source": "rss",
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "ts": 1796385774.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p> <blockquote><p>More details from the dev:</p> <p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be",
+      "recipe": "schneier",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-04"
     },
     {
       "uid": "rss:52abcc55ce7b6b",
@@ -2213,40 +2264,78 @@
       "date": "2026-12-01"
     },
     {
-      "uid": "rss:aa264be3daeb3f",
+      "uid": "rss:ac906b9be65d44",
       "source": "rss",
-      "title": "Will AI Break Cryptography This Week?",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "ts": 1796090485.0,
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "ts": 1796400971.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.sl",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
         "ai",
-        "crypto",
         "security"
       ],
-      "date": "2026-12-01"
+      "date": "2026-12-04"
     },
     {
-      "uid": "rss:49fc8f56df35d2",
+      "uid": "rss:1d199ebd69fcc9",
       "source": "rss",
-      "title": "Reclaiming AI for the Public Good",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "ts": 1796040235.0,
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "ts": 1796385724.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p> <p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p> <p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither g",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
-        "ai"
+        "ai",
+        "dev"
       ],
-      "date": "2026-11-30"
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "rss:80629beb89c5ff",
+      "source": "rss",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "ts": 1796384174.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "rss:967c26e48b199f",
+      "source": "rss",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "ts": 1796382107.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
     },
     {
       "uid": "rss:b887e04243b4a3",
@@ -2453,117 +2542,6 @@
       "date": "2026-12-03"
     },
     {
-      "uid": "rss:1476a1d9b9339a",
-      "source": "rss",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "ts": 1796290425.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-[phone] and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:9ceecb21e540d6",
-      "source": "rss",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "ts": 1796288206.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:bcc76e0703f574",
-      "source": "rss",
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-      "ts": 1796281416.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:23d695709c69d2",
-      "source": "rss",
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "ts": 1796280282.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:761b2c9576d408",
-      "source": "rss",
-      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-      "ts": 1796276687.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:108f6e8e555387",
-      "source": "rss",
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "ts": 1796225443.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-02"
-    },
-    {
       "uid": "rss:5e6da20d451a8e",
       "source": "rss",
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -2737,21 +2715,40 @@
       "date": "2026-10-14"
     },
     {
-      "uid": "rss:a3bf705fdb15b4",
+      "uid": "rss:aa264be3daeb3f",
       "source": "rss",
-      "title": "Recent Outages Have Economic Causes",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "ts": 1795780969.0,
+      "title": "Will AI Break Cryptography This Week?",
+      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "ts": 1796090485.0,
       "points": 0,
       "comments": 0,
       "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy\">The Guardian</a>. It&#8217;s an expanded version of the one I posted as &#8220;<a href=\"https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html\">We Get the Infrastructure We Pay For</a>.&#8221;</em></p> <p>It&#8217;s been a ba",
+      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.sl",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "ai",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-01"
+    },
+    {
+      "uid": "rss:49fc8f56df35d2",
+      "source": "rss",
+      "title": "Reclaiming AI for the Public Good",
+      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "ts": 1796040235.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><em>This essay originally appeared as part of a round table discussion in <a href=\"https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/\">The MIT Press</a>.</em></p> <p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p> <p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither g",
       "recipe": "schneier",
       "buzz": 0,
       "topics": [
         "ai"
       ],
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     }
   ]
 }
