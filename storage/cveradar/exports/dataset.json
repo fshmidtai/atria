@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:34:30+00:00",
+  "generated_at": "2026-12-09T01:54:20+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,13 +18,13 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 52,
-      "ai": 36,
-      "dev": 35,
-      "hardware": 12,
-      "science": 7,
-      "biz": 6,
-      "crypto": 3
+      "security": 43,
+      "dev": 42,
+      "ai": 31,
+      "hardware": 9,
+      "crypto": 4,
+      "biz": 4,
+      "science": 3
     },
     "top_domains": [
       [
@@ -39,436 +39,492 @@
   },
   "items": [
     {
-      "uid": "cve:GHSA-h9jm-vfr6-ppcp",
+      "uid": "cve:GHSA-qmhq-mh7j-xr7c",
       "source": "cve",
-      "title": "CVE-2026-64854: Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
-      "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp",
-      "ts": 1796683728.0,
+      "title": "CVE-2026-126837: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+      "ts": 1796772041.0,
       "points": 6000,
       "comments": 0,
-      "author": "github.com/versity/versitygw",
-      "summary": "Severity: critical. ### Summary\n\nA pre-authentication LDAP filter injection in the LDAP IAM backend allows any unauthenticated network attacker to extract the S3 secret key of any LDAP-backed user (including admin-role users) via a blind boolean oracle, and subsequently authenticate to the gateway as that user with ful",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-rh46-vc3j-w2w3",
-      "source": "cve",
-      "title": "CVE-2026-104088: OpenBao - Internal Operation Dispatching Leads to Token Creation",
-      "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3",
-      "ts": 1796674504.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "github.com/openbao/openbao",
-      "summary": "Severity: critical. ### Impact\n\nOpenBao's request handling mechanism did not validate operation type when non-HTTP API requests were created, such as with inline authentication and workflows. Certain internal operation types would result in token issues when handled as a login request. While these operations would by d",
+      "author": "mongodb",
+      "summary": "Severity: critical. ### Impact\nUsers of `mongodb+srv://` are susceptible to a crafted SRV record (specifically its `target`) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate against the host it was redirected to, which the attacker ow",
       "recipe": "gh_advisories",
       "buzz": 6080,
       "topics": [
         "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-2grc-qr7q-6m36",
+      "source": "cve",
+      "title": "CVE-2026-82401: Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+      "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36",
+      "ts": 1796758228.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "gogs.io/gogs",
+      "summary": "Severity: critical. ## Summary\n\nThe `DiffBinary()` function in gogs/git-module passes user-controlled branch names to `git diff --full-index --binary <base> <head>` without `--end-of-options`. An attacker who pushes a branch named `--output=/path/to/target` can trigger arbitrary file writes on the server by creating a",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-vwcw-r26r-22cc",
+      "source": "cve",
+      "title": "GHSA-vwcw-r26r-22cc: Delegated django CMS administrators can take over superuser accounts",
+      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+      "ts": 1796777190.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: high. ## Summary\n\nWhen the CMS permission system is enabled (`CMS_PERMISSION = True`), a staff user who has been delegated user management rights can change the password of a **superuser** account through the \"Users (page)\" admin, and then log in as that superuser. This converts a scoped, delegated admini",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "cve:GHSA-79vf-xh44-8cpm",
+      "source": "cve",
+      "title": "GHSA-79vf-xh44-8cpm: django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+      "ts": 1796776462.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: high. ### Summary\n\nA staff user with permission to edit a single placeholder can read the rendered content of any plugin in the installation, including plugins on pages and in clipboards they have no permission for. The same request also creates a plugin whose parent lies outside its own placeholder, corr",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "cve:GHSA-77w5-j825-v4qm",
+      "source": "cve",
+      "title": "CVE-2026-119179: MongoDB Node.js driver timeout can expose other users’ database replies",
+      "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
+      "ts": 1796771951.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "mongodb",
+      "summary": "Severity: high. ### Impact\n\nApplications that set `timeoutMS` (the experimental Client-Side Operation Timeout feature) are affected. If a write uses almost all of its `timeoutMS` budget on a slow link to the database, the driver throws `MongoOperationTimeoutError` after the command was already sent, but in versions",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-783c-g97w-mq7q",
+      "source": "cve",
+      "title": "GHSA-783c-g97w-mq7q: d9 webhook flow error responses can expose sensitive data",
+      "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q",
+      "ts": 1796771794.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: high. > Port of upstream [GHSA-fm3h-p9wm-h74h](https://github.com/advisories/GHSA-fm3h-p9wm-h74h) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #400, released in `@wbce-d9/api` 12.5.11.\n\n### Describe the Bug\n\nIn Directus, when a **Flow** with the \"_Webhook_\" trigger and",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-68x5-h4fj-7x4j",
+      "source": "cve",
+      "title": "CVE-2026-97388: Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+      "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j",
+      "ts": 1796764775.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "sylius/paypal-plugin",
+      "summary": "Severity: high. ### Impact\n\nAn unauthenticated attacker could leak a store's PayPal OAuth 2.0 access token and use the server as an SSRF proxy.\n\nThe refund webhook endpoint (`POST /paypal-webhook/api/`, route `sylius_paypal_webhook_refund_order`) did not verify that requests actually originated from PayPal. It read",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "crypto",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-2cjj-h43h-m6xj",
+      "source": "cve",
+      "title": "CVE-2026-102355: dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass",
+      "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
+      "ts": 1796764740.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@phala/dcap-qvl",
+      "summary": "Severity: high. ## Summary\n\nThe pure-JavaScript `@phala/dcap-qvl` verifier does not authenticate the CRLs supplied in DCAP collateral. It decodes each CRL and scans `revokedCertificates`, but it never verifies the CRL signature, never validates the CRL issuer or uses the `pck_crl_issuer_chain` the fetcher already r",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-h8wf-g76c-wjwg",
+      "source": "cve",
+      "title": "CVE-2026-67534: frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+      "url": "https://github.com/advisories/GHSA-h8wf-g76c-wjwg",
+      "ts": 1796764600.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "frontmcp",
+      "summary": "Severity: high. ### Summary\n\n`frontmcp install <source>` reads the `name` and `bundle` fields from the fetched package's `*.manifest.json` and uses them to build filesystem paths with no validation. A manifest with `\"name\": \"../..\"` moves the install directory from `~/.frontmcp/apps/<name>` to the user's home direc",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-f5mx-f697-fcp9",
+      "source": "cve",
+      "title": "CVE-2026-110781: ESPHome: XSS via malformed SSID in the captive portal",
+      "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
+      "ts": 1796762062.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "esphome",
+      "summary": "Severity: high. > **Who should care:** This is a targeted, close range attack that most operators will never face. Every outcome, including the theft of the home WiFi credentials, requires an attacker physically within WiFi range of one specific device for the whole attack: in range to broadcast the fake networks t",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-mgh6-c957-m897",
+      "source": "cve",
+      "title": "CVE-2026-104193: Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
+      "url": "https://github.com/advisories/GHSA-mgh6-c957-m897",
+      "ts": 1796756452.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "github.com/gruntwork-io/terragrunt",
+      "summary": "Severity: high. ### Summary\n\nTerragrunt's Content Addressable Storage (CAS) path for Git sources took the `?ref=` value from a module source URL and passed it to `git fetch` as a positional argument without first ending Git's option parsing. Git treats an argument that begins with `-` as an option even when it appe",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-6x95-wq6m-qwpf",
+      "source": "cve",
+      "title": "CVE-2026-77576: pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+      "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
+      "ts": 1796754899.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "pygeoapi",
+      "summary": "Severity: high. ### Impact\npygeoapi.provider.ogr.OGRProvider constructs `OGRLayer.SetAttributeFilter()` expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item identifiers.  For SQLite/GeoPackage and relational database data sources, this allows SQL injection int",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-8w7m-q6hg-mfqm",
+      "source": "cve",
+      "title": "CVE-2026-115582: imgproxy source-address guard permits CGNAT addresses",
+      "url": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm",
+      "ts": 1796754005.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "github.com/imgproxy/imgproxy",
+      "summary": "Severity: high. ## Affected product\n\nimgproxy's HTTP/HTTPS source-image fetcher when `IMGPROXY_ALLOW_PRIVATE_SOURCE_ADDRESSES=false` and an untrusted party can select a source URL.\n\n## Summary\n\nThe source-address guard permits addresses in `100.64.0.0/10` because `VerifySourceNetwork` relies on Go's `net.IP.IsPriva",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-8rrx-5c4m-whxc",
+      "source": "cve",
+      "title": "GHSA-8rrx-5c4m-whxc: django-cms missing authorization exposes non-PageContent plugin content",
+      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+      "ts": 1796777007.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ### Impact\n\nThe frontend-editing object endpoints `render_object_preview` and `render_object_edit` performed no object-level authorization for objects that are not `PageContent`. Both are registered through `admin_site.admin_view()`, which only requires an active staff account, so **any authenticate",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "cve:GHSA-cx9c-3cc5-gg94",
+      "source": "cve",
+      "title": "GHSA-cx9c-3cc5-gg94: django-cms privilege escalation via global page permissions",
+      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+      "ts": 1796776882.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ## Summary\n\nOn installations running with `CMS_PERMISSION = True`, a non-superuser delegate whose\nonly elevated right is `can_change_permissions` can use the *Page global permissions*\nadmin to grant themselves — or any other account — page rights they do not hold,\nincluding `can_publish`, `can_delet",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "cve:GHSA-g52p-phr3-hvx9",
+      "source": "cve",
+      "title": "GHSA-g52p-phr3-hvx9: Django-cms page-add authorization bypass",
+      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+      "ts": 1796776610.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ### Impact\n\nIn installations running with `CMS_PERMISSION = True` (delegated page-permission mode), a staff user whose page permissions are confined to one part of the page tree can create pages **anywhere in the tree**, including at the **root level**.\n\nWhen adding a page, `PageAdmin._has_add_permi",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "cve:GHSA-ppqv-h89f-6q9p",
+      "source": "cve",
+      "title": "GHSA-ppqv-h89f-6q9p: Django CMS wizard permits cross-site page creation through an unvalidated parent",
+      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+      "ts": 1796773736.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ### Summary\n\nThe django CMS page-creation wizard accepts an origin page from another Django Site and can authorize creation against the current site's permissions while attaching the new page to a parent on the other site.\n\n### Impact\n\nIn a multi-site installation with `CMS_PERMISSION = True`, an au",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-976q-w6ch-6w82",
+      "source": "cve",
+      "title": "GHSA-976q-w6ch-6w82: Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
+      "ts": 1796773522.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ## Summary\n\nWith `CMS_PERMISSION=True`, three page-tree operations relocate pages without preserving the view restrictions that protected them, and two of them authorize only the entry point of the subtree they act on. In each case content protected by per-page view restrictions can end up readable",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-m7hp-ffpv-6jhv",
+      "source": "cve",
+      "title": "GHSA-m7hp-ffpv-6jhv: django-cms permission cache exposes other sites' page-tree metadata",
+      "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
+      "ts": 1796772803.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ## Summary\n\nWith `CMS_PERMISSION=True` on a multi-site installation, the per-user page-permission cache key does not include the site, while the values it caches are computed per site. After a user's permissions have been cached for a site they legitimately work on, the same cached value is served f",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-f35j-rhxv-rf2j",
+      "source": "cve",
+      "title": "GHSA-f35j-rhxv-rf2j: d9 exposes query-string access tokens in raw logs",
+      "url": "https://github.com/advisories/GHSA-f35j-rhxv-rf2j",
+      "ts": 1796771635.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Port of upstream [GHSA-vw58-ph65-6rxp](https://github.com/advisories/GHSA-vw58-ph65-6rxp) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #444, released in `@wbce-d9/api` 12.7.0 and `@wbce-d9/directus9` 12.0.22.\n\n### Summary\nAn access token in the query string is",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
         "dev",
         "crypto",
         "security"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-647v-fx48-f595",
+      "uid": "cve:GHSA-qgpj-xrc4-vf62",
       "source": "cve",
-      "title": "CVE-2026-84991: whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
-      "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
-      "ts": 1796684377.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "whatsapp-api-js",
-      "summary": "Severity: high. ### Summary\nThe `whatsapp-api-js` library's built-in `node:http` and `vercel` webhook middlewares buffer the entire HTTP POST body into server memory before verifying the WhatsApp `x-hub-signature-256` signature. An unauthenticated remote attacker can POST an arbitrarily large body to the webhook en",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-5r4m-2pw8-7gvw",
-      "source": "cve",
-      "title": "CVE-2026-85281: express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
-      "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
-      "ts": 1796684325.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "express-restify-mongoose",
-      "summary": "Severity: high. ## Summary\n\nexpress-restify-mongoose accepts arbitrary MongoDB query operators from HTTP query parameters without sanitization. An unauthenticated remote attacker can inject `$where` (or `$function`/`$accumulator` in aggregate contexts) to execute server-side JavaScript on the MongoDB instance, enab",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-374v-j3m9-frpm",
-      "source": "cve",
-      "title": "CVE-2026-81193: phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
-      "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm",
-      "ts": 1796684206.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "github.com/nyaruka/phonenumbers",
-      "summary": "Severity: high. ### Summary\n`phonenumbers.Parse()` panics with `slice bounds out of range` when given an RFC3966-style string in which the literal `tel:` appears *after* the `;phone-context=` parameter. `buildNationalNumberForParsing` locates the two markers with independent `strings.Index` calls and then slices `i",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-c57w-9q2x-54pc",
-      "source": "cve",
-      "title": "CVE-2026-77284: Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
-      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
-      "ts": 1796684138.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "morgan",
-      "summary": "Severity: high. ### Impact\nMorgan's `mirror` command trusts the `filename` and `url` fields returned by a\npackage index without validation. A malicious or compromised index — or a\nnetwork attacker able to tamper with index responses — can supply a filename\ncontaining path separators or `..`, or a non-HTTP download",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-x88r-fhx7-52h6",
-      "source": "cve",
-      "title": "CVE-2026-62970: Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
-      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
-      "ts": 1796684058.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "nextcloud-mcp-server",
-      "summary": "Severity: high. ### Summary\nThe management endpoints `PATCH /api/v1/users/{user_id}/scopes` and `GET /api/v1/users/{user_id}/access` authenticate via `_extract_basic_auth`, which validates **only that the Basic-auth username equals the `{user_id}` path segment — the password is never checked**. An attacker who know",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-4j3m-92w4-89g3",
-      "source": "cve",
-      "title": "CVE-2026-64853: Versity Gateway: CopyObject/UploadPartCopy object-key path traversal",
-      "url": "https://github.com/advisories/GHSA-4j3m-92w4-89g3",
-      "ts": 1796683364.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "github.com/versity/versitygw",
-      "summary": "Severity: high. ## Summary\n\nversitygw validates the `X-Amz-Copy-Source` header with one parser (`utils.ValidateCopySource`) but the POSIX/ScoutFS storage backend re-parses the very same header with a *different* parser (`backend.ParseCopySource`) before joining it onto the on-disk path. The two parsers disagree abo",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-q4wx-wj4j-4657",
-      "source": "cve",
-      "title": "CVE-2026-62375: OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS",
-      "url": "https://github.com/advisories/GHSA-q4wx-wj4j-4657",
-      "ts": 1796683310.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.openidentityplatform.opendj:opendj-server-legacy",
-      "summary": "Severity: high. ## Summary\n\nA VLV by-offset request carries attacker-controlled `beforeCount`, `afterCount` and `offset` integers. `VLVRequestControl.decode` reads them with no range validation, and the by-offset evaluation computes `count = 1 + beforeCount + afterCount` and allocates `new long[count]` without clam",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-2756-j7rr-9464",
-      "source": "cve",
-      "title": "CVE-2026-59972: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass",
-      "url": "https://github.com/advisories/GHSA-2756-j7rr-9464",
-      "ts": 1796681544.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "unzipper",
-      "summary": "Severity: high. A path traversal vulnerability exists in `unzipper` (latest version 0.12.3) that allows ZIP archive entries to be written outside the intended extraction directory.\n\nAlthough CVE-[phone] addressed classic `../../` traversal attacks, the current protection relies on a string-prefix check that do",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-grm3-hcqf-hm28",
-      "source": "cve",
-      "title": "CVE-2026-115875: EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-      "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
-      "ts": 1796674645.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "everos",
-      "summary": "Severity: high. **Action: upgrade to `everos` 1.2.1.** Every release except `1.1.4` is affected — see the table below for the exact ranges.\n\n### Impact\n\nThe knowledge document upload used the client-supplied filename to build the path where the original file is stored, without validating it. A filename containing `",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-5qxq-cgm8-6j7r",
-      "source": "cve",
-      "title": "CVE-2026-140119: node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-      "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
-      "ts": 1796657680.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tar",
-      "summary": "Severity: high. ## Summary\n\nnode-tar's default asynchronous extractor (`tar.extract({file})` and the `Unpack` stream) serializes overlapping filesystem operations through a `PathReservations` system. For a symbolic-link or hardlink entry, the filesystem check reserves both the entry path and its link target (`entry",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-343g-5v7x-x325",
-      "source": "cve",
-      "title": "CVE-2026-140118: node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
-      "ts": 1796657658.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tar",
-      "summary": "Severity: high. ## Summary\n`tar`'s asynchronous extract path (`tar.x`, `tar.extract`, `new Unpack()`) runs an uncapped, quadratic `PathReservations.getDirs()` over `entry.linkpath`. An attacker who supplies a tar archive with a deeply-nested link target (delivered via a GNU `'K'` long-linkpath meta entry, bounded o",
-      "recipe": "gh_advisories",
-      "buzz": 3530,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-9239-v992-p74f",
-      "source": "cve",
-      "title": "CVE-2026-140229: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-      "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-      "ts": 1796429761.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tar",
-      "summary": "Severity: high. ### Summary\n\nThe `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated party who can hand `tar.t()`/`tar.x()` an archive can deny",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-12-05"
-    },
-    {
-      "uid": "cve:GHSA-jjv7-h974-mjch",
-      "source": "cve",
-      "title": "CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-      "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
-      "ts": 1796425274.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: high. ### Summary\n\nA URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` ([san.go](https://github.com/istio/istio/blob/1.32.0/security/pkg/pki/util/san.go#L149-L194)) matched on the tag number alone, ignoring the ASN.1 class and the constru",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-g435-phf9-7g5m",
-      "source": "cve",
-      "title": "CVE-2026-145371: Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint",
-      "url": "https://github.com/advisories/GHSA-g435-phf9-7g5m",
-      "ts": 1796425158.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: high. ### Summary\n\nIn ambient mode, a DNS or DNS_ROUND_ROBIN ServiceEntry that is enrolled in a waypoint but resolves to no endpoints makes istiod panic with a nil pointer dereference while generating the waypoint's inbound clusters. Any user who can create a ServiceEntry in a namespace that uses a waypoi",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-r567-vfff-9c27",
-      "source": "cve",
-      "title": "CVE-2026-145368: Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type",
-      "url": "https://github.com/advisories/GHSA-r567-vfff-9c27",
-      "ts": 1796425073.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: high. ### Summary\n\nA discovery request with error_detail set (an xDS NACK) for a resource type the stream never subscribed to makes istiod dereference a nil pointer and exit. Both the state-of-the-world and delta ADS paths are affected. The plaintext xDS port 15010 requires no authentication, so any workl",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-vwc3-94w5-r373",
-      "source": "cve",
-      "title": "CVE-2026-145372: istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled",
-      "url": "https://github.com/advisories/GHSA-vwc3-94w5-r373",
-      "ts": 1796424845.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: high. ### Summary\n\nWhen Kubernetes Gateway API support is disabled (`PILOT_ENABLE_GATEWAY_API=false`), istiod can be made to panic with a nil pointer dereference through either of two paths:\n\n1. adding the `gateway.networking.k8s.io/gateway-name` label to an injected workload pod (panic while generating t",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-7vw6-2xxx-fch6",
-      "source": "cve",
-      "title": "CVE-2026-145370: Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`",
-      "url": "https://github.com/advisories/GHSA-7vw6-2xxx-fch6",
-      "ts": 1796424775.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: high. ### Summary\n\nistiod's JWKS resolver reads remote JWKS and OpenID discovery HTTP responses with no size limit. A principal able to create or update a `RequestAuthentication` can point `jwksUri` (or `issuer`, for OpenID discovery) at an endpoint that returns an arbitrarily large response, causing isti",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-m823-94r5-rmmj",
-      "source": "cve",
-      "title": "CVE-2026-97379: Dragonfly: Content-Disposition CRLF Header Injection",
-      "url": "https://github.com/advisories/GHSA-m823-94r5-rmmj",
-      "ts": 1796684449.0,
+      "title": "GHSA-qgpj-xrc4-vf62: d9 exposes GraphQL schema metadata when introspection is disabled",
+      "url": "https://github.com/advisories/GHSA-qgpj-xrc4-vf62",
+      "ts": 1796771023.0,
       "points": 1800,
       "comments": 0,
-      "author": "dragonfly",
-      "summary": "Severity: medium. ### Impact\nMalicious users could potentially upload files with filenames containing `\\r\\n` characters. If Dragonfly happens to be running in a server that is not checking/sanitizing headers for CRLF characters then it could be used to inject new headers, given that responses from Dragonfly include t",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "cve:GHSA-4h7c-rcfg-mqmw",
-      "source": "cve",
-      "title": "CVE-2026-81492: phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros",
-      "url": "https://github.com/advisories/GHSA-4h7c-rcfg-mqmw",
-      "ts": 1796684270.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/nyaruka/phonenumbers",
-      "summary": "Severity: medium. ### Summary\n`GetNationalSignificantNumber()` allocates a byte slice whose length is taken directly from the `number_of_leading_zeros` field of the `PhoneNumber` protobuf message, with no upper bound. This function is called transitively by `Format`, `FormatByPattern`, `IsValidNumber`, `GetNumberType",
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Port of upstream [GHSA-wxwm-3fxv-mrvx](https://github.com/advisories/GHSA-wxwm-3fxv-mrvx) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #441, released in `@wbce-d9/api` 12.7.0 and `@wbce-d9/directus9` 12.0.22.\n\n## Summary\n\nWhen `GRAPHQL_INTROSPECTION=false` is c",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-9cxw-hp3c-637x",
+      "uid": "cve:GHSA-3j9g-mpfq-47pc",
       "source": "cve",
-      "title": "CVE-2026-63008: Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper",
-      "url": "https://github.com/advisories/GHSA-9cxw-hp3c-637x",
-      "ts": 1796684111.0,
+      "title": "GHSA-3j9g-mpfq-47pc: d9 exposes sensitive hash fields in item revision history",
+      "url": "https://github.com/advisories/GHSA-3j9g-mpfq-47pc",
+      "ts": 1796770810.0,
       "points": 1800,
       "comments": 0,
-      "author": "kimai/kimai",
-      "summary": "Severity: medium. ### Summary\n\nThe `SearchHelper` class in Kimai interpolates user-controlled meta-field names from search terms directly into DQL (Doctrine Query Language) queries without sanitization. When a search term is formatted as `FIELDNAME:VALUE`, the `FIELDNAME` portion is parsed by `SearchTermPart` and use",
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Port of upstream [GHSA-mvv8-v4jj-g47j](https://github.com/advisories/GHSA-mvv8-v4jj-g47j) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #427, released in `@wbce-d9/api` 12.6.1 and `@wbce-d9/directus9` 12.0.21.\n\n### Summary\n\nDirectus stores revision records (in `",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-qchr-fph4-5x9f",
+      "source": "cve",
+      "title": "CVE-2026-64673: Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",
+      "url": "https://github.com/advisories/GHSA-qchr-fph4-5x9f",
+      "ts": 1796764660.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/gruntwork-io/terragrunt",
+      "summary": "Severity: medium. ### Summary\n\nTerragrunt's experimental IaC engine feature downloads an engine archive from the location given by the `engine.source` value in your Terragrunt configuration and extracts it locally. When that source is a direct URL, Terragrunt unpacks the returned ZIP archive without limiting the size",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-qj63-3vrg-vcfx",
+      "uid": "cve:GHSA-34rq-ghfm-r98r",
       "source": "cve",
-      "title": "CVE-2026-62373: OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter",
-      "url": "https://github.com/advisories/GHSA-qj63-3vrg-vcfx",
-      "ts": 1796683285.0,
+      "title": "CVE-2026-104205: HTML Minifier Next: JSON script minification decodes `\\u003C` escapes, allowing payload breakout from `<script>`",
+      "url": "https://github.com/advisories/GHSA-34rq-ghfm-r98r",
+      "ts": 1796764569.0,
       "points": 1800,
       "comments": 0,
-      "author": "org.openidentityplatform.opendj:opendj-server-legacy",
-      "summary": "Severity: medium. ## Summary\n\nThe CVE-[phone] fix scoped its JEP 290 deserialization filter to the JMX authentication credentials only (`jmx.remote.rmi.server.credentials.filter.pattern`). No connector-wide `jmx.remote.rmi.server.serial.filter.pattern` and no JVM-wide `jdk.serialFilter` are configured. As a result",
+      "author": "html-minifier-next",
+      "summary": "Severity: medium. ### Impact\n\nJSON script content is minified by round-tripping it through `JSON.parse()`/`JSON.stringify()`. `JSON.stringify()` writes `<` and `/` literally, so any `\\u003C` escaping in the source is lost.\n\nFrameworks seem to add that escaping (Nuxt, Next.js, and JSON-LD generators) precisely so that",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-x6qc-fv74-f8r2",
+      "source": "cve",
+      "title": "CVE-2026-137007: django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
+      "ts": 1796761469.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "django-cms",
+      "summary": "Severity: medium. ### Summary\n\nThe `move_plugin` admin endpoint copies an arbitrary plugin's content into a placeholder the requester controls, without checking the requester's permission on the placeholder the plugin is copied from. Any staff user can read the content of any plugin in the installation, including pag",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-mxrh-2rxr-6mqc",
+      "source": "cve",
+      "title": "CVE-2026-84362: Gogs repository API revision argument injection exposes internal details to logs",
+      "url": "https://github.com/advisories/GHSA-mxrh-2rxr-6mqc",
+      "ts": 1796757965.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "gogs.io/gogs",
+      "summary": "Severity: medium. ### Summary\n\nMultiple Gogs API endpoints pass user-controlled input to `git rev-parse` without the `--end-of-options` separator. An authenticated user can inject git CLI options like `--absolute-git-dir` through parameters meant for commit SHAs or branch references, leaking the server's full filesys",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
         "dev",
         "security",
         "hardware"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-fpxw-qr53-pxfp",
+      "uid": "cve:GHSA-hc48-gfrw-vp96",
       "source": "cve",
-      "title": "CVE-2026-77304: LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",
-      "url": "https://github.com/advisories/GHSA-fpxw-qr53-pxfp",
-      "ts": 1796683250.0,
+      "title": "CVE-2026-86006: Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl",
+      "url": "https://github.com/advisories/GHSA-hc48-gfrw-vp96",
+      "ts": 1796757401.0,
       "points": 1800,
       "comments": 0,
-      "author": "llm-council-core",
-      "summary": "Severity: medium. ### Impact\n\n`llm-council-core`'s `verify()` assembles a prompt from file contents read out of a git snapshot and sends it to the configured third-party LLM provider(s) (OpenRouter, Anthropic, OpenAI, …). Two independent defects caused **committed credential files to be included in that prompt**, and",
+      "author": "com.ctrip.framework.apollo:apollo",
+      "summary": "Severity: medium. ## Summary\nApollo ConfigService's deprecated v1 notification endpoint is mapped at bare `/notifications`, but the `ClientAuthenticationFilter` (which enforces AccessKey signatures) is registered for only `/configs/*`, `/configfiles/*`, `/notifications/v2`, and `/notifications/v2/*`. As a result, the",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "cve:GHSA-xgxf-49p8-rqqp",
+      "source": "cve",
+      "title": "CVE-2026-102644: Portainer: Authorization Bypass in Docker Dashboard Endpoint",
+      "url": "https://github.com/advisories/GHSA-xgxf-49p8-rqqp",
+      "ts": 1796756585.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/portainer/portainer",
+      "summary": "Severity: medium. ## Summary\n\nPortainer's Docker dashboard endpoint returns aggregate statistics for a Docker environment. The route that serves it, `/api/docker/{id}/dashboard`, was registered without the environment-level access check that Portainer's access control model relies on, so any authenticated user — incl",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
@@ -476,120 +532,101 @@
         "dev",
         "security"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-2crx-44xc-8wq7",
+      "uid": "cve:GHSA-776f-wxg7-434f",
       "source": "cve",
-      "title": "CVE-2026-145367: Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions",
-      "url": "https://github.com/advisories/GHSA-2crx-44xc-8wq7",
-      "ts": 1796425204.0,
+      "title": "GHSA-776f-wxg7-434f: d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack",
+      "url": "https://github.com/advisories/GHSA-776f-wxg7-434f",
+      "ts": 1796753460.0,
       "points": 1800,
       "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: medium. ### Summary\n\nIn ambient mode, `istiod` does not correctly convert the `trustDomains` and `notTrustDomains` source fields, or the `source.trustDomain` condition, of an `AuthorizationPolicy` into the policy that ztunnel enforces. As a result, a `DENY` rule that relies on them can have no effect, and a",
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Port of upstream [GHSA-jr94-gj3h-c8rf](https://github.com/advisories/GHSA-jr94-gj3h-c8rf) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #437, released in `@wbce-d9/api` 12.7.0 and `@wbce/directus9` 12.0.22.\n\n### Summary\n\nA timing-based user enumeration vulnerabi",
       "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-94hp-7c48-x2x3",
-      "source": "cve",
-      "title": "CVE-2026-145369: Istio Gateway can bypass strict gateway merging via internal annotations",
-      "url": "https://github.com/advisories/GHSA-94hp-7c48-x2x3",
-      "ts": 1796424810.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "istio.io/istio",
-      "summary": "Severity: medium. ### Summary\n\nIstio validation rejects the internal annotations `internal.istio.io/parent-namespace` and `internal.istio.io/parents` when users set them, but it does not reject `internal.istio.io/gateway-semantics` and `internal.istio.io/service-account-name`. A user who can create an Istio `Gateway`",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-fmp2-7mgr-gp5h",
-      "source": "cve",
-      "title": "CVE-2026-144334: filelock: Planted Windows path prevents private soft-lock recovery",
-      "url": "https://github.com/advisories/GHSA-fmp2-7mgr-gp5h",
-      "ts": 1796424691.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: medium. ## Impact\n\nOn Windows, a local account allowed to create drive-root directories can influence the owner identity recorded by `SoftFileLock` and `MarkerSoftFileLock`, including for locks in a private directory. If the holder dies, later processes can mistake the dead owner's marker for a remote hold",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 1880,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-jcqr-c9r9-vgjh",
+      "uid": "cve:GHSA-7fqg-chmv-c89g",
       "source": "cve",
-      "title": "CVE-2026-144342: filelock: Read-only local account can stall strict lock acquisition on Windows",
-      "url": "https://github.com/advisories/GHSA-jcqr-c9r9-vgjh",
-      "ts": 1796424740.0,
+      "title": "GHSA-7fqg-chmv-c89g: django CMS page creation can disclose cross-site or restricted page-type content",
+      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
+      "ts": 1796773199.0,
       "points": 700,
       "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Windows, a local account with read access to a shared strict-lock claims directory can delay a later `StrictSoftFileLock` acquisition beyond its timeout. This requires an aged private record left by an interrupted acquisition. The observed effect was a delayed acquisition.\n\n## Affected",
+      "author": "django-cms",
+      "summary": "Severity: low. ## Summary\n\nWith `CMS_PERMISSION=True`, the *Page type* field of the add-page form accepts any page type in the database, on any site, including ones the requesting user is not allowed to view. The chosen page type's placeholders, plugins and extensions are copied into the new page, and the copy is",
       "recipe": "gh_advisories",
-      "buzz": 710,
+      "buzz": 780,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:ef913254a0205d",
+      "source": "rss",
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "ts": 1796748063.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
         "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:b96fa0cabce7b7",
+      "source": "rss",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "ts": 1796736708.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
         "biz",
         "security"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-08"
     },
     {
-      "uid": "cve:GHSA-5qxg-3g64-7g62",
-      "source": "cve",
-      "title": "CVE-2026-144338: filelock: Shared-directory entries delay read-write locks beyond timeout",
-      "url": "https://github.com/advisories/GHSA-5qxg-3g64-7g62",
-      "ts": 1796424718.0,
-      "points": 700,
+      "uid": "rss:18667ac163fcf4",
+      "source": "rss",
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "ts": 1796734220.0,
+      "points": 0,
       "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn POSIX, another account with write access to the parent directory of a SQLite lock database can make `ReadWriteLock` initialization and acquisition run past their requested timeout, even when the lock is free. `AsyncReadWriteLock` constructs the same backend on the event-loop thread, so",
-      "recipe": "gh_advisories",
-      "buzz": 710,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
         "dev",
         "biz",
         "security"
       ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "cve:GHSA-x9cq-qqfm-8972",
-      "source": "cve",
-      "title": "CVE-2026-144341: filelock: Readable database oplock delays async cancellation on Windows",
-      "url": "https://github.com/advisories/GHSA-x9cq-qqfm-8972",
-      "ts": 1796424661.0,
-      "points": 700,
-      "comments": 0,
-      "author": "filelock",
-      "summary": "Severity: low. ## Impact\n\nOn Windows, another local account with read access to a SQLite lock database can delay cancellation of an `AsyncReadWriteLock` acquisition. The task and application shutdown can wait past the task deadline, up to the lock's own timeout. Older databases and deliberately shared databases ma",
-      "recipe": "gh_advisories",
-      "buzz": 710,
-      "topics": [
-        "ai",
-        "dev",
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-04"
+      "date": "2026-12-08"
     },
     {
       "uid": "rss:6a7324ef5546a3",
@@ -711,7 +748,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -731,7 +768,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "science",
@@ -859,7 +896,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "crypto",
@@ -878,7 +915,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -1090,63 +1127,6 @@
         "security"
       ],
       "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:ec6f84244ac953",
-      "source": "rss",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "ts": 1796357954.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-[phone] (CVSS score: 7.5), has been",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:3244b5bb7f5d6c",
-      "source": "rss",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "ts": 1796322223.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-[phone], is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:a0b156d0c223b7",
-      "source": "rss",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "ts": 1796319935.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
     }
   ]
 }

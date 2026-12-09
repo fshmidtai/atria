@@ -1,31 +1,31 @@
 cve_id,severity,package,title,url,date
-CVE-2026-64854,critical,github.com/versity/versitygw,CVE-2026-64854: Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys,https://github.com/advisories/GHSA-h9jm-vfr6-ppcp,2026-12-07
-CVE-2026-104088,critical,github.com/openbao/openbao,CVE-2026-104088: OpenBao - Internal Operation Dispatching Leads to Token Creation,https://github.com/advisories/GHSA-rh46-vc3j-w2w3,2026-12-07
-CVE-2026-84991,high,whatsapp-api-js,CVE-2026-84991: whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS,https://github.com/advisories/GHSA-647v-fx48-f595,2026-12-07
-CVE-2026-85281,high,express-restify-mongoose,CVE-2026-85281: express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter,https://github.com/advisories/GHSA-5r4m-2pw8-7gvw,2026-12-07
-CVE-2026-81193,high,github.com/nyaruka/phonenumbers,CVE-2026-81193: phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`,https://github.com/advisories/GHSA-374v-j3m9-frpm,2026-12-07
-CVE-2026-77284,high,morgan,CVE-2026-77284: Morgan: Path traversal via attacker-controlled filenames and URLs from a package index,https://github.com/advisories/GHSA-c57w-9q2x-54pc,2026-12-07
-CVE-2026-62970,high,nextcloud-mcp-server,CVE-2026-62970: Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`),https://github.com/advisories/GHSA-x88r-fhx7-52h6,2026-12-07
-CVE-2026-64853,high,github.com/versity/versitygw,CVE-2026-64853: Versity Gateway: CopyObject/UploadPartCopy object-key path traversal,https://github.com/advisories/GHSA-4j3m-92w4-89g3,2026-12-07
-CVE-2026-62375,high,org.openidentityplatform.opendj:opendj-server-legacy,CVE-2026-62375: OpenDJ Unbounded VLV offset array allocation → memory-exhaustion DoS,https://github.com/advisories/GHSA-q4wx-wj4j-4657,2026-12-07
-CVE-2026-59972,high,unzipper,CVE-2026-59972: unzipper: Zip Slip Arbitrary File Write via Sibling-Prefix Path Validation Bypass,https://github.com/advisories/GHSA-2756-j7rr-9464,2026-12-07
-CVE-2026-115875,high,everos,CVE-2026-115875: EverOS: Path traversal in the knowledge document upload via unvalidated filename,https://github.com/advisories/GHSA-grm3-hcqf-hm28,2026-12-07
-CVE-2026-140119,high,tar,"CVE-2026-140119: node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",https://github.com/advisories/GHSA-5qxq-cgm8-6j7r,2026-12-07
-CVE-2026-140118,high,tar,CVE-2026-140118: node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS,https://github.com/advisories/GHSA-343g-5v7x-x325,2026-12-07
-CVE-2026-140229,high,tar,CVE-2026-140229: node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio,https://github.com/advisories/GHSA-9239-v992-p74f,2026-12-05
-CVE-2026-145366,high,istio.io/istio,CVE-2026-145366: Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer,https://github.com/advisories/GHSA-jjv7-h974-mjch,2026-12-04
-CVE-2026-145371,high,istio.io/istio,CVE-2026-145371: Istio: istiod crash (DoS) via an endpointless DNS ServiceEntry attached to a waypoint,https://github.com/advisories/GHSA-g435-phf9-7g5m,2026-12-04
-CVE-2026-145368,high,istio.io/istio,CVE-2026-145368: Istio: istiod crash (DoS) on an xDS NACK for an unsubscribed resource type,https://github.com/advisories/GHSA-r567-vfff-9c27,2026-12-04
-CVE-2026-145372,high,istio.io/istio,CVE-2026-145372: istiod crash-loop (DoS) via the gateway-name pod label when Gateway API is disabled,https://github.com/advisories/GHSA-vwc3-94w5-r373,2026-12-04
-CVE-2026-145370,high,istio.io/istio,CVE-2026-145370: Istio: Control-plane DoS via unbounded JWKS fetch in `RequestAuthentication`,https://github.com/advisories/GHSA-7vw6-2xxx-fch6,2026-12-04
-CVE-2026-97379,medium,dragonfly,CVE-2026-97379: Dragonfly: Content-Disposition CRLF Header Injection,https://github.com/advisories/GHSA-m823-94r5-rmmj,2026-12-07
-CVE-2026-81492,medium,github.com/nyaruka/phonenumbers,CVE-2026-81492: phonenumbers: Unbounded allocation in Format()/IsValidNumber() via untrusted PhoneNumber.NumberOfLeadingZeros,https://github.com/advisories/GHSA-4h7c-rcfg-mqmw,2026-12-07
-CVE-2026-63008,medium,kimai/kimai,CVE-2026-63008: Kimai: DQL Injection via unsanitized search term meta-field name in SearchHelper,https://github.com/advisories/GHSA-9cxw-hp3c-637x,2026-12-07
-CVE-2026-62373,medium,org.openidentityplatform.opendj:opendj-server-legacy,CVE-2026-62373: OpenDJ: OpenAM JMX MBean-argument deserialization without a serial filter,https://github.com/advisories/GHSA-qj63-3vrg-vcfx,2026-12-07
-CVE-2026-77304,medium,llm-council-core,"CVE-2026-77304: LLM Council: verify() transmits committed credential files (.env, .npmrc, .yarnrc) to third-party LLM providers",https://github.com/advisories/GHSA-fpxw-qr53-pxfp,2026-12-07
-CVE-2026-145367,medium,istio.io/istio,CVE-2026-145367: Istio: ztunnel does not enforce AuthorizationPolicy trust domain restrictions,https://github.com/advisories/GHSA-2crx-44xc-8wq7,2026-12-04
-CVE-2026-145369,medium,istio.io/istio,CVE-2026-145369: Istio Gateway can bypass strict gateway merging via internal annotations,https://github.com/advisories/GHSA-94hp-7c48-x2x3,2026-12-04
-CVE-2026-144334,medium,filelock,CVE-2026-144334: filelock: Planted Windows path prevents private soft-lock recovery,https://github.com/advisories/GHSA-fmp2-7mgr-gp5h,2026-12-04
-CVE-2026-144342,low,filelock,CVE-2026-144342: filelock: Read-only local account can stall strict lock acquisition on Windows,https://github.com/advisories/GHSA-jcqr-c9r9-vgjh,2026-12-04
-CVE-2026-144338,low,filelock,CVE-2026-144338: filelock: Shared-directory entries delay read-write locks beyond timeout,https://github.com/advisories/GHSA-5qxg-3g64-7g62,2026-12-04
-CVE-2026-144341,low,filelock,CVE-2026-144341: filelock: Readable database oplock delays async cancellation on Windows,https://github.com/advisories/GHSA-x9cq-qqfm-8972,2026-12-04
+CVE-2026-126837,critical,mongodb,CVE-2026-126837: MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain,https://github.com/advisories/GHSA-qmhq-mh7j-xr7c,2026-12-08
+CVE-2026-82401,critical,gogs.io/gogs,CVE-2026-82401: Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary,https://github.com/advisories/GHSA-2grc-qr7q-6m36,2026-12-08
+GHSA-vwcw-r26r-22cc,high,django-cms,GHSA-vwcw-r26r-22cc: Delegated django CMS administrators can take over superuser accounts,https://github.com/advisories/GHSA-vwcw-r26r-22cc,2026-12-09
+GHSA-79vf-xh44-8cpm,high,django-cms,GHSA-79vf-xh44-8cpm: django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup,https://github.com/advisories/GHSA-79vf-xh44-8cpm,2026-12-09
+CVE-2026-119179,high,mongodb,CVE-2026-119179: MongoDB Node.js driver timeout can expose other users’ database replies,https://github.com/advisories/GHSA-77w5-j825-v4qm,2026-12-08
+GHSA-783c-g97w-mq7q,high,@wbce-d9/api,GHSA-783c-g97w-mq7q: d9 webhook flow error responses can expose sensitive data,https://github.com/advisories/GHSA-783c-g97w-mq7q,2026-12-08
+CVE-2026-97388,high,sylius/paypal-plugin,CVE-2026-97388: Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook,https://github.com/advisories/GHSA-68x5-h4fj-7x4j,2026-12-08
+CVE-2026-102355,high,@phala/dcap-qvl,CVE-2026-102355: dcap-qvl: Unauthenticated CRL handling in the JavaScript verifier allows DCAP certificate-revocation bypass,https://github.com/advisories/GHSA-2cjj-h43h-m6xj,2026-12-08
+CVE-2026-67534,high,frontmcp,CVE-2026-67534: frontmcp install writes outside ~/.frontmcp via manifest name path traversal,https://github.com/advisories/GHSA-h8wf-g76c-wjwg,2026-12-08
+CVE-2026-110781,high,esphome,CVE-2026-110781: ESPHome: XSS via malformed SSID in the captive portal,https://github.com/advisories/GHSA-f5mx-f697-fcp9,2026-12-08
+CVE-2026-104193,high,github.com/gruntwork-io/terragrunt,CVE-2026-104193: Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`,https://github.com/advisories/GHSA-mgh6-c957-m897,2026-12-08
+CVE-2026-77576,high,pygeoapi,CVE-2026-77576: pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers,https://github.com/advisories/GHSA-6x95-wq6m-qwpf,2026-12-08
+CVE-2026-115582,high,github.com/imgproxy/imgproxy,CVE-2026-115582: imgproxy source-address guard permits CGNAT addresses,https://github.com/advisories/GHSA-8w7m-q6hg-mfqm,2026-12-08
+GHSA-8rrx-5c4m-whxc,medium,django-cms,GHSA-8rrx-5c4m-whxc: django-cms missing authorization exposes non-PageContent plugin content,https://github.com/advisories/GHSA-8rrx-5c4m-whxc,2026-12-09
+GHSA-cx9c-3cc5-gg94,medium,django-cms,GHSA-cx9c-3cc5-gg94: django-cms privilege escalation via global page permissions,https://github.com/advisories/GHSA-cx9c-3cc5-gg94,2026-12-09
+GHSA-g52p-phr3-hvx9,medium,django-cms,GHSA-g52p-phr3-hvx9: Django-cms page-add authorization bypass,https://github.com/advisories/GHSA-g52p-phr3-hvx9,2026-12-09
+GHSA-ppqv-h89f-6q9p,medium,django-cms,GHSA-ppqv-h89f-6q9p: Django CMS wizard permits cross-site page creation through an unvalidated parent,https://github.com/advisories/GHSA-ppqv-h89f-6q9p,2026-12-08
+GHSA-976q-w6ch-6w82,medium,django-cms,"GHSA-976q-w6ch-6w82: Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",https://github.com/advisories/GHSA-976q-w6ch-6w82,2026-12-08
+GHSA-m7hp-ffpv-6jhv,medium,django-cms,GHSA-m7hp-ffpv-6jhv: django-cms permission cache exposes other sites' page-tree metadata,https://github.com/advisories/GHSA-m7hp-ffpv-6jhv,2026-12-08
+GHSA-f35j-rhxv-rf2j,medium,@wbce-d9/api,GHSA-f35j-rhxv-rf2j: d9 exposes query-string access tokens in raw logs,https://github.com/advisories/GHSA-f35j-rhxv-rf2j,2026-12-08
+GHSA-qgpj-xrc4-vf62,medium,@wbce-d9/api,GHSA-qgpj-xrc4-vf62: d9 exposes GraphQL schema metadata when introspection is disabled,https://github.com/advisories/GHSA-qgpj-xrc4-vf62,2026-12-08
+GHSA-3j9g-mpfq-47pc,medium,@wbce-d9/api,GHSA-3j9g-mpfq-47pc: d9 exposes sensitive hash fields in item revision history,https://github.com/advisories/GHSA-3j9g-mpfq-47pc,2026-12-08
+CVE-2026-64673,medium,github.com/gruntwork-io/terragrunt,"CVE-2026-64673: Terragrunt: Engine ZIP archive extraction has no size or file-count limits, enabling decompression bomb DoS",https://github.com/advisories/GHSA-qchr-fph4-5x9f,2026-12-08
+CVE-2026-104205,medium,html-minifier-next,"CVE-2026-104205: HTML Minifier Next: JSON script minification decodes `\u003C` escapes, allowing payload breakout from `<script>`",https://github.com/advisories/GHSA-34rq-ghfm-r98r,2026-12-08
+CVE-2026-137007,medium,django-cms,CVE-2026-137007: django CMS: Paste-a-copy IDOR discloses unauthorized plugin content,https://github.com/advisories/GHSA-x6qc-fv74-f8r2,2026-12-08
+CVE-2026-84362,medium,gogs.io/gogs,CVE-2026-84362: Gogs repository API revision argument injection exposes internal details to logs,https://github.com/advisories/GHSA-mxrh-2rxr-6mqc,2026-12-08
+CVE-2026-86006,medium,com.ctrip.framework.apollo:apollo,CVE-2026-86006: Apollo ConfigService v1 /notifications endpoint outside ClientAuthenticationFilter allows unauthenticated change-detection oracl,https://github.com/advisories/GHSA-hc48-gfrw-vp96,2026-12-08
+CVE-2026-102644,medium,github.com/portainer/portainer,CVE-2026-102644: Portainer: Authorization Bypass in Docker Dashboard Endpoint,https://github.com/advisories/GHSA-xgxf-49p8-rqqp,2026-12-08
+GHSA-776f-wxg7-434f,medium,@wbce-d9/api,GHSA-776f-wxg7-434f: d9: Directus Vulnerable to User Enumeration via Password Reset Timing Attack,https://github.com/advisories/GHSA-776f-wxg7-434f,2026-12-08
+GHSA-7fqg-chmv-c89g,low,django-cms,GHSA-7fqg-chmv-c89g: django CMS page creation can disclose cross-site or restricted page-type content,https://github.com/advisories/GHSA-7fqg-chmv-c89g,2026-12-08
