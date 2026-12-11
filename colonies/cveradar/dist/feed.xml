@@ -5,297 +5,306 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:52:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:55:50 GMT</lastBuildDate>
     <item>
-      <title>Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</title>
-      <link>https://cveradar-ah3.pages.dev/item/apache-patches-critical-http-2-flaw-that-could-allow-rce-on-serv.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/apache-patches-critical-http-2-flaw-that-could-allow-rce-on-serv.html</guid>
-      <pubDate>Thu, 10 Dec 2026 07:27:01 GMT</pubDate>
-      <description>A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affec</description>
+      <title>Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw</title>
+      <link>https://cveradar-ah3.pages.dev/item/microsoft-releases-emergency-patch-for-another-actively-exploite.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/microsoft-releases-emergency-patch-for-another-actively-exploite.html</guid>
+      <pubDate>Fri, 11 Dec 2026 05:03:54 GMT</pubDate>
+      <description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-[phone] (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivale</description>
     </item>
     <item>
-      <title>Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
-      <link>https://cveradar-ah3.pages.dev/item/attackers-target-ivanti-itsm-just-one-day-after-patch-released-f.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/attackers-target-ivanti-itsm-just-one-day-after-patch-released-f.html</guid>
-      <pubDate>Thu, 10 Dec 2026 06:41:22 GMT</pubDate>
-      <description>Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The a</description>
+      <title>CVE-2026-85989: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85989-tinyhttp-open-redirect-via-backslash-preservation.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85989-tinyhttp-open-redirect-via-backslash-preservation.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:38:47 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+_A vulnerability exists in the `@tinyhttp/res` package where the `setLocationHeader` function fails to properly encode or reject backslash (`\`) characters in the authority portion of a URL. This can lead to an Open Redirect when user-controlled input is passed to `res.</description>
     </item>
     <item>
-      <title>F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/f5-warns-of-two-actively-exploited-flaws-including-critical-big-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/f5-warns-of-two-actively-exploited-flaws-including-critical-big-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 06:25:53 GMT</pubDate>
-      <description>Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-[phone] (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails </description>
+      <title>CVE-2026-85722: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85722-tinyhttp-path-traversal-in-res-sendfile-and-res-d.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85722-tinyhttp-path-traversal-in-res-sendfile-and-res-d.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:37:22 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+`res.sendFile()` and `res.download()` in `@tinyhttp/send` v2.2.5 fail to check for directory traversal sequences (`../`) when the `root` option is omitted. This allows an attacker to read **any file on the server filesystem** accessible to the Node.js process (including</description>
     </item>
     <item>
-      <title>Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-cisco-secure-email-gateway-flaw-that-can-grant-f.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-cisco-secure-email-gateway-flaw-that-can-grant-f.html</guid>
-      <pubDate>Thu, 10 Dec 2026 06:20:08 GMT</pubDate>
-      <description>Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Softw</description>
+      <title>CVE-2026-85276: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85276-braintrust-litellm-instrumentation-may-record-pro.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85276-braintrust-litellm-instrumentation-may-record-pro.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:36:09 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+An implementation bug in Braintrust-maintained LiteLLM instrumentation caused most keyword arguments passed directly to instrumented LiteLLM calls to be included in Braintrust span metadata.
+
+This could include provider credentials and cloud secrets such as:
+
+- `api_key`
+</description>
     </item>
     <item>
-      <title>CVE-2026-133298: Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133298-microsoft-security-advisory-cve-2026-133298-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133298-microsoft-security-advisory-cve-2026-133298-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:48:27 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
+      <title>CVE-2026-85273: Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85273-braintrust-claude-agent-sdk-instrumentation-may-r.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85273-braintrust-claude-agent-sdk-instrumentation-may-r.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:35:49 GMT</pubDate>
+      <description>Severity: high. ### Impact
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-MVC model binding of collection indexes that differ only by case can co</description>
+An implementation bug in Braintrust-maintained Claude Agent SDK instrumentation caused API keys passed directly through `query({ options: { apiKey } })` to be included in Braintrust span metadata. This was not the result of a supply chain attack or a compromise of the npm</description>
     </item>
     <item>
-      <title>CVE-2026-133292: Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133292-microsoft-security-advisory-cve-2026-133292-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133292-microsoft-security-advisory-cve-2026-133292-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:46:58 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
+      <title>CVE-2026-63631: Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-63631-kubeflow-model-registry-allows-cross-tenant-acces.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-63631-kubeflow-model-registry-allows-cross-tenant-acces.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:34:16 GMT</pubDate>
+      <description>Severity: critical. ## Summary
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-Newtonsoft.Json-based MVC input deserialization continues after the max</description>
+The Kubeflow Model Registry core REST server performs no authentication or authorization of its own. It never reads the caller identity; the only Authorization reference anywhere in the server is a CORS allowlist. Tenancy is meant to be enforced by deploying one Model</description>
     </item>
     <item>
-      <title>CVE-2026-133285: Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133285-microsoft-security-advisory-cve-2026-133285-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133285-microsoft-security-advisory-cve-2026-133285-net-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:45:22 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-Crafted size metadata for a stored ZIP archive entry can bypass length checks a</description>
-    </item>
-    <item>
-      <title>CVE-2026-128145: Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-128145-microsoft-security-advisory-cve-2026-128145-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-128145-microsoft-security-advisory-cve-2026-128145-net-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:42:20 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-Validating crafted JSON or CBOR input can consume excessive CPU, allowing an un</description>
-    </item>
-    <item>
-      <title>CVE-2026-133299: Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133299-microsoft-security-advisory-cve-2026-133299-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133299-microsoft-security-advisory-cve-2026-133299-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:38:03 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-SignalR WebSocket transport may not complete connection input after a</description>
-    </item>
-    <item>
-      <title>CVE-2026-133302: Microsoft Security Advisory CVE-2026-133302 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133302-microsoft-security-advisory-cve-2026-133302-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133302-microsoft-security-advisory-cve-2026-133302-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:33:51 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-Blazor component output caching can under-account cached content size</description>
-    </item>
-    <item>
-      <title>CVE-2026-136568: Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136568-microsoft-security-advisory-cve-2026-136568-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136568-microsoft-security-advisory-cve-2026-136568-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:31:22 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-Quadratic error accumulation during ASP.NET Core validation can be trig</description>
-    </item>
-    <item>
-      <title>CVE-2026-133297: Microsoft Security Advisory CVE-2026-133297 - ASP.NET Core Information Disclosure Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133297-microsoft-security-advisory-cve-2026-133297-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133297-microsoft-security-advisory-cve-2026-133297-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:28:41 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-A race condition in Blazor Server render-buffer handling can disclose</description>
-    </item>
-    <item>
-      <title>CVE-2026-136581: Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136581-microsoft-security-advisory-cve-2026-136581-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136581-microsoft-security-advisory-cve-2026-136581-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 01:02:33 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-Insufficient bounds checking in ASP.NET Core Identity passkey attesta</description>
-    </item>
-    <item>
-      <title>CVE-2026-133293: Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133293-microsoft-security-advisory-cve-2026-133293-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133293-microsoft-security-advisory-cve-2026-133293-net-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:33:48 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-Reusing a SocketAsyncEventArgs instance after SendPacketsAsync can leave stale </description>
-    </item>
-    <item>
-      <title>CVE-2026-133287: Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133287-microsoft-security-advisory-cve-2026-133287-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133287-microsoft-security-advisory-cve-2026-133287-net-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:29:20 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-WinHttpHandler can send default credentials to a different server after follo</description>
-    </item>
-    <item>
-      <title>CVE-2026-136572: Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136572-microsoft-security-advisory-cve-2026-136572-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136572-microsoft-security-advisory-cve-2026-136572-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:27:26 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-Blazor static server-side rendering client validation can retain unboun</description>
-    </item>
-    <item>
-      <title>CVE-2026-136580: Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136580-microsoft-security-advisory-cve-2026-136580-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136580-microsoft-security-advisory-cve-2026-136580-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:22:11 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-SignalR connections hosted in IIS in-process can be disrupted by an att</description>
-    </item>
-    <item>
-      <title>CVE-2026-133295: Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133295-microsoft-security-advisory-cve-2026-133295-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133295-microsoft-security-advisory-cve-2026-133295-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:19:37 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-gRPC JSON transcoding processing of crafted Any values can allocate e</description>
-    </item>
-    <item>
-      <title>CVE-2026-133286: Microsoft Security Advisory CVE-2026-133286 - .NET Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133286-microsoft-security-advisory-cve-2026-133286-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133286-microsoft-security-advisory-cve-2026-133286-net-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:09:27 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-Hash flooding through crafted COSE_Sign1 header labels can consume excessive CP</description>
-    </item>
-    <item>
-      <title>CVE-2026-144411: Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-144411-hermes-agent-messaging-gateway-any-allowed-chat-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-144411-hermes-agent-messaging-gateway-any-allowed-chat-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:06:48 GMT</pubDate>
+      <title>CVE-2026-63185: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-63185-bracex-denial-of-service-via-exponential-time-bac.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-63185-bracex-denial-of-service-via-exponential-time-bac.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:33:22 GMT</pubDate>
       <description>Severity: high. ### Summary
 
-On a messaging gateway, any chat user allowed to talk to the agent could run shell commands as the Hermes process by adding a goal quality gate. `/goal gate add &lt;command&gt;` stored the sender's command, and the goal loop later ran it with `shell=True` in the gateway proces</description>
+`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.
+
+When the parser encounters a `{` </description>
     </item>
     <item>
-      <title>CVE-2026-141401: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141401-css-what-accepts-and-re-emits-raw-css-structural.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141401-css-what-accepts-and-re-emits-raw-css-structural.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:04:39 GMT</pubDate>
+      <title>CVE-2026-82400: OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-82400-opena2a-aim-delegation-verification-does-not-enfo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-82400-opena2a-aim-delegation-verification-does-not-enfo.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:32:17 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+`verifyDelegation` and `verifyDelegationChain` in `@opena2a/aim-sdk` verified a delegation's Ed25519 signature, delegator-to-key identity binding, and scope narrowing, but never evaluated the delegation's signed `expiresAt` / `createdAt` window. As a result an **expired d</description>
+    </item>
+    <item>
+      <title>CVE-2026-81512: Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81512-holocron-remote-code-execution-via-git-ext-transp.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81512-holocron-remote-code-execution-via-git-ext-transp.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:31:35 GMT</pubDate>
+      <description>Severity: medium. ## Impact
+
+The webhook listener passes the push event's repository.clone_url unsanitized into git clone (sync_one_repo → _ensure_local_mirror in src/holocron/mirror.py). Because the value is not restricted to an http(s) URL, a clone_url using git's ext:: transport — e.g. ext::sh -c</description>
+    </item>
+    <item>
+      <title>CVE-2026-81514: Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81514-holocron-github-token-exfiltration-via-a-crafted-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81514-holocron-github-token-exfiltration-via-a-crafted-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:31:16 GMT</pubDate>
+      <description>Severity: medium. ## Impact
+GitHubProvider.get_remote_url (src/holocron/providers/github.py) injects the configured GitHub OAuth token into the clone URL's host without verifying the host. A crafted clone_url such as https://attacker.example/x.git causes Holocron to send oauth2:&lt;GITHUB_TOKEN&gt;@attack</description>
+    </item>
+    <item>
+      <title>CVE-2026-81513: Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81513-holocron-path-traversal-arbitrary-file-write-via-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81513-holocron-path-traversal-arbitrary-file-write-via-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:30:57 GMT</pubDate>
+      <description>Severity: medium. ## Impact
+repository.name is used as a filesystem path component (os.path.join(storage, f"{name}.git") in src/holocron/mirror.py) with no validation. A crafted name containing ../ or an absolute path escapes the configured storage directory, causing git to write a mirror (and optio</description>
+    </item>
+    <item>
+      <title>CVE-2026-62981: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62981-bracex-denial-of-service-via-omission-of-empty-co.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62981-bracex-denial-of-service-via-omission-of-empty-co.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:29:07 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.
+
+An empty slot in a group (produce</description>
+    </item>
+    <item>
+      <title>CVE-2026-62980: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62980-bracex-denial-of-service-via-uncontrolled-recursi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62980-bracex-denial-of-service-via-uncontrolled-recursi.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:28:31 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.
+
+The library gathers a run of lite</description>
+    </item>
+    <item>
+      <title>CVE-2026-77402: Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77402-spiral-framework-session-id-path-traversal-in-spi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77402-spiral-framework-session-id-path-traversal-in-spi.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:27:41 GMT</pubDate>
+      <description>Severity: critical. ## Impact
+
+The HTTP session component takes the session id straight from the client-supplied `sid` cookie. The id validator `Session::validID()` was inert because it compared the result of `preg_match()` with `!== false`: `preg_match()` returns `1` on match, `0` on no match and `</description>
+    </item>
+    <item>
+      <title>CVE-2026-81191: Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81191-micronaut-grpc-json-proxy-aggregates-unbounded-se.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81191-micronaut-grpc-json-proxy-aggregates-unbounded-se.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:26:08 GMT</pubDate>
+      <description>Severity: high. ### Summary
+The JSON-to-gRPC proxy in `protobuff-json-support` can aggregate an unbounded server-streaming response in memory. A request to an exposed streaming method is collected into a `List&lt;Message&gt;`, then converted into a second list of JSON strings and one joined JSON array bef</description>
+    </item>
+    <item>
+      <title>CVE-2026-77624: Kargo: Privilege escalation via Generic Resource Creation API Endpoints</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77624-kargo-privilege-escalation-via-generic-resource-c.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77624-kargo-privilege-escalation-via-generic-resource-c.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:25:37 GMT</pubDate>
+      <description>Severity: critical. ## Summary
+
+GHSA-wp4p-hr79-q4g8 fixed a privilege-escalation flaw in Kargo's project-scoped RBAC API by adding a per-request check that verifies a requester already holds every permission they confer. That check lives in Kargo's dedicated Role-management layer. It is **not** reac</description>
+    </item>
+    <item>
+      <title>CVE-2026-77623: Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77623-kargo-missing-authorization-vulnerability-in-gene.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77623-kargo-missing-authorization-vulnerability-in-gene.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:24:54 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+Kargo's authorization model includes a `promote` verb -- a non-standard Kubernetes ["dolphin verb"](https://www.aquasec.com/blog/kubernetes-verbs/) -- that controls which `Stage`s a user may promote `Freight` to. It exists to grant promotion access on a per-`Stage` basi</description>
+    </item>
+    <item>
+      <title>CVE-2026-62678: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62678-kanban-command-execution-via-runcommand-api-is-po.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62678-kanban-command-execution-via-runcommand-api-is-po.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:24:15 GMT</pubDate>
+      <description>Severity: high. ### Summary
+The `runCommand` tRPC endpoint executes arbitrary shell commands with `shell: true`. The server does not validate the `Host` header, making it vulnerable to DNS rebinding. Using DNS rebinding, a remote attacker with zero access can reach this endpoint. Requires tricking t</description>
+    </item>
+    <item>
+      <title>CVE-2026-62359: secon-tool: Sender Impersonation via Certificate Issuer Validation Gap</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62359-secon-tool-sender-impersonation-via-certificate-i.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62359-secon-tool-sender-impersonation-via-certificate-i.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:23:57 GMT</pubDate>
       <description>Severity: medium. ### Impact
 
-Applications that parse untrusted selectors with css-what and then put them into a stylesheet are affected. The parser accepts raw rule delimiters in names, and `stringify()` removes necessary escapes from names containing those characters. An attacker can use the resul</description>
+Certificate‑issuer validation gap leading to sender impersonation.
+
+A Sender Impersonation flaw enables an enrolled participant (i.e. a legitimate user whose certificate is stored in the recipient’s directory) to forge a SECON message that the receiver authenticates as </description>
     </item>
     <item>
-      <title>CVE-2026-141400: css-what: Deeply nested selectors overflow the parser call stack</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141400-css-what-deeply-nested-selectors-overflow-the-pa.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141400-css-what-deeply-nested-selectors-overflow-the-pa.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:04:17 GMT</pubDate>
+      <title>CVE-2026-62358: secon-tool: Signature Verification Bypass via Unsigned CMS Message</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62358-secon-tool-signature-verification-bypass-via-unsi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62358-secon-tool-signature-verification-bypass-via-unsi.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:22:27 GMT</pubDate>
+      <description>Severity: high. ### Impact
+A signature‑verification bypass accepts unsigned CMS messages as genuine.
+
+Who is impacted?
+– Any client that uses secon‑tool ≤ v1.2.1 to process inbound messages signed and encrypted using the GKV SECON security interface (Anlage 16)
+– Deployments that gate submission at </description>
+    </item>
+    <item>
+      <title>CVE-2026-77562: DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependency-vuln event creation</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77562-devguard-cross-tenant-write-to-vulnerability-even.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77562-devguard-cross-tenant-write-to-vulnerability-even.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:21:15 GMT</pubDate>
       <description>Severity: medium. ### Impact
 
-Applications that pass untrusted selectors to css-what's `parse()` are affected. `parse()` handled each nested selector-valued pseudo-class, such as `:is()`, `:not()`, `:has()` or `:where()`, with a recursive call. A selector nested a few thousand levels deep exhausts t</description>
+The endpoint that creates vulnerability events (status changes and comments) does not
+verify that the targeted vulnerability belongs to the asset in the request path, and the
+route is missing the object-level role check that all comparable mutating routes enforce.
+
+```
+</description>
     </item>
     <item>
-      <title>CVE-2026-141399: css-what: Serializing deeply nested selector ASTs exhausts the call stack</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141399-css-what-serializing-deeply-nested-selector-asts.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141399-css-what-serializing-deeply-nested-selector-asts.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:04:02 GMT</pubDate>
+      <title>CVE-2026-63480: DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-63480-devguard-path-traversal-in-in-toto-supply-chain-l.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-63480-devguard-path-traversal-in-in-toto-supply-chain-l.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:20:38 GMT</pubDate>
+      <description>Severity: high. ### Summary
+ 
+The in-toto supply-chain attestation endpoint accepts a free-form `filename` field that is stored verbatim and later used to write files to disk without sanitization, enabling any authenticated project member to write attacker-controlled bytes to an arbitrary path writa</description>
+    </item>
+    <item>
+      <title>CVE-2026-77515: Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77515-laravel-forum-stored-xss-in-pending-approval-queu.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77515-laravel-forum-stored-xss-in-pending-approval-queu.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:20:24 GMT</pubDate>
+      <description>Severity: medium. Summary
+-------
+Content submitted to a moderated category is stored without
+sanitization and later displayed without escaping in the moderator's
+Pending Approval review queue. Every other view in the package escapes
+post content via a Forum::render() helper - these two views don't.</description>
+    </item>
+    <item>
+      <title>CVE-2026-136570: Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136570-microsoft-security-advisory-cve-2026-136570-net-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136570-microsoft-security-advisory-cve-2026-136570-net-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:19:08 GMT</pubDate>
+      <description>Severity: high. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
+
+Unbounded caching of JSON property names in System.Text.Json can exhaust memory</description>
+    </item>
+    <item>
+      <title>CVE-2026-133301: Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133301-microsoft-security-advisory-cve-2026-133301-net-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133301-microsoft-security-advisory-cve-2026-133301-net-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:17:32 GMT</pubDate>
+      <description>Severity: medium. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
+
+Incorrect TLS channel-binding calculation on Linux can weaken authentication </description>
+    </item>
+    <item>
+      <title>CVE-2026-133284: Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133284-microsoft-security-advisory-cve-2026-133284-net-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133284-microsoft-security-advisory-cve-2026-133284-net-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:16:22 GMT</pubDate>
+      <description>Severity: high. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
+
+Improper OCSP response validation on Linux can allow TLS certificate authentica</description>
+    </item>
+    <item>
+      <title>CVE-2026-133290: Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133290-microsoft-security-advisory-cve-2026-133290-asp-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133290-microsoft-security-advisory-cve-2026-133290-asp-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:06:57 GMT</pubDate>
+      <description>Severity: high. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
+
+On Linux, Negotiate authentication can fail to bind LDAP security ident</description>
+    </item>
+    <item>
+      <title>CVE-2026-133289: Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133289-microsoft-security-advisory-cve-2026-133289-asp-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133289-microsoft-security-advisory-cve-2026-133289-asp-.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:34:16 GMT</pubDate>
+      <description>Severity: high. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
+
+Costly Unicode normalization in ASP.NET Core Identity can be triggered </description>
+    </item>
+    <item>
+      <title>CVE-2026-133291: Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133291-microsoft-security-advisory-cve-2026-133291-asp-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133291-microsoft-security-advisory-cve-2026-133291-asp-.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:31:30 GMT</pubDate>
+      <description>Severity: medium. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
+
+MVC XML formatter registration can mishandle validation of System.Xml</description>
+    </item>
+    <item>
+      <title>CVE-2026-126835: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-126835-mongodb-node-js-driver-oidc-environment-confusio.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-126835-mongodb-node-js-driver-oidc-environment-confusio.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:11:32 GMT</pubDate>
       <description>Severity: medium. ### Impact
 
-Applications that serialize selector ASTs built from untrusted input with css-what's `stringify()`, for example `stringify(parse(selector))`, are affected. In css-what 8.0.0, `stringify()` recursively processed nested selector-valued pseudo-classes and could throw a `Ra</description>
-    </item>
-    <item>
-      <title>CVE-2026-141398: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-141398-carbon-isoformat-and-translatedformat-take-quadr.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-141398-carbon-isoformat-and-translatedformat-take-quadr.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:02:50 GMT</pubDate>
-      <description>Severity: medium. ### Summary
+Node.js applications that accept connection strings from less trusted sources (e.g., the user) may share bearer tokens with the domain specified in the connection string, even if that domain is not allowed to receive these tokens.
 
-`Carbon::isoFormat()` walks the format with `mb_substr($format, $i, 1)`, copies the remainder of the format with `mb_substr($format, $i)` for every character, and splices the output of every unit token and macro-format back into `$format`. Each of those steps is linear</description>
-    </item>
-    <item>
-      <title>CVE-2026-140253: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140253-carbon-carboninterval-fromstring-takes-quadratic.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140253-carbon-carboninterval-fromstring-takes-quadratic.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:02:32 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-`CarbonInterval::fromString()` consumes the parts of the duration string with `while (... = array_shift($parts))`. `array_shift()` re-indexes the whole list on every call, so parsing n parts costs O(n²). A user-supplied duration of 240 KB (`"1s 1s 1s …"`) takes about 4</description>
-    </item>
-    <item>
-      <title>CVE-2026-140117: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-140117-open-webui-attacker-chosen-notes-and-prompts-cre.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-140117-open-webui-attacker-chosen-notes-and-prompts-cre.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:48 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-Open WebUI performed state-changing actions from URL query parameters as soon as a page loaded. A signed-in user who opened a link from another site had a note created in their account, or an attacker-chosen prompt submitted as them, without any further interaction. The </description>
-    </item>
-    <item>
-      <title>CVE-2026-137194: protobufjs: Unbounded recursion in Any.fromObject conversion</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137194-protobufjs-unbounded-recursion-in-any-fromobject.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137194-protobufjs-unbounded-recursion-in-any-fromobject.html</guid>
-      <pubDate>Wed, 09 Dec 2026 23:59:50 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-Affected versions of protobufjs did not apply a recursion limit when converting plain objects through the `google.protobuf.Any` `fromObject` wrapper. A `@type` resolving to `google.protobuf.Any` itself could repeatedly re-enter the wrapper until the JavaScript call stac</description>
-    </item>
-    <item>
-      <title>CVE-2026-137193: protobufjs: Malformed protobuf input can be decoded across field and message boundaries</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137193-protobufjs-malformed-protobuf-input-can-be-decod.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137193-protobufjs-malformed-protobuf-input-can-be-decod.html</guid>
-      <pubDate>Wed, 09 Dec 2026 23:59:17 GMT</pubDate>
-      <description>Severity: low. ## Summary
-
-Affected versions of protobufjs did not consistently stop decoding at the active boundary of a field or nested message. Malformed nested messages, map entries, packed fields, groups, or unknown fields could therefore consume bytes belonging to following fields or outer mes</description>
-    </item>
-    <item>
-      <title>CVE-2026-137192: protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137192-protobufjs-denial-of-service-from-oversized-inte.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137192-protobufjs-denial-of-service-from-oversized-inte.html</guid>
-      <pubDate>Wed, 09 Dec 2026 23:58:53 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-Affected versions of protobufjs did not bound the length of textual integer values before passing them to the native `BigInt` constructor. A crafted ProtoJSON or Text Format message containing an oversized integer value or map key could therefore consume disproportionat</description>
-    </item>
-    <item>
-      <title>CVE-2026-142597: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-142597-mongoose-sanitizeprojection-does-not-strip-proje.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-142597-mongoose-sanitizeprojection-does-not-strip-proje.html</guid>
-      <pubDate>Wed, 09 Dec 2026 23:02:46 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Mongoose's `sanitizeProjection` option is meant to make untrusted query projections safe by converting projection values to numbers. In Mongoose 5.13 through 7.x it only converted values that were **strings**. Projection values that are objects or arrays are aggregatio</description>
+When constructing a `MongoClient`, a N</description>
     </item>
   </channel>
 </rss>

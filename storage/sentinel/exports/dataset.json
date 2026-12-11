@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:53:15+00:00",
+  "generated_at": "2026-12-11T05:56:18+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 143,
+    "items": 140,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 23,
+      "github": 20,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 23,
+      "github_sec": 20,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
-      "security": 120,
-      "ai": 70,
+      "security": 121,
+      "ai": 71,
       "dev": 69,
-      "hardware": 35,
-      "crypto": 13,
-      "biz": 7,
-      "science": 7
+      "hardware": 27,
+      "crypto": 15,
+      "science": 11,
+      "biz": 7
     },
     "top_domains": [
       [
         "github.com",
-        55
+        52
       ],
       [
         "thehackernews.com",
@@ -174,23 +174,62 @@
       "date": "2025-03-24"
     },
     {
-      "uid": "cve:GHSA-hgm3-wq4h-8vvq",
+      "uid": "cve:GHSA-r7g8-78wq-m666",
       "source": "cve",
-      "title": "CVE-2026-129245: GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-      "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq",
-      "ts": 1796857265.0,
+      "title": "CVE-2026-63631: Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy",
+      "url": "https://github.com/advisories/GHSA-r7g8-78wq-m666",
+      "ts": 1796949256.0,
       "points": 6000,
       "comments": 0,
-      "author": "org.geoserver:gs-main",
-      "summary": "Severity: critical. The remember-me cookie is signed with a key, together with the user name, expiry and stored password digest. This key\nwas read from `security/config.xml` in the data directory, and the release data directory ships with the key\n`geoserver`, which most installations never change. Anyone who knows the",
+      "author": "github.com/kubeflow/hub",
+      "summary": "Severity: critical. ## Summary\n\nThe Kubeflow Model Registry core REST server performs no authentication or authorization of its own. It never reads the caller identity; the only Authorization reference anywhere in the server is a CORS allowlist. Tenancy is meant to be enforced by deploying one Model Registry per profil",
       "recipe": "gh_advisories",
       "buzz": 6080,
       "topics": [
         "ai",
+        "dev",
         "security",
         "hardware"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-c84m-p8px-4wpx",
+      "source": "cve",
+      "title": "CVE-2026-77402: Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "url": "https://github.com/advisories/GHSA-c84m-p8px-4wpx",
+      "ts": 1796948861.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "spiral/framework",
+      "summary": "Severity: critical. ## Impact\n\nThe HTTP session component takes the session id straight from the client-supplied `sid` cookie. The id validator `Session::validID()` was inert because it compared the result of `preg_match()` with `!== false`: `preg_match()` returns `1` on match, `0` on no match and `false` only on an en",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-xx8h-gw9m-m95p",
+      "source": "cve",
+      "title": "CVE-2026-77624: Kargo: Privilege escalation via Generic Resource Creation API Endpoints",
+      "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p",
+      "ts": 1796948737.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "github.com/akuity/kargo",
+      "summary": "Severity: critical. ## Summary\n\nGHSA-wp4p-hr79-q4g8 fixed a privilege-escalation flaw in Kargo's project-scoped RBAC API by adding a per-request check that verifies a requester already holds every permission they confer. That check lives in Kargo's dedicated Role-management layer. It is **not** reached by Kargo's gener",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-11"
     },
     {
       "uid": "hn:48997548",
@@ -302,15 +341,15 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-c35g-x539-955v",
+      "uid": "cve:GHSA-xwg7-7579-vg67",
       "source": "cve",
-      "title": "CVE-2026-133298: Microsoft Security Advisory CVE-2026-133298 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-c35g-x539-955v",
-      "ts": 1796867307.0,
+      "title": "CVE-2026-85276: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+      "ts": 1796949369.0,
       "points": 3500,
       "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nMVC model binding of collection indexes that differ only by case can consume excessive",
+      "author": "braintrust",
+      "summary": "Severity: high. ### Impact\n\nAn implementation bug in Braintrust-maintained LiteLLM instrumentation caused most keyword arguments passed directly to instrumented LiteLLM calls to be included in Braintrust span metadata.\n\nThis could include provider credentials and cloud secrets such as:\n\n- `api_key`\n- authorization",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -318,73 +357,239 @@
         "dev",
         "security"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-ffhp-5cmr-mj35",
+      "uid": "cve:GHSA-h8xp-g5cq-35xw",
       "source": "cve",
-      "title": "CVE-2026-133292: Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
-      "ts": 1796867218.0,
+      "title": "CVE-2026-85273: Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+      "ts": 1796949349.0,
       "points": 3500,
       "comments": 0,
-      "author": "Microsoft.AspNetCore.Mvc.Formatters.Json",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nNewtonsoft.Json-based MVC input deserialization continues after the maximum number of m",
+      "author": "braintrust",
+      "summary": "Severity: high. ### Impact\n\nAn implementation bug in Braintrust-maintained Claude Agent SDK instrumentation caused API keys passed directly through `query({ options: { apiKey } })` to be included in Braintrust span metadata. This was not the result of a supply chain attack or a compromise of the npm package, build,",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-f5rx-pv38-28f9",
+      "source": "cve",
+      "title": "CVE-2026-63185: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+      "ts": 1796949202.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "bracex",
+      "summary": "Severity: high. ### Summary\n\n`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.\n\nWhen the parser encounters a `{` that does not fo",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-v6gj-8rrw-2vg5",
+      "uid": "cve:GHSA-m735-6r63-9h7q",
       "source": "cve",
-      "title": "CVE-2026-133285: Microsoft Security Advisory CVE-2026-133285 - .NET Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5",
-      "ts": 1796867122.0,
+      "title": "CVE-2026-82400: OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+      "ts": 1796949137.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@opena2a/aim-sdk",
+      "summary": "Severity: high. ### Impact\n\n`verifyDelegation` and `verifyDelegationChain` in `@opena2a/aim-sdk` verified a delegation's Ed25519 signature, delegator-to-key identity binding, and scope narrowing, but never evaluated the delegation's signed `expiresAt` / `createdAt` window. As a result an **expired delegation still",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-q3p5-v4g2-85hm",
+      "source": "cve",
+      "title": "CVE-2026-62981: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+      "ts": 1796948947.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "bracex",
+      "summary": "Severity: high. ### Summary\n\n`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.\n\nAn empty slot in a group (produced by `,,`, a lea",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-88pj-cgpg-492r",
+      "source": "cve",
+      "title": "CVE-2026-62980: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+      "ts": 1796948911.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "bracex",
+      "summary": "Severity: high. ### Summary\n\n`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.\n\nThe library gathers a run of literal characters b",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-mq5m-fmj8-28hr",
+      "source": "cve",
+      "title": "CVE-2026-81191: Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory",
+      "url": "https://github.com/advisories/GHSA-mq5m-fmj8-28hr",
+      "ts": 1796948768.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "io.micronaut.grpc:micronaut-protobuff-json-support",
+      "summary": "Severity: high. ### Summary\nThe JSON-to-gRPC proxy in `protobuff-json-support` can aggregate an unbounded server-streaming response in memory. A request to an exposed streaming method is collected into a `List<Message>`, then converted into a second list of JSON strings and one joined JSON array before the HTTP res",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-33x2-jv8j-4cxv",
+      "source": "cve",
+      "title": "CVE-2026-62678: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+      "ts": 1796948655.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "kanban",
+      "summary": "Severity: high. ### Summary\nThe `runCommand` tRPC endpoint executes arbitrary shell commands with `shell: true`. The server does not validate the `Host` header, making it vulnerable to DNS rebinding. Using DNS rebinding, a remote attacker with zero access can reach this endpoint. Requires tricking the user into vis",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-2c7x-4vwq-c58v",
+      "source": "cve",
+      "title": "CVE-2026-62358: secon-tool: Signature Verification Bypass via Unsigned CMS Message",
+      "url": "https://github.com/advisories/GHSA-2c7x-4vwq-c58v",
+      "ts": 1796948547.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "de.tk.opensource:secon-tool",
+      "summary": "Severity: high. ### Impact\nA signature‑verification bypass accepts unsigned CMS messages as genuine.\n\nWho is impacted?\n– Any client that uses secon‑tool ≤ v1.2.1 to process inbound messages signed and encrypted using the GKV SECON security interface (Anlage 16)\n– Deployments that gate submission at the transport la",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-55x7-cxhh-m8j3",
+      "source": "cve",
+      "title": "CVE-2026-63480: DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server",
+      "url": "https://github.com/advisories/GHSA-55x7-cxhh-m8j3",
+      "ts": 1796948438.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "github.com/l3montree-dev/devguard",
+      "summary": "Severity: high. ### Summary\n \nThe in-toto supply-chain attestation endpoint accepts a free-form `filename` field that is stored verbatim and later used to write files to disk without sanitization, enabling any authenticated project member to write attacker-controlled bytes to an arbitrary path writable by the DevGu",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-mr7c-36pq-2g89",
+      "source": "cve",
+      "title": "CVE-2026-136570: Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability",
+      "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89",
+      "ts": 1796948348.0,
       "points": 3500,
       "comments": 0,
       "author": "Microsoft.NETCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nCrafted size metadata for a stored ZIP archive entry can bypass length checks and cause a denia",
+      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nUnbounded caching of JSON property names in System.Text.Json can exhaust memory and cause a den",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-jhxf-6qff-p2jg",
+      "uid": "cve:GHSA-qq45-j3hf-6c4j",
       "source": "cve",
-      "title": "CVE-2026-128145: Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-      "ts": 1796866940.0,
+      "title": "CVE-2026-133284: Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability",
+      "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+      "ts": 1796948182.0,
       "points": 3500,
       "comments": 0,
-      "author": "Microsoft.NETCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nValidating crafted JSON or CBOR input can consume excessive CPU, allowing an unauthenticated at",
+      "author": "Microsoft.NETCore.App.Runtime.linux-arm",
+      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nImproper OCSP response validation on Linux can allow TLS certificate authentication to be bypas",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "dev",
-        "security",
-        "hardware"
+        "security"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-rqwp-67g9-2w53",
+      "uid": "cve:GHSA-h75v-rcgg-854x",
       "source": "cve",
-      "title": "CVE-2026-136568: Microsoft Security Advisory CVE-2026-136568 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-rqwp-67g9-2w53",
-      "ts": 1796866282.0,
+      "title": "CVE-2026-133290: Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability",
+      "url": "https://github.com/advisories/GHSA-h75v-rcgg-854x",
+      "ts": 1796947617.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "Microsoft.NETCore.App.Runtime.linux-arm",
+      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nOn Linux, Negotiate authentication can fail to bind LDAP security identifiers to the au",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-fq9x-gv3c-8fxr",
+      "source": "cve",
+      "title": "CVE-2026-133289: Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability",
+      "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
+      "ts": 1796945656.0,
       "points": 3500,
       "comments": 0,
       "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nQuadratic error accumulation during ASP.NET Core validation can be triggered with craft",
+      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nCostly Unicode normalization in ASP.NET Core Identity can be triggered with crafted inp",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -392,139 +597,6 @@
         "security"
       ],
       "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-f3q6-ghr7-mw27",
-      "source": "cve",
-      "title": "CVE-2026-133293: Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability",
-      "url": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27",
-      "ts": 1796862828.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "Microsoft.NETCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nReusing a SocketAsyncEventArgs instance after SendPacketsAsync can leave stale buffer pointers,",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-xvjv-g278-r2pg",
-      "source": "cve",
-      "title": "CVE-2026-136572: Microsoft Security Advisory CVE-2026-136572 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-xvjv-g278-r2pg",
-      "ts": 1796862446.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nBlazor static server-side rendering client validation can retain unbounded data for att",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-7r29-2rcm-vc52",
-      "source": "cve",
-      "title": "CVE-2026-136580: Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-7r29-2rcm-vc52",
-      "ts": 1796862131.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nSignalR connections hosted in IIS in-process can be disrupted by an attacker, causing a",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-8r59-977p-9r4v",
-      "source": "cve",
-      "title": "CVE-2026-133286: Microsoft Security Advisory CVE-2026-133286 - .NET Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-8r59-977p-9r4v",
-      "ts": 1796861367.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "System.Security.Cryptography.Cose",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nHash flooding through crafted COSE_Sign1 header labels can consume excessive CPU and cause a de",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-8hwc-9vw4-p6q9",
-      "source": "cve",
-      "title": "CVE-2026-144411: Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
-      "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
-      "ts": 1796861208.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "hermes-agent",
-      "summary": "Severity: high. ### Summary\n\nOn a messaging gateway, any chat user allowed to talk to the agent could run shell commands as the Hermes process by adding a goal quality gate. `/goal gate add <command>` stored the sender's command, and the goal loop later ran it with `shell=True` in the gateway process itself, outsid",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-65mr-5frw-93xf",
-      "source": "cve",
-      "title": "CVE-2026-129294: GeoServer: Two Chained Flaws → Unauthenticated Style Planting + Stored XSS Against Admin (GeoServer OGC API Styles + Web Admin)",
-      "url": "https://github.com/advisories/GHSA-65mr-5frw-93xf",
-      "ts": 1796857308.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.geoserver.community:gs-ogcapi-styles",
-      "summary": "Severity: high. The OGC API Styles community module provides create, update and delete operations for styles. These operations were\navailable without any authorization, so an unauthenticated user could add a new style, overwrite any global style,\nor remove any global style, including styles used by published layers",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "cve:GHSA-3xvw-cfcr-v3h7",
-      "source": "cve",
-      "title": "CVE-2026-129293: GeoServer: Stored XSS via style name in style editor Layer Preview",
-      "url": "https://github.com/advisories/GHSA-3xvw-cfcr-v3h7",
-      "ts": 1796857280.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.geoserver.web:gs-web-wms",
-      "summary": "Severity: high. The web administration style editor renders the style name into inline JavaScript when the \"Layer Preview\" tab is\nselected. The style name was not escaped, so a style whose name contains JavaScript executed that JavaScript in the\nbrowser of the administrator viewing it. This is part of core GeoServe",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-09"
     },
     {
       "uid": "hn:50172041",
@@ -837,298 +909,230 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-47mj-p88x-hjwc",
+      "uid": "cve:GHSA-8q4p-mhxr-fq83",
       "source": "cve",
-      "title": "CVE-2026-133299: Microsoft Security Advisory CVE-2026-133299 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-47mj-p88x-hjwc",
-      "ts": 1796866683.0,
+      "title": "CVE-2026-85989: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+      "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
+      "ts": 1796949527.0,
       "points": 1800,
       "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nSignalR WebSocket transport may not complete connection input after a non-graceful clos",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-vq9m-jrff-ch65",
-      "source": "cve",
-      "title": "CVE-2026-133302: Microsoft Security Advisory CVE-2026-133302 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-vq9m-jrff-ch65",
-      "ts": 1796866431.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nBlazor component output caching can under-account cached content size, allowing memory",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-33rp-vg57-m8mm",
-      "source": "cve",
-      "title": "CVE-2026-133297: Microsoft Security Advisory CVE-2026-133297 - ASP.NET Core Information Disclosure Vulnerability",
-      "url": "https://github.com/advisories/GHSA-33rp-vg57-m8mm",
-      "ts": 1796866121.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nA race condition in Blazor Server render-buffer handling can disclose data from another",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-47j5-f64q-w7xc",
-      "source": "cve",
-      "title": "CVE-2026-136581: Microsoft Security Advisory CVE-2026-136581 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-47j5-f64q-w7xc",
-      "ts": 1796864553.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nInsufficient bounds checking in ASP.NET Core Identity passkey attestation and assertion",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-8965-ccpx-x224",
-      "source": "cve",
-      "title": "CVE-2026-133287: Microsoft Security Advisory CVE-2026-133287 - .NET Information Disclosure Vulnerability",
-      "url": "https://github.com/advisories/GHSA-8965-ccpx-x224",
-      "ts": 1796862560.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "System.Net.Http.WinHttpHandler",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nWinHttpHandler can send default credentials to a different server after following a redirect, d",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-r8j6-g85r-97q8",
-      "source": "cve",
-      "title": "CVE-2026-133295: Microsoft Security Advisory CVE-2026-133295 - ASP.NET Core Denial of Service Vulnerability",
-      "url": "https://github.com/advisories/GHSA-r8j6-g85r-97q8",
-      "ts": 1796861977.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "Microsoft.AspNetCore.Grpc.JsonTranscoding",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\ngRPC JSON transcoding processing of crafted Any values can allocate excessive memory an",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-4x64-245j-54h4",
-      "source": "cve",
-      "title": "CVE-2026-141401: css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
-      "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
-      "ts": 1796861079.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "css-what",
-      "summary": "Severity: medium. ### Impact\n\nApplications that parse untrusted selectors with css-what and then put them into a stylesheet are affected. The parser accepts raw rule delimiters in names, and `stringify()` removes necessary escapes from names containing those characters. An attacker can use the resulting CSS to change",
+      "author": "@tinyhttp/res",
+      "summary": "Severity: medium. ### Summary\n_A vulnerability exists in the `@tinyhttp/res` package where the `setLocationHeader` function fails to properly encode or reject backslash (`\\`) characters in the authority portion of a URL. This can lead to an Open Redirect when user-controlled input is passed to `res.redirect()` or `re",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
-        "dev",
         "security"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-2xp8-p559-r942",
+      "uid": "cve:GHSA-6j45-w2wp-gg6g",
       "source": "cve",
-      "title": "CVE-2026-141400: css-what: Deeply nested selectors overflow the parser call stack",
-      "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
-      "ts": 1796861057.0,
+      "title": "CVE-2026-85722: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+      "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
+      "ts": 1796949442.0,
       "points": 1800,
       "comments": 0,
-      "author": "css-what",
-      "summary": "Severity: medium. ### Impact\n\nApplications that pass untrusted selectors to css-what's `parse()` are affected. `parse()` handled each nested selector-valued pseudo-class, such as `:is()`, `:not()`, `:has()` or `:where()`, with a recursive call. A selector nested a few thousand levels deep exhausts the JavaScript call",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-9j36-46c5-8qff",
-      "source": "cve",
-      "title": "CVE-2026-141399: css-what: Serializing deeply nested selector ASTs exhausts the call stack",
-      "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
-      "ts": 1796861042.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "css-what",
-      "summary": "Severity: medium. ### Impact\n\nApplications that serialize selector ASTs built from untrusted input with css-what's `stringify()`, for example `stringify(parse(selector))`, are affected. In css-what 8.0.0, `stringify()` recursively processed nested selector-valued pseudo-classes and could throw a `RangeError` even whe",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-2v85-79j8-g549",
-      "source": "cve",
-      "title": "CVE-2026-141398: Carbon: isoFormat() and translatedFormat() take quadratic time in the length of the format string",
-      "url": "https://github.com/advisories/GHSA-2v85-79j8-g549",
-      "ts": 1796860970.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "nesbot/carbon",
-      "summary": "Severity: medium. ### Summary\n\n`Carbon::isoFormat()` walks the format with `mb_substr($format, $i, 1)`, copies the remainder of the format with `mb_substr($format, $i)` for every character, and splices the output of every unit token and macro-format back into `$format`. Each of those steps is linear in the format len",
+      "author": "@tinyhttp/send",
+      "summary": "Severity: medium. ### Summary\n`res.sendFile()` and `res.download()` in `@tinyhttp/send` v2.2.5 fail to check for directory traversal sequences (`../`) when the `root` option is omitted. This allows an attacker to read **any file on the server filesystem** accessible to the Node.js process (including `/etc/passwd`).",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-82ww-mx23-fmq6",
+      "source": "cve",
+      "title": "CVE-2026-81512: Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+      "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
+      "ts": 1796949095.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "holocron-sync",
+      "summary": "Severity: medium. ## Impact\n\nThe webhook listener passes the push event's repository.clone_url unsanitized into git clone (sync_one_repo → _ensure_local_mirror in src/holocron/mirror.py). Because the value is not restricted to an http(s) URL, a clone_url using git's ext:: transport — e.g. ext::sh -c \"id\" — causes git",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-fcw5-h6vw-hqqh",
+      "source": "cve",
+      "title": "CVE-2026-81514: Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
+      "ts": 1796949076.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "holocron-sync",
+      "summary": "Severity: medium. ## Impact\nGitHubProvider.get_remote_url (src/holocron/providers/github.py) injects the configured GitHub OAuth token into the clone URL's host without verifying the host. A crafted clone_url such as https://attacker.example/x.git causes Holocron to send oauth2:<GITHUB_TOKEN>@attacker.example, disclo",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
         "crypto",
         "security"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-5m4p-gmwq-gpww",
+      "uid": "cve:GHSA-wwxm-35r5-c6vw",
       "source": "cve",
-      "title": "CVE-2026-140253: Carbon: CarbonInterval::fromString() takes quadratic time in the number of parts (CPU exhaustion from a long duration string)",
-      "url": "https://github.com/advisories/GHSA-5m4p-gmwq-gpww",
-      "ts": 1796860952.0,
+      "title": "CVE-2026-81513: Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+      "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
+      "ts": 1796949057.0,
       "points": 1800,
       "comments": 0,
-      "author": "nesbot/carbon",
-      "summary": "Severity: medium. ### Summary\n\n`CarbonInterval::fromString()` consumes the parts of the duration string with `while (... = array_shift($parts))`. `array_shift()` re-indexes the whole list on every call, so parsing n parts costs O(n²). A user-supplied duration of 240 KB (`\"1s 1s 1s …\"`) takes about 4.3 s and 1 MB take",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-vmv4-587g-282m",
-      "source": "cve",
-      "title": "CVE-2026-140117: Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
-      "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
-      "ts": 1796860848.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "open-webui",
-      "summary": "Severity: medium. ## Summary\nOpen WebUI performed state-changing actions from URL query parameters as soon as a page loaded. A signed-in user who opened a link from another site had a note created in their account, or an attacker-chosen prompt submitted as them, without any further interaction. The missing control wa",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "cve:GHSA-vr58-973w-rrxh",
-      "source": "cve",
-      "title": "CVE-2026-137194: protobufjs: Unbounded recursion in Any.fromObject conversion",
-      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
-      "ts": 1796860790.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "protobufjs",
-      "summary": "Severity: medium. ## Summary\n\nAffected versions of protobufjs did not apply a recursion limit when converting plain objects through the `google.protobuf.Any` `fromObject` wrapper. A `@type` resolving to `google.protobuf.Any` itself could repeatedly re-enter the wrapper until the JavaScript call stack was exhausted.",
+      "author": "holocron-sync",
+      "summary": "Severity: medium. ## Impact\nrepository.name is used as a filesystem path component (os.path.join(storage, f\"{name}.git\") in src/holocron/mirror.py) with no validation. A crafted name containing ../ or an absolute path escapes the configured storage directory, causing git to write a mirror (and optional sidecar checko",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
+        "dev",
         "security"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-v773-3wx6-qc35",
+      "uid": "cve:GHSA-f72x-6fm6-94rq",
       "source": "cve",
-      "title": "CVE-2026-137192: protobufjs: Denial of service from oversized integer literals in ProtoJSON and Text Format",
-      "url": "https://github.com/advisories/GHSA-v773-3wx6-qc35",
-      "ts": 1796860733.0,
+      "title": "CVE-2026-77623: Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints",
+      "url": "https://github.com/advisories/GHSA-f72x-6fm6-94rq",
+      "ts": 1796948694.0,
       "points": 1800,
       "comments": 0,
-      "author": "protobufjs",
-      "summary": "Severity: medium. ## Summary\n\nAffected versions of protobufjs did not bound the length of textual integer values before passing them to the native `BigInt` constructor. A crafted ProtoJSON or Text Format message containing an oversized integer value or map key could therefore consume disproportionate CPU time during",
+      "author": "github.com/akuity/kargo",
+      "summary": "Severity: medium. ## Summary\n\nKargo's authorization model includes a `promote` verb -- a non-standard Kubernetes [\"dolphin verb\"](https://www.aquasec.com/blog/kubernetes-verbs/) -- that controls which `Stage`s a user may promote `Freight` to. It exists to grant promotion access on a per-`Stage` basis: standard `creat",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
-        "security",
-        "hardware"
+        "dev",
+        "science",
+        "security"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-5554-xpxf-j3jr",
+      "uid": "cve:GHSA-qfq7-8jgh-2272",
       "source": "cve",
-      "title": "CVE-2026-142597: Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys",
-      "url": "https://github.com/advisories/GHSA-5554-xpxf-j3jr",
-      "ts": 1796857366.0,
+      "title": "CVE-2026-62359: secon-tool: Sender Impersonation via Certificate Issuer Validation Gap",
+      "url": "https://github.com/advisories/GHSA-qfq7-8jgh-2272",
+      "ts": 1796948637.0,
       "points": 1800,
       "comments": 0,
-      "author": "mongoose",
-      "summary": "Severity: medium. ### Summary\n\nMongoose's `sanitizeProjection` option is meant to make untrusted query projections safe by converting projection values to numbers. In Mongoose 5.13 through 7.x it only converted values that were **strings**. Projection values that are objects or arrays are aggregation expressions in M",
+      "author": "de.tk.opensource:secon-tool",
+      "summary": "Severity: medium. ### Impact\n\nCertificate‑issuer validation gap leading to sender impersonation.\n\nA Sender Impersonation flaw enables an enrolled participant (i.e. a legitimate user whose certificate is stored in the recipient’s directory) to forge a SECON message that the receiver authenticates as coming from any ot",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-4v26-c537-jvxc",
+      "uid": "cve:GHSA-2r59-v6hw-47v8",
       "source": "cve",
-      "title": "CVE-2026-129244: GeoServer: WFS stored query exception discloses data directory path",
-      "url": "https://github.com/advisories/GHSA-4v26-c537-jvxc",
-      "ts": 1796856977.0,
+      "title": "CVE-2026-77562: DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependency-vuln event creation",
+      "url": "https://github.com/advisories/GHSA-2r59-v6hw-47v8",
+      "ts": 1796948475.0,
       "points": 1800,
       "comments": 0,
-      "author": "org.geoserver:gs-wfs-core",
-      "summary": "Severity: medium. A WFS stored query request with an overlong id returned an exception report containing the absolute data directory\npath.\n\nThis was reported as step 1 of an unauthenticated remote command execution chain, see\n[GHSA-hgm3-wq4h-8vvq](https://github.com/geoserver/geoserver/security/advisories/GHSA-hgm3-w",
+      "author": "github.com/l3montree-dev/devguard",
+      "summary": "Severity: medium. ### Impact\n\nThe endpoint that creates vulnerability events (status changes and comments) does not\nverify that the targeted vulnerability belongs to the asset in the request path, and the\nroute is missing the object-level role check that all comparable mutating routes enforce.\n\n```\nPOST /organization",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-xwh8-95w6-jjqc",
+      "source": "cve",
+      "title": "CVE-2026-77515: Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)",
+      "url": "https://github.com/advisories/GHSA-xwh8-95w6-jjqc",
+      "ts": 1796948424.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "riari/laravel-forum",
+      "summary": "Severity: medium. Summary\n-------\nContent submitted to a moderated category is stored without\nsanitization and later displayed without escaping in the moderator's\nPending Approval review queue. Every other view in the package escapes\npost content via a Forum::render() helper - these two views don't.\n\nAffected files\n-",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
         "dev",
-        "security",
-        "hardware"
+        "security"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-jwwr-vjj5-fwh3",
+      "source": "cve",
+      "title": "CVE-2026-133301: Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability",
+      "url": "https://github.com/advisories/GHSA-jwwr-vjj5-fwh3",
+      "ts": 1796948252.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "Microsoft.NETCore.App.Runtime.linux-arm",
+      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nIncorrect TLS channel-binding calculation on Linux can weaken authentication protections.\n\n## A",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-cxwx-m655-xx65",
+      "source": "cve",
+      "title": "CVE-2026-133291: Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability",
+      "url": "https://github.com/advisories/GHSA-cxwx-m655-xx65",
+      "ts": 1796945490.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nMVC XML formatter registration can mishandle validation of System.Xml.Linq.XObject and",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "cve:GHSA-c5cf-gf4q-92vj",
+      "source": "cve",
+      "title": "CVE-2026-126835: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+      "ts": 1796944292.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "mongodb",
+      "summary": "Severity: medium. ### Impact\n\nNode.js applications that accept connection strings from less trusted sources (e.g., the user) may share bearer tokens with the domain specified in the connection string, even if that domain is not allowed to receive these tokens.\n\nWhen constructing a `MongoClient`, a Node.js application",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-10"
     },
     {
       "uid": "hn:48166459",
@@ -1153,12 +1157,12 @@
       "title": "Security Update Regarding HashiCorp CI Systems",
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "ts": 1796734635.0,
-      "points": 799,
+      "points": 801,
       "comments": 348,
       "author": "Arqu",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 1873,
+      "buzz": 1875,
       "topics": [
         "security"
       ],
@@ -1371,22 +1375,22 @@
       "date": "2016-07-21"
     },
     {
-      "uid": "cve:GHSA-85hq-9rm8-3w8q",
+      "uid": "cve:GHSA-c5hg-8685-jpp7",
       "source": "cve",
-      "title": "CVE-2026-137193: protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
-      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
-      "ts": 1796860757.0,
+      "title": "CVE-2026-133296: Microsoft Security Advisory CVE-2026-133296 - ASP.NET Core Denial of Service Vulnerability",
+      "url": "https://github.com/advisories/GHSA-c5hg-8685-jpp7",
+      "ts": 1796930105.0,
       "points": 700,
       "comments": 0,
-      "author": "protobufjs",
-      "summary": "Severity: low. ## Summary\n\nAffected versions of protobufjs did not consistently stop decoding at the active boundary of a field or nested message. Malformed nested messages, map entries, packed fields, groups, or unknown fields could therefore consume bytes belonging to following fields or outer messages, provided",
+      "author": "Microsoft.AspNetCore.App.Runtime.win-arm64",
+      "summary": "Severity: low. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.\n\nKestrel request-body minimum data rate enforcement for HTTP/2 and HTTP/3 can be evaded",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "uid": "gh:AvalancheTurkey/Claude-BugHunter-Lite",
@@ -1394,12 +1398,12 @@
       "title": "AvalancheTurkey/Claude-BugHunter-Lite",
       "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
       "ts": 1796343349.0,
-      "points": 205,
+      "points": 199,
       "comments": 150,
       "author": "AvalancheTurkey",
       "summary": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
       "recipe": "github_sec",
-      "buzz": 665,
+      "buzz": 649,
       "topics": [],
       "date": "2026-12-04"
     },
@@ -1410,11 +1414,11 @@
       "url": "https://github.com/mogons/post-quantum-cryptography-rs",
       "ts": 1796469647.0,
       "points": 214,
-      "comments": 94,
+      "comments": 95,
       "author": "mogons",
       "summary": "Post Quantum Engineer, Developer, Quantum Resistance. Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
       "recipe": "github_sec",
-      "buzz": 506,
+      "buzz": 509,
       "topics": [
         "dev",
         "crypto",
@@ -1429,12 +1433,12 @@
       "title": "DrCintas/quantum-safe",
       "url": "https://github.com/DrCintas/quantum-safe",
       "ts": 1796445814.0,
-      "points": 308,
-      "comments": 56,
+      "points": 315,
+      "comments": 57,
       "author": "DrCintas",
       "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
       "recipe": "github_sec",
-      "buzz": 486,
+      "buzz": 496,
       "topics": [
         "ai",
         "crypto",
@@ -1448,12 +1452,12 @@
       "title": "Mingo07-dev/Clean_your_phone",
       "url": "https://github.com/Mingo07-dev/Clean_your_phone",
       "ts": 1795989965.0,
-      "points": 258,
+      "points": 268,
       "comments": 22,
       "author": "Mingo07-dev",
       "summary": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
       "recipe": "github_sec",
-      "buzz": 324,
+      "buzz": 334,
       "topics": [
         "ai",
         "dev",
@@ -1462,21 +1466,24 @@
       "date": "2026-11-29"
     },
     {
-      "uid": "gh:testcompupa-sketch/avast-premium-security-fadalan",
+      "uid": "gh:therandomsecurityguy/aperture",
       "source": "github",
-      "title": "testcompupa-sketch/avast-premium-security-fadalan",
-      "url": "https://github.com/testcompupa-sketch/avast-premium-security-fadalan",
-      "ts": 1795792476.0,
-      "points": 174,
-      "comments": 0,
-      "author": "testcompupa-sketch",
-      "summary": "Deploy Avast Premium Security Fadalan, then document configuration and runtime status.",
+      "title": "therandomsecurityguy/aperture",
+      "url": "https://github.com/therandomsecurityguy/aperture",
+      "ts": 1796323217.0,
+      "points": 154,
+      "comments": 12,
+      "author": "therandomsecurityguy",
+      "summary": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
       "recipe": "github_sec",
-      "buzz": 174,
+      "buzz": 190,
       "topics": [
-        "security"
+        "ai",
+        "crypto",
+        "security",
+        "hardware"
       ],
-      "date": "2026-11-27"
+      "date": "2026-12-03"
     },
     {
       "uid": "gh:bts-io/codehawk",
@@ -1502,12 +1509,12 @@
       "title": "AIFansX/Antigravity-Chrome",
       "url": "https://github.com/AIFansX/Antigravity-Chrome",
       "ts": 1796725232.0,
-      "points": 121,
-      "comments": 0,
+      "points": 123,
+      "comments": 1,
       "author": "AIFansX",
       "summary": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
       "recipe": "github_sec",
-      "buzz": 151,
+      "buzz": 156,
       "topics": [
         "ai",
         "dev",
@@ -1521,17 +1528,35 @@
       "title": "sahenjp/mekiki",
       "url": "https://github.com/sahenjp/mekiki",
       "ts": 1796404726.0,
-      "points": 127,
+      "points": 133,
       "comments": 4,
       "author": "sahenjp",
       "summary": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
       "recipe": "github_sec",
-      "buzz": 149,
+      "buzz": 155,
       "topics": [
         "ai",
         "hardware"
       ],
       "date": "2026-12-04"
+    },
+    {
+      "uid": "gh:441777523/gemini-local-master-hub",
+      "source": "github",
+      "title": "441777523/gemini-local-master-hub",
+      "url": "https://github.com/441777523/gemini-local-master-hub",
+      "ts": 1796189331.0,
+      "points": 108,
+      "comments": 12,
+      "author": "441777523",
+      "summary": "Turn Gemini Web, Desktop & Mobile into your full local PC dev & automation agent — auto-rollback edits, persistent terminals, browser/desktop control & local CLI dispatch. Also works with Meta Muse, Today, Manus Cue, Claude & ChatGPT.",
+      "recipe": "github_sec",
+      "buzz": 144,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-02"
     },
     {
       "uid": "gh:reoreprorol1979/raidbell",
@@ -1544,28 +1569,11 @@
       "author": "reoreprorol1979",
       "summary": "<p align=\"center\"",
       "recipe": "github_sec",
-      "buzz": 148,
+      "buzz": 128,
       "topics": [
         "ai"
       ],
       "date": "2026-12-07"
-    },
-    {
-      "uid": "gh:441777523/gemini-local-master-hub",
-      "source": "github",
-      "title": "441777523/gemini-local-master-hub",
-      "url": "https://github.com/441777523/gemini-local-master-hub",
-      "ts": 1796189331.0,
-      "points": 99,
-      "comments": 11,
-      "author": "441777523",
-      "summary": "Cross-platform (Win/macOS/Linux) MCP hub (48 tools): Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatch, dual-stack browser, WinRT OCR & fuzzy edits.",
-      "recipe": "github_sec",
-      "buzz": 132,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-02"
     },
     {
       "uid": "gh:mroyyan/josjis",
@@ -1585,23 +1593,6 @@
         "hardware"
       ],
       "date": "2026-12-01"
-    },
-    {
-      "uid": "gh:UseKuriko/kuriko",
-      "source": "github",
-      "title": "UseKuriko/kuriko",
-      "url": "https://github.com/UseKuriko/kuriko",
-      "ts": 1795773899.0,
-      "points": 89,
-      "comments": 10,
-      "author": "UseKuriko",
-      "summary": "Say yes to non-technical employees building useful internal tools with AI. Set it up once, and manage policies as code. They build from whatever builder they want.",
-      "recipe": "github_sec",
-      "buzz": 119,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-11-27"
     },
     {
       "uid": "gh:tornikeo/declaude",
@@ -1627,12 +1618,12 @@
       "title": "mosyahi/mydevice",
       "url": "https://github.com/mosyahi/mydevice",
       "ts": 1796501981.0,
-      "points": 76,
-      "comments": 4,
+      "points": 77,
+      "comments": 5,
       "author": "mosyahi",
       "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
       "recipe": "github_sec",
-      "buzz": 98,
+      "buzz": 102,
       "topics": [
         "ai",
         "dev",
@@ -1641,25 +1632,205 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "rss:a52647969cb5e5",
+      "uid": "gh:Hazrat-Ali9/Database-Engineering-Security",
+      "source": "github",
+      "title": "Hazrat-Ali9/Database-Engineering-Security",
+      "url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
+      "ts": 1796730572.0,
+      "points": 54,
+      "comments": 0,
+      "author": "Hazrat-Ali9",
+      "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
+      "recipe": "github_sec",
+      "buzz": 84,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
+    },
+    {
+      "uid": "rss:6ac551e7622de1",
       "source": "rss",
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "ts": 1796817813.0,
+      "title": "Character.ai Wants to Sell Its Personal Data",
+      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+      "ts": 1796904266.0,
       "points": 0,
       "comments": 0,
       "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p> <p>It&#8217;s been a crazy week for cryptography and AI.</p> <p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other trans",
+      "summary": "<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href=\"https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-[phone]\">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p> <p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>",
       "recipe": "schneier",
       "buzz": 80,
       "topics": [
         "ai",
+        "science"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:864ef122a1a861",
+      "source": "rss",
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "ts": 1796965434.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-[phone] (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "rss:110dc4ad8b3f5f",
+      "source": "rss",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "ts": 1796928265.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-[phone] (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:dc382d588ac456",
+      "source": "rss",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "ts": 1796926708.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:41bb545c52bcff",
+      "source": "rss",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "ts": 1796926022.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:da090da786c3cd",
+      "source": "rss",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "ts": 1796924598.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
         "dev",
-        "crypto",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:7d3969162808fc",
+      "source": "rss",
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "ts": 1796919801.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
         "science",
         "security"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:134f92a6c7bb53",
+      "source": "rss",
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "ts": 1796911257.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:6555506e6228fd",
+      "source": "rss",
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "ts": 1796901569.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:17b43818615929",
+      "source": "rss",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "ts": 1796899554.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto"
+      ],
+      "date": "2026-12-10"
     },
     {
       "uid": "rss:e9862a16872243",
@@ -1733,153 +1904,6 @@
       "date": "2026-12-10"
     },
     {
-      "uid": "rss:4e79a0c39ddc4e",
-      "source": "rss",
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "ts": 1796837334.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:43a3ec0cd57142",
-      "source": "rss",
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "ts": 1796828041.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-[phone] (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:a414803088a64d",
-      "source": "rss",
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "ts": 1796826424.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:fc9b3823c6ef46",
-      "source": "rss",
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "ts": 1796820000.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:08c61d8c19ab3b",
-      "source": "rss",
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "ts": 1796815800.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:4a92b6dfbb2eb6",
-      "source": "rss",
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "ts": 1796815584.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-[phone] (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:f9c9b59023130a",
-      "source": "rss",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "ts": 1796814462.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "gh:Hazrat-Ali9/Database-Engineering-Security",
-      "source": "github",
-      "title": "Hazrat-Ali9/Database-Engineering-Security",
-      "url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
-      "ts": 1796730572.0,
-      "points": 48,
-      "comments": 0,
-      "author": "Hazrat-Ali9",
-      "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
-      "recipe": "github_sec",
-      "buzz": 78,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-08"
-    },
-    {
       "uid": "gh:stephenjc0/Schemagate",
       "source": "github",
       "title": "stephenjc0/Schemagate",
@@ -1925,12 +1949,12 @@
       "title": "Adjureee/mcp-bench",
       "url": "https://github.com/Adjureee/mcp-bench",
       "ts": 1795878691.0,
-      "points": 66,
+      "points": 65,
       "comments": 0,
       "author": "Adjureee",
       "summary": "Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model Context Protocol (MCP) servers",
       "recipe": "github_sec",
-      "buzz": 66,
+      "buzz": 65,
       "topics": [
         "ai",
         "crypto",
@@ -1981,52 +2005,17 @@
       "title": "Fanqi89/dsh-safe-anything",
       "url": "https://github.com/Fanqi89/dsh-safe-anything",
       "ts": 1796480844.0,
-      "points": 23,
+      "points": 29,
       "comments": 1,
       "author": "Fanqi89",
       "summary": "safe-anything for DeepSeek Harness: scan code, secrets, mobile/cloud config, vulnerable dependencies and unsafe AI agent setups through MCP tools (mcp__safe-anything__scan), with a bilingual panel, verified one-click install, tool on/off switches and plugin self-update.",
       "recipe": "github_sec",
-      "buzz": 36,
+      "buzz": 42,
       "topics": [
         "ai",
         "security"
       ],
       "date": "2026-12-05"
-    },
-    {
-      "uid": "gh:augenthere/Rea-Android",
-      "source": "github",
-      "title": "augenthere/Rea-Android",
-      "url": "https://github.com/augenthere/Rea-Android",
-      "ts": 1795790842.0,
-      "points": 28,
-      "comments": 2,
-      "author": "augenthere",
-      "summary": "AndroidHarness x REA Android - The most complete Reverse Engineering toolkit for Android. Requires AndroidHarness by Sanu (https://github.com/Sanuu7/AndroidHarness). Fully offline, 200+ tools, Ghidra + rizin + JADX, MCP server, web dashboard.",
-      "recipe": "github_sec",
-      "buzz": 34,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "uid": "gh:ylove/git-bouncer",
-      "source": "github",
-      "title": "ylove/git-bouncer",
-      "url": "https://github.com/ylove/git-bouncer",
-      "ts": 1795811281.0,
-      "points": 22,
-      "comments": 3,
-      "author": "ylove",
-      "summary": "Don't just git clone. A door check for repos you didn't write: ID check, sandboxed pat-down, then a verdict before anything touches your machine.",
-      "recipe": "github_sec",
-      "buzz": 31,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-11-27"
     },
     {
       "uid": "rss:6f0e5ada038711",
@@ -2044,6 +2033,27 @@
         "ai",
         "security",
         "hardware"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "rss:a52647969cb5e5",
+      "source": "rss",
+      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "ts": 1796817813.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p> <p>It&#8217;s been a crazy week for cryptography and AI.</p> <p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other trans",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "science",
+        "security"
       ],
       "date": "2026-12-09"
     },
@@ -2066,43 +2076,132 @@
       "date": "2026-12-08"
     },
     {
-      "uid": "rss:58e61b4783c908",
+      "uid": "rss:4e79a0c39ddc4e",
       "source": "rss",
-      "title": "Privacy Violations in LLMs",
-      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-      "ts": 1796645006.0,
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "ts": 1796837334.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p> <blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "rss:43a3ec0cd57142",
+      "source": "rss",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "ts": 1796828041.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-[phone] (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "recipe": "hackersnews",
       "buzz": 30,
       "topics": [
         "ai",
         "dev",
-        "crypto",
         "security"
       ],
-      "date": "2026-12-07"
+      "date": "2026-12-09"
     },
     {
-      "uid": "rss:aa264be3daeb3f",
+      "uid": "rss:a414803088a64d",
       "source": "rss",
-      "title": "Will AI Break Cryptography This Week?",
-      "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "ts": 1796697873.0,
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "ts": 1796826424.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\">swirling</a> <a href=\"https://science.sl",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "recipe": "hackersnews",
       "buzz": 30,
       "topics": [
         "ai",
-        "crypto",
         "security"
       ],
-      "date": "2026-12-08"
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "rss:fc9b3823c6ef46",
+      "source": "rss",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "ts": 1796820000.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "rss:08c61d8c19ab3b",
+      "source": "rss",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "ts": 1796815800.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "rss:4a92b6dfbb2eb6",
+      "source": "rss",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "ts": 1796815584.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-[phone] (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "uid": "rss:f9c9b59023130a",
+      "source": "rss",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "ts": 1796814462.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-09"
     },
     {
       "uid": "rss:845d0d4b17bfb6",
@@ -2296,169 +2395,23 @@
       "date": "2026-12-08"
     },
     {
-      "uid": "rss:2886f282e214da",
+      "uid": "rss:58e61b4783c908",
       "source": "rss",
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "ts": 1796726953.0,
+      "title": "Privacy Violations in LLMs",
+      "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "ts": 1796645006.0,
       "points": 0,
       "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-08"
-    },
-    {
-      "uid": "rss:1dbaab4ea82c24",
-      "source": "rss",
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "ts": 1796719697.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-08"
-    },
-    {
-      "uid": "rss:38faaecc3ef2a5",
-      "source": "rss",
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "ts": 1796715882.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
-      "recipe": "hackersnews",
-      "buzz": 30,
+      "author": "Bruce Schneier",
+      "summary": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p> <blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures",
+      "recipe": "schneier",
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
+        "crypto",
         "security"
       ],
-      "date": "2026-12-08"
-    },
-    {
-      "uid": "rss:4f3827b2331458",
-      "source": "rss",
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "ts": 1796710257.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-08"
-    },
-    {
-      "uid": "rss:37fa720edbd4a8",
-      "source": "rss",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "ts": 1796665804.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:f9c9f790c3e793",
-      "source": "rss",
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "ts": 1796659962.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:b6980308a2bb11",
-      "source": "rss",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "ts": 1796651070.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:f32969307312a1",
-      "source": "rss",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "ts": 1796648186.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-[phone], carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:b12744e7d7036c",
-      "source": "rss",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "ts": 1796643580.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [],
       "date": "2026-12-07"
     },
     {
@@ -2497,43 +2450,6 @@
         "hardware"
       ],
       "date": "2026-12-04"
-    },
-    {
-      "uid": "rss:52abcc55ce7b6b",
-      "source": "rss",
-      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
-      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
-      "ts": 1796317839.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p> <blockquote><p>Frontier SI companies have engag",
-      "recipe": "schneier",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "crypto",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "rss:eeb1143a7cd2bb",
-      "source": "rss",
-      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
-      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
-      "ts": 1796299725.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>We all kind of knew this, but the UK government has been <a href=\"https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/\">forced</a> to admit it:</p> <blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href=\"https://fipr.org/[phone]-AppleTCN.pdf?re",
-      "recipe": "schneier",
-      "buzz": 10,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-03"
     },
     {
       "uid": "rss:5ab87fbfce9cd7",
@@ -2706,6 +2622,43 @@
         "security"
       ],
       "date": "2026-10-19"
+    },
+    {
+      "uid": "rss:52abcc55ce7b6b",
+      "source": "rss",
+      "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "ts": 1796317839.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The NSA just published a <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p> <blockquote><p>Frontier SI companies have engag",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-03"
+    },
+    {
+      "uid": "rss:eeb1143a7cd2bb",
+      "source": "rss",
+      "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+      "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+      "ts": 1796299725.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>We all kind of knew this, but the UK government has been <a href=\"https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/\">forced</a> to admit it:</p> <blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href=\"https://fipr.org/[phone]-AppleTCN.pdf?re",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-03"
     },
     {
       "uid": "rss:270d585fba6202",
