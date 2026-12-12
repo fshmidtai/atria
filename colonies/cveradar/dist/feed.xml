@@ -5,306 +5,305 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:55:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:35:04 GMT</lastBuildDate>
     <item>
-      <title>Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw</title>
-      <link>https://cveradar-ah3.pages.dev/item/microsoft-releases-emergency-patch-for-another-actively-exploite.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/microsoft-releases-emergency-patch-for-another-actively-exploite.html</guid>
-      <pubDate>Fri, 11 Dec 2026 05:03:54 GMT</pubDate>
-      <description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-[phone] (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivale</description>
-    </item>
-    <item>
-      <title>CVE-2026-85989: tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85989-tinyhttp-open-redirect-via-backslash-preservation.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85989-tinyhttp-open-redirect-via-backslash-preservation.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:38:47 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-_A vulnerability exists in the `@tinyhttp/res` package where the `setLocationHeader` function fails to properly encode or reject backslash (`\`) characters in the authority portion of a URL. This can lead to an Open Redirect when user-controlled input is passed to `res.</description>
-    </item>
-    <item>
-      <title>CVE-2026-85722: tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85722-tinyhttp-path-traversal-in-res-sendfile-and-res-d.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85722-tinyhttp-path-traversal-in-res-sendfile-and-res-d.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:37:22 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-`res.sendFile()` and `res.download()` in `@tinyhttp/send` v2.2.5 fail to check for directory traversal sequences (`../`) when the `root` option is omitted. This allows an attacker to read **any file on the server filesystem** accessible to the Node.js process (including</description>
-    </item>
-    <item>
-      <title>CVE-2026-85276: Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85276-braintrust-litellm-instrumentation-may-record-pro.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85276-braintrust-litellm-instrumentation-may-record-pro.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:36:09 GMT</pubDate>
-      <description>Severity: high. ### Impact
+      <title>GHSA-qw8j-4xj7-6f28: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-qw8j-4xj7-6f28-convex-dns-rebinding-can-execute-code-on-a-d.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-qw8j-4xj7-6f28-convex-dns-rebinding-can-execute-code-on-a-d.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:40:34 GMT</pubDate>
+      <description>Severity: high. ## Summary
+**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**
 
-An implementation bug in Braintrust-maintained LiteLLM instrumentation caused most keyword arguments passed directly to instrumented LiteLLM calls to be included in Braintrust span metadata.
-
-This could include provider credentials and cloud secrets such as:
-
-- `api_key`
-</description>
+In `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) was vulnerable to DNS rebinding. A m</description>
     </item>
     <item>
-      <title>CVE-2026-85273: Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-85273-braintrust-claude-agent-sdk-instrumentation-may-r.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-85273-braintrust-claude-agent-sdk-instrumentation-may-r.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:35:49 GMT</pubDate>
-      <description>Severity: high. ### Impact
+      <title>GHSA-p8mc-r577-q897: convex: Cross-origin exposure of anonymous deployment keys enables local code execution</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-p8mc-r577-q897-convex-cross-origin-exposure-of-anonymous-de.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-p8mc-r577-q897-convex-cross-origin-exposure-of-anonymous-de.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:38:49 GMT</pubDate>
+      <description>Severity: high. ## Summary
+**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**
 
-An implementation bug in Braintrust-maintained Claude Agent SDK instrumentation caused API keys passed directly through `query({ options: { apiKey } })` to be included in Braintrust span metadata. This was not the result of a supply chain attack or a compromise of the npm</description>
+From `convex` 1.22.0 to 1.40.0, `npx convex dev` in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) started a local HTTP server that returned the URL and admin key of</description>
     </item>
     <item>
-      <title>CVE-2026-63631: Kubeflow Model Registry allows cross-tenant access through an overly broad Istio authorization policy</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-63631-kubeflow-model-registry-allows-cross-tenant-acces.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-63631-kubeflow-model-registry-allows-cross-tenant-acces.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:34:16 GMT</pubDate>
-      <description>Severity: critical. ## Summary
-
-The Kubeflow Model Registry core REST server performs no authentication or authorization of its own. It never reads the caller identity; the only Authorization reference anywhere in the server is a CORS allowlist. Tenancy is meant to be enforced by deploying one Model</description>
-    </item>
-    <item>
-      <title>CVE-2026-63185: Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-63185-bracex-denial-of-service-via-exponential-time-bac.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-63185-bracex-denial-of-service-via-exponential-time-bac.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:33:22 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.
-
-When the parser encounters a `{` </description>
-    </item>
-    <item>
-      <title>CVE-2026-82400: OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-82400-opena2a-aim-delegation-verification-does-not-enfo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-82400-opena2a-aim-delegation-verification-does-not-enfo.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:32:17 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-`verifyDelegation` and `verifyDelegationChain` in `@opena2a/aim-sdk` verified a delegation's Ed25519 signature, delegator-to-key identity binding, and scope narrowing, but never evaluated the delegation's signed `expiresAt` / `createdAt` window. As a result an **expired d</description>
-    </item>
-    <item>
-      <title>CVE-2026-81512: Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81512-holocron-remote-code-execution-via-git-ext-transp.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81512-holocron-remote-code-execution-via-git-ext-transp.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:31:35 GMT</pubDate>
-      <description>Severity: medium. ## Impact
-
-The webhook listener passes the push event's repository.clone_url unsanitized into git clone (sync_one_repo → _ensure_local_mirror in src/holocron/mirror.py). Because the value is not restricted to an http(s) URL, a clone_url using git's ext:: transport — e.g. ext::sh -c</description>
-    </item>
-    <item>
-      <title>CVE-2026-81514: Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81514-holocron-github-token-exfiltration-via-a-crafted-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81514-holocron-github-token-exfiltration-via-a-crafted-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:31:16 GMT</pubDate>
-      <description>Severity: medium. ## Impact
-GitHubProvider.get_remote_url (src/holocron/providers/github.py) injects the configured GitHub OAuth token into the clone URL's host without verifying the host. A crafted clone_url such as https://attacker.example/x.git causes Holocron to send oauth2:&lt;GITHUB_TOKEN&gt;@attack</description>
-    </item>
-    <item>
-      <title>CVE-2026-81513: Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81513-holocron-path-traversal-arbitrary-file-write-via-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81513-holocron-path-traversal-arbitrary-file-write-via-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:30:57 GMT</pubDate>
-      <description>Severity: medium. ## Impact
-repository.name is used as a filesystem path component (os.path.join(storage, f"{name}.git") in src/holocron/mirror.py) with no validation. A crafted name containing ../ or an absolute path escapes the configured storage directory, causing git to write a mirror (and optio</description>
-    </item>
-    <item>
-      <title>CVE-2026-62981: Bracex: Denial of Service via Omission of Empty Comma-Slot Counting</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62981-bracex-denial-of-service-via-omission-of-empty-co.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62981-bracex-denial-of-service-via-omission-of-empty-co.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:29:07 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.
-
-An empty slot in a group (produce</description>
-    </item>
-    <item>
-      <title>CVE-2026-62980: Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62980-bracex-denial-of-service-via-uncontrolled-recursi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62980-bracex-denial-of-service-via-uncontrolled-recursi.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:28:31 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-`bracex` expands a brace pattern such as `a{1,2}b` into a list of strings (`['a1b', 'a2b']`). The library provides a `limit` option (default `1000`) that controls expansion, including the documented ability to disable it with `limit=0`.
-
-The library gathers a run of lite</description>
-    </item>
-    <item>
-      <title>CVE-2026-77402: Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77402-spiral-framework-session-id-path-traversal-in-spi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77402-spiral-framework-session-id-path-traversal-in-spi.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:27:41 GMT</pubDate>
-      <description>Severity: critical. ## Impact
-
-The HTTP session component takes the session id straight from the client-supplied `sid` cookie. The id validator `Session::validID()` was inert because it compared the result of `preg_match()` with `!== false`: `preg_match()` returns `1` on match, `0` on no match and `</description>
-    </item>
-    <item>
-      <title>CVE-2026-81191: Micronaut gRPC JSON proxy aggregates unbounded server-streaming responses into memory</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-81191-micronaut-grpc-json-proxy-aggregates-unbounded-se.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-81191-micronaut-grpc-json-proxy-aggregates-unbounded-se.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:26:08 GMT</pubDate>
-      <description>Severity: high. ### Summary
-The JSON-to-gRPC proxy in `protobuff-json-support` can aggregate an unbounded server-streaming response in memory. A request to an exposed streaming method is collected into a `List&lt;Message&gt;`, then converted into a second list of JSON strings and one joined JSON array bef</description>
-    </item>
-    <item>
-      <title>CVE-2026-77624: Kargo: Privilege escalation via Generic Resource Creation API Endpoints</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77624-kargo-privilege-escalation-via-generic-resource-c.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77624-kargo-privilege-escalation-via-generic-resource-c.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:25:37 GMT</pubDate>
-      <description>Severity: critical. ## Summary
-
-GHSA-wp4p-hr79-q4g8 fixed a privilege-escalation flaw in Kargo's project-scoped RBAC API by adding a per-request check that verifies a requester already holds every permission they confer. That check lives in Kargo's dedicated Role-management layer. It is **not** reac</description>
-    </item>
-    <item>
-      <title>CVE-2026-77623: Kargo: Missing Authorization Vulnerability in Generic Resource Creation API Endpoints</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77623-kargo-missing-authorization-vulnerability-in-gene.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77623-kargo-missing-authorization-vulnerability-in-gene.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:24:54 GMT</pubDate>
+      <title>GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-gmj2-gq3j-vqmj-sparkle-binary-diff-symlink-overwrite-bypass.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-gmj2-gq3j-vqmj-sparkle-binary-diff-symlink-overwrite-bypass.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:33:23 GMT</pubDate>
       <description>Severity: medium. ## Summary
 
-Kargo's authorization model includes a `promote` verb -- a non-standard Kubernetes ["dolphin verb"](https://www.aquasec.com/blog/kubernetes-verbs/) -- that controls which `Stage`s a user may promote `Freight` to. It exists to grant promotion access on a per-`Stage` basi</description>
+The CVE-[phone] fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal an</description>
     </item>
     <item>
-      <title>CVE-2026-62678: Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62678-kanban-command-execution-via-runcommand-api-is-po.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62678-kanban-command-execution-via-runcommand-api-is-po.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:24:15 GMT</pubDate>
+      <title>CVE-2026-130175: Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-130175-snipe-it-fmcs-tenant-isolation-bypass-for-compan.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-130175-snipe-it-fmcs-tenant-isolation-bypass-for-compan.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:23:21 GMT</pubDate>
       <description>Severity: high. ### Summary
-The `runCommand` tRPC endpoint executes arbitrary shell commands with `shell: true`. The server does not validate the `Host` header, making it vulnerable to DNS rebinding. Using DNS rebinding, a remote attacker with zero access can reach this endpoint. Requires tricking t</description>
+An authorization regression introduced in v8.7.0 allows any active user with **no company
+membership** (empty `company_user` pivot) to pass the canonical FMCS instance-authorization
+gate `Company::isCurrentUserHasAccess()` for targets belonging to **any other company**,
+w</description>
     </item>
     <item>
-      <title>CVE-2026-62359: secon-tool: Sender Impersonation via Certificate Issuer Validation Gap</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62359-secon-tool-sender-impersonation-via-certificate-i.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62359-secon-tool-sender-impersonation-via-certificate-i.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:23:57 GMT</pubDate>
-      <description>Severity: medium. ### Impact
+      <title>GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-wpxp-gqx6-4p5w-convex-helpers-default-deny-rls-bypass-via-i.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-wpxp-gqx6-4p5w-convex-helpers-default-deny-rls-bypass-via-i.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:21:24 GMT</pubDate>
+      <description>Severity: medium. ### Summary
 
-Certificate‑issuer validation gap leading to sender impersonation.
-
-A Sender Impersonation flaw enables an enrolled participant (i.e. a legitimate user whose certificate is stored in the recipient’s directory) to forge a SECON message that the receiver authenticates as </description>
+When row-level security (RLS) from `convex-helpers/server/rowLevelSecurity` was configured with `{ defaultPolicy: "deny" }`, the default-deny policy was not applied to `db.get(id)` calls that omit the table name when the document belongs to a table with no entry in the</description>
     </item>
     <item>
-      <title>CVE-2026-62358: secon-tool: Signature Verification Bypass via Unsigned CMS Message</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-62358-secon-tool-signature-verification-bypass-via-unsi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-62358-secon-tool-signature-verification-bypass-via-unsi.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:22:27 GMT</pubDate>
-      <description>Severity: high. ### Impact
-A signature‑verification bypass accepts unsigned CMS messages as genuine.
+      <title>GHSA-hmvv-g278-4x95: Convex-dev/auth: Account takeover via verification-code brute force</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-hmvv-g278-4x95-convex-dev-auth-account-takeover-via-verific.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-hmvv-g278-4x95-convex-dev-auth-account-takeover-via-verific.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:16:36 GMT</pubDate>
+      <description>Severity: critical. ### Summary
 
-Who is impacted?
-– Any client that uses secon‑tool ≤ v1.2.1 to process inbound messages signed and encrypted using the GKV SECON security interface (Anlage 16)
-– Deployments that gate submission at </description>
+**We strongly recommend updating to `@convex-dev/auth@0.0.98` or later.**
+
+`@convex-dev/auth` from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as an</description>
     </item>
     <item>
-      <title>CVE-2026-77562: DevGuard: Cross-tenant write to vulnerability events: missing object-level authorization on dependency-vuln event creation</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77562-devguard-cross-tenant-write-to-vulnerability-even.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77562-devguard-cross-tenant-write-to-vulnerability-even.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:21:15 GMT</pubDate>
-      <description>Severity: medium. ### Impact
+      <title>GHSA-g8h8-gjm6-rcx9: Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-g8h8-gjm6-rcx9-microsoft-security-advisory-cve-2026-139922-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-g8h8-gjm6-rcx9-microsoft-security-advisory-cve-2026-139922-.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:11:41 GMT</pubDate>
+      <description>Severity: high. ## Executive summary
 
-The endpoint that creates vulnerability events (status changes and comments) does not
-verify that the targeted vulnerability belongs to the asset in the request path, and the
-route is missing the object-level role check that all comparable mutating routes enforce.
+Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
 
-```
+A vulnerability in MsQuic receive-path reference handling during path updates a</description>
+    </item>
+    <item>
+      <title>CVE-2026-139922: msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-139922-msquic-remote-pre-auth-quic-path-compaction-uaf-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-139922-msquic-remote-pre-auth-quic-path-compaction-uaf-.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:11:37 GMT</pubDate>
+      <description>Severity: high. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.
+
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]</description>
+    </item>
+    <item>
+      <title>CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-118738-microsoft-security-advisory-cve-2026-118738-net-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-118738-microsoft-security-advisory-cve-2026-118738-net-.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:10:24 GMT</pubDate>
+      <description>Severity: medium. ## Executive summary
+
+Microsoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability.
+
+An affected dia</description>
+    </item>
+    <item>
+      <title>GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-mf59-3w52-vvfv-d9-mail-service-template-name-is-not-confine.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-mf59-3w52-vvfv-d9-mail-service-template-name-is-not-confine.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:13 GMT</pubDate>
+      <description>Severity: medium. &gt; Fixed in d9 by #540, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
+
+### Summary
+
+The Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ va</description>
+    </item>
+    <item>
+      <title>GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-j4r8-p2w5-vqg7-d9-update-delete-by-query-evaluates-filters-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-j4r8-p2w5-vqg7-d9-update-delete-by-query-evaluates-filters-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:57:45 GMT</pubDate>
+      <description>Severity: medium. &gt; Fixed in d9 by #534, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
+
+### Summary
+
+An authenticated user with update (or delete) permission on any collection can filter "by query" on fields and rows they have no read permission for. The key-resolution read runs w</description>
+    </item>
+    <item>
+      <title>GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-xgcf-vwwf-555c-d9-directus-graphql-field-duplication-denial.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-xgcf-vwwf-555c-d9-directus-graphql-field-duplication-denial.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:55:22 GMT</pubDate>
+      <description>Severity: medium. &gt; Port of upstream [GHSA-7hmh-pfrp-vcx4](https://github.com/advisories/GHSA-7hmh-pfrp-vcx4) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
+
+### Summary
+A denial of service (DoS) a</description>
+    </item>
+    <item>
+      <title>GHSA-3422-566c-6jgv: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-3422-566c-6jgv-d9-unauthenticated-persistent-denial-of-serv.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-3422-566c-6jgv-d9-unauthenticated-persistent-denial-of-serv.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:39:20 GMT</pubDate>
+      <description>Severity: high. &gt; Port of upstream [GHSA-gwvv-rr68-cmv6](https://github.com/directus/directus/security/advisories/GHSA-gwvv-rr68-cmv6). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
+
+## Summary
+
+A single unauthe</description>
+    </item>
+    <item>
+      <title>GHSA-vj8w-6ggc-jp53: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-vj8w-6ggc-jp53-d9-directus-is-vulnerable-to-denial-of-servi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-vj8w-6ggc-jp53-d9-directus-is-vulnerable-to-denial-of-servi.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:35:14 GMT</pubDate>
+      <description>Severity: high. &gt; Port of upstream [GHSA-xw72-c69j-h2rj](https://github.com/directus/directus/security/advisories/GHSA-xw72-c69j-h2rj). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
+
+## Summary
+
+Directus exposed</description>
+    </item>
+    <item>
+      <title>GHSA-x6rf-prwv-q8pp: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-x6rf-prwv-q8pp-d9-denial-of-service-via-image-transform-end.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-x6rf-prwv-q8pp-d9-denial-of-service-via-image-transform-end.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:34:40 GMT</pubDate>
+      <description>Severity: high. &gt; Port of upstream [GHSA-7vcx-mhxq-9j96](https://github.com/directus/directus/security/advisories/GHSA-7vcx-mhxq-9j96). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
+
+## Summary
+
+Denial of servic</description>
+    </item>
+    <item>
+      <title>GHSA-8fq9-3c25-x53p: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-8fq9-3c25-x53p-d9-quadratic-permission-rule-growth-in-batch.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-8fq9-3c25-x53p-d9-quadratic-permission-rule-growth-in-batch.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:55 GMT</pubDate>
+      <description>Severity: medium. &gt; Fixed in d9 by #539, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
+
+### Summary
+
+AuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that </description>
+    </item>
+    <item>
+      <title>GHSA-8882-8vh7-g5jc: d9: Public registration sends the verification email to the submitted address instead of the matched account</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-8882-8vh7-g5jc-d9-public-registration-sends-the-verificatio.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-8882-8vh7-g5jc-d9-public-registration-sends-the-verificatio.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:24 GMT</pubDate>
+      <description>Severity: medium. &gt; Port of upstream [GHSA-8xp8-xrh2-88vr](https://github.com/directus/directus/security/advisories/GHSA-8xp8-xrh2-88vr). The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
+
+## Summary
 </description>
     </item>
     <item>
-      <title>CVE-2026-63480: DevGuard: Path traversal in in-toto supply-chain link upload allows authenticated project members to write arbitrary files on the DevGuard server</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-63480-devguard-path-traversal-in-in-toto-supply-chain-l.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-63480-devguard-path-traversal-in-in-toto-supply-chain-l.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:20:38 GMT</pubDate>
-      <description>Severity: high. ### Summary
- 
-The in-toto supply-chain attestation endpoint accepts a free-form `filename` field that is stored verbatim and later used to write files to disk without sanitization, enabling any authenticated project member to write attacker-controlled bytes to an arbitrary path writa</description>
+      <title>GHSA-x9gr-mm2r-m58r: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-x9gr-mm2r-m58r-d9-unauthenticated-invite-re-send-ignores-pe.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-x9gr-mm2r-m58r-d9-unauthenticated-invite-re-send-ignores-pe.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:36:47 GMT</pubDate>
+      <description>Severity: medium. &gt; Fixed in d9 by #535, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
+
+### Summary
+
+`POST /users/invite` re-sends the invitation of a user who is already invited with the same role without any permission check, and without checking `invite_url` against `USER_INVIT</description>
     </item>
     <item>
-      <title>CVE-2026-77515: Laravel Forum: Stored XSS in Pending Approval queue (blade-tailwind preset)</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77515-laravel-forum-stored-xss-in-pending-approval-queu.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77515-laravel-forum-stored-xss-in-pending-approval-queu.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:20:24 GMT</pubDate>
-      <description>Severity: medium. Summary
--------
-Content submitted to a moderated category is stored without
-sanitization and later displayed without escaping in the moderator's
-Pending Approval review queue. Every other view in the package escapes
-post content via a Forum::render() helper - these two views don't.</description>
-    </item>
-    <item>
-      <title>CVE-2026-136570: Microsoft Security Advisory CVE-2026-136570 - .NET Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136570-microsoft-security-advisory-cve-2026-136570-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136570-microsoft-security-advisory-cve-2026-136570-net-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:19:08 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
+      <title>GHSA-xgmw-vgg5-rr4v: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-xgmw-vgg5-rr4v-microsoft-security-advisory-cve-2026-135352-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-xgmw-vgg5-rr4v-microsoft-security-advisory-cve-2026-135352-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:35:41 GMT</pubDate>
+      <description>Severity: critical. ## Executive summary
 
 Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
 
-Unbounded caching of JSON property names in System.Text.Json can exhaust memory</description>
+A vulnerability in MsQuic receive-path reference handling during path updat</description>
     </item>
     <item>
-      <title>CVE-2026-133301: Microsoft Security Advisory CVE-2026-133301 - .NET Security Feature Bypass Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133301-microsoft-security-advisory-cve-2026-133301-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133301-microsoft-security-advisory-cve-2026-133301-net-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:17:32 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
+      <title>CVE-2026-135352: MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-135352-msquic-use-after-free-in-newconnectionid-process.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-135352-msquic-use-after-free-in-newconnectionid-process.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:35:09 GMT</pubDate>
+      <description>Severity: critical. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-Incorrect TLS channel-binding calculation on Linux can weaken authentication </description>
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]</description>
     </item>
     <item>
-      <title>CVE-2026-133284: Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133284-microsoft-security-advisory-cve-2026-133284-net-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133284-microsoft-security-advisory-cve-2026-133284-net-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:16:22 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
+      <title>CVE-2026-149199: CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-149199-cliinvoke-has-argument-injection-via-missing-opt.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-149199-cliinvoke-has-argument-injection-via-missing-opt.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:31:31 GMT</pubDate>
+      <description>Severity: high. ## Summary
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-Improper OCSP response validation on Linux can allow TLS certificate authentica</description>
+The CliInvoke runner factory has a missing argument-terminator flaw on its non-shell runner code path. When a caller uses `RunnerConfigurationFactory.CreateRunnerConfiguration` (v3.x) or the equivalent `RunnerProcessFactory` (v2.x) with a runner that is not detected as Po</description>
     </item>
     <item>
-      <title>CVE-2026-133290: Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133290-microsoft-security-advisory-cve-2026-133290-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133290-microsoft-security-advisory-cve-2026-133290-asp-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:06:57 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
+      <title>GHSA-g5c8-w9fp-h5vm: convex-helpers stream and paginator cursors can bypass index range constraints</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-g5c8-w9fp-h5vm-convex-helpers-stream-and-paginator-cursors-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-g5c8-w9fp-h5vm-convex-helpers-stream-and-paginator-cursors-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:28:20 GMT</pubDate>
+      <description>Severity: high. ## Summary
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-On Linux, Negotiate authentication can fail to bind LDAP security ident</description>
+In `convex-helpers` before 0.1.127, the `paginate()` method of the [`stream` helper](https://github.com/get-convex/convex-helpers/blob/main/packages/convex-helpers/README.md#composable-querystreams) (`convex-helpers/server/stream`) and the [`paginator` helper](https://git</description>
     </item>
     <item>
-      <title>CVE-2026-133289: Microsoft Security Advisory CVE-2026-133289 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133289-microsoft-security-advisory-cve-2026-133289-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133289-microsoft-security-advisory-cve-2026-133289-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 23:34:16 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
+      <title>CVE-2026-77566: DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77566-devguard-cross-tenant-webhook-hijacking-and-delet.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77566-devguard-cross-tenant-webhook-hijacking-and-delet.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:28:03 GMT</pubDate>
+      <description>Severity: high. ### Impact
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-Costly Unicode normalization in ASP.NET Core Identity can be triggered </description>
+The webhook update and delete operations resolve the target webhook integration solely by
+its identifier and never verify that it belongs to the organization in the request path.
+An authenticated user who is only an administrator of their **own** organization can
+therefor</description>
     </item>
     <item>
-      <title>CVE-2026-133291: Microsoft Security Advisory CVE-2026-133291 - ASP.NET Core Denial of Service Vulnerability</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-133291-microsoft-security-advisory-cve-2026-133291-asp-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-133291-microsoft-security-advisory-cve-2026-133291-asp-.html</guid>
-      <pubDate>Thu, 10 Dec 2026 23:31:30 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
+      <title>CVE-2026-77563: DevGuard: Remote Code Execution via config files (checkov)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77563-devguard-remote-code-execution-via-config-files-c.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77563-devguard-remote-code-execution-via-config-files-c.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:27:32 GMT</pubDate>
+      <description>Severity: medium. ### Summary
 
-Microsoft is releasing this security advisory to provide information about a vulnerability in ASP.NET Core. This advisory provides guidance on updating affected applications and components.
-
-MVC XML formatter registration can mishandle validation of System.Xml</description>
+DevGuard allows repository administrators to supply scanner configuration files that are consumed by the DevGuard scanner (e.g. in the CI/CD pipeline) during security scans. Because of a filename mismatch between the configuration the UI manages and the file the scanne</description>
     </item>
     <item>
-      <title>CVE-2026-126835: MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-126835-mongodb-node-js-driver-oidc-environment-confusio.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-126835-mongodb-node-js-driver-oidc-environment-confusio.html</guid>
-      <pubDate>Thu, 10 Dec 2026 23:11:32 GMT</pubDate>
+      <title>CVE-2026-77527: DevGuard: Missing server-side validation of dependency-proxy "Minimum release age" allows silently disabling the cooldown supply-chain protection</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-77527-devguard-missing-server-side-validation-of-depend.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-77527-devguard-missing-server-side-validation-of-depend.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:27:05 GMT</pubDate>
       <description>Severity: medium. ### Impact
 
-Node.js applications that accept connection strings from less trusted sources (e.g., the user) may share bearer tokens with the domain specified in the connection string, even if that domain is not allowed to receive these tokens.
+The “Minimum release age” (cooldown period) of the dependency proxy / dependency firewall
+is a supply-chain protection: it blocks package versions that were published more recently
+than the configured number of hours, mitigating attacks that rely on freshly published
+ma</description>
+    </item>
+    <item>
+      <title>CVE-2026-95858: CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-95858-circleci-mcp-server-remote-transport-serves-to-un.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-95858-circleci-mcp-server-remote-transport-serves-to-un.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:26:20 GMT</pubDate>
+      <description>Severity: critical. ### Summary
+@circleci/mcp-server-circleci's remote (Streamable HTTP/SSE) transport supports a shared-token deployment mode (REQUIRE_REQUEST_TOKEN=false) where the org's CircleCI Personal API Token lives on the server and callers don't present a credential. This mode is only safe </description>
+    </item>
+    <item>
+      <title>CVE-2026-87007: fastCRW: SSRF via JS-Rendering (CDP) Tiers Bypasses URL Safety Filter in crw Allows Attacker to Read Internal Network Responses via Open Redirect</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-87007-fastcrw-ssrf-via-js-rendering-cdp-tiers-bypasses-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-87007-fastcrw-ssrf-via-js-rendering-cdp-tiers-bypasses-.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:24:21 GMT</pubDate>
+      <description>Severity: high. **Summary**
 
-When constructing a `MongoClient`, a N</description>
+In `crw-server`, the SSRF allow/deny-list (`crw_core::url_safety`) is enforced only once, against the caller-supplied `url`, before the request is dispatched to a renderer; the CDP-driven JS-rendering tiers (LightPanda — the default JS renderer — and Chrome) then drive t</description>
+    </item>
+    <item>
+      <title>CVE-2026-95857: CircleCI MCP Server: Path Traversal / Arbitrary File Write</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-95857-circleci-mcp-server-path-traversal-arbitrary-file.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-95857-circleci-mcp-server-path-traversal-arbitrary-file.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:23:03 GMT</pubDate>
+      <description>Severity: high. ### Impact
+The get_build_failure_logs and download_usage_api_data tools accept an outputDir parameter that is passed directly to fs.mkdirSync() and fs.writeFileSync() without path validation, allowing arbitrary directory creation and file writes anywhere the MCP server process has fi</description>
+    </item>
+    <item>
+      <title>CVE-2026-87003: Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-87003-gortex-symlink-following-in-indexer-file-walk-all.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-87003-gortex-symlink-following-in-indexer-file-walk-all.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:22:43 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+An improper link resolution flaw in gortex's repository indexer allows a symlinked *file* entry pointing outside the indexed repository root to be silently walked, content-indexed, and later served verbatim — including to a fully out-of-root target — by the `search_text`</description>
+    </item>
+    <item>
+      <title>CVE-2026-87001: OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-87001-openlore-path-traversal-in-openlore-spec-generati.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-87001-openlore-path-traversal-in-openlore-spec-generati.html</guid>
+      <pubDate>Fri, 11 Dec 2026 22:19:34 GMT</pubDate>
+      <description>Severity: medium. **Summary**: An attacker who controls the content of a repository analyzed by `openlore generate` can cause the OpenSpec spec-generation pipeline to write attacker-influenced Markdown to an arbitrary filesystem path outside the target project, because the `domain` value returned by</description>
     </item>
   </channel>
 </rss>
