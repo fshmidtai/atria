@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:44:53+00:00",
+  "generated_at": "2026-12-13T08:39:57+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,25 +10,25 @@
     "rss"
   ],
   "totals": {
-    "items": 142,
+    "items": 143,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 22,
+      "github": 23,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
       "hackersnews": 30,
-      "github_sec": 22,
-      "schneier": 10,
-      "krebs": 10
+      "github_sec": 23,
+      "krebs": 10,
+      "schneier": 10
     },
     "by_topic": {
       "security": 107,
-      "ai": 74,
-      "dev": 73,
+      "ai": 75,
+      "dev": 72,
       "hardware": 29,
       "crypto": 16,
       "science": 9,
@@ -37,7 +37,7 @@
     "top_domains": [
       [
         "github.com",
-        54
+        55
       ],
       [
         "thehackernews.com",
@@ -184,7 +184,7 @@
       "author": "@convex-dev/auth",
       "summary": "Severity: critical. ### Summary\n\n**We strongly recommend updating to `@convex-dev/auth@0.0.98` or later.**\n\n`@convex-dev/auth` from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the ap",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "ai",
         "dev"
@@ -202,7 +202,7 @@
       "author": "Microsoft.NETCore.App.Runtime.win-arm64",
       "summary": "Severity: critical. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nA vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "security"
@@ -220,7 +220,7 @@
       "author": "microsoft.native.quic.msquic.schannel",
       "summary": "Severity: critical. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "security"
@@ -238,7 +238,7 @@
       "author": "@circleci/mcp-server-circleci",
       "summary": "Severity: critical. ### Summary\n@circleci/mcp-server-circleci's remote (Streamable HTTP/SSE) transport supports a shared-token deployment mode (REQUIRE_REQUEST_TOKEN=false) where the org's CircleCI Personal API Token lives on the server and callers don't present a credential. This mode is only safe if the port is reach",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "crypto",
@@ -357,6 +357,23 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-qw8j-4xj7-6f28",
       "source": "cve",
       "title": "GHSA-qw8j-4xj7-6f28: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
@@ -367,7 +384,7 @@
       "author": "convex",
       "summary": "Severity: high. ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nIn `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) was vulnerable to DNS rebinding. A malicious website",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -386,7 +403,7 @@
       "author": "convex",
       "summary": "Severity: high. ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nFrom `convex` 1.22.0 to 1.40.0, `npx convex dev` in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) started a local HTTP server that returned the URL and admin key of every anonymous",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -405,7 +422,7 @@
       "author": "snipe/snipe-it",
       "summary": "Severity: high. ### Summary\nAn authorization regression introduced in v8.7.0 allows any active user with **no company\nmembership** (empty `company_user` pivot) to pass the canonical FMCS instance-authorization\ngate `Company::isCurrentUserHasAccess()` for targets belonging to **any other company**,\nwhile identically",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -423,7 +440,7 @@
       "author": "Microsoft.NETCore.App.Runtime.win-arm64",
       "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nA vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -441,7 +458,7 @@
       "author": "microsoft.native.quic.msquic.schannel",
       "summary": "Severity: high. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -459,7 +476,7 @@
       "author": "@wbce-d9/api",
       "summary": "Severity: high. > Port of upstream [GHSA-gwvv-rr68-cmv6](https://github.com/directus/directus/security/advisories/GHSA-gwvv-rr68-cmv6). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n## Summary\n\nA single unauthenticated `GET` r",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -477,7 +494,7 @@
       "author": "@wbce-d9/api",
       "summary": "Severity: high. > Port of upstream [GHSA-xw72-c69j-h2rj](https://github.com/directus/directus/security/advisories/GHSA-xw72-c69j-h2rj). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n## Summary\n\nDirectus exposed the utility end",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -495,7 +512,7 @@
       "author": "@wbce-d9/api",
       "summary": "Severity: high. > Port of upstream [GHSA-7vcx-mhxq-9j96](https://github.com/directus/directus/security/advisories/GHSA-7vcx-mhxq-9j96). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n## Summary\n\nDenial of service on `GET /asset",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -513,7 +530,7 @@
       "author": "CliInvoke",
       "summary": "Severity: high. ## Summary\n\nThe CliInvoke runner factory has a missing argument-terminator flaw on its non-shell runner code path. When a caller uses `RunnerConfigurationFactory.CreateRunnerConfiguration` (v3.x) or the equivalent `RunnerProcessFactory` (v2.x) with a runner that is not detected as PowerShell or cmd",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
@@ -530,7 +547,7 @@
       "author": "convex-helpers",
       "summary": "Severity: high. ## Summary\n\nIn `convex-helpers` before 0.1.127, the `paginate()` method of the [`stream` helper](https://github.com/get-convex/convex-helpers/blob/main/packages/convex-helpers/README.md#composable-querystreams) (`convex-helpers/server/stream`) and the [`paginator` helper](https://github.com/get-conv",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -549,7 +566,7 @@
       "author": "github.com/l3montree-dev/devguard",
       "summary": "Severity: high. ### Impact\n\nThe webhook update and delete operations resolve the target webhook integration solely by\nits identifier and never verify that it belongs to the organization in the request path.\nAn authenticated user who is only an administrator of their **own** organization can\ntherefore modify or dele",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -567,7 +584,7 @@
       "author": "crw-renderer",
       "summary": "Severity: high. **Summary**\n\nIn `crw-server`, the SSRF allow/deny-list (`crw_core::url_safety`) is enforced only once, against the caller-supplied `url`, before the request is dispatched to a renderer; the CDP-driven JS-rendering tiers (LightPanda — the default JS renderer — and Chrome) then drive the target page v",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security",
@@ -586,7 +603,7 @@
       "author": "@circleci/mcp-server-circleci",
       "summary": "Severity: high. ### Impact\nThe get_build_failure_logs and download_usage_api_data tools accept an outputDir parameter that is passed directly to fs.mkdirSync() and fs.writeFileSync() without path validation, allowing arbitrary directory creation and file writes anywhere the MCP server process has filesystem access.",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -594,23 +611,6 @@
         "hardware"
       ],
       "date": "2026-12-11"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "hn:32148218",
@@ -906,245 +906,6 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-gmj2-gq3j-vqmj",
-      "source": "cve",
-      "title": "GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-      "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj",
-      "ts": 1797035603.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/sparkle-project/Sparkle",
-      "summary": "Severity: medium. ## Summary\n\nThe CVE-[phone] fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal and bspatch then",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-wpxp-gqx6-4p5w",
-      "source": "cve",
-      "title": "GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls",
-      "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
-      "ts": 1797034884.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "convex-helpers",
-      "summary": "Severity: medium. ### Summary\n\nWhen row-level security (RLS) from `convex-helpers/server/rowLevelSecurity` was configured with `{ defaultPolicy: \"deny\" }`, the default-deny policy was not applied to `db.get(id)` calls that omit the table name when the document belongs to a table with no entry in the rules object. The",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-jfx5-jp5x-pm67",
-      "source": "cve",
-      "title": "CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
-      "url": "https://github.com/advisories/GHSA-jfx5-jp5x-pm67",
-      "ts": 1797034224.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "dotnet-debug",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability.\n\nAn affected diagnostic tool on Wi",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-mf59-3w52-vvfv",
-      "source": "cve",
-      "title": "GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
-      "ts": 1797033613.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #540, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-j4r8-p2w5-vqg7",
-      "source": "cve",
-      "title": "GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
-      "ts": 1797033465.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #534, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller'",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-xgcf-vwwf-555c",
-      "source": "cve",
-      "title": "GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service",
-      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
-      "ts": 1797033322.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Port of upstream [GHSA-7hmh-pfrp-vcx4](https://github.com/advisories/GHSA-7hmh-pfrp-vcx4) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n### Summary\nA denial of service (DoS) attack by field",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-8fq9-3c25-x53p",
-      "source": "cve",
-      "title": "GHSA-8fq9-3c25-x53p: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
-      "ts": 1797030055.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #539, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-8882-8vh7-g5jc",
-      "source": "cve",
-      "title": "GHSA-8882-8vh7-g5jc: d9: Public registration sends the verification email to the submitted address instead of the matched account",
-      "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
-      "ts": 1797030024.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Port of upstream [GHSA-8xp8-xrh2-88vr](https://github.com/directus/directus/security/advisories/GHSA-8xp8-xrh2-88vr). The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n## Summary\n\nPublic registrati",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-x9gr-mm2r-m58r",
-      "source": "cve",
-      "title": "GHSA-x9gr-mm2r-m58r: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-      "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
-      "ts": 1797028607.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #535, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\n`POST /users/invite` re-sends the invitation of a user who is already invited with the same role without any permission check, and without checking `invite_url` against `USER_INVITE_URL_ALLOW_LIST`.",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-pr5r-qq8m-ppjq",
-      "source": "cve",
-      "title": "CVE-2026-77563: DevGuard: Remote Code Execution via config files (checkov)",
-      "url": "https://github.com/advisories/GHSA-pr5r-qq8m-ppjq",
-      "ts": 1797028052.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/l3montree-dev/devguard",
-      "summary": "Severity: medium. ### Summary\n\nDevGuard allows repository administrators to supply scanner configuration files that are consumed by the DevGuard scanner (e.g. in the CI/CD pipeline) during security scans. Because of a filename mismatch between the configuration the UI manages and the file the scanner actually reads,",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-479r-gv45-rqj9",
-      "source": "cve",
-      "title": "CVE-2026-77527: DevGuard: Missing server-side validation of dependency-proxy \"Minimum release age\" allows silently disabling the cooldown supply-chain protection",
-      "url": "https://github.com/advisories/GHSA-479r-gv45-rqj9",
-      "ts": 1797028025.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/l3montree-dev/devguard",
-      "summary": "Severity: medium. ### Impact\n\nThe “Minimum release age” (cooldown period) of the dependency proxy / dependency firewall\nis a supply-chain protection: it blocks package versions that were published more recently\nthan the configured number of hours, mitigating attacks that rely on freshly published\nmalicious package ve",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-6vhf-4wcm-2r83",
-      "source": "cve",
-      "title": "CVE-2026-87003: Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text",
-      "url": "https://github.com/advisories/GHSA-6vhf-4wcm-2r83",
-      "ts": 1797027763.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/zzet/gortex",
-      "summary": "Severity: medium. ## Summary\nAn improper link resolution flaw in gortex's repository indexer allows a symlinked *file* entry pointing outside the indexed repository root to be silently walked, content-indexed, and later served verbatim — including to a fully out-of-root target — by the `search_text` MCP tool's live r",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-5j8x-q7q6-58j5",
-      "source": "cve",
-      "title": "CVE-2026-87001: OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
-      "url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5",
-      "ts": 1797027574.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "openlore",
-      "summary": "Severity: medium. **Summary**: An attacker who controls the content of a repository analyzed by `openlore generate` can cause the OpenSpec spec-generation pipeline to write attacker-influenced Markdown to an arbitrary filesystem path outside the target project, because the `domain` value returned by the Stage-3 LLM e",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1211,6 +972,245 @@
         "security"
       ],
       "date": "2016-12-15"
+    },
+    {
+      "uid": "cve:GHSA-gmj2-gq3j-vqmj",
+      "source": "cve",
+      "title": "GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
+      "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj",
+      "ts": 1797035603.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/sparkle-project/Sparkle",
+      "summary": "Severity: medium. ## Summary\n\nThe CVE-[phone] fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal and bspatch then",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "uid": "cve:GHSA-wpxp-gqx6-4p5w",
+      "source": "cve",
+      "title": "GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls",
+      "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+      "ts": 1797034884.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "convex-helpers",
+      "summary": "Severity: medium. ### Summary\n\nWhen row-level security (RLS) from `convex-helpers/server/rowLevelSecurity` was configured with `{ defaultPolicy: \"deny\" }`, the default-deny policy was not applied to `db.get(id)` calls that omit the table name when the document belongs to a table with no entry in the rules object. The",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "uid": "cve:GHSA-jfx5-jp5x-pm67",
+      "source": "cve",
+      "title": "CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
+      "url": "https://github.com/advisories/GHSA-jfx5-jp5x-pm67",
+      "ts": 1797034224.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "dotnet-debug",
+      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability.\n\nAn affected diagnostic tool on Wi",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "uid": "cve:GHSA-mf59-3w52-vvfv",
+      "source": "cve",
+      "title": "GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+      "ts": 1797033613.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Fixed in d9 by #540, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "uid": "cve:GHSA-j4r8-p2w5-vqg7",
+      "source": "cve",
+      "title": "GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+      "ts": 1797033465.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Fixed in d9 by #534, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller'",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-xgcf-vwwf-555c",
+      "source": "cve",
+      "title": "GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service",
+      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+      "ts": 1797033322.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Port of upstream [GHSA-7hmh-pfrp-vcx4](https://github.com/advisories/GHSA-7hmh-pfrp-vcx4) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n### Summary\nA denial of service (DoS) attack by field",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-8fq9-3c25-x53p",
+      "source": "cve",
+      "title": "GHSA-8fq9-3c25-x53p: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+      "ts": 1797030055.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Fixed in d9 by #539, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-8882-8vh7-g5jc",
+      "source": "cve",
+      "title": "GHSA-8882-8vh7-g5jc: d9: Public registration sends the verification email to the submitted address instead of the matched account",
+      "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+      "ts": 1797030024.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Port of upstream [GHSA-8xp8-xrh2-88vr](https://github.com/directus/directus/security/advisories/GHSA-8xp8-xrh2-88vr). The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n## Summary\n\nPublic registrati",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-x9gr-mm2r-m58r",
+      "source": "cve",
+      "title": "GHSA-x9gr-mm2r-m58r: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+      "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
+      "ts": 1797028607.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@wbce-d9/api",
+      "summary": "Severity: medium. > Fixed in d9 by #535, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\n`POST /users/invite` re-sends the invitation of a user who is already invited with the same role without any permission check, and without checking `invite_url` against `USER_INVITE_URL_ALLOW_LIST`.",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-pr5r-qq8m-ppjq",
+      "source": "cve",
+      "title": "CVE-2026-77563: DevGuard: Remote Code Execution via config files (checkov)",
+      "url": "https://github.com/advisories/GHSA-pr5r-qq8m-ppjq",
+      "ts": 1797028052.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/l3montree-dev/devguard",
+      "summary": "Severity: medium. ### Summary\n\nDevGuard allows repository administrators to supply scanner configuration files that are consumed by the DevGuard scanner (e.g. in the CI/CD pipeline) during security scans. Because of a filename mismatch between the configuration the UI manages and the file the scanner actually reads,",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-479r-gv45-rqj9",
+      "source": "cve",
+      "title": "CVE-2026-77527: DevGuard: Missing server-side validation of dependency-proxy \"Minimum release age\" allows silently disabling the cooldown supply-chain protection",
+      "url": "https://github.com/advisories/GHSA-479r-gv45-rqj9",
+      "ts": 1797028025.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/l3montree-dev/devguard",
+      "summary": "Severity: medium. ### Impact\n\nThe “Minimum release age” (cooldown period) of the dependency proxy / dependency firewall\nis a supply-chain protection: it blocks package versions that were published more recently\nthan the configured number of hours, mitigating attacks that rely on freshly published\nmalicious package ve",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-6vhf-4wcm-2r83",
+      "source": "cve",
+      "title": "CVE-2026-87003: Gortex: Symlink Following in Indexer File-Walk Allows Out-of-Repo Content Disclosure via search_text",
+      "url": "https://github.com/advisories/GHSA-6vhf-4wcm-2r83",
+      "ts": 1797027763.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/zzet/gortex",
+      "summary": "Severity: medium. ## Summary\nAn improper link resolution flaw in gortex's repository indexer allows a symlinked *file* entry pointing outside the indexed repository root to be silently walked, content-indexed, and later served verbatim — including to a fully out-of-root target — by the `search_text` MCP tool's live r",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "cve:GHSA-5j8x-q7q6-58j5",
+      "source": "cve",
+      "title": "CVE-2026-87001: OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
+      "url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5",
+      "ts": 1797027574.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "openlore",
+      "summary": "Severity: medium. **Summary**: An attacker who controls the content of a repository analyzed by `openlore generate` can cause the OpenSpec spec-generation pipeline to write attacker-influenced Markdown to an arbitrary filesystem path outside the target project, because the `domain` value returned by the Stage-3 LLM e",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-11"
     },
     {
       "uid": "hn:25843874",
@@ -1425,12 +1425,12 @@
       "title": "DrCintas/quantum-safe",
       "url": "https://github.com/DrCintas/quantum-safe",
       "ts": 1796445814.0,
-      "points": 320,
+      "points": 322,
       "comments": 57,
       "author": "DrCintas",
       "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
       "recipe": "github_sec",
-      "buzz": 491,
+      "buzz": 493,
       "topics": [
         "ai",
         "crypto",
@@ -1439,23 +1439,19 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "gh:Mingo07-dev/Clean_your_phone",
+      "uid": "gh:Falknat/VoxAuth",
       "source": "github",
-      "title": "Mingo07-dev/Clean_your_phone",
-      "url": "https://github.com/Mingo07-dev/Clean_your_phone",
-      "ts": 1795989965.0,
-      "points": 271,
-      "comments": 22,
-      "author": "Mingo07-dev",
-      "summary": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
+      "title": "Falknat/VoxAuth",
+      "url": "https://github.com/Falknat/VoxAuth",
+      "ts": 1796952397.0,
+      "points": 177,
+      "comments": 1,
+      "author": "Falknat",
+      "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
       "recipe": "github_sec",
-      "buzz": 337,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-11-29"
+      "buzz": 210,
+      "topics": [],
+      "date": "2026-12-11"
     },
     {
       "uid": "gh:therandomsecurityguy/aperture",
@@ -1463,12 +1459,12 @@
       "title": "therandomsecurityguy/aperture",
       "url": "https://github.com/therandomsecurityguy/aperture",
       "ts": 1796323217.0,
-      "points": 161,
+      "points": 165,
       "comments": 13,
       "author": "therandomsecurityguy",
       "summary": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
       "recipe": "github_sec",
-      "buzz": 200,
+      "buzz": 204,
       "topics": [
         "ai",
         "crypto",
@@ -1501,12 +1497,12 @@
       "title": "441777523/gemini-local-master-hub",
       "url": "https://github.com/441777523/gemini-local-master-hub",
       "ts": 1796189331.0,
-      "points": 120,
+      "points": 126,
       "comments": 12,
       "author": "441777523",
       "summary": "Turn Gemini Web, Desktop & Mobile into your full local PC dev & automation agent — auto-rollback edits, persistent terminals, browser/desktop control & local CLI dispatch. Also works with Meta Muse, Today, Manus Cue, Claude & ChatGPT.",
       "recipe": "github_sec",
-      "buzz": 156,
+      "buzz": 162,
       "topics": [
         "ai",
         "dev"
@@ -1519,12 +1515,12 @@
       "title": "sahenjp/mekiki",
       "url": "https://github.com/sahenjp/mekiki",
       "ts": 1796404726.0,
-      "points": 136,
+      "points": 137,
       "comments": 4,
       "author": "sahenjp",
       "summary": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
       "recipe": "github_sec",
-      "buzz": 148,
+      "buzz": 149,
       "topics": [
         "ai",
         "hardware"
@@ -1551,6 +1547,44 @@
       "date": "2026-12-08"
     },
     {
+      "uid": "gh:loophalt/hukix",
+      "source": "github",
+      "title": "loophalt/hukix",
+      "url": "https://github.com/loophalt/hukix",
+      "ts": 1796388911.0,
+      "points": 25,
+      "comments": 36,
+      "author": "loophalt",
+      "summary": "Hukix — a terminal coding agent that builds complete, SEO-ready websites and apps from one prompt, with the Loophalt security scanner built in",
+      "recipe": "github_sec",
+      "buzz": 133,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "uid": "gh:mroyyan/josjis",
+      "source": "github",
+      "title": "mroyyan/josjis",
+      "url": "https://github.com/mroyyan/josjis",
+      "ts": 1796116891.0,
+      "points": 91,
+      "comments": 13,
+      "author": "mroyyan",
+      "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "recipe": "github_sec",
+      "buzz": 130,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-01"
+    },
+    {
       "uid": "gh:reoreprorol1979/raidbell",
       "source": "github",
       "title": "reoreprorol1979/raidbell",
@@ -1568,38 +1602,22 @@
       "date": "2026-12-07"
     },
     {
-      "uid": "gh:mroyyan/josjis",
+      "uid": "gh:AlexHash847/bug-bounty-platform",
       "source": "github",
-      "title": "mroyyan/josjis",
-      "url": "https://github.com/mroyyan/josjis",
-      "ts": 1796116891.0,
-      "points": 89,
-      "comments": 13,
-      "author": "mroyyan",
-      "summary": "Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
+      "title": "AlexHash847/bug-bounty-platform",
+      "url": "https://github.com/AlexHash847/bug-bounty-platform",
+      "ts": 1797109210.0,
+      "points": 43,
+      "comments": 1,
+      "author": "AlexHash847",
+      "summary": "AI bug bounty automation: 9 agents, scope controller, model per agent. Recon, vulnerability research, security automation, local-first, self-hosted. Windows exe + Linux binary. HackerOne/Bugcrowd, OpenAI-compatible.",
       "recipe": "github_sec",
-      "buzz": 128,
+      "buzz": 126,
       "topics": [
-        "dev",
-        "security",
-        "hardware"
+        "ai",
+        "security"
       ],
-      "date": "2026-12-01"
-    },
-    {
-      "uid": "gh:Falknat/VoxAuth",
-      "source": "github",
-      "title": "Falknat/VoxAuth",
-      "url": "https://github.com/Falknat/VoxAuth",
-      "ts": 1796952397.0,
-      "points": 80,
-      "comments": 0,
-      "author": "Falknat",
-      "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
-      "recipe": "github_sec",
-      "buzz": 110,
-      "topics": [],
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     },
     {
       "uid": "gh:sujalmallick/pqc-migration-skill",
@@ -1608,11 +1626,11 @@
       "url": "https://github.com/sujalmallick/pqc-migration-skill",
       "ts": 1796567564.0,
       "points": 22,
-      "comments": 24,
+      "comments": 25,
       "author": "sujalmallick",
       "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
       "recipe": "github_sec",
-      "buzz": 104,
+      "buzz": 107,
       "topics": [
         "ai",
         "crypto",
@@ -1631,7 +1649,7 @@
       "author": "mosyahi",
       "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
       "recipe": "github_sec",
-      "buzz": 102,
+      "buzz": 92,
       "topics": [
         "ai",
         "dev",
@@ -1640,42 +1658,21 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "gh:Hazrat-Ali9/API-Security-JWT",
-      "source": "github",
-      "title": "Hazrat-Ali9/API-Security-JWT",
-      "url": "https://github.com/Hazrat-Ali9/API-Security-JWT",
-      "ts": 1796880890.0,
-      "points": 55,
-      "comments": 0,
-      "author": "Hazrat-Ali9",
-      "summary": "👔 API 🦺 Security 🎩 JWT 📒 is 📓 a 📚 software 📙 engineering 📘 knowledge 📗 hub 📖 focused 📕on 📔 securing 💣 modern 🧰 APIs 🎧 through 👗 authentication 🩳 authorization 👛 token 📺 management 🎸 identity 🪖 verification 🪣 and 🧺 application 🧯 security 🔐 engineering 🛍",
-      "recipe": "github_sec",
-      "buzz": 85,
-      "topics": [
-        "dev",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:55b8f007abf507",
+      "uid": "rss:f9b852c8b3891d",
       "source": "rss",
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "ts": 1797026807.0,
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "ts": 1797142483.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
-        "ai",
-        "security"
+        "ai"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-13"
     },
     {
       "uid": "rss:26c3c081d9c1b4",
@@ -1772,6 +1769,26 @@
       "date": "2026-12-08"
     },
     {
+      "uid": "gh:Hazrat-Ali9/API-Security-JWT",
+      "source": "github",
+      "title": "Hazrat-Ali9/API-Security-JWT",
+      "url": "https://github.com/Hazrat-Ali9/API-Security-JWT",
+      "ts": 1796880890.0,
+      "points": 55,
+      "comments": 0,
+      "author": "Hazrat-Ali9",
+      "summary": "👔 API 🦺 Security 🎩 JWT 📒 is 📓 a 📚 software 📙 engineering 📘 knowledge 📗 hub 📖 focused 📕on 📔 securing 💣 modern 🧰 APIs 🎧 through 👗 authentication 🩳 authorization 👛 token 📺 management 🎸 identity 🪖 verification 🪣 and 🧺 application 🧯 security 🔐 engineering 🛍",
+      "recipe": "github_sec",
+      "buzz": 65,
+      "topics": [
+        "dev",
+        "crypto",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-10"
+    },
+    {
       "uid": "gh:RK905/baton",
       "source": "github",
       "title": "RK905/baton",
@@ -1806,6 +1823,24 @@
         "security"
       ],
       "date": "2026-12-02"
+    },
+    {
+      "uid": "gh:Seren0721/Biaz",
+      "source": "github",
+      "title": "Seren0721/Biaz",
+      "url": "https://github.com/Seren0721/Biaz",
+      "ts": 1796378603.0,
+      "points": 28,
+      "comments": 11,
+      "author": "Seren0721",
+      "summary": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台",
+      "recipe": "github_sec",
+      "buzz": 61,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-04"
     },
     {
       "uid": "gh:stephenjc0/Schemagate",
@@ -1848,35 +1883,17 @@
       "date": "2026-12-08"
     },
     {
-      "uid": "gh:Seren0721/Biaz",
-      "source": "github",
-      "title": "Seren0721/Biaz",
-      "url": "https://github.com/Seren0721/Biaz",
-      "ts": 1796378603.0,
-      "points": 28,
-      "comments": 10,
-      "author": "Seren0721",
-      "summary": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台",
-      "recipe": "github_sec",
-      "buzz": 58,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-04"
-    },
-    {
       "uid": "gh:Fanqi89/dsh-safe-anything",
       "source": "github",
       "title": "Fanqi89/dsh-safe-anything",
       "url": "https://github.com/Fanqi89/dsh-safe-anything",
       "ts": 1796480844.0,
-      "points": 32,
+      "points": 34,
       "comments": 2,
       "author": "Fanqi89",
       "summary": "safe-anything for DeepSeek Harness: scan code, secrets, mobile/cloud config, vulnerable dependencies and unsafe AI agent setups through MCP tools (mcp__safe-anything__scan), with a bilingual panel, verified one-click install, tool on/off switches and plugin self-update.",
       "recipe": "github_sec",
-      "buzz": 38,
+      "buzz": 40,
       "topics": [
         "ai",
         "security"
@@ -1899,6 +1916,24 @@
         "ai",
         "dev",
         "crypto"
+      ],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "rss:55b8f007abf507",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "ts": 1797026807.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
       ],
       "date": "2026-12-11"
     },
@@ -2271,77 +2306,6 @@
       "date": "2026-12-10"
     },
     {
-      "uid": "rss:e9862a16872243",
-      "source": "rss",
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "ts": 1796887621.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:0212704b376dad",
-      "source": "rss",
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "ts": 1796884882.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:725f5ca42f8a95",
-      "source": "rss",
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-      "ts": 1796883953.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-[phone] (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:2100eeee924950",
-      "source": "rss",
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-      "ts": 1796883608.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-10"
-    },
-    {
       "uid": "rss:6f0e5ada038711",
       "source": "rss",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -2420,6 +2384,77 @@
       "date": "2026-12-07"
     },
     {
+      "uid": "rss:e9862a16872243",
+      "source": "rss",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "ts": 1796887621.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "hardware"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:0212704b376dad",
+      "source": "rss",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "ts": 1796884882.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:725f5ca42f8a95",
+      "source": "rss",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "ts": 1796883953.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-[phone] (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:2100eeee924950",
+      "source": "rss",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "ts": 1796883608.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-10"
+    },
+    {
       "uid": "rss:4e79a0c39ddc4e",
       "source": "rss",
       "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -2470,25 +2505,6 @@
       "buzz": 10,
       "topics": [
         "ai",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:fc9b3823c6ef46",
-      "source": "rss",
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "ts": 1796820000.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
         "security"
       ],
       "date": "2026-12-09"
