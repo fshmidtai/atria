@@ -5,13 +5,198 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:49:46 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:59:21 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-150447: parse-nested-form-data vulnerable to denial of service via large array indices</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-150447-parse-nested-form-data-vulnerable-to-denial-of-s.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-150447-parse-nested-form-data-vulnerable-to-denial-of-s.html</guid>
+      <pubDate>Mon, 14 Dec 2026 18:05:20 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+A single form field with a large array index in its name, such as `a[[phone]]`, blocks the JavaScript event loop while `parseFormData` runs. The time grows with the index: about 1.4 s for `a[[phone]]`, about 14 s for `a[[phone]]`, and minutes for `a[[phone]]`. The field n</description>
+    </item>
+    <item>
+      <title>Upcoming Speaking Engagements</title>
+      <link>https://sentinel-post.pages.dev/item/upcoming-speaking-engagements.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/upcoming-speaking-engagements.html</guid>
+      <pubDate>Mon, 14 Dec 2026 17:10:06 GMT</pubDate>
+      <description>&lt;p&gt;This is a current list of where and when I am scheduled to speak:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;I’m speaking at &lt;a href="https://capricon.org/"&gt;Capricon 47&lt;/a&gt; in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;The list is maintained on &lt;a href="ht</description>
+    </item>
+    <item>
+      <title>Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</title>
+      <link>https://sentinel-post.pages.dev/item/microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypas.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypas.html</guid>
+      <pubDate>Mon, 14 Dec 2026 17:01:55 GMT</pubDate>
+      <description>Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been co</description>
+    </item>
+    <item>
+      <title>Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</title>
+      <link>https://sentinel-post.pages.dev/item/police-seize-over-300-servers-and-domains-3-million-in-akira-ran.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/police-seize-over-300-servers-and-domains-3-million-in-akira-ran.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:52:05 GMT</pubDate>
+      <description>An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, als</description>
+    </item>
+    <item>
+      <title>GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-v5f6-vr9p-5pr6-convex-auth-v1-account-takeover-with-phone-s.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-v5f6-vr9p-5pr6-convex-auth-v1-account-takeover-with-phone-s.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:22:22 GMT</pubDate>
+      <description>Severity: critical. ### Summary
+
+In `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.
+
+Convex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self</description>
+    </item>
+    <item>
+      <title>GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-8294-qrgq-r2pw-convex-auth-v1-password-brute-force-bypassin.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-8294-qrgq-r2pw-convex-auth-v1-password-brute-force-bypassin.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:20:54 GMT</pubDate>
+      <description>Severity: critical. ### Summary
+
+**Convex  strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.**
+
+`@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email o</description>
+    </item>
+    <item>
+      <title>GHSA-x7w9-v9f4-288p: Convex CLI hardcoded local deployment secret enables code execution via malicious websites</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-x7w9-v9f4-288p-convex-cli-hardcoded-local-deployment-secret.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-x7w9-v9f4-288p-convex-cli-hardcoded-local-deployment-secret.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:17:11 GMT</pubDate>
+      <description>Severity: high. ## Summary
+**Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.**
+
+Before `convex@1.41.0`, the Convex CLI started every local deployment with the same hardcoded instance secret. Any</description>
+    </item>
+    <item>
+      <title>GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-9mw5-7p28-rvv4-convex-cli-improperly-validates-local-deploy.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-9mw5-7p28-rvv4-convex-cli-improperly-validates-local-deploy.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:13:57 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+**Fix: upgrade to `convex@1.48.0` or later.**
+
+In `convex` 1.32.0 through 1.47.x, the Convex CLI used the `backendVersion` field of a local deployment's `config.json` without validating it. Since 1.32.0, that file lives inside the project, at `.convex/local/default/conf</description>
+    </item>
+    <item>
+      <title>GHSA-579h-4cfp-fh53: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-579h-4cfp-fh53-convex-dev-auth-unauthorized-cross-table-doc.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-579h-4cfp-fh53-convex-dev-auth-unauthorized-cross-table-doc.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:11:20 GMT</pubDate>
+      <description>Severity: high. ### Impact
+An unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data.
+
+### Patches
+Upgrading to v0.0.96 closes the attack vector with no further changes required.
+
+### Workarounds
+I</description>
+    </item>
+    <item>
+      <title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
+      <link>https://sentinel-post.pages.dev/item/recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-.html</guid>
+      <pubDate>Mon, 14 Dec 2026 15:37:39 GMT</pubDate>
+      <description>A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had be</description>
+    </item>
+    <item>
+      <title>Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks</title>
+      <link>https://sentinel-post.pages.dev/item/researchers-identify-kryptos-logic-as-supplier-of-zero-days-used.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/researchers-identify-kryptos-logic-as-supplier-of-zero-days-used.html</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:33 GMT</pubDate>
+      <description>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with In</description>
+    </item>
+    <item>
+      <title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
+      <link>https://sentinel-post.pages.dev/item/official-zotero-mcp-server-release-hijacked-to-deliver-malware-f.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/official-zotero-mcp-server-release-hijacked-to-deliver-malware-f.html</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:08 GMT</pubDate>
+      <description>Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. "Zotero-mcp-server" is a Python package that allows AI assistants to directly interact with Zotero, </description>
+    </item>
+    <item>
+      <title>AI Solves J.O. Mauborgone’s 1915 Cipher</title>
+      <link>https://sentinel-post.pages.dev/item/ai-solves-j-o-mauborgone-s-1915-cipher.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ai-solves-j-o-mauborgone-s-1915-cipher.html</guid>
+      <pubDate>Mon, 14 Dec 2026 12:05:32 GMT</pubDate>
+      <description>&lt;p&gt;Another historical cipher is &lt;a href="https://cyphersolver.com/mauborgne1915.html"&gt;solved&lt;/a&gt; using AI.&lt;/p&gt; &lt;blockquote&gt;&lt;p&gt;The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Arm</description>
+    </item>
+    <item>
+      <title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
+      <link>https://sentinel-post.pages.dev/item/your-ci-cd-pipeline-has-production-access-who-controls-it.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/your-ci-cd-pipeline-has-production-access-who-controls-it.html</guid>
+      <pubDate>Mon, 14 Dec 2026 11:40:03 GMT</pubDate>
+      <description>CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud crede</description>
+    </item>
+    <item>
+      <title>Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows</title>
+      <link>https://sentinel-post.pages.dev/item/malware-found-in-official-mailbird-email-client-installers-and-i.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/malware-found-in-official-mailbird-email-client-installers-and-i.html</guid>
+      <pubDate>Mon, 14 Dec 2026 10:59:08 GMT</pubDate>
+      <description>Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether </description>
+    </item>
+    <item>
+      <title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
+      <link>https://sentinel-post.pages.dev/item/etherscan-says-attackers-exploited-asp-net-and-iis-flaws-to-brea.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/etherscan-says-attackers-exploited-asp-net-and-iis-flaws-to-brea.html</guid>
+      <pubDate>Mon, 14 Dec 2026 10:03:00 GMT</pubDate>
+      <description>Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. "In light of the rec</description>
+    </item>
+    <item>
+      <title>India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</title>
+      <link>https://sentinel-post.pages.dev/item/india-orders-whatsapp-telegram-and-signal-to-bind-accounts-to-si.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/india-orders-whatsapp-telegram-and-signal-to-bind-accounts-to-si.html</guid>
+      <pubDate>Mon, 14 Dec 2026 09:28:23 GMT</pubDate>
+      <description>The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. "Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to ca</description>
+    </item>
+    <item>
+      <title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
+      <link>https://sentinel-post.pages.dev/item/attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:57:25 GMT</pubDate>
+      <description>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been</description>
+    </item>
+    <item>
+      <title>Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</title>
+      <link>https://sentinel-post.pages.dev/item/mitel-issues-revised-micollab-hardening-script-for-actively-expl.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/mitel-issues-revised-micollab-hardening-script-for-actively-expl.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:48:35 GMT</pubDate>
+      <description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. "Partners and customers with MiColl</description>
+    </item>
+    <item>
+      <title>Ramewr3698/autodesk-flowdesign-2024</title>
+      <link>https://sentinel-post.pages.dev/item/ramewr3698-autodesk-flowdesign-2024.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ramewr3698-autodesk-flowdesign-2024.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:36:47 GMT</pubDate>
+      <description>Autodesk Flowdesign 2024 is Autodesk's virtual wind tunnel for Windows, letting designers run aerodynamic simulations and surface pressure visualizations on early concepts.</description>
+    </item>
+    <item>
+      <title>cache-cli-api/mitmproxy</title>
+      <link>https://sentinel-post.pages.dev/item/cache-cli-api-mitmproxy.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cache-cli-api-mitmproxy.html</guid>
+      <pubDate>Sun, 13 Dec 2026 14:57:33 GMT</pubDate>
+      <description>Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.</description>
+    </item>
     <item>
       <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
       <link>https://sentinel-post.pages.dev/item/china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phish.html</link>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phish.html</guid>
       <pubDate>Sun, 13 Dec 2026 06:14:43 GMT</pubDate>
       <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&amp;nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as S</description>
+    </item>
+    <item>
+      <title>Jiangtanvi1993/devolutions-remote-desktop-manager</title>
+      <link>https://sentinel-post.pages.dev/item/jiangtanvi1993-devolutions-remote-desktop-manager.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/jiangtanvi1993-devolutions-remote-desktop-manager.html</guid>
+      <pubDate>Sun, 13 Dec 2026 04:07:57 GMT</pubDate>
+      <description>Devolutions Remote Desktop Manager is a Windows tool that centralizes remote connections, credentials, and sessions into one secured vault for IT teams.</description>
+    </item>
+    <item>
+      <title>highnodenet/angr</title>
+      <link>https://sentinel-post.pages.dev/item/highnodenet-angr.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/highnodenet-angr.html</guid>
+      <pubDate>Sun, 13 Dec 2026 02:53:06 GMT</pubDate>
+      <description>Angr provides a binary analysis platform from the angr project for reverse engineers, combining symbolic execution with a CFG recovery engine and running on Windows for malware and vulnerability research.</description>
     </item>
     <item>
       <title>AlexHash847/bug-bounty-platform</title>
@@ -57,243 +242,6 @@
 **Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**
 
 In `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) was vulnerable to DNS rebinding. A m</description>
-    </item>
-    <item>
-      <title>GHSA-p8mc-r577-q897: convex: Cross-origin exposure of anonymous deployment keys enables local code execution</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-p8mc-r577-q897-convex-cross-origin-exposure-of-anonymous-de.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-p8mc-r577-q897-convex-cross-origin-exposure-of-anonymous-de.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:38:49 GMT</pubDate>
-      <description>Severity: high. ## Summary
-**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**
-
-From `convex` 1.22.0 to 1.40.0, `npx convex dev` in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) started a local HTTP server that returned the URL and admin key of</description>
-    </item>
-    <item>
-      <title>GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-gmj2-gq3j-vqmj-sparkle-binary-diff-symlink-overwrite-bypass.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-gmj2-gq3j-vqmj-sparkle-binary-diff-symlink-overwrite-bypass.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:33:23 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-The CVE-[phone] fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal an</description>
-    </item>
-    <item>
-      <title>CVE-2026-130175: Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-130175-snipe-it-fmcs-tenant-isolation-bypass-for-compan.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-130175-snipe-it-fmcs-tenant-isolation-bypass-for-compan.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:23:21 GMT</pubDate>
-      <description>Severity: high. ### Summary
-An authorization regression introduced in v8.7.0 allows any active user with **no company
-membership** (empty `company_user` pivot) to pass the canonical FMCS instance-authorization
-gate `Company::isCurrentUserHasAccess()` for targets belonging to **any other company**,
-w</description>
-    </item>
-    <item>
-      <title>GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-wpxp-gqx6-4p5w-convex-helpers-default-deny-rls-bypass-via-i.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-wpxp-gqx6-4p5w-convex-helpers-default-deny-rls-bypass-via-i.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:21:24 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-When row-level security (RLS) from `convex-helpers/server/rowLevelSecurity` was configured with `{ defaultPolicy: "deny" }`, the default-deny policy was not applied to `db.get(id)` calls that omit the table name when the document belongs to a table with no entry in the</description>
-    </item>
-    <item>
-      <title>GHSA-hmvv-g278-4x95: Convex-dev/auth: Account takeover via verification-code brute force</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-hmvv-g278-4x95-convex-dev-auth-account-takeover-via-verific.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-hmvv-g278-4x95-convex-dev-auth-account-takeover-via-verific.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:16:36 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-
-**We strongly recommend updating to `@convex-dev/auth@0.0.98` or later.**
-
-`@convex-dev/auth` from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as an</description>
-    </item>
-    <item>
-      <title>GHSA-g8h8-gjm6-rcx9: Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-g8h8-gjm6-rcx9-microsoft-security-advisory-cve-2026-139922-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-g8h8-gjm6-rcx9-microsoft-security-advisory-cve-2026-139922-.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:11:41 GMT</pubDate>
-      <description>Severity: high. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-A vulnerability in MsQuic receive-path reference handling during path updates a</description>
-    </item>
-    <item>
-      <title>CVE-2026-139922: msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-139922-msquic-remote-pre-auth-quic-path-compaction-uaf-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-139922-msquic-remote-pre-auth-quic-path-compaction-uaf-.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:11:37 GMT</pubDate>
-      <description>Severity: high. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.
-
-https://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]</description>
-    </item>
-    <item>
-      <title>CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-118738-microsoft-security-advisory-cve-2026-118738-net-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-118738-microsoft-security-advisory-cve-2026-118738-net-.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:10:24 GMT</pubDate>
-      <description>Severity: medium. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability.
-
-An affected dia</description>
-    </item>
-    <item>
-      <title>GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-mf59-3w52-vvfv-d9-mail-service-template-name-is-not-confine.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-mf59-3w52-vvfv-d9-mail-service-template-name-is-not-confine.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:13 GMT</pubDate>
-      <description>Severity: medium. &gt; Fixed in d9 by #540, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
-
-### Summary
-
-The Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ va</description>
-    </item>
-    <item>
-      <title>GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-j4r8-p2w5-vqg7-d9-update-delete-by-query-evaluates-filters-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-j4r8-p2w5-vqg7-d9-update-delete-by-query-evaluates-filters-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:57:45 GMT</pubDate>
-      <description>Severity: medium. &gt; Fixed in d9 by #534, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
-
-### Summary
-
-An authenticated user with update (or delete) permission on any collection can filter "by query" on fields and rows they have no read permission for. The key-resolution read runs w</description>
-    </item>
-    <item>
-      <title>GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-xgcf-vwwf-555c-d9-directus-graphql-field-duplication-denial.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-xgcf-vwwf-555c-d9-directus-graphql-field-duplication-denial.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:55:22 GMT</pubDate>
-      <description>Severity: medium. &gt; Port of upstream [GHSA-7hmh-pfrp-vcx4](https://github.com/advisories/GHSA-7hmh-pfrp-vcx4) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
-
-### Summary
-A denial of service (DoS) a</description>
-    </item>
-    <item>
-      <title>GHSA-3422-566c-6jgv: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-3422-566c-6jgv-d9-unauthenticated-persistent-denial-of-serv.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-3422-566c-6jgv-d9-unauthenticated-persistent-denial-of-serv.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:39:20 GMT</pubDate>
-      <description>Severity: high. &gt; Port of upstream [GHSA-gwvv-rr68-cmv6](https://github.com/directus/directus/security/advisories/GHSA-gwvv-rr68-cmv6). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
-
-## Summary
-
-A single unauthe</description>
-    </item>
-    <item>
-      <title>GHSA-vj8w-6ggc-jp53: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-vj8w-6ggc-jp53-d9-directus-is-vulnerable-to-denial-of-servi.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-vj8w-6ggc-jp53-d9-directus-is-vulnerable-to-denial-of-servi.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:35:14 GMT</pubDate>
-      <description>Severity: high. &gt; Port of upstream [GHSA-xw72-c69j-h2rj](https://github.com/directus/directus/security/advisories/GHSA-xw72-c69j-h2rj). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
-
-## Summary
-
-Directus exposed</description>
-    </item>
-    <item>
-      <title>GHSA-x6rf-prwv-q8pp: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-x6rf-prwv-q8pp-d9-denial-of-service-via-image-transform-end.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-x6rf-prwv-q8pp-d9-denial-of-service-via-image-transform-end.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:34:40 GMT</pubDate>
-      <description>Severity: high. &gt; Port of upstream [GHSA-7vcx-mhxq-9j96](https://github.com/directus/directus/security/advisories/GHSA-7vcx-mhxq-9j96). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.
-
-## Summary
-
-Denial of servic</description>
-    </item>
-    <item>
-      <title>GHSA-8fq9-3c25-x53p: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-8fq9-3c25-x53p-d9-quadratic-permission-rule-growth-in-batch.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-8fq9-3c25-x53p-d9-quadratic-permission-rule-growth-in-batch.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:00:55 GMT</pubDate>
-      <description>Severity: medium. &gt; Fixed in d9 by #539, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
-
-### Summary
-
-AuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that </description>
-    </item>
-    <item>
-      <title>GHSA-8882-8vh7-g5jc: d9: Public registration sends the verification email to the submitted address instead of the matched account</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-8882-8vh7-g5jc-d9-public-registration-sends-the-verificatio.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-8882-8vh7-g5jc-d9-public-registration-sends-the-verificatio.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:00:24 GMT</pubDate>
-      <description>Severity: medium. &gt; Port of upstream [GHSA-8xp8-xrh2-88vr](https://github.com/directus/directus/security/advisories/GHSA-8xp8-xrh2-88vr). The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
-
-## Summary
-</description>
-    </item>
-    <item>
-      <title>GHSA-x9gr-mm2r-m58r: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-x9gr-mm2r-m58r-d9-unauthenticated-invite-re-send-ignores-pe.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-x9gr-mm2r-m58r-d9-unauthenticated-invite-re-send-ignores-pe.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:36:47 GMT</pubDate>
-      <description>Severity: medium. &gt; Fixed in d9 by #535, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.
-
-### Summary
-
-`POST /users/invite` re-sends the invitation of a user who is already invited with the same role without any permission check, and without checking `invite_url` against `USER_INVIT</description>
-    </item>
-    <item>
-      <title>GHSA-xgmw-vgg5-rr4v: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-xgmw-vgg5-rr4v-microsoft-security-advisory-cve-2026-135352-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-xgmw-vgg5-rr4v-microsoft-security-advisory-cve-2026-135352-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:35:41 GMT</pubDate>
-      <description>Severity: critical. ## Executive summary
-
-Microsoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.
-
-A vulnerability in MsQuic receive-path reference handling during path updat</description>
-    </item>
-    <item>
-      <title>CVE-2026-135352: MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-135352-msquic-use-after-free-in-newconnectionid-process.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-135352-msquic-use-after-free-in-newconnectionid-process.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:35:09 GMT</pubDate>
-      <description>Severity: critical. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.
-
-https://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]</description>
-    </item>
-    <item>
-      <title>CVE-2026-149199: CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-149199-cliinvoke-has-argument-injection-via-missing-opt.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-149199-cliinvoke-has-argument-injection-via-missing-opt.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:31:31 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-The CliInvoke runner factory has a missing argument-terminator flaw on its non-shell runner code path. When a caller uses `RunnerConfigurationFactory.CreateRunnerConfiguration` (v3.x) or the equivalent `RunnerProcessFactory` (v2.x) with a runner that is not detected as Po</description>
-    </item>
-    <item>
-      <title>GHSA-g5c8-w9fp-h5vm: convex-helpers stream and paginator cursors can bypass index range constraints</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-g5c8-w9fp-h5vm-convex-helpers-stream-and-paginator-cursors-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-g5c8-w9fp-h5vm-convex-helpers-stream-and-paginator-cursors-.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:28:20 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-In `convex-helpers` before 0.1.127, the `paginate()` method of the [`stream` helper](https://github.com/get-convex/convex-helpers/blob/main/packages/convex-helpers/README.md#composable-querystreams) (`convex-helpers/server/stream`) and the [`paginator` helper](https://git</description>
-    </item>
-    <item>
-      <title>CVE-2026-77566: DevGuard: Cross-tenant webhook hijacking and deletion: missing organization-ownership check on webhook update/delete</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-77566-devguard-cross-tenant-webhook-hijacking-and-delet.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-77566-devguard-cross-tenant-webhook-hijacking-and-delet.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:28:03 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-The webhook update and delete operations resolve the target webhook integration solely by
-its identifier and never verify that it belongs to the organization in the request path.
-An authenticated user who is only an administrator of their **own** organization can
-therefor</description>
-    </item>
-    <item>
-      <title>CVE-2026-77563: DevGuard: Remote Code Execution via config files (checkov)</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-77563-devguard-remote-code-execution-via-config-files-c.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-77563-devguard-remote-code-execution-via-config-files-c.html</guid>
-      <pubDate>Fri, 11 Dec 2026 22:27:32 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-DevGuard allows repository administrators to supply scanner configuration files that are consumed by the DevGuard scanner (e.g. in the CI/CD pipeline) during security scans. Because of a filename mismatch between the configuration the UI manages and the file the scanne</description>
     </item>
   </channel>
 </rss>
