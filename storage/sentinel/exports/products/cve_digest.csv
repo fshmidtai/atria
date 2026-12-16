@@ -1,7 +1,10 @@
 cve_id,severity,package,title,url,date
+CVE-2026-140097,critical,vite,CVE-2026-140097: Vite: Network-exposed development server permits remote code execution,https://github.com/advisories/GHSA-p4f5-76q4-ffq7,2026-12-16
 GHSA-v5f6-vr9p-5pr6,critical,@convex-dev/auth,GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in,https://github.com/advisories/GHSA-v5f6-vr9p-5pr6,2026-12-14
 GHSA-8294-qrgq-r2pw,critical,@convex-dev/auth,GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit,https://github.com/advisories/GHSA-8294-qrgq-r2pw,2026-12-14
 GHSA-hmvv-g278-4x95,critical,@convex-dev/auth,GHSA-hmvv-g278-4x95: Convex-dev/auth: Account takeover via verification-code brute force,https://github.com/advisories/GHSA-hmvv-g278-4x95,2026-12-12
+CVE-2026-59719,high,vllm,CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service,https://github.com/advisories/GHSA-v267-gpq6-pvhv,2026-12-16
+CVE-2026-69209,high,org.http4s:http4s-ember-core_2.12,CVE-2026-69209: http4s: Unbounded WebSocket message buffering enables denial of service,https://github.com/advisories/GHSA-jrxx-w2m8-5hf5,2026-12-16
 CVE-2026-69154,high,coder.coder-remote,CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution,https://github.com/advisories/GHSA-9q2g-22gh-hmgg,2026-12-15
 CVE-2026-56810,high,mint,CVE-2026-56810: Mint HTTP/1 chunked response decoder allows unbounded memory consumption,https://github.com/advisories/GHSA-c59h-fq4p-r36r,2026-12-15
 GHSA-vp5h-xh25-44wf,high,mpp,GHSA-vp5h-xh25-44wf: MPP EVM payment proofs can be replayed across challenges,https://github.com/advisories/GHSA-vp5h-xh25-44wf,2026-12-15
@@ -16,9 +19,7 @@ GHSA-p8mc-r577-q897,high,convex,GHSA-p8mc-r577-q897: convex: Cross-origin exposu
 CVE-2026-130175,high,snipe/snipe-it,CVE-2026-130175: Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess(),https://github.com/advisories/GHSA-8hq6-r8cw-gqwh,2026-12-12
 GHSA-g8h8-gjm6-rcx9,high,Microsoft.NETCore.App.Runtime.win-arm64,GHSA-g8h8-gjm6-rcx9: Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability,https://github.com/advisories/GHSA-g8h8-gjm6-rcx9,2026-12-12
 CVE-2026-139922,high,microsoft.native.quic.msquic.schannel,CVE-2026-139922: msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS,https://github.com/advisories/GHSA-cq3q-3qc2-2cpx,2026-12-12
-GHSA-3422-566c-6jgv,high,@wbce-d9/api,GHSA-3422-566c-6jgv: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter,https://github.com/advisories/GHSA-3422-566c-6jgv,2026-12-11
-GHSA-vj8w-6ggc-jp53,high,@wbce-d9/api,GHSA-vj8w-6ggc-jp53: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints,https://github.com/advisories/GHSA-vj8w-6ggc-jp53,2026-12-11
-GHSA-x6rf-prwv-q8pp,high,@wbce-d9/api,GHSA-x6rf-prwv-q8pp: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions,https://github.com/advisories/GHSA-x6rf-prwv-q8pp,2026-12-11
+CVE-2026-59718,medium,vllm,CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption,https://github.com/advisories/GHSA-984c-w4rc-mv87,2026-12-16
 GHSA-6jjj-57g2-ph6c,medium,go.qbee.io/transport,GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction,https://github.com/advisories/GHSA-6jjj-57g2-ph6c,2026-12-15
 CVE-2026-137201,medium,semver,CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing,https://github.com/advisories/GHSA-rfgr-cjwv-66j6,2026-12-15
 GHSA-m4jg-6w3q-gm86,medium,network-ai,GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication,https://github.com/advisories/GHSA-m4jg-6w3q-gm86,2026-12-15
@@ -28,4 +29,3 @@ GHSA-wpxp-gqx6-4p5w,medium,convex-helpers,GHSA-wpxp-gqx6-4p5w: convex-helpers: D
 CVE-2026-118738,medium,dotnet-debug,CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability,https://github.com/advisories/GHSA-jfx5-jp5x-pm67,2026-12-12
 GHSA-mf59-3w52-vvfv,medium,@wbce-d9/api,GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render),https://github.com/advisories/GHSA-mf59-3w52-vvfv,2026-12-12
 GHSA-j4r8-p2w5-vqg7,medium,@wbce-d9/api,GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle),https://github.com/advisories/GHSA-j4r8-p2w5-vqg7,2026-12-11
-GHSA-xgcf-vwwf-555c,medium,@wbce-d9/api,GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service,https://github.com/advisories/GHSA-xgcf-vwwf-555c,2026-12-11

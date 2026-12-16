@@ -5,7 +5,132 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:14:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:08:51 GMT</lastBuildDate>
+    <item>
+      <title>New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
+      <link>https://sentinel-post.pages.dev/item/new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-root-a.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-root-a.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:26:51 GMT</pubDate>
+      <description>A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-[phone] and sits in kTLS, the p</description>
+    </item>
+    <item>
+      <title>Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
+      <link>https://sentinel-post.pages.dev/item/cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in-asa.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in-asa.html</guid>
+      <pubDate>Wed, 16 Dec 2026 18:49:03 GMT</pubDate>
+      <description>A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-[phone] (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which ru</description>
+    </item>
+    <item>
+      <title>CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-59719-vllm-oversized-images-can-exhaust-server-memory-a.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-59719-vllm-oversized-images-can-exhaust-server-memory-a.html</guid>
+      <pubDate>Wed, 16 Dec 2026 18:30:48 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.
+
+## Details
+
+The loader opened images with Pillow and proceeded to normalization and pixel decoding wi</description>
+    </item>
+    <item>
+      <title>CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-59718-vllm-explicit-truncation-side-handling-can-cause-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-59718-vllm-explicit-truncation-side-handling-can-cause-.html</guid>
+      <pubDate>Wed, 16 Dec 2026 18:29:17 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+An explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.
+
+## Details
+
+The frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlie</description>
+    </item>
+    <item>
+      <title>CVE-2026-69209: http4s: Unbounded WebSocket message buffering enables denial of service</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-69209-http4s-unbounded-websocket-message-buffering-enab.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-69209-http4s-unbounded-websocket-message-buffering-enab.html</guid>
+      <pubDate>Wed, 16 Dec 2026 18:24:14 GMT</pubDate>
+      <description>Severity: high. Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory:
+
+- Defragmentation accumulates fragments into an unbounded accumulator.
+- The frame transcoder accepts any declared length up to `Int.MaxValue`
+
+## Impact
+
+Unauthenticated (p</description>
+    </item>
+    <item>
+      <title>CVE-2026-140097: Vite: Network-exposed development server permits remote code execution</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-140097-vite-network-exposed-development-server-permits-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-140097-vite-network-exposed-development-server-permits-.html</guid>
+      <pubDate>Wed, 16 Dec 2026 17:26:37 GMT</pubDate>
+      <description>Severity: critical. ### Summary
+
+By sending an HTTP request to the dev server, a arbitrary code execution was possible.
+
+### Impact
+
+Only apps that match the following condition are affected:
+
+- explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](ht</description>
+    </item>
+    <item>
+      <title>Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</title>
+      <link>https://sentinel-post.pages.dev/item/germany-sends-security-alerts-to-keenadu-infected-android-device.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/germany-sends-security-alerts-to-keenadu-infected-android-device.html</guid>
+      <pubDate>Wed, 16 Dec 2026 17:00:55 GMT</pubDate>
+      <description>Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, o</description>
+    </item>
+    <item>
+      <title>Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</title>
+      <link>https://sentinel-post.pages.dev/item/hackers-breach-julia-programming-language-ci-systems-steal-aws-k.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-breach-julia-programming-language-ci-systems-steal-aws-k.html</guid>
+      <pubDate>Wed, 16 Dec 2026 16:56:17 GMT</pubDate>
+      <description>Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not belie</description>
+    </item>
+    <item>
+      <title>New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</title>
+      <link>https://sentinel-post.pages.dev/item/new-pendlock-rust-backdoor-runs-only-on-attacker-approved-comput.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-pendlock-rust-backdoor-runs-only-on-attacker-approved-comput.html</guid>
+      <pubDate>Wed, 16 Dec 2026 15:16:11 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in Octob</description>
+    </item>
+    <item>
+      <title>Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</title>
+      <link>https://sentinel-post.pages.dev/item/two-redis-engineers-github-accounts-hijacked-in-attack-targeting.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/two-redis-engineers-github-accounts-hijacked-in-attack-targeting.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:54:08 GMT</pubDate>
+      <description>An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key us</description>
+    </item>
+    <item>
+      <title>Hacking the Law</title>
+      <link>https://sentinel-post.pages.dev/item/hacking-the-law.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hacking-the-law.html</guid>
+      <pubDate>Wed, 16 Dec 2026 12:03:36 GMT</pubDate>
+      <description>&lt;p&gt;In 2021 I first &lt;a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html"&gt;wrote about&lt;/a&gt; AIs finding loopholes&amp;#8212;vulnerabilities and exploits&amp;#8212;in the tax code, and in law in general.&lt;/p&gt; &lt;p&gt;Someone &lt;a href="https://lexifina.com/blog/searching-the-tax-code-f</description>
+    </item>
+    <item>
+      <title>Rebuild the planet</title>
+      <link>https://sentinel-post.pages.dev/item/rebuild-the-planet.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/rebuild-the-planet.html</guid>
+      <pubDate>Wed, 16 Dec 2026 11:46:04 GMT</pubDate>
+      <description>For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We</description>
+    </item>
+    <item>
+      <title>GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</title>
+      <link>https://sentinel-post.pages.dev/item/gitlab-patches-critical-exiftool-flaw-that-could-enable-code-exe.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/gitlab-patches-critical-exiftool-flaw-that-could-enable-code-exe.html</guid>
+      <pubDate>Wed, 16 Dec 2026 11:24:34 GMT</pubDate>
+      <description>GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-[phone], affects Image::ExifTool versions from 13.20 before </description>
+    </item>
+    <item>
+      <title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
+      <link>https://sentinel-post.pages.dev/item/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privilege.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privilege.html</guid>
+      <pubDate>Wed, 16 Dec 2026 10:24:02 GMT</pubDate>
+      <description>Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-[phone] (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP</description>
+    </item>
     <item>
       <title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</title>
       <link>https://sentinel-post.pages.dev/item/new-randreaper-uefi-wiper-targets-israeli-defense-linked-firm-to.html</link>
@@ -139,123 +264,6 @@ The new `secret` / `checkAuth()` in v5.12.2 is sound, but it is wired into only 
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in-2027.html</guid>
       <pubDate>Tue, 15 Dec 2026 12:40:00 GMT</pubDate>
       <description>By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker </description>
-    </item>
-    <item>
-      <title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
-      <link>https://sentinel-post.pages.dev/item/suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steal.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steal.html</guid>
-      <pubDate>Tue, 15 Dec 2026 12:35:00 GMT</pubDate>
-      <description>An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-[phone] (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication control</description>
-    </item>
-    <item>
-      <title>AI Recovers Typing from Audio</title>
-      <link>https://sentinel-post.pages.dev/item/ai-recovers-typing-from-audio.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ai-recovers-typing-from-audio.html</guid>
-      <pubDate>Tue, 15 Dec 2026 12:04:33 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&amp;#38;js_challenge=1&amp;#38;jsc_token=2824be10929bdc604753c70a67a1c[phone]c1e03923fd4b0f2dd85f821087&amp;#38;jsc_orig_r="&gt;Here&amp;#8217;s&lt;/a&gt; someone who asked GP</description>
-    </item>
-    <item>
-      <title>Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</title>
-      <link>https://sentinel-post.pages.dev/item/citizen-developer-security-why-every-developer-needs-guardrails-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/citizen-developer-security-why-every-developer-needs-guardrails-.html</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:00 GMT</pubDate>
-      <description>TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone buil</description>
-    </item>
-    <item>
-      <title>Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</title>
-      <link>https://sentinel-post.pages.dev/item/self-spreading-worm-exploits-critical-asp-net-rce-flaw-to-infect.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/self-spreading-worm-exploits-critical-asp-net-rce-flaw-to-infect.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:27:30 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-[phone] (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote cod</description>
-    </item>
-    <item>
-      <title>19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes</title>
-      <link>https://sentinel-post.pages.dev/item/19-malicious-firefox-extensions-target-corporate-banking-passwor.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/19-malicious-firefox-extensions-target-corporate-banking-passwor.html</guid>
-      <pubDate>Tue, 15 Dec 2026 08:46:42 GMT</pubDate>
-      <description>Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, accord</description>
-    </item>
-    <item>
-      <title>CVE-2026-150442: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-150442-tedious-infinite-loop-in-outgoingmessagestream-v.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-150442-tedious-infinite-loop-in-outgoingmessagestream-v.html</guid>
-      <pubDate>Mon, 14 Dec 2026 22:07:23 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-The client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. `OutgoingMessageStream._write()` computes the payload length as `packetSize - 8`. With a packet size of 8 the length is 0, so `slice(0, 0)` and `consume(0)` never shrink the buffer and th</description>
-    </item>
-    <item>
-      <title>CVE-2026-150447: parse-nested-form-data vulnerable to denial of service via large array indices</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-150447-parse-nested-form-data-vulnerable-to-denial-of-s.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-150447-parse-nested-form-data-vulnerable-to-denial-of-s.html</guid>
-      <pubDate>Mon, 14 Dec 2026 18:05:20 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-A single form field with a large array index in its name, such as `a[[phone]]`, blocks the JavaScript event loop while `parseFormData` runs. The time grows with the index: about 1.4 s for `a[[phone]]`, about 14 s for `a[[phone]]`, and minutes for `a[[phone]]`. The field n</description>
-    </item>
-    <item>
-      <title>Upcoming Speaking Engagements</title>
-      <link>https://sentinel-post.pages.dev/item/upcoming-speaking-engagements.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/upcoming-speaking-engagements.html</guid>
-      <pubDate>Mon, 14 Dec 2026 17:10:06 GMT</pubDate>
-      <description>&lt;p&gt;This is a current list of where and when I am scheduled to speak:&lt;/p&gt; &lt;ul&gt; &lt;li&gt;I’m speaking at &lt;a href="https://capricon.org/"&gt;Capricon 47&lt;/a&gt; in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.&lt;/li&gt; &lt;/ul&gt; &lt;p&gt;The list is maintained on &lt;a href="ht</description>
-    </item>
-    <item>
-      <title>Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</title>
-      <link>https://sentinel-post.pages.dev/item/microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypas.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypas.html</guid>
-      <pubDate>Mon, 14 Dec 2026 17:01:55 GMT</pubDate>
-      <description>Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has bee</description>
-    </item>
-    <item>
-      <title>Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</title>
-      <link>https://sentinel-post.pages.dev/item/police-seize-over-300-servers-and-domains-3-million-in-akira-ran.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/police-seize-over-300-servers-and-domains-3-million-in-akira-ran.html</guid>
-      <pubDate>Mon, 14 Dec 2026 16:52:05 GMT</pubDate>
-      <description>An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, als</description>
-    </item>
-    <item>
-      <title>GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-v5f6-vr9p-5pr6-convex-auth-v1-account-takeover-with-phone-s.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-v5f6-vr9p-5pr6-convex-auth-v1-account-takeover-with-phone-s.html</guid>
-      <pubDate>Mon, 14 Dec 2026 16:22:22 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-
-In `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.
-
-Convex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self</description>
-    </item>
-    <item>
-      <title>GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-8294-qrgq-r2pw-convex-auth-v1-password-brute-force-bypassin.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-8294-qrgq-r2pw-convex-auth-v1-password-brute-force-bypassin.html</guid>
-      <pubDate>Mon, 14 Dec 2026 16:20:54 GMT</pubDate>
-      <description>Severity: critical. ### Summary
-
-**Convex  strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.**
-
-`@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email o</description>
-    </item>
-    <item>
-      <title>GHSA-x7w9-v9f4-288p: Convex CLI hardcoded local deployment secret enables code execution via malicious websites</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-x7w9-v9f4-288p-convex-cli-hardcoded-local-deployment-secret.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-x7w9-v9f4-288p-convex-cli-hardcoded-local-deployment-secret.html</guid>
-      <pubDate>Mon, 14 Dec 2026 16:17:11 GMT</pubDate>
-      <description>Severity: high. ## Summary
-**Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.**
-
-Before `convex@1.41.0`, the Convex CLI started every local deployment with the same hardcoded instance secret. Any</description>
-    </item>
-    <item>
-      <title>GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-9mw5-7p28-rvv4-convex-cli-improperly-validates-local-deploy.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-9mw5-7p28-rvv4-convex-cli-improperly-validates-local-deploy.html</guid>
-      <pubDate>Mon, 14 Dec 2026 16:13:57 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-**Fix: upgrade to `convex@1.48.0` or later.**
-
-In `convex` 1.32.0 through 1.47.x, the Convex CLI used the `backendVersion` field of a local deployment's `config.json` without validating it. Since 1.32.0, that file lives inside the project, at `.convex/local/default/conf</description>
     </item>
   </channel>
 </rss>

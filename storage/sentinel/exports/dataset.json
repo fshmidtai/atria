@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:14:27+00:00",
+  "generated_at": "2026-12-16T21:08:50+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,13 +26,13 @@
       "schneier": 10
     },
     "by_topic": {
-      "security": 99,
-      "ai": 76,
+      "security": 103,
+      "ai": 77,
       "dev": 75,
-      "hardware": 29,
-      "crypto": 20,
+      "hardware": 30,
+      "crypto": 21,
       "science": 11,
-      "biz": 7
+      "biz": 6
     },
     "top_domains": [
       [
@@ -172,6 +172,25 @@
         "security"
       ],
       "date": "2025-03-24"
+    },
+    {
+      "uid": "cve:GHSA-p4f5-76q4-ffq7",
+      "source": "cve",
+      "title": "CVE-2026-140097: Vite: Network-exposed development server permits remote code execution",
+      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+      "ts": 1797441997.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "vite",
+      "summary": "Severity: critical. ### Summary\n\nBy sending an HTTP request to the dev server, a arbitrary code execution was possible.\n\n### Impact\n\nOnly apps that match the following condition are affected:\n\n- explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/con",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
     },
     {
       "uid": "cve:GHSA-v5f6-vr9p-5pr6",
@@ -337,6 +356,45 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "cve:GHSA-v267-gpq6-pvhv",
+      "source": "cve",
+      "title": "CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service",
+      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "ts": 1797445848.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "vllm",
+      "summary": "Severity: high. ## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "cve:GHSA-jrxx-w2m8-5hf5",
+      "source": "cve",
+      "title": "CVE-2026-69209: http4s: Unbounded WebSocket message buffering enables denial of service",
+      "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
+      "ts": 1797445454.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "org.http4s:http4s-ember-core_2.12",
+      "summary": "Severity: high. Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory:\n\n- Defragmentation accumulates fragments into an unbounded accumulator.\n- The frame transcoder accepts any declared length up to `Int.MaxValue`\n\n## Impact\n\nUnauthenticated (post-handshake) r",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "uid": "cve:GHSA-9q2g-22gh-hmgg",
       "source": "cve",
       "title": "CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution",
@@ -356,6 +414,23 @@
       "date": "2026-12-15"
     },
     {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-c59h-fq4p-r36r",
       "source": "cve",
       "title": "CVE-2026-56810: Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
@@ -366,7 +441,7 @@
       "author": "mint",
       "summary": "Severity: high. ### Summary\n\nMint (`Mint.HTTP1`) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a `chunked` response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the full declared chunk le",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -385,7 +460,7 @@
       "author": "mpp",
       "summary": "Severity: high. ## Impact\n\n`MPP.Methods.EVM.verify/2` (up to and including v0.6.2) verified an already-broadcast on-chain payment by fetching the transaction receipt and matching a transfer purely on `token`/`to`/`amount` (ERC-20) or `to`/`value` (native). It performed **no single-use binding** of the transaction-h",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "crypto"
@@ -403,7 +478,7 @@
       "author": "network-ai",
       "summary": "Severity: high. ### Summary\n\n`APSAdapter` in `network-ai` initialises with a `verificationMode` of `'local'` by default. When no custom `verifySignature` callback is provided, the built-in fallback verifier at `adapters/aps-adapter.ts:267–269` treats **any non-empty string** as a valid cryptographic signature. An u",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -422,30 +497,13 @@
       "author": "hpax",
       "summary": "Severity: high. ### Summary\n\n`hpax`, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of continuation octets. An unauthenticated remote attacker who can send an HTTP/2 header block to any ser",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security",
         "hardware"
       ],
       "date": "2026-12-15"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "cve:GHSA-2mw9-3rwf-qwcg",
@@ -609,60 +667,6 @@
         "security"
       ],
       "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-3422-566c-6jgv",
-      "source": "cve",
-      "title": "GHSA-3422-566c-6jgv: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
-      "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
-      "ts": 1797032360.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: high. > Port of upstream [GHSA-gwvv-rr68-cmv6](https://github.com/directus/directus/security/advisories/GHSA-gwvv-rr68-cmv6). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #527, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n## Summary\n\nA single unauthenticated `GET` r",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-vj8w-6ggc-jp53",
-      "source": "cve",
-      "title": "GHSA-vj8w-6ggc-jp53: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
-      "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
-      "ts": 1797032114.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: high. > Port of upstream [GHSA-xw72-c69j-h2rj](https://github.com/directus/directus/security/advisories/GHSA-xw72-c69j-h2rj). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #529, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n## Summary\n\nDirectus exposed the utility end",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-x6rf-prwv-q8pp",
-      "source": "cve",
-      "title": "GHSA-x6rf-prwv-q8pp: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
-      "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
-      "ts": 1797032080.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: high. > Port of upstream [GHSA-7vcx-mhxq-9j96](https://github.com/directus/directus/security/advisories/GHSA-7vcx-mhxq-9j96). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #530, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n## Summary\n\nDenial of service on `GET /asset",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
     },
     {
       "uid": "hn:32148218",
@@ -958,6 +962,26 @@
       "date": "2020-09-30"
     },
     {
+      "uid": "cve:GHSA-984c-w4rc-mv87",
+      "source": "cve",
+      "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
+      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+      "ts": 1797445757.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "vllm",
+      "summary": "Severity: medium. ## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length chec",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "uid": "cve:GHSA-6jjj-57g2-ph6c",
       "source": "cve",
       "title": "GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
@@ -991,23 +1015,6 @@
         "ai",
         "security",
         "hardware"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-m4jg-6w3q-gm86",
-      "source": "cve",
-      "title": "GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
-      "ts": 1797352137.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "network-ai",
-      "summary": "Severity: medium. ## Summary\n\nThe new `secret` / `checkAuth()` in v5.12.2 is sound, but it is wired into only the two POST mutating routes\n(`/approve`, `/deny`). The advisory's Recommended fix #1 (\"verify it … on the list/stats/SSE routes\") and #2 (\"Remove the hardcoded `Access-Control-Allow-Origin: *`\") were not imp",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai"
       ],
       "date": "2026-12-15"
     },
@@ -1078,6 +1085,23 @@
         "security"
       ],
       "date": "2016-12-15"
+    },
+    {
+      "uid": "cve:GHSA-m4jg-6w3q-gm86",
+      "source": "cve",
+      "title": "GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
+      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
+      "ts": 1797352137.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "network-ai",
+      "summary": "Severity: medium. ## Summary\n\nThe new `secret` / `checkAuth()` in v5.12.2 is sound, but it is wired into only the two POST mutating routes\n(`/approve`, `/deny`). The advisory's Recommended fix #1 (\"verify it … on the list/stats/SSE routes\") and #2 (\"Remove the hardcoded `Access-Control-Allow-Origin: *`\") were not imp",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "cve:GHSA-9mw5-7p28-rvv4",
@@ -1183,24 +1207,6 @@
       "buzz": 1810,
       "topics": [
         "dev"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "cve:GHSA-xgcf-vwwf-555c",
-      "source": "cve",
-      "title": "GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service",
-      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
-      "ts": 1797033322.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Port of upstream [GHSA-7hmh-pfrp-vcx4](https://github.com/advisories/GHSA-7hmh-pfrp-vcx4) (CVE-[phone]). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #528, released in `@wbce-d9/api` 12.9.1, `@wbce-d9/directus9` 12.0.29.\n\n### Summary\nA denial of service (DoS) attack by field",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security"
       ],
       "date": "2026-12-11"
     },
@@ -1382,12 +1388,12 @@
       "title": "AvalancheTurkey/Claude-BugHunter-Lite",
       "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
       "ts": 1796343349.0,
-      "points": 200,
+      "points": 201,
       "comments": 151,
       "author": "AvalancheTurkey",
       "summary": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
       "recipe": "github_sec",
-      "buzz": 653,
+      "buzz": 654,
       "topics": [],
       "date": "2026-12-04"
     },
@@ -1397,12 +1403,12 @@
       "title": "Seren0721/Biaz",
       "url": "https://github.com/Seren0721/Biaz",
       "ts": 1796378603.0,
-      "points": 293,
-      "comments": 90,
+      "points": 296,
+      "comments": 91,
       "author": "Seren0721",
       "summary": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台",
       "recipe": "github_sec",
-      "buzz": 563,
+      "buzz": 569,
       "topics": [
         "ai",
         "dev"
@@ -1415,12 +1421,12 @@
       "title": "DrCintas/quantum-safe",
       "url": "https://github.com/DrCintas/quantum-safe",
       "ts": 1796445814.0,
-      "points": 328,
+      "points": 329,
       "comments": 60,
       "author": "DrCintas",
       "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
       "recipe": "github_sec",
-      "buzz": 508,
+      "buzz": 509,
       "topics": [
         "ai",
         "crypto",
@@ -1454,12 +1460,12 @@
       "title": "Falknat/VoxAuth",
       "url": "https://github.com/Falknat/VoxAuth",
       "ts": 1796952397.0,
-      "points": 204,
-      "comments": 4,
+      "points": 207,
+      "comments": 5,
       "author": "Falknat",
       "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
       "recipe": "github_sec",
-      "buzz": 226,
+      "buzz": 232,
       "topics": [],
       "date": "2026-12-11"
     },
@@ -1469,12 +1475,12 @@
       "title": "therandomsecurityguy/aperture",
       "url": "https://github.com/therandomsecurityguy/aperture",
       "ts": 1796323217.0,
-      "points": 182,
+      "points": 184,
       "comments": 14,
       "author": "therandomsecurityguy",
       "summary": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
       "recipe": "github_sec",
-      "buzz": 224,
+      "buzz": 226,
       "topics": [
         "ai",
         "crypto",
@@ -1484,17 +1490,157 @@
       "date": "2026-12-03"
     },
     {
+      "uid": "gh:Ramewr3698/autodesk-flowdesign-2024",
+      "source": "github",
+      "title": "Ramewr3698/autodesk-flowdesign-2024",
+      "url": "https://github.com/Ramewr3698/autodesk-flowdesign-2024",
+      "ts": 1797208607.0,
+      "points": 148,
+      "comments": 0,
+      "author": "Ramewr3698",
+      "summary": "Autodesk Flowdesign 2024 is Autodesk's virtual wind tunnel for Windows, letting designers run aerodynamic simulations and surface pressure visualizations on early concepts.",
+      "recipe": "github_sec",
+      "buzz": 178,
+      "topics": [],
+      "date": "2026-12-14"
+    },
+    {
+      "uid": "gh:coretechnew7/royal-ts",
+      "source": "github",
+      "title": "coretechnew7/royal-ts",
+      "url": "https://github.com/coretechnew7/royal-ts",
+      "ts": 1797138130.0,
+      "points": 159,
+      "comments": 0,
+      "author": "coretechnew7",
+      "summary": "Manages remote desktop connections, credentials and server sessions from a single Windows workspace in Royal TS",
+      "recipe": "github_sec",
+      "buzz": 169,
+      "topics": [
+        "science",
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Jiangtanvi1993/devolutions-remote-desktop-manager",
+      "source": "github",
+      "title": "Jiangtanvi1993/devolutions-remote-desktop-manager",
+      "url": "https://github.com/Jiangtanvi1993/devolutions-remote-desktop-manager",
+      "ts": 1797134877.0,
+      "points": 157,
+      "comments": 0,
+      "author": "Jiangtanvi1993",
+      "summary": "Devolutions Remote Desktop Manager is a Windows tool that centralizes remote connections, credentials, and sessions into one secured vault for IT teams.",
+      "recipe": "github_sec",
+      "buzz": 167,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Eugenehenderson751/radare2",
+      "source": "github",
+      "title": "Eugenehenderson751/radare2",
+      "url": "https://github.com/Eugenehenderson751/radare2",
+      "ts": 1797130955.0,
+      "points": 156,
+      "comments": 0,
+      "author": "Eugenehenderson751",
+      "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
+      "recipe": "github_sec",
+      "buzz": 166,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:bearhawk2006/mikrotik-winbox",
+      "source": "github",
+      "title": "bearhawk2006/mikrotik-winbox",
+      "url": "https://github.com/bearhawk2006/mikrotik-winbox",
+      "ts": 1797188104.0,
+      "points": 155,
+      "comments": 0,
+      "author": "bearhawk2006",
+      "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
+      "recipe": "github_sec",
+      "buzz": 165,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:firehillsnow/strongdm",
+      "source": "github",
+      "title": "firehillsnow/strongdm",
+      "url": "https://github.com/firehillsnow/strongdm",
+      "ts": 1797171089.0,
+      "points": 155,
+      "comments": 0,
+      "author": "firehillsnow",
+      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
+      "recipe": "github_sec",
+      "buzz": 165,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:highnodenet/angr",
+      "source": "github",
+      "title": "highnodenet/angr",
+      "url": "https://github.com/highnodenet/angr",
+      "ts": 1797130386.0,
+      "points": 153,
+      "comments": 0,
+      "author": "highnodenet",
+      "summary": "Angr provides a binary analysis platform from the angr project for reverse engineers, combining symbolic execution with a CFG recovery engine and running on Windows for malware and vulnerability research.",
+      "recipe": "github_sec",
+      "buzz": 163,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:castillojie155/securecrt",
+      "source": "github",
+      "title": "castillojie155/securecrt",
+      "url": "https://github.com/castillojie155/securecrt",
+      "ts": 1797175574.0,
+      "points": 152,
+      "comments": 0,
+      "author": "castillojie155",
+      "summary": "SecureCRT is a terminal emulator that connects to remote servers over SSH and Telnet and manages saved sessions and credentials.",
+      "recipe": "github_sec",
+      "buzz": 162,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
       "uid": "gh:cache-cli-api/mitmproxy",
       "source": "github",
       "title": "cache-cli-api/mitmproxy",
       "url": "https://github.com/cache-cli-api/mitmproxy",
       "ts": 1797173853.0,
-      "points": 133,
+      "points": 150,
       "comments": 0,
       "author": "cache-cli-api",
       "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
       "recipe": "github_sec",
-      "buzz": 163,
+      "buzz": 160,
       "topics": [
         "dev"
       ],
@@ -1506,85 +1652,17 @@
       "title": "sahenjp/mekiki",
       "url": "https://github.com/sahenjp/mekiki",
       "ts": 1796404726.0,
-      "points": 144,
+      "points": 145,
       "comments": 5,
       "author": "sahenjp",
       "summary": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
       "recipe": "github_sec",
-      "buzz": 159,
+      "buzz": 160,
       "topics": [
         "ai",
         "hardware"
       ],
       "date": "2026-12-04"
-    },
-    {
-      "uid": "gh:bearhawk2006/mikrotik-winbox",
-      "source": "github",
-      "title": "bearhawk2006/mikrotik-winbox",
-      "url": "https://github.com/bearhawk2006/mikrotik-winbox",
-      "ts": 1797188104.0,
-      "points": 128,
-      "comments": 0,
-      "author": "bearhawk2006",
-      "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
-      "recipe": "github_sec",
-      "buzz": 158,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Ramewr3698/autodesk-flowdesign-2024",
-      "source": "github",
-      "title": "Ramewr3698/autodesk-flowdesign-2024",
-      "url": "https://github.com/Ramewr3698/autodesk-flowdesign-2024",
-      "ts": 1797208607.0,
-      "points": 126,
-      "comments": 0,
-      "author": "Ramewr3698",
-      "summary": "Autodesk Flowdesign 2024 is Autodesk's virtual wind tunnel for Windows, letting designers run aerodynamic simulations and surface pressure visualizations on early concepts.",
-      "recipe": "github_sec",
-      "buzz": 156,
-      "topics": [],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "gh:firehillsnow/strongdm",
-      "source": "github",
-      "title": "firehillsnow/strongdm",
-      "url": "https://github.com/firehillsnow/strongdm",
-      "ts": 1797171089.0,
-      "points": 124,
-      "comments": 0,
-      "author": "firehillsnow",
-      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
-      "recipe": "github_sec",
-      "buzz": 154,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:castillojie155/securecrt",
-      "source": "github",
-      "title": "castillojie155/securecrt",
-      "url": "https://github.com/castillojie155/securecrt",
-      "ts": 1797175574.0,
-      "points": 121,
-      "comments": 0,
-      "author": "castillojie155",
-      "summary": "SecureCRT is a terminal emulator that connects to remote servers over SSH and Telnet and manages saved sessions and credentials.",
-      "recipe": "github_sec",
-      "buzz": 151,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-13"
     },
     {
       "uid": "gh:AIFansX/Antigravity-Chrome",
@@ -1606,95 +1684,23 @@
       "date": "2026-12-08"
     },
     {
-      "uid": "gh:Jiangtanvi1993/devolutions-remote-desktop-manager",
-      "source": "github",
-      "title": "Jiangtanvi1993/devolutions-remote-desktop-manager",
-      "url": "https://github.com/Jiangtanvi1993/devolutions-remote-desktop-manager",
-      "ts": 1797134877.0,
-      "points": 128,
-      "comments": 0,
-      "author": "Jiangtanvi1993",
-      "summary": "Devolutions Remote Desktop Manager is a Windows tool that centralizes remote connections, credentials, and sessions into one secured vault for IT teams.",
-      "recipe": "github_sec",
-      "buzz": 138,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:highnodenet/angr",
-      "source": "github",
-      "title": "highnodenet/angr",
-      "url": "https://github.com/highnodenet/angr",
-      "ts": 1797130386.0,
-      "points": 128,
-      "comments": 0,
-      "author": "highnodenet",
-      "summary": "Angr provides a binary analysis platform from the angr project for reverse engineers, combining symbolic execution with a CFG recovery engine and running on Windows for malware and vulnerability research.",
-      "recipe": "github_sec",
-      "buzz": 138,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
       "uid": "gh:loophalt/hukix",
       "source": "github",
       "title": "loophalt/hukix",
       "url": "https://github.com/loophalt/hukix",
       "ts": 1796388911.0,
       "points": 25,
-      "comments": 37,
+      "comments": 38,
       "author": "loophalt",
       "summary": "Hukix — a terminal coding agent that builds complete, SEO-ready websites and apps from one prompt, with the Loophalt security scanner built in",
       "recipe": "github_sec",
-      "buzz": 136,
+      "buzz": 139,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
       "date": "2026-12-04"
-    },
-    {
-      "uid": "gh:Eugenehenderson751/radare2",
-      "source": "github",
-      "title": "Eugenehenderson751/radare2",
-      "url": "https://github.com/Eugenehenderson751/radare2",
-      "ts": 1797130955.0,
-      "points": 123,
-      "comments": 0,
-      "author": "Eugenehenderson751",
-      "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
-      "recipe": "github_sec",
-      "buzz": 133,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:coretechnew7/royal-ts",
-      "source": "github",
-      "title": "coretechnew7/royal-ts",
-      "url": "https://github.com/coretechnew7/royal-ts",
-      "ts": 1797138130.0,
-      "points": 121,
-      "comments": 0,
-      "author": "coretechnew7",
-      "summary": "Manages remote desktop connections, credentials and server sessions from a single Windows workspace in Royal TS",
-      "recipe": "github_sec",
-      "buzz": 131,
-      "topics": [
-        "science",
-        "hardware"
-      ],
-      "date": "2026-12-13"
     },
     {
       "uid": "gh:reoreprorol1979/raidbell",
@@ -1736,12 +1742,12 @@
       "title": "sujalmallick/pqc-migration-skill",
       "url": "https://github.com/sujalmallick/pqc-migration-skill",
       "ts": 1796567564.0,
-      "points": 24,
+      "points": 26,
       "comments": 26,
       "author": "sujalmallick",
       "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
       "recipe": "github_sec",
-      "buzz": 102,
+      "buzz": 104,
       "topics": [
         "ai",
         "crypto",
@@ -1787,23 +1793,193 @@
       "date": "2026-12-16"
     },
     {
-      "uid": "rss:d70fed7982e2f3",
+      "uid": "rss:6d1f8f15a19ef3",
       "source": "rss",
-      "title": "AI Recovers Typing from Audio",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-      "ts": 1797336273.0,
+      "title": "Hacking the Law",
+      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+      "ts": 1797422616.0,
       "points": 0,
       "comments": 0,
       "author": "Bruce Schneier",
-      "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c[phone]c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p> <p>This isn&#8217;t new&#8212;we already know this",
+      "summary": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p> <p>Someone <a href=\"https://lexifina.com/blog/searching-the-tax-code-for-loopholes\">just</a> <a href=\"https://lexifina.com/blog/formalizing-the-us-tax-code\">compiled</a>",
       "recipe": "schneier",
       "buzz": 80,
       "topics": [
         "ai",
-        "dev",
-        "crypto"
+        "science",
+        "security"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:12a18e46da8426",
+      "source": "rss",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "ts": 1797449211.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-[phone] and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:b7cd9ba1914b9a",
+      "source": "rss",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "ts": 1797446943.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-[phone] (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:d8e79a7c1ce65c",
+      "source": "rss",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "ts": 1797440455.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:aff98f133d5ab7",
+      "source": "rss",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "ts": 1797440177.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:64bb06e8a579fc",
+      "source": "rss",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "ts": 1797434171.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:acbf7edb303b7f",
+      "source": "rss",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "ts": 1797425648.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:f2bd38aa0ab8dc",
+      "source": "rss",
+      "title": "Rebuild the planet",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "ts": 1797421564.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:443ad682be0812",
+      "source": "rss",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "ts": 1797420274.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-[phone], affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-[phone], a vulnerability",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:15a5c83e1089e9",
+      "source": "rss",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "ts": 1797416642.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-[phone] (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-16"
     },
     {
       "uid": "rss:2f7a862604c650",
@@ -1864,136 +2040,6 @@
       "date": "2026-12-16"
     },
     {
-      "uid": "rss:d6b9fd5629179d",
-      "source": "rss",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "ts": 1797351763.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:b564f5d995d32c",
-      "source": "rss",
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "ts": 1797351025.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "dev",
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:8fcf02bfea2b5a",
-      "source": "rss",
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "ts": 1797344837.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:bd66d51f40bd4a",
-      "source": "rss",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "ts": 1797338400.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "crypto"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:045e673a631673",
-      "source": "rss",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "ts": 1797338100.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-[phone] (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:2eeaa6893221bd",
-      "source": "rss",
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "ts": 1797332400.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:db9115961bf960",
-      "source": "rss",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "ts": 1797326850.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-[phone] (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-15"
-    },
-    {
       "uid": "gh:dkssudgo112/dynamic-immunity",
       "source": "github",
       "title": "dkssudgo112/dynamic-immunity",
@@ -2017,12 +2063,12 @@
       "title": "Hazrat-Ali9/API-Security-JWT",
       "url": "https://github.com/Hazrat-Ali9/API-Security-JWT",
       "ts": 1796880890.0,
-      "points": 56,
+      "points": 57,
       "comments": 0,
       "author": "Hazrat-Ali9",
       "summary": "👔 API 🦺 Security 🎩 JWT 📒 is 📓 a 📚 software 📙 engineering 📘 knowledge 📗 hub 📖 focused 📕on 📔 securing 💣 modern 🧰 APIs 🎧 through 👗 authentication 🩳 authorization 👛 token 📺 management 🎸 identity 🪖 verification 🪣 and 🧺 application 🧯 security 🔐 engineering 🛍",
       "recipe": "github_sec",
-      "buzz": 66,
+      "buzz": 67,
       "topics": [
         "dev",
         "crypto",
@@ -2032,17 +2078,34 @@
       "date": "2026-12-10"
     },
     {
+      "uid": "gh:midudev/brechas.es",
+      "source": "github",
+      "title": "midudev/brechas.es",
+      "url": "https://github.com/midudev/brechas.es",
+      "ts": 1797328973.0,
+      "points": 24,
+      "comments": 4,
+      "author": "midudev",
+      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "recipe": "github_sec",
+      "buzz": 66,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-15"
+    },
+    {
       "uid": "gh:vulpi-apps/vulpi",
       "source": "github",
       "title": "vulpi-apps/vulpi",
       "url": "https://github.com/vulpi-apps/vulpi",
       "ts": 1797040942.0,
-      "points": 43,
+      "points": 45,
       "comments": 2,
       "author": "vulpi-apps",
       "summary": "Web technologies. Native power. Built with V. Cross-platform app framework using native OS webviews (WebKitGTK, WKWebView, WebView2), typed IPC, and deny-by-default capabilities.",
       "recipe": "github_sec",
-      "buzz": 59,
+      "buzz": 61,
       "topics": [
         "dev"
       ],
@@ -2054,12 +2117,12 @@
       "title": "Hazrat-Ali9/Software-Security",
       "url": "https://github.com/Hazrat-Ali9/Software-Security",
       "ts": 1796790593.0,
-      "points": 57,
+      "points": 58,
       "comments": 0,
       "author": "Hazrat-Ali9",
       "summary": "🚀 Software ✈ Security 🛩 Engineering 🛬 is 🚁 a 🛸 knowledge 🛼 hub 🏠 dedicated 🏭 to 🏬 understanding 🏫 designing 🏩 implementing 🏦 testing 🏢 and 🕌 maintaining ⚽ secure ⚾ software 🥎 systems 🏀",
       "recipe": "github_sec",
-      "buzz": 57,
+      "buzz": 58,
       "topics": [
         "ai",
         "security",
@@ -2073,35 +2136,16 @@
       "title": "Hazrat-Ali9/Database-Engineering-Security",
       "url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
       "ts": 1796730572.0,
-      "points": 57,
+      "points": 58,
       "comments": 0,
       "author": "Hazrat-Ali9",
       "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
       "recipe": "github_sec",
-      "buzz": 57,
+      "buzz": 58,
       "topics": [
         "ai",
         "dev",
         "security"
-      ],
-      "date": "2026-12-08"
-    },
-    {
-      "uid": "gh:TorrentStokerMend/x-vpn-premium-pc",
-      "source": "github",
-      "title": "TorrentStokerMend/x-vpn-premium-pc",
-      "url": "https://github.com/TorrentStokerMend/x-vpn-premium-pc",
-      "ts": 1796766340.0,
-      "points": 46,
-      "comments": 0,
-      "author": "TorrentStokerMend",
-      "summary": "X-VPN Premium is a multi-protocol virtual private network service offering encrypted traffic routing, IP address masking, and dedicated streaming servers across global locations. Privacy-minded users and travelers use this subscription to secure public Wi-Fi connections, bypass geo-blocks, and maintain anonymous browsing.",
-      "recipe": "github_sec",
-      "buzz": 46,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
       ],
       "date": "2026-12-08"
     },
@@ -2122,6 +2166,25 @@
         "security"
       ],
       "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:d70fed7982e2f3",
+      "source": "rss",
+      "title": "AI Recovers Typing from Audio",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "ts": 1797336273.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c[phone]c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=\">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p> <p>This isn&#8217;t new&#8212;we already know this",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "rss:17f5bdd29f4b94",
@@ -2156,6 +2219,136 @@
         "ai"
       ],
       "date": "2026-12-14"
+    },
+    {
+      "uid": "rss:d6b9fd5629179d",
+      "source": "rss",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "ts": 1797351763.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:b564f5d995d32c",
+      "source": "rss",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "ts": 1797351025.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "dev",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:8fcf02bfea2b5a",
+      "source": "rss",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "ts": 1797344837.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:bd66d51f40bd4a",
+      "source": "rss",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "ts": 1797338400.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "crypto"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:045e673a631673",
+      "source": "rss",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "ts": 1797338100.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-[phone] (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:2eeaa6893221bd",
+      "source": "rss",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "ts": 1797332400.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:db9115961bf960",
+      "source": "rss",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "ts": 1797326850.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-[phone] (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "rss:ee2b966ff74f19",
@@ -2365,25 +2558,6 @@
       "date": "2026-12-14"
     },
     {
-      "uid": "rss:009693601b8eeb",
-      "source": "rss",
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "ts": 1797234515.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-14"
-    },
-    {
       "uid": "rss:f268b23120fc48",
       "source": "rss",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -2455,177 +2629,6 @@
         "science"
       ],
       "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:a52647969cb5e5",
-      "source": "rss",
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "ts": 1796817813.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p> <p>It&#8217;s been a crazy week for cryptography and AI.</p> <p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other trans",
-      "recipe": "schneier",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "uid": "rss:f9b852c8b3891d",
-      "source": "rss",
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "ts": 1797142483.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "rss:26c3c081d9c1b4",
-      "source": "rss",
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "ts": 1797076115.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "hardware"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "rss:029faedbd1c7f7",
-      "source": "rss",
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "ts": 1797072807.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "rss:13ea3e67517759",
-      "source": "rss",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "ts": 1797070206.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "rss:1f8163139e05b3",
-      "source": "rss",
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "ts": 1797068668.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "rss:b435e2a2b3fff1",
-      "source": "rss",
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "ts": 1797007297.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-[phone] (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "rss:6573c8a9181ceb",
-      "source": "rss",
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "ts": 1796996238.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-[phone] (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "rss:a92c64ed4765a2",
-      "source": "rss",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "ts": 1796992800.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "biz"
-      ],
-      "date": "2026-12-11"
     },
     {
       "uid": "rss:6f0e5ada038711",
@@ -2779,6 +2782,27 @@
       "date": "2026-11-03"
     },
     {
+      "uid": "rss:a52647969cb5e5",
+      "source": "rss",
+      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "ts": 1796817813.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p> <p>It&#8217;s been a crazy week for cryptography and AI.</p> <p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other trans",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-09"
+    },
+    {
       "uid": "rss:225a87039ea6f2",
       "source": "rss",
       "title": "What Apple Knows About Its Users",
@@ -2815,24 +2839,6 @@
         "security"
       ],
       "date": "2026-12-07"
-    },
-    {
-      "uid": "rss:ed84e53885a702",
-      "source": "rss",
-      "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "ts": 1796421805.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.h",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-04"
     }
   ]
 }
