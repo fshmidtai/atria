@@ -2,7 +2,8 @@ cve_id,severity,package,title,url,date
 GHSA-v5f6-vr9p-5pr6,critical,@convex-dev/auth,GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in,https://github.com/advisories/GHSA-v5f6-vr9p-5pr6,2026-12-14
 GHSA-8294-qrgq-r2pw,critical,@convex-dev/auth,GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit,https://github.com/advisories/GHSA-8294-qrgq-r2pw,2026-12-14
 GHSA-hmvv-g278-4x95,critical,@convex-dev/auth,GHSA-hmvv-g278-4x95: Convex-dev/auth: Account takeover via verification-code brute force,https://github.com/advisories/GHSA-hmvv-g278-4x95,2026-12-12
-GHSA-xgmw-vgg5-rr4v,critical,Microsoft.NETCore.App.Runtime.win-arm64,GHSA-xgmw-vgg5-rr4v: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability,https://github.com/advisories/GHSA-xgmw-vgg5-rr4v,2026-12-11
+CVE-2026-69154,high,coder.coder-remote,CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution,https://github.com/advisories/GHSA-9q2g-22gh-hmgg,2026-12-15
+CVE-2026-56810,high,mint,CVE-2026-56810: Mint HTTP/1 chunked response decoder allows unbounded memory consumption,https://github.com/advisories/GHSA-c59h-fq4p-r36r,2026-12-15
 GHSA-vp5h-xh25-44wf,high,mpp,GHSA-vp5h-xh25-44wf: MPP EVM payment proofs can be replayed across challenges,https://github.com/advisories/GHSA-vp5h-xh25-44wf,2026-12-15
 GHSA-3jf7-33vc-hgf4,high,network-ai,GHSA-3jf7-33vc-hgf4: network-ai: APSAdapter fail-open signature verification enables privilege escalation,https://github.com/advisories/GHSA-3jf7-33vc-hgf4,2026-12-15
 CVE-2026-58226,high,hpax,CVE-2026-58226: hpax: Unbounded HPACK integer decoding can cause CPU denial of service,https://github.com/advisories/GHSA-jj2p-32j7-whj2,2026-12-15
@@ -18,6 +19,8 @@ CVE-2026-139922,high,microsoft.native.quic.msquic.schannel,CVE-2026-139922: msqu
 GHSA-3422-566c-6jgv,high,@wbce-d9/api,GHSA-3422-566c-6jgv: d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter,https://github.com/advisories/GHSA-3422-566c-6jgv,2026-12-11
 GHSA-vj8w-6ggc-jp53,high,@wbce-d9/api,GHSA-vj8w-6ggc-jp53: d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints,https://github.com/advisories/GHSA-vj8w-6ggc-jp53,2026-12-11
 GHSA-x6rf-prwv-q8pp,high,@wbce-d9/api,GHSA-x6rf-prwv-q8pp: d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions,https://github.com/advisories/GHSA-x6rf-prwv-q8pp,2026-12-11
+GHSA-6jjj-57g2-ph6c,medium,go.qbee.io/transport,GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction,https://github.com/advisories/GHSA-6jjj-57g2-ph6c,2026-12-15
+CVE-2026-137201,medium,semver,CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing,https://github.com/advisories/GHSA-rfgr-cjwv-66j6,2026-12-15
 GHSA-m4jg-6w3q-gm86,medium,network-ai,GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication,https://github.com/advisories/GHSA-m4jg-6w3q-gm86,2026-12-15
 GHSA-9mw5-7p28-rvv4,medium,convex,GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions,https://github.com/advisories/GHSA-9mw5-7p28-rvv4,2026-12-14
 GHSA-gmj2-gq3j-vqmj,medium,github.com/sparkle-project/Sparkle,GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection,https://github.com/advisories/GHSA-gmj2-gq3j-vqmj,2026-12-12
@@ -26,6 +29,3 @@ CVE-2026-118738,medium,dotnet-debug,CVE-2026-118738: Microsoft Security Advisory
 GHSA-mf59-3w52-vvfv,medium,@wbce-d9/api,GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render),https://github.com/advisories/GHSA-mf59-3w52-vvfv,2026-12-12
 GHSA-j4r8-p2w5-vqg7,medium,@wbce-d9/api,GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle),https://github.com/advisories/GHSA-j4r8-p2w5-vqg7,2026-12-11
 GHSA-xgcf-vwwf-555c,medium,@wbce-d9/api,GHSA-xgcf-vwwf-555c: d9: Directus GraphQL Field Duplication Denial of Service,https://github.com/advisories/GHSA-xgcf-vwwf-555c,2026-12-11
-GHSA-8fq9-3c25-x53p,medium,@wbce-d9/api,GHSA-8fq9-3c25-x53p: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service),https://github.com/advisories/GHSA-8fq9-3c25-x53p,2026-12-11
-GHSA-8882-8vh7-g5jc,medium,@wbce-d9/api,GHSA-8882-8vh7-g5jc: d9: Public registration sends the verification email to the submitted address instead of the matched account,https://github.com/advisories/GHSA-8882-8vh7-g5jc,2026-12-11
-GHSA-x9gr-mm2r-m58r,medium,@wbce-d9/api,"GHSA-x9gr-mm2r-m58r: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",https://github.com/advisories/GHSA-x9gr-mm2r-m58r,2026-12-11

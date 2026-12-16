@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:36:37+00:00",
+  "generated_at": "2026-12-16T09:14:01+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,13 +18,13 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "dev": 42,
-      "ai": 37,
-      "security": 36,
-      "hardware": 15,
+      "dev": 41,
+      "ai": 38,
+      "security": 38,
+      "hardware": 16,
       "crypto": 8,
-      "biz": 3,
-      "science": 2
+      "science": 4,
+      "biz": 3
     },
     "top_domains": [
       [
@@ -93,22 +93,42 @@
       "date": "2026-12-12"
     },
     {
-      "uid": "cve:GHSA-xgmw-vgg5-rr4v",
+      "uid": "cve:GHSA-9q2g-22gh-hmgg",
       "source": "cve",
-      "title": "GHSA-xgmw-vgg5-rr4v: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-      "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
-      "ts": 1797028541.0,
-      "points": 6000,
+      "title": "CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution",
+      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+      "ts": 1797369156.0,
+      "points": 3500,
       "comments": 0,
-      "author": "Microsoft.NETCore.App.Runtime.win-arm64",
-      "summary": "Severity: critical. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nA vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC",
+      "author": "coder.coder-remote",
+      "summary": "Severity: high. ### Impact\n\nThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`, which the extensi",
       "recipe": "gh_advisories",
-      "buzz": 6010,
+      "buzz": 3580,
       "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "cve:GHSA-c59h-fq4p-r36r",
+      "source": "cve",
+      "title": "CVE-2026-56810: Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
+      "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
+      "ts": 1797363837.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "mint",
+      "summary": "Severity: high. ### Summary\n\nMint (`Mint.HTTP1`) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a `chunked` response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the full declared chunk le",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
         "dev",
         "security"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-15"
     },
     {
       "uid": "cve:GHSA-vp5h-xh25-44wf",
@@ -177,7 +197,7 @@
       "author": "tedious",
       "summary": "Severity: high. ### Summary\n\nThe client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. `OutgoingMessageStream._write()` computes the payload length as `packetSize - 8`. With a packet size of 8 the length is 0, so `slice(0, 0)` and `consume(0)` never shrink the buffer and the `while` loop n",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security",
         "hardware"
@@ -384,6 +404,43 @@
       "date": "2026-12-11"
     },
     {
+      "uid": "cve:GHSA-6jjj-57g2-ph6c",
+      "source": "cve",
+      "title": "GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+      "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c",
+      "ts": 1797373684.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "go.qbee.io/transport",
+      "summary": "Severity: medium. ### Summary\n\ngo.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-[phone].\n\nWhile the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "cve:GHSA-rfgr-cjwv-66j6",
+      "source": "cve",
+      "title": "CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "ts": 1797369418.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "semver",
+      "summary": "Severity: medium. ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.\n\n### Impact\n\nThe impact is den",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-15"
+    },
+    {
       "uid": "cve:GHSA-m4jg-6w3q-gm86",
       "source": "cve",
       "title": "GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
@@ -526,58 +583,62 @@
       "date": "2026-12-11"
     },
     {
-      "uid": "cve:GHSA-8fq9-3c25-x53p",
-      "source": "cve",
-      "title": "GHSA-8fq9-3c25-x53p: d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
-      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
-      "ts": 1797030055.0,
-      "points": 1800,
+      "uid": "rss:2f7a862604c650",
+      "source": "rss",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "ts": 1797405249.0,
+      "points": 0,
       "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #539, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nAuthorizationService.validatePayload writes the validation rules it builds back into the permission object of the request's accountability. Every item of a batch write reuses that object, so item k",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
+        "ai",
         "dev"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-16"
     },
     {
-      "uid": "cve:GHSA-8882-8vh7-g5jc",
-      "source": "cve",
-      "title": "GHSA-8882-8vh7-g5jc: d9: Public registration sends the verification email to the submitted address instead of the matched account",
-      "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
-      "ts": 1797030024.0,
-      "points": 1800,
+      "uid": "rss:9fdf0b49afbd52",
+      "source": "rss",
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "ts": 1797402392.0,
+      "points": 0,
       "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Port of upstream [GHSA-8xp8-xrh2-88vr](https://github.com/directus/directus/security/advisories/GHSA-8xp8-xrh2-88vr). The same vulnerability affects d9's public registration (#375). Fixed in d9 by #533, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n## Summary\n\nPublic registrati",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
         "ai",
         "dev",
-        "security"
+        "security",
+        "hardware"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-16"
     },
     {
-      "uid": "cve:GHSA-x9gr-mm2r-m58r",
-      "source": "cve",
-      "title": "GHSA-x9gr-mm2r-m58r: d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
-      "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
-      "ts": 1797028607.0,
-      "points": 1800,
+      "uid": "rss:fd9215367de7d4",
+      "source": "rss",
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "ts": 1797400008.0,
+      "points": 0,
       "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #535, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\n`POST /users/invite` re-sends the invitation of a user who is already invited with the same role without any permission check, and without checking `invite_url` against `USER_INVITE_URL_ALLOW_LIST`.",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
-        "ai",
-        "dev"
+        "dev",
+        "science",
+        "security",
+        "hardware"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-16"
     },
     {
       "uid": "rss:d6b9fd5629179d",
@@ -720,7 +781,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "security"
@@ -805,7 +866,7 @@
     {
       "uid": "rss:ea47b0171256fd",
       "source": "rss",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
       "ts": 1797254168.0,
       "points": 0,
@@ -946,7 +1007,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai"
       ],
@@ -1082,62 +1143,6 @@
         "ai",
         "dev",
         "biz"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "rss:4bb1a02e97ef75",
-      "source": "rss",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "ts": 1796990403.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "rss:1a08c96ab8fb98",
-      "source": "rss",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "ts": 1796980777.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-11"
-    },
-    {
-      "uid": "rss:d92767bd8d171a",
-      "source": "rss",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "ts": 1796976801.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "hardware"
       ],
       "date": "2026-12-11"
     }
