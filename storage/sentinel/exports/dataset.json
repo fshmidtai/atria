@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:08:50+00:00",
+  "generated_at": "2026-12-17T05:58:38+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 149,
+    "items": 150,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 29,
+      "github": 30,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
+      "github_sec": 30,
       "hackersnews": 30,
-      "github_sec": 29,
-      "krebs": 10,
-      "schneier": 10
+      "schneier": 10,
+      "krebs": 10
     },
     "by_topic": {
       "security": 103,
-      "ai": 77,
-      "dev": 75,
-      "hardware": 30,
-      "crypto": 21,
-      "science": 11,
+      "ai": 76,
+      "dev": 73,
+      "hardware": 29,
+      "crypto": 19,
+      "science": 10,
       "biz": 6
     },
     "top_domains": [
       [
         "github.com",
-        61
+        62
       ],
       [
         "thehackernews.com",
@@ -172,6 +172,26 @@
         "security"
       ],
       "date": "2025-03-24"
+    },
+    {
+      "uid": "cve:GHSA-qc22-rmgc-vg94",
+      "source": "cve",
+      "title": "CVE-2026-133968: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+      "ts": 1797457675.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "monailabel",
+      "summary": "Severity: critical. Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622\n\nSolved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository. \n### Impact\n\nThe `PUT /datastore/image` endpoint accep",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-16"
     },
     {
       "uid": "cve:GHSA-p4f5-76q4-ffq7",
@@ -395,25 +415,6 @@
       "date": "2026-12-16"
     },
     {
-      "uid": "cve:GHSA-9q2g-22gh-hmgg",
-      "source": "cve",
-      "title": "CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution",
-      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-      "ts": 1797369156.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "coder.coder-remote",
-      "summary": "Severity: high. ### Impact\n\nThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`, which the extensi",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
       "uid": "hn:50172041",
       "source": "hn",
       "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
@@ -429,6 +430,25 @@
         "security"
       ],
       "date": "2026-10-20"
+    },
+    {
+      "uid": "cve:GHSA-9q2g-22gh-hmgg",
+      "source": "cve",
+      "title": "CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution",
+      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
+      "ts": 1797369156.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "coder.coder-remote",
+      "summary": "Severity: high. ### Impact\n\nThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`, which the extensi",
+      "recipe": "gh_advisories",
+      "buzz": 3530,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "cve:GHSA-c59h-fq4p-r36r",
@@ -982,43 +1002,6 @@
       "date": "2026-12-16"
     },
     {
-      "uid": "cve:GHSA-6jjj-57g2-ph6c",
-      "source": "cve",
-      "title": "GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
-      "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c",
-      "ts": 1797373684.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "go.qbee.io/transport",
-      "summary": "Severity: medium. ### Summary\n\ngo.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-[phone].\n\nWhile the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-rfgr-cjwv-66j6",
-      "source": "cve",
-      "title": "CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-      "ts": 1797369418.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "semver",
-      "summary": "Severity: medium. ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.\n\n### Impact\n\nThe impact is den",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-15"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1059,11 +1042,11 @@
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "ts": 1796734635.0,
       "points": 802,
-      "comments": 350,
+      "comments": 351,
       "author": "Arqu",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 1852,
+      "buzz": 1855,
       "topics": [
         "security"
       ],
@@ -1085,6 +1068,43 @@
         "security"
       ],
       "date": "2016-12-15"
+    },
+    {
+      "uid": "cve:GHSA-6jjj-57g2-ph6c",
+      "source": "cve",
+      "title": "GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
+      "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c",
+      "ts": 1797373684.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "go.qbee.io/transport",
+      "summary": "Severity: medium. ### Summary\n\ngo.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-[phone].\n\nWhile the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "cve:GHSA-rfgr-cjwv-66j6",
+      "source": "cve",
+      "title": "CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
+      "ts": 1797369418.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "semver",
+      "summary": "Severity: medium. ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.\n\n### Impact\n\nThe impact is den",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "cve:GHSA-m4jg-6w3q-gm86",
@@ -1192,23 +1212,6 @@
         "dev"
       ],
       "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-j4r8-p2w5-vqg7",
-      "source": "cve",
-      "title": "GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
-      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
-      "ts": 1797033465.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #534, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nAn authenticated user with update (or delete) permission on any collection can filter \"by query\" on fields and rows they have no read permission for. The key-resolution read runs without the caller'",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-11"
     },
     {
       "uid": "hn:25843874",
@@ -1403,12 +1406,12 @@
       "title": "Seren0721/Biaz",
       "url": "https://github.com/Seren0721/Biaz",
       "ts": 1796378603.0,
-      "points": 296,
+      "points": 299,
       "comments": 91,
       "author": "Seren0721",
       "summary": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台",
       "recipe": "github_sec",
-      "buzz": 569,
+      "buzz": 572,
       "topics": [
         "ai",
         "dev"
@@ -1460,101 +1463,46 @@
       "title": "Falknat/VoxAuth",
       "url": "https://github.com/Falknat/VoxAuth",
       "ts": 1796952397.0,
-      "points": 207,
+      "points": 210,
       "comments": 5,
       "author": "Falknat",
       "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
       "recipe": "github_sec",
-      "buzz": 232,
+      "buzz": 235,
       "topics": [],
       "date": "2026-12-11"
     },
     {
-      "uid": "gh:therandomsecurityguy/aperture",
+      "uid": "gh:dedimendoza/nsa-ghidra",
       "source": "github",
-      "title": "therandomsecurityguy/aperture",
-      "url": "https://github.com/therandomsecurityguy/aperture",
-      "ts": 1796323217.0,
-      "points": 184,
-      "comments": 14,
-      "author": "therandomsecurityguy",
-      "summary": "See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.",
-      "recipe": "github_sec",
-      "buzz": 226,
-      "topics": [
-        "ai",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-03"
-    },
-    {
-      "uid": "gh:Ramewr3698/autodesk-flowdesign-2024",
-      "source": "github",
-      "title": "Ramewr3698/autodesk-flowdesign-2024",
-      "url": "https://github.com/Ramewr3698/autodesk-flowdesign-2024",
-      "ts": 1797208607.0,
-      "points": 148,
+      "title": "dedimendoza/nsa-ghidra",
+      "url": "https://github.com/dedimendoza/nsa-ghidra",
+      "ts": 1797136683.0,
+      "points": 176,
       "comments": 0,
-      "author": "Ramewr3698",
-      "summary": "Autodesk Flowdesign 2024 is Autodesk's virtual wind tunnel for Windows, letting designers run aerodynamic simulations and surface pressure visualizations on early concepts.",
+      "author": "dedimendoza",
+      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
       "recipe": "github_sec",
-      "buzz": 178,
-      "topics": [],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "gh:coretechnew7/royal-ts",
-      "source": "github",
-      "title": "coretechnew7/royal-ts",
-      "url": "https://github.com/coretechnew7/royal-ts",
-      "ts": 1797138130.0,
-      "points": 159,
-      "comments": 0,
-      "author": "coretechnew7",
-      "summary": "Manages remote desktop connections, credentials and server sessions from a single Windows workspace in Royal TS",
-      "recipe": "github_sec",
-      "buzz": 169,
+      "buzz": 186,
       "topics": [
-        "science",
         "hardware"
       ],
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:Jiangtanvi1993/devolutions-remote-desktop-manager",
+      "uid": "gh:Hillblackide95/the-pixel-farm-pftrack",
       "source": "github",
-      "title": "Jiangtanvi1993/devolutions-remote-desktop-manager",
-      "url": "https://github.com/Jiangtanvi1993/devolutions-remote-desktop-manager",
-      "ts": 1797134877.0,
-      "points": 157,
+      "title": "Hillblackide95/the-pixel-farm-pftrack",
+      "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
+      "ts": 1797136178.0,
+      "points": 175,
       "comments": 0,
-      "author": "Jiangtanvi1993",
-      "summary": "Devolutions Remote Desktop Manager is a Windows tool that centralizes remote connections, credentials, and sessions into one secured vault for IT teams.",
+      "author": "Hillblackide95",
+      "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
       "recipe": "github_sec",
-      "buzz": 167,
+      "buzz": 185,
       "topics": [
         "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Eugenehenderson751/radare2",
-      "source": "github",
-      "title": "Eugenehenderson751/radare2",
-      "url": "https://github.com/Eugenehenderson751/radare2",
-      "ts": 1797130955.0,
-      "points": 156,
-      "comments": 0,
-      "author": "Eugenehenderson751",
-      "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
-      "recipe": "github_sec",
-      "buzz": 166,
-      "topics": [
-        "dev",
-        "science",
-        "security"
       ],
       "date": "2026-12-13"
     },
@@ -1564,68 +1512,48 @@
       "title": "bearhawk2006/mikrotik-winbox",
       "url": "https://github.com/bearhawk2006/mikrotik-winbox",
       "ts": 1797188104.0,
-      "points": 155,
+      "points": 173,
       "comments": 0,
       "author": "bearhawk2006",
       "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
       "recipe": "github_sec",
-      "buzz": 165,
+      "buzz": 183,
       "topics": [
         "dev"
       ],
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:firehillsnow/strongdm",
+      "uid": "gh:Hidayat-claudia/teleport",
       "source": "github",
-      "title": "firehillsnow/strongdm",
-      "url": "https://github.com/firehillsnow/strongdm",
-      "ts": 1797171089.0,
-      "points": 155,
+      "title": "Hidayat-claudia/teleport",
+      "url": "https://github.com/Hidayat-claudia/teleport",
+      "ts": 1797138207.0,
+      "points": 173,
       "comments": 0,
-      "author": "firehillsnow",
-      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
+      "author": "Hidayat-claudia",
+      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
       "recipe": "github_sec",
-      "buzz": 165,
+      "buzz": 183,
       "topics": [
-        "dev",
         "hardware"
       ],
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:highnodenet/angr",
+      "uid": "gh:Bit-group61/global-mapper",
       "source": "github",
-      "title": "highnodenet/angr",
-      "url": "https://github.com/highnodenet/angr",
-      "ts": 1797130386.0,
-      "points": 153,
+      "title": "Bit-group61/global-mapper",
+      "url": "https://github.com/Bit-group61/global-mapper",
+      "ts": 1797173253.0,
+      "points": 173,
       "comments": 0,
-      "author": "highnodenet",
-      "summary": "Angr provides a binary analysis platform from the angr project for reverse engineers, combining symbolic execution with a CFG recovery engine and running on Windows for malware and vulnerability research.",
+      "author": "Bit-group61",
+      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
       "recipe": "github_sec",
-      "buzz": 163,
+      "buzz": 183,
       "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:castillojie155/securecrt",
-      "source": "github",
-      "title": "castillojie155/securecrt",
-      "url": "https://github.com/castillojie155/securecrt",
-      "ts": 1797175574.0,
-      "points": 152,
-      "comments": 0,
-      "author": "castillojie155",
-      "summary": "SecureCRT is a terminal emulator that connects to remote servers over SSH and Telnet and manages saved sessions and credentials.",
-      "recipe": "github_sec",
-      "buzz": 162,
-      "topics": [
-        "dev",
-        "hardware"
+        "ai"
       ],
       "date": "2026-12-13"
     },
@@ -1635,15 +1563,133 @@
       "title": "cache-cli-api/mitmproxy",
       "url": "https://github.com/cache-cli-api/mitmproxy",
       "ts": 1797173853.0,
-      "points": 150,
+      "points": 172,
       "comments": 0,
       "author": "cache-cli-api",
       "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
       "recipe": "github_sec",
-      "buzz": 160,
+      "buzz": 182,
       "topics": [
         "dev"
       ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:antonaraujo28/gap",
+      "source": "github",
+      "title": "antonaraujo28/gap",
+      "url": "https://github.com/antonaraujo28/gap",
+      "ts": 1797173627.0,
+      "points": 172,
+      "comments": 0,
+      "author": "antonaraujo28",
+      "summary": "For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and why.",
+      "recipe": "github_sec",
+      "buzz": 182,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:craftkernelsouth/hopper-disassembler",
+      "source": "github",
+      "title": "craftkernelsouth/hopper-disassembler",
+      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+      "ts": 1797170498.0,
+      "points": 171,
+      "comments": 0,
+      "author": "craftkernelsouth",
+      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
+      "recipe": "github_sec",
+      "buzz": 181,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:commitweb63/rizin-cutter",
+      "source": "github",
+      "title": "commitweb63/rizin-cutter",
+      "url": "https://github.com/commitweb63/rizin-cutter",
+      "ts": 1797133090.0,
+      "points": 169,
+      "comments": 0,
+      "author": "commitweb63",
+      "summary": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
+      "recipe": "github_sec",
+      "buzz": 179,
+      "topics": [],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Eugenehenderson751/radare2",
+      "source": "github",
+      "title": "Eugenehenderson751/radare2",
+      "url": "https://github.com/Eugenehenderson751/radare2",
+      "ts": 1797130955.0,
+      "points": 169,
+      "comments": 0,
+      "author": "Eugenehenderson751",
+      "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
+      "recipe": "github_sec",
+      "buzz": 179,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:franciscoonline6/hashicorp-vault",
+      "source": "github",
+      "title": "franciscoonline6/hashicorp-vault",
+      "url": "https://github.com/franciscoonline6/hashicorp-vault",
+      "ts": 1797134623.0,
+      "points": 168,
+      "comments": 0,
+      "author": "franciscoonline6",
+      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
+      "recipe": "github_sec",
+      "buzz": 178,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:firehillsnow/strongdm",
+      "source": "github",
+      "title": "firehillsnow/strongdm",
+      "url": "https://github.com/firehillsnow/strongdm",
+      "ts": 1797171089.0,
+      "points": 168,
+      "comments": 0,
+      "author": "firehillsnow",
+      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
+      "recipe": "github_sec",
+      "buzz": 178,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:chli04/capstone",
+      "source": "github",
+      "title": "chli04/capstone",
+      "url": "https://github.com/chli04/capstone",
+      "ts": 1797127346.0,
+      "points": 167,
+      "comments": 0,
+      "author": "chli04",
+      "summary": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
+      "recipe": "github_sec",
+      "buzz": 177,
+      "topics": [],
       "date": "2026-12-13"
     },
     {
@@ -1671,36 +1717,17 @@
       "url": "https://github.com/AIFansX/Antigravity-Chrome",
       "ts": 1796725232.0,
       "points": 136,
-      "comments": 2,
+      "comments": 3,
       "author": "AIFansX",
       "summary": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
       "recipe": "github_sec",
-      "buzz": 142,
+      "buzz": 145,
       "topics": [
         "ai",
         "dev",
         "crypto"
       ],
       "date": "2026-12-08"
-    },
-    {
-      "uid": "gh:loophalt/hukix",
-      "source": "github",
-      "title": "loophalt/hukix",
-      "url": "https://github.com/loophalt/hukix",
-      "ts": 1796388911.0,
-      "points": 25,
-      "comments": 38,
-      "author": "loophalt",
-      "summary": "Hukix — a terminal coding agent that builds complete, SEO-ready websites and apps from one prompt, with the Loophalt security scanner built in",
-      "recipe": "github_sec",
-      "buzz": 139,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-04"
     },
     {
       "uid": "gh:reoreprorol1979/raidbell",
@@ -1730,30 +1757,11 @@
       "author": "JohnnyMarandy",
       "summary": "FuckCaptcha Bypass Methods lets you identify CAPTCHA families and compare documented approaches.",
       "recipe": "github_sec",
-      "buzz": 118,
+      "buzz": 108,
       "topics": [
         "dev"
       ],
       "date": "2026-12-09"
-    },
-    {
-      "uid": "gh:sujalmallick/pqc-migration-skill",
-      "source": "github",
-      "title": "sujalmallick/pqc-migration-skill",
-      "url": "https://github.com/sujalmallick/pqc-migration-skill",
-      "ts": 1796567564.0,
-      "points": 26,
-      "comments": 26,
-      "author": "sujalmallick",
-      "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
-      "recipe": "github_sec",
-      "buzz": 104,
-      "topics": [
-        "ai",
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-06"
     },
     {
       "uid": "gh:mosyahi/mydevice",
@@ -1761,36 +1769,18 @@
       "title": "mosyahi/mydevice",
       "url": "https://github.com/mosyahi/mydevice",
       "ts": 1796501981.0,
-      "points": 77,
+      "points": 78,
       "comments": 5,
       "author": "mosyahi",
       "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
       "recipe": "github_sec",
-      "buzz": 92,
+      "buzz": 93,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
       "date": "2026-12-05"
-    },
-    {
-      "uid": "rss:5158dc35015154",
-      "source": "rss",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "ts": 1797390029.0,
-      "points": 0,
-      "comments": 0,
-      "author": "BrianKrebs",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
-      "recipe": "krebs",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-16"
     },
     {
       "uid": "rss:6d1f8f15a19ef3",
@@ -2020,26 +2010,6 @@
       "date": "2026-12-16"
     },
     {
-      "uid": "rss:fd9215367de7d4",
-      "source": "rss",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "ts": 1797400008.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-16"
-    },
-    {
       "uid": "gh:dkssudgo112/dynamic-immunity",
       "source": "github",
       "title": "dkssudgo112/dynamic-immunity",
@@ -2058,37 +2028,17 @@
       "date": "2026-12-11"
     },
     {
-      "uid": "gh:Hazrat-Ali9/API-Security-JWT",
-      "source": "github",
-      "title": "Hazrat-Ali9/API-Security-JWT",
-      "url": "https://github.com/Hazrat-Ali9/API-Security-JWT",
-      "ts": 1796880890.0,
-      "points": 57,
-      "comments": 0,
-      "author": "Hazrat-Ali9",
-      "summary": "👔 API 🦺 Security 🎩 JWT 📒 is 📓 a 📚 software 📙 engineering 📘 knowledge 📗 hub 📖 focused 📕on 📔 securing 💣 modern 🧰 APIs 🎧 through 👗 authentication 🩳 authorization 👛 token 📺 management 🎸 identity 🪖 verification 🪣 and 🧺 application 🧯 security 🔐 engineering 🛍",
-      "recipe": "github_sec",
-      "buzz": 67,
-      "topics": [
-        "dev",
-        "crypto",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-10"
-    },
-    {
       "uid": "gh:midudev/brechas.es",
       "source": "github",
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 24,
-      "comments": 4,
+      "points": 27,
+      "comments": 5,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 66,
+      "buzz": 72,
       "topics": [
         "dev"
       ],
@@ -2150,6 +2100,26 @@
       "date": "2026-12-08"
     },
     {
+      "uid": "gh:Hazrat-Ali9/API-Security-JWT",
+      "source": "github",
+      "title": "Hazrat-Ali9/API-Security-JWT",
+      "url": "https://github.com/Hazrat-Ali9/API-Security-JWT",
+      "ts": 1796880890.0,
+      "points": 57,
+      "comments": 0,
+      "author": "Hazrat-Ali9",
+      "summary": "👔 API 🦺 Security 🎩 JWT 📒 is 📓 a 📚 software 📙 engineering 📘 knowledge 📗 hub 📖 focused 📕on 📔 securing 💣 modern 🧰 APIs 🎧 through 👗 authentication 🩳 authorization 👛 token 📺 management 🎸 identity 🪖 verification 🪣 and 🧺 application 🧯 security 🔐 engineering 🛍",
+      "recipe": "github_sec",
+      "buzz": 57,
+      "topics": [
+        "dev",
+        "crypto",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-10"
+    },
+    {
       "uid": "gh:Fanqi89/dsh-safe-anything",
       "source": "github",
       "title": "Fanqi89/dsh-safe-anything",
@@ -2166,6 +2136,24 @@
         "security"
       ],
       "date": "2026-12-05"
+    },
+    {
+      "uid": "rss:5158dc35015154",
+      "source": "rss",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "ts": 1797390029.0,
+      "points": 0,
+      "comments": 0,
+      "author": "BrianKrebs",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
+      "recipe": "krebs",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-16"
     },
     {
       "uid": "rss:d70fed7982e2f3",
@@ -2219,6 +2207,26 @@
         "ai"
       ],
       "date": "2026-12-14"
+    },
+    {
+      "uid": "rss:fd9215367de7d4",
+      "source": "rss",
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "ts": 1797400008.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "dev",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-16"
     },
     {
       "uid": "rss:d6b9fd5629179d",

@@ -1,6 +1,7 @@
 uid,source,title,url,buzz,points,comments,author,date,topics
 hn:37392676,hn,Ask HN: I’m an FCC Commissioner proposing regulation of IoT security updates,https://news.ycombinator.com/item?id=37392676,6162,3387,925,SimingtonFCC,2023-09-05,dev|security
 hn:43462783,hn,U.S. national-security leaders included me in a group chat,https://www.theatlantic.com/politics/archive/2025/03/trump-administration-accidentally-texted-me-its-war-plans/682151/,6156,2283,1291,_tk_,2025-03-24,security
+cve:GHSA-qc22-rmgc-vg94,cve,CVE-2026-133968: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write,https://github.com/advisories/GHSA-qc22-rmgc-vg94,6080,6000,0,monailabel,2026-12-16,ai|dev|science|security
 cve:GHSA-p4f5-76q4-ffq7,cve,CVE-2026-140097: Vite: Network-exposed development server permits remote code execution,https://github.com/advisories/GHSA-p4f5-76q4-ffq7,6080,6000,0,vite,2026-12-16,dev|security|hardware
 cve:GHSA-v5f6-vr9p-5pr6,cve,GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in,https://github.com/advisories/GHSA-v5f6-vr9p-5pr6,6030,6000,0,@convex-dev/auth,2026-12-14,dev|hardware
 cve:GHSA-8294-qrgq-r2pw,cve,GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit,https://github.com/advisories/GHSA-8294-qrgq-r2pw,6030,6000,0,@convex-dev/auth,2026-12-14,ai|dev
@@ -13,8 +14,8 @@ hn:30051054,hn,Ask HN: Gmail account security,https://news.ycombinator.com/item?
 hn:25729088,hn,"70TB of Parler users’ messages, videos, and posts leaked by security researchers",https://cybernews.com/news/70tb-of-parler-users-messages-videos-and-posts-leaked-by-security-researchers/,3745,892,951,joiguru,2021-01-11,dev|security
 cve:GHSA-v267-gpq6-pvhv,cve,CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service,https://github.com/advisories/GHSA-v267-gpq6-pvhv,3580,3500,0,vllm,2026-12-16,ai|dev|security|hardware
 cve:GHSA-jrxx-w2m8-5hf5,cve,CVE-2026-69209: http4s: Unbounded WebSocket message buffering enables denial of service,https://github.com/advisories/GHSA-jrxx-w2m8-5hf5,3580,3500,0,org.http4s:http4s-ember-core_2.12,2026-12-16,ai|security|hardware
-cve:GHSA-9q2g-22gh-hmgg,cve,CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution,https://github.com/advisories/GHSA-9q2g-22gh-hmgg,3580,3500,0,coder.coder-remote,2026-12-15,dev|science|security
 hn:50172041,hn,"Security advisory: Critical remote code execution vulnerabilities, update now",https://www.php.net/archive/2026.php#2026-10-21-5,3538,1561,659,xd,2026-10-20,security
+cve:GHSA-9q2g-22gh-hmgg,cve,CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution,https://github.com/advisories/GHSA-9q2g-22gh-hmgg,3530,3500,0,coder.coder-remote,2026-12-15,dev|science|security
 cve:GHSA-c59h-fq4p-r36r,cve,CVE-2026-56810: Mint HTTP/1 chunked response decoder allows unbounded memory consumption,https://github.com/advisories/GHSA-c59h-fq4p-r36r,3530,3500,0,mint,2026-12-15,ai|dev|security
 cve:GHSA-vp5h-xh25-44wf,cve,GHSA-vp5h-xh25-44wf: MPP EVM payment proofs can be replayed across challenges,https://github.com/advisories/GHSA-vp5h-xh25-44wf,3530,3500,0,mpp,2026-12-15,ai|crypto
 cve:GHSA-3jf7-33vc-hgf4,cve,GHSA-3jf7-33vc-hgf4: network-ai: APSAdapter fail-open signature verification enables privilege escalation,https://github.com/advisories/GHSA-3jf7-33vc-hgf4,3530,3500,0,network-ai,2026-12-15,ai|dev|crypto
@@ -46,19 +47,18 @@ hn:50182987,hn,"Today's PHP security release, and how we're strengthening securi
 hn:17592422,hn,Google: Security Keys Neutralized Employee Phishing,https://krebsonsecurity.com/2018/07/google-security-keys-neutered-employee-phishing/,2002,775,409,sohkamyung,2018-07-23,security
 hn:24636166,hn,Apple’s T2 security chip jailbreak,https://reportcybercrime.com/hackers-jailbreak-apples-t2-security-chip-powered-by-bridgeos/,1881,741,380,Yeri,2020-09-30,ai|security|hardware
 cve:GHSA-984c-w4rc-mv87,cve,CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption,https://github.com/advisories/GHSA-984c-w4rc-mv87,1880,1800,0,vllm,2026-12-16,ai|dev|crypto|security
-cve:GHSA-6jjj-57g2-ph6c,cve,GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction,https://github.com/advisories/GHSA-6jjj-57g2-ph6c,1880,1800,0,go.qbee.io/transport,2026-12-15,ai|security
-cve:GHSA-rfgr-cjwv-66j6,cve,CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing,https://github.com/advisories/GHSA-rfgr-cjwv-66j6,1880,1800,0,semver,2026-12-15,ai|security|hardware
 hn:48166459,hn,Mozilla to UK regulators: VPNs are essential privacy and security tools,https://blog.mozilla.org/netpolicy/2026/05/15/mozilla-to-uk-regulators-vpns-are-essential-privacy-and-security-tools-and-should-not-be-undermined/,1876,808,356,WithinReason,2026-05-17,security
 hn:6944118,hn,Secret contract tied NSA and security industry pioneer,http://www.reuters.com/article/2013/12/20/us-usa-security-rsa-idUSBRE9BJ1C220131220,1859,899,320,bbatsell,2013-12-20,security
-hn:50807594,hn,Security Update Regarding HashiCorp CI Systems,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844,1852,802,350,Arqu,2026-12-08,security
+hn:50807594,hn,Security Update Regarding HashiCorp CI Systems,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844,1855,802,351,Arqu,2026-12-08,security
 hn:13182120,hn,Yahoo installed a backdoor for the NSA behind the back of the security team,https://diracdeltas.github.io/blog/surveillance/,1849,1009,280,xenophonf,2016-12-15,security
+cve:GHSA-6jjj-57g2-ph6c,cve,GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction,https://github.com/advisories/GHSA-6jjj-57g2-ph6c,1830,1800,0,go.qbee.io/transport,2026-12-15,ai|security
+cve:GHSA-rfgr-cjwv-66j6,cve,CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing,https://github.com/advisories/GHSA-rfgr-cjwv-66j6,1830,1800,0,semver,2026-12-15,ai|security|hardware
 cve:GHSA-m4jg-6w3q-gm86,cve,GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication,https://github.com/advisories/GHSA-m4jg-6w3q-gm86,1830,1800,0,network-ai,2026-12-15,ai
 cve:GHSA-9mw5-7p28-rvv4,cve,GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions,https://github.com/advisories/GHSA-9mw5-7p28-rvv4,1830,1800,0,convex,2026-12-14,dev
 cve:GHSA-gmj2-gq3j-vqmj,cve,GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection,https://github.com/advisories/GHSA-gmj2-gq3j-vqmj,1810,1800,0,github.com/sparkle-project/Sparkle,2026-12-12,ai|security
 cve:GHSA-wpxp-gqx6-4p5w,cve,GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls,https://github.com/advisories/GHSA-wpxp-gqx6-4p5w,1810,1800,0,convex-helpers,2026-12-12,dev|security|hardware
 cve:GHSA-jfx5-jp5x-pm67,cve,CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability,https://github.com/advisories/GHSA-jfx5-jp5x-pm67,1810,1800,0,dotnet-debug,2026-12-12,dev|security
 cve:GHSA-mf59-3w52-vvfv,cve,GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render),https://github.com/advisories/GHSA-mf59-3w52-vvfv,1810,1800,0,@wbce-d9/api,2026-12-12,ai|dev
-cve:GHSA-j4r8-p2w5-vqg7,cve,GHSA-j4r8-p2w5-vqg7: d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle),https://github.com/advisories/GHSA-j4r8-p2w5-vqg7,1810,1800,0,@wbce-d9/api,2026-12-11,dev
 hn:25843874,hn,Kids find a security flaw in Linux Mint by mashing keys,https://github.com/linuxmint/cinnamon-screensaver/issues/354,1765,778,329,subins2000,2021-01-20,security
 hn:12071098,hn,Pokemon Go is a huge security risk,http://adamreeve.tumblr.com/post/147120922009/pokemon-go-is-a-huge-security-risk,1533,780,251,patchoulol,2016-07-11,security
 hn:21322517,hn,Equifax securities fraud class action [pdf],http://securities.stanford.edu/filings-documents/1063/EI00_15/2019128_r01x_17CV03463.pdf,1414,757,219,bookofjoe,2019-10-22,
@@ -70,28 +70,28 @@ hn:21766137,hn,ACLU sues Homeland Security over 'stingray' cell phone surveillan
 hn:639976,hn,How I Hacked Hacker News (with arc security advisory),https://news.ycombinator.com/item?id=639976,1162,928,78,dfranke,2009-06-03,ai|dev|security|hardware
 hn:12140477,hn,A practical security guide for web developers,https://github.com/FallibleInc/security-guide-for-developers,1098,894,68,zianwar,2016-07-21,dev|security
 gh:AvalancheTurkey/Claude-BugHunter-Lite,github,AvalancheTurkey/Claude-BugHunter-Lite,https://github.com/AvalancheTurkey/Claude-BugHunter-Lite,654,201,151,AvalancheTurkey,2026-12-04,
-gh:Seren0721/Biaz,github,Seren0721/Biaz,https://github.com/Seren0721/Biaz,569,296,91,Seren0721,2026-12-04,ai|dev
+gh:Seren0721/Biaz,github,Seren0721/Biaz,https://github.com/Seren0721/Biaz,572,299,91,Seren0721,2026-12-04,ai|dev
 gh:DrCintas/quantum-safe,github,DrCintas/quantum-safe,https://github.com/DrCintas/quantum-safe,509,329,60,DrCintas,2026-12-05,ai|crypto|science
 gh:mogons/post-quantum-cryptography-rs,github,mogons/post-quantum-cryptography-rs,https://github.com/mogons/post-quantum-cryptography-rs,498,213,95,mogons,2026-12-05,dev|crypto|science|security
-gh:Falknat/VoxAuth,github,Falknat/VoxAuth,https://github.com/Falknat/VoxAuth,232,207,5,Falknat,2026-12-11,
-gh:therandomsecurityguy/aperture,github,therandomsecurityguy/aperture,https://github.com/therandomsecurityguy/aperture,226,184,14,therandomsecurityguy,2026-12-03,ai|crypto|security|hardware
-gh:Ramewr3698/autodesk-flowdesign-2024,github,Ramewr3698/autodesk-flowdesign-2024,https://github.com/Ramewr3698/autodesk-flowdesign-2024,178,148,0,Ramewr3698,2026-12-14,
-gh:coretechnew7/royal-ts,github,coretechnew7/royal-ts,https://github.com/coretechnew7/royal-ts,169,159,0,coretechnew7,2026-12-13,science|hardware
-gh:Jiangtanvi1993/devolutions-remote-desktop-manager,github,Jiangtanvi1993/devolutions-remote-desktop-manager,https://github.com/Jiangtanvi1993/devolutions-remote-desktop-manager,167,157,0,Jiangtanvi1993,2026-12-13,dev
-gh:Eugenehenderson751/radare2,github,Eugenehenderson751/radare2,https://github.com/Eugenehenderson751/radare2,166,156,0,Eugenehenderson751,2026-12-13,dev|science|security
-gh:bearhawk2006/mikrotik-winbox,github,bearhawk2006/mikrotik-winbox,https://github.com/bearhawk2006/mikrotik-winbox,165,155,0,bearhawk2006,2026-12-13,dev
-gh:firehillsnow/strongdm,github,firehillsnow/strongdm,https://github.com/firehillsnow/strongdm,165,155,0,firehillsnow,2026-12-13,dev|hardware
-gh:highnodenet/angr,github,highnodenet/angr,https://github.com/highnodenet/angr,163,153,0,highnodenet,2026-12-13,dev|security
-gh:castillojie155/securecrt,github,castillojie155/securecrt,https://github.com/castillojie155/securecrt,162,152,0,castillojie155,2026-12-13,dev|hardware
-gh:cache-cli-api/mitmproxy,github,cache-cli-api/mitmproxy,https://github.com/cache-cli-api/mitmproxy,160,150,0,cache-cli-api,2026-12-13,dev
+gh:Falknat/VoxAuth,github,Falknat/VoxAuth,https://github.com/Falknat/VoxAuth,235,210,5,Falknat,2026-12-11,
+gh:dedimendoza/nsa-ghidra,github,dedimendoza/nsa-ghidra,https://github.com/dedimendoza/nsa-ghidra,186,176,0,dedimendoza,2026-12-13,hardware
+gh:Hillblackide95/the-pixel-farm-pftrack,github,Hillblackide95/the-pixel-farm-pftrack,https://github.com/Hillblackide95/the-pixel-farm-pftrack,185,175,0,Hillblackide95,2026-12-13,dev
+gh:bearhawk2006/mikrotik-winbox,github,bearhawk2006/mikrotik-winbox,https://github.com/bearhawk2006/mikrotik-winbox,183,173,0,bearhawk2006,2026-12-13,dev
+gh:Hidayat-claudia/teleport,github,Hidayat-claudia/teleport,https://github.com/Hidayat-claudia/teleport,183,173,0,Hidayat-claudia,2026-12-13,hardware
+gh:Bit-group61/global-mapper,github,Bit-group61/global-mapper,https://github.com/Bit-group61/global-mapper,183,173,0,Bit-group61,2026-12-13,ai
+gh:cache-cli-api/mitmproxy,github,cache-cli-api/mitmproxy,https://github.com/cache-cli-api/mitmproxy,182,172,0,cache-cli-api,2026-12-13,dev
+gh:antonaraujo28/gap,github,antonaraujo28/gap,https://github.com/antonaraujo28/gap,182,172,0,antonaraujo28,2026-12-13,dev
+gh:craftkernelsouth/hopper-disassembler,github,craftkernelsouth/hopper-disassembler,https://github.com/craftkernelsouth/hopper-disassembler,181,171,0,craftkernelsouth,2026-12-13,security
+gh:commitweb63/rizin-cutter,github,commitweb63/rizin-cutter,https://github.com/commitweb63/rizin-cutter,179,169,0,commitweb63,2026-12-13,
+gh:Eugenehenderson751/radare2,github,Eugenehenderson751/radare2,https://github.com/Eugenehenderson751/radare2,179,169,0,Eugenehenderson751,2026-12-13,dev|science|security
+gh:franciscoonline6/hashicorp-vault,github,franciscoonline6/hashicorp-vault,https://github.com/franciscoonline6/hashicorp-vault,178,168,0,franciscoonline6,2026-12-13,security
+gh:firehillsnow/strongdm,github,firehillsnow/strongdm,https://github.com/firehillsnow/strongdm,178,168,0,firehillsnow,2026-12-13,dev|hardware
+gh:chli04/capstone,github,chli04/capstone,https://github.com/chli04/capstone,177,167,0,chli04,2026-12-13,
 gh:sahenjp/mekiki,github,sahenjp/mekiki,https://github.com/sahenjp/mekiki,160,145,5,sahenjp,2026-12-04,ai|hardware
-gh:AIFansX/Antigravity-Chrome,github,AIFansX/Antigravity-Chrome,https://github.com/AIFansX/Antigravity-Chrome,142,136,2,AIFansX,2026-12-08,ai|dev|crypto
-gh:loophalt/hukix,github,loophalt/hukix,https://github.com/loophalt/hukix,139,25,38,loophalt,2026-12-04,ai|dev|security
+gh:AIFansX/Antigravity-Chrome,github,AIFansX/Antigravity-Chrome,https://github.com/AIFansX/Antigravity-Chrome,145,136,3,AIFansX,2026-12-08,ai|dev|crypto
 gh:reoreprorol1979/raidbell,github,reoreprorol1979/raidbell,https://github.com/reoreprorol1979/raidbell,118,112,2,reoreprorol1979,2026-12-07,ai
-gh:JohnnyMarandy/fuckcaptcha-bypass-methods,github,JohnnyMarandy/fuckcaptcha-bypass-methods,https://github.com/JohnnyMarandy/fuckcaptcha-bypass-methods,118,108,0,JohnnyMarandy,2026-12-09,dev
-gh:sujalmallick/pqc-migration-skill,github,sujalmallick/pqc-migration-skill,https://github.com/sujalmallick/pqc-migration-skill,104,26,26,sujalmallick,2026-12-06,ai|crypto|science
-gh:mosyahi/mydevice,github,mosyahi/mydevice,https://github.com/mosyahi/mydevice,92,77,5,mosyahi,2026-12-05,ai|dev|security
-rss:5158dc35015154,rss,AI Attack Tools are Making Margin Calls on Tech Debt,https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/,80,0,0,BrianKrebs,2026-12-16,ai|security
+gh:JohnnyMarandy/fuckcaptcha-bypass-methods,github,JohnnyMarandy/fuckcaptcha-bypass-methods,https://github.com/JohnnyMarandy/fuckcaptcha-bypass-methods,108,108,0,JohnnyMarandy,2026-12-09,dev
+gh:mosyahi/mydevice,github,mosyahi/mydevice,https://github.com/mosyahi/mydevice,93,78,5,mosyahi,2026-12-05,ai|dev|security
 rss:6d1f8f15a19ef3,rss,Hacking the Law,https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html,80,0,0,Bruce Schneier,2026-12-16,ai|science|security
 rss:12a18e46da8426,rss,New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions,https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html,80,0,0,info@thehackernews.com (The Hacker News),2026-12-16,ai|dev|security
 rss:b7cd9ba1914b9a,rss,Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls,https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html,80,0,0,info@thehackernews.com (The Hacker News),2026-12-16,ai|dev|security|hardware
@@ -104,17 +104,18 @@ rss:443ad682be0812,rss,GitLab Patches Critical ExifTool Flaw That Could Enable C
 rss:15a5c83e1089e9,rss,Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts,https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html,80,0,0,info@thehackernews.com (The Hacker News),2026-12-16,security
 rss:2f7a862604c650,rss,New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data,https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html,80,0,0,info@thehackernews.com (The Hacker News),2026-12-16,ai|dev
 rss:9fdf0b49afbd52,rss,24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login,https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html,80,0,0,info@thehackernews.com (The Hacker News),2026-12-16,ai|dev|security|hardware
-rss:fd9215367de7d4,rss,CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks,https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html,80,0,0,info@thehackernews.com (The Hacker News),2026-12-16,dev|science|security|hardware
 gh:dkssudgo112/dynamic-immunity,github,dkssudgo112/dynamic-immunity,https://github.com/dkssudgo112/dynamic-immunity,78,56,4,dkssudgo112,2026-12-11,ai|dev
-gh:Hazrat-Ali9/API-Security-JWT,github,Hazrat-Ali9/API-Security-JWT,https://github.com/Hazrat-Ali9/API-Security-JWT,67,57,0,Hazrat-Ali9,2026-12-10,dev|crypto|security|hardware
-gh:midudev/brechas.es,github,midudev/brechas.es,https://github.com/midudev/brechas.es,66,24,4,midudev,2026-12-15,dev
+gh:midudev/brechas.es,github,midudev/brechas.es,https://github.com/midudev/brechas.es,72,27,5,midudev,2026-12-15,dev
 gh:vulpi-apps/vulpi,github,vulpi-apps/vulpi,https://github.com/vulpi-apps/vulpi,61,45,2,vulpi-apps,2026-12-12,dev
 gh:Hazrat-Ali9/Software-Security,github,Hazrat-Ali9/Software-Security,https://github.com/Hazrat-Ali9/Software-Security,58,58,0,Hazrat-Ali9,2026-12-09,ai|security|hardware
 gh:Hazrat-Ali9/Database-Engineering-Security,github,Hazrat-Ali9/Database-Engineering-Security,https://github.com/Hazrat-Ali9/Database-Engineering-Security,58,58,0,Hazrat-Ali9,2026-12-08,ai|dev|security
+gh:Hazrat-Ali9/API-Security-JWT,github,Hazrat-Ali9/API-Security-JWT,https://github.com/Hazrat-Ali9/API-Security-JWT,57,57,0,Hazrat-Ali9,2026-12-10,dev|crypto|security|hardware
 gh:Fanqi89/dsh-safe-anything,github,Fanqi89/dsh-safe-anything,https://github.com/Fanqi89/dsh-safe-anything,43,37,2,Fanqi89,2026-12-05,ai|security
+rss:5158dc35015154,rss,AI Attack Tools are Making Margin Calls on Tech Debt,https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/,30,0,0,BrianKrebs,2026-12-16,ai|security
 rss:d70fed7982e2f3,rss,AI Recovers Typing from Audio,https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html,30,0,0,Bruce Schneier,2026-12-15,ai|dev|crypto
 rss:17f5bdd29f4b94,rss,Upcoming Speaking Engagements,https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html,30,0,0,B. Schneier,2026-12-14,ai
 rss:5c7de6d367cd72,rss,AI Solves J.O. Mauborgone’s 1915 Cipher,https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html,30,0,0,Bruce Schneier,2026-12-14,ai
+rss:fd9215367de7d4,rss,CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks,https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html,30,0,0,info@thehackernews.com (The Hacker News),2026-12-16,dev|science|security|hardware
 rss:d6b9fd5629179d,rss,Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs,https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html,30,0,0,info@thehackernews.com (The Hacker News),2026-12-15,ai|dev|security
 rss:b564f5d995d32c,rss,Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html,30,0,0,info@thehackernews.com (The Hacker News),2026-12-15,dev|crypto|science
 rss:8fcf02bfea2b5a,rss,Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses,https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html,30,0,0,info@thehackernews.com (The Hacker News),2026-12-15,ai|security
