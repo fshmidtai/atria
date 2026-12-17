@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:08:42+00:00",
+  "generated_at": "2026-12-17T20:36:27+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -20,10 +20,10 @@
     "by_topic": {
       "security": 45,
       "ai": 40,
-      "dev": 40,
-      "hardware": 15,
+      "dev": 39,
+      "hardware": 16,
       "crypto": 7,
-      "science": 5,
+      "science": 6,
       "biz": 1
     },
     "top_domains": [
@@ -69,7 +69,7 @@
       "author": "vite",
       "summary": "Severity: critical. ### Summary\n\nBy sending an HTTP request to the dev server, a arbitrary code execution was possible.\n\n### Impact\n\nOnly apps that match the following condition are affected:\n\n- explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/con",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "security",
@@ -88,7 +88,7 @@
       "author": "@convex-dev/auth",
       "summary": "Severity: critical. ### Summary\n\nIn `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.\n\nConvex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self-hosted and local de",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "dev",
         "hardware"
@@ -106,7 +106,7 @@
       "author": "@convex-dev/auth",
       "summary": "Severity: critical. ### Summary\n\n**Convex  strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.**\n\n`@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email of an account can gue",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "dev"
@@ -142,7 +142,7 @@
       "author": "vllm",
       "summary": "Severity: high. ## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -162,7 +162,7 @@
       "author": "org.http4s:http4s-ember-core_2.12",
       "summary": "Severity: high. Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory:\n\n- Defragmentation accumulates fragments into an unbounded accumulator.\n- The frame transcoder accepts any declared length up to `Int.MaxValue`\n\n## Impact\n\nUnauthenticated (post-handshake) r",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security",
@@ -293,7 +293,7 @@
       "author": "parse-nested-form-data",
       "summary": "Severity: high. ### Impact\n\nA single form field with a large array index in its name, such as `a[[phone]]`, blocks the JavaScript event loop while `parseFormData` runs. The time grows with the index: about 1.4 s for `a[[phone]]`, about 14 s for `a[[phone]]`, and minutes for `a[[phone]]`. The field name is a",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "security"
       ],
@@ -310,7 +310,7 @@
       "author": "convex",
       "summary": "Severity: high. ## Summary\n**Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.**\n\nBefore `convex@1.41.0`, the Convex CLI started every local deployment with the same hardcoded instance secret. Anyone could use it",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev"
@@ -328,7 +328,7 @@
       "author": "@convex-dev/auth",
       "summary": "Severity: high. ### Impact\nAn unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data.\n\n### Patches\nUpgrading to v0.0.96 closes the attack vector with no further changes required.\n\n### Workarounds\nIf unable to upgr",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev"
@@ -428,6 +428,42 @@
       "date": "2026-12-12"
     },
     {
+      "uid": "cve:GHSA-fr98-mjq9-7jmj",
+      "source": "cve",
+      "title": "GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix",
+      "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
+      "ts": 1797536726.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "wwbn/avideo",
+      "summary": "Severity: medium. ## Summary\nAVideo's encoder download-by-URL flow was hardened for SSRF (CVE-[phone] -> CVE-[phone]) by adding an\nunconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`).\nHowever, a fallback added in the same hardening retries the fetch **w",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "cve:GHSA-rhpm-4qpj-gpx6",
+      "source": "cve",
+      "title": "GHSA-rhpm-4qpj-gpx6: Graby: Stored cross-site scripting via ineffective HTML sanitization",
+      "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
+      "ts": 1797536295.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "j0k3r/graby",
+      "summary": "Severity: medium. ### Summary\n\n`Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' => 'style srcdoc'` (space-separated).\n\nhtmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the single, non-matchin",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "science"
+      ],
+      "date": "2026-12-17"
+    },
+    {
       "uid": "cve:GHSA-984c-w4rc-mv87",
       "source": "cve",
       "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
@@ -438,7 +474,7 @@
       "author": "vllm",
       "summary": "Severity: medium. ## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length chec",
       "recipe": "gh_advisories",
-      "buzz": 1880,
+      "buzz": 1830,
       "topics": [
         "ai",
         "dev",
@@ -512,7 +548,7 @@
       "author": "convex",
       "summary": "Severity: medium. ## Summary\n\n**Fix: upgrade to `convex@1.48.0` or later.**\n\nIn `convex` 1.32.0 through 1.47.x, the Convex CLI used the `backendVersion` field of a local deployment's `config.json` without validating it. Since 1.32.0, that file lives inside the project, at `.convex/local/default/config.json`. A crafte",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev"
       ],
@@ -556,45 +592,28 @@
       "date": "2026-12-12"
     },
     {
-      "uid": "cve:GHSA-jfx5-jp5x-pm67",
-      "source": "cve",
-      "title": "CVE-2026-118738: Microsoft Security Advisory CVE-2026-118738 | .NET Spoofing Vulnerability",
-      "url": "https://github.com/advisories/GHSA-jfx5-jp5x-pm67",
-      "ts": 1797034224.0,
-      "points": 1800,
+      "uid": "rss:b44598bad5f951",
+      "source": "rss",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "ts": 1797533747.0,
+      "points": 0,
       "comments": 0,
-      "author": "dotnet-debug",
-      "summary": "Severity: medium. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in the .NET diagnostics tools. This advisory also provides guidance on what developers can do to update their applications to remove this vulnerability.\n\nAn affected diagnostic tool on Wi",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-mf59-3w52-vvfv",
-      "source": "cve",
-      "title": "GHSA-mf59-3w52-vvfv: d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
-      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
-      "ts": 1797033613.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@wbce-d9/api",
-      "summary": "Severity: medium. > Fixed in d9 by #540, released in `@wbce-d9/api` 12.9.2, `@wbce-d9/directus9` 12.0.30.\n\n### Summary\n\nThe Mail Service's renderTemplate resolves a user-influenced template name with path.resolve/path.join and never checks the result stays inside the templates directory, so a ../ value or an absolute",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
         "ai",
-        "dev"
+        "security",
+        "hardware"
       ],
-      "date": "2026-12-12"
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:7d5ec1676312d6",
       "source": "rss",
-      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "ts": 1797519300.0,
       "points": 0,
@@ -730,7 +749,7 @@
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
       "recipe": "the_hacker_news",
       "buzz": 80,
       "topics": [
@@ -843,7 +862,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-[phone] and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -862,7 +881,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-[phone] (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -882,7 +901,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -902,7 +921,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "crypto",
@@ -921,7 +940,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -1130,24 +1149,6 @@
       "buzz": 30,
       "topics": [
         "crypto"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:045e673a631673",
-      "source": "rss",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "ts": 1797338100.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-[phone] (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-      "recipe": "the_hacker_news",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
       ],
       "date": "2026-12-15"
     }

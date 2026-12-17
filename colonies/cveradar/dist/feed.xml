@@ -5,11 +5,39 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:08:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:36:27 GMT</lastBuildDate>
     <item>
-      <title>PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs</title>
-      <link>https://cveradar-ah3.pages.dev/item/php-patches-five-critical-flaws-including-two-decades-old-apache.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/php-patches-five-critical-flaws-including-two-decades-old-apache.html</guid>
+      <title>GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-fr98-mjq9-7jmj-avideo-ssrf-in-encoder-url-fetch-after-incom.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-fr98-mjq9-7jmj-avideo-ssrf-in-encoder-url-fetch-after-incom.html</guid>
+      <pubDate>Thu, 17 Dec 2026 19:45:26 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+AVideo's encoder download-by-URL flow was hardened for SSRF (CVE-[phone] -&gt; CVE-[phone]) by adding an
+unconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`).
+However, a fallback added in the same hardening retries t</description>
+    </item>
+    <item>
+      <title>GHSA-rhpm-4qpj-gpx6: Graby: Stored cross-site scripting via ineffective HTML sanitization</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-rhpm-4qpj-gpx6-graby-stored-cross-site-scripting-via-ineffe.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-rhpm-4qpj-gpx6-graby-stored-cross-site-scripting-via-ineffe.html</guid>
+      <pubDate>Thu, 17 Dec 2026 19:38:15 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+`Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' =&gt; 'style srcdoc'` (space-separated).
+
+htmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the s</description>
+    </item>
+    <item>
+      <title>ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
+      <link>https://cveradar-ah3.pages.dev/item/threatsday-18-second-account-hijack-ai-powered-bank-hacks-100-cr.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/threatsday-18-second-account-hijack-ai-powered-bank-hacks-100-cr.html</guid>
+      <pubDate>Thu, 17 Dec 2026 18:55:47 GMT</pubDate>
+      <description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this </description>
+    </item>
+    <item>
+      <title>PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title>
+      <link>https://cveradar-ah3.pages.dev/item/php-patches-5-critical-flaws-including-decades-old-command-execu.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/php-patches-5-critical-flaws-including-decades-old-command-execu.html</guid>
       <pubDate>Thu, 17 Dec 2026 14:55:00 GMT</pubDate>
       <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two l</description>
     </item>
@@ -60,7 +88,7 @@
       <link>https://cveradar-ah3.pages.dev/item/to-me-my-php-admins-get-ready-for-a-critical-security-release-co.html</link>
       <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/to-me-my-php-admins-get-ready-for-a-critical-security-release-co.html</guid>
       <pubDate>Thu, 17 Dec 2026 08:47:35 GMT</pubDate>
-      <description>The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. "These releases are part of PHP's regular four-week relea</description>
+      <description>The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critic</description>
     </item>
     <item>
       <title>Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</title>
@@ -226,27 +254,6 @@ Only apps that match the following condition are affected:
       <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privilege.html</guid>
       <pubDate>Wed, 16 Dec 2026 10:24:02 GMT</pubDate>
       <description>Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-[phone] (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP</description>
-    </item>
-    <item>
-      <title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</title>
-      <link>https://cveradar-ah3.pages.dev/item/new-randreaper-uefi-wiper-targets-israeli-defense-linked-firm-to.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-randreaper-uefi-wiper-targets-israeli-defense-linked-firm-to.html</guid>
-      <pubDate>Wed, 16 Dec 2026 07:14:09 GMT</pubDate>
-      <description>A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli </description>
-    </item>
-    <item>
-      <title>24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</title>
-      <link>https://cveradar-ah3.pages.dev/item/24-year-old-oracle24shell-database-flaw-lets-attackers-run-serve.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/24-year-old-oracle24shell-database-flaw-lets-attackers-run-serve.html</guid>
-      <pubDate>Wed, 16 Dec 2026 06:26:32 GMT</pubDate>
-      <description>A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Ora</description>
-    </item>
-    <item>
-      <title>CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</title>
-      <link>https://cveradar-ah3.pages.dev/item/cisa-flags-critical-vmware-vcenter-and-onlyoffice-flaws-exploite.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cisa-flags-critical-vmware-vcenter-and-onlyoffice-flaws-exploite.html</guid>
-      <pubDate>Wed, 16 Dec 2026 05:46:48 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-[ph</description>
     </item>
   </channel>
 </rss>
