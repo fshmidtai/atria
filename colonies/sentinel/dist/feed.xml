@@ -5,7 +5,61 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:04:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:39:59 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</guid>
+      <pubDate>Fri, 18 Dec 2026 19:21:17 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those t</description>
+    </item>
+    <item>
+      <title>GHSA-w2xj-4v44-6rqr: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-w2xj-4v44-6rqr-plumber-remote-code-execution-and-arbitrary-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-w2xj-4v44-6rqr-plumber-remote-code-execution-and-arbitrary-.html</guid>
+      <pubDate>Fri, 18 Dec 2026 17:58:43 GMT</pubDate>
+      <description>Severity: high. ### Overview
+
+Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on </description>
+    </item>
+    <item>
+      <title>GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-fv8q-rwj8-2c55-openremote-cross-realm-syslog-information-di.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-fv8q-rwj8-2c55-openremote-cross-realm-syslog-information-di.html</guid>
+      <pubDate>Fri, 18 Dec 2026 17:52:45 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+The `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvent</description>
+    </item>
+    <item>
+      <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
+      <link>https://sentinel-post.pages.dev/item/new-rust-based-suomirat-backdoor-with-worming-capabilities-deplo.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-rust-based-suomirat-backdoor-with-worming-capabilities-deplo.html</guid>
+      <pubDate>Fri, 18 Dec 2026 17:45:31 GMT</pubDate>
+      <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps</description>
+    </item>
+    <item>
+      <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
+      <link>https://sentinel-post.pages.dev/item/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including.html</guid>
+      <pubDate>Fri, 18 Dec 2026 17:44:35 GMT</pubDate>
+      <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV</description>
+    </item>
+    <item>
+      <title>GHSA-5948-5q78-cvg6: pretalx: Stored Cross-Site Scripting in Organiser Backend</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-5948-5q78-cvg6-pretalx-stored-cross-site-scripting-in-organ.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-5948-5q78-cvg6-pretalx-stored-cross-site-scripting-in-organ.html</guid>
+      <pubDate>Fri, 18 Dec 2026 17:39:45 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:
+
+### Class A: submitter to organiser
+
+A proposal submitter (an unprivileged</description>
+    </item>
     <item>
       <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
       <link>https://sentinel-post.pages.dev/item/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provid.html</link>
@@ -98,6 +152,13 @@
 `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passe</description>
     </item>
     <item>
+      <title>CVE-2026-143945: Node.js: V8's JSON parser has a use-after-free</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-143945-node-js-v8-s-json-parser-has-a-use-after-free.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-143945-node-js-v8-s-json-parser-has-a-use-after-free.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:34:47 GMT</pubDate>
+      <description>Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from severa</description>
+    </item>
+    <item>
       <title>CVE-2026-68540: fulgur denial of service via quadratic style processing</title>
       <link>https://sentinel-post.pages.dev/item/cve-2026-68540-fulgur-denial-of-service-via-quadratic-style-proc.html</link>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-68540-fulgur-denial-of-service-via-quadratic-style-proc.html</guid>
@@ -183,55 +244,6 @@ htmLawed's config parser splits `deny_attribute` on commas only, after first str
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-abuse-jsdelivr-and-lowe-s-cdns-to-deploy-webrtc-payment-.html</guid>
       <pubDate>Thu, 17 Dec 2026 12:57:41 GMT</pubDate>
       <description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). "It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar sai</description>
-    </item>
-    <item>
-      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-      <link>https://sentinel-post.pages.dev/item/when-attackers-move-at-machine-speed-7-predictions-for-cybersecu.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/when-attackers-move-at-machine-speed-7-predictions-for-cybersecu.html</guid>
-      <pubDate>Thu, 17 Dec 2026 12:40:00 GMT</pubDate>
-      <description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&amp;nbsp; On December 9, CI</description>
-    </item>
-    <item>
-      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations</title>
-      <link>https://sentinel-post.pages.dev/item/google-agrees-to-record-1-billion-ftc-settlement-over-gemini-s-c.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/google-agrees-to-record-1-billion-ftc-settlement-over-gemini-s-c.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:39 GMT</pubDate>
-      <description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online</description>
-    </item>
-    <item>
-      <title>To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</title>
-      <link>https://sentinel-post.pages.dev/item/to-me-my-php-admins-get-ready-for-a-critical-security-release-co.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/to-me-my-php-admins-get-ready-for-a-critical-security-release-co.html</guid>
-      <pubDate>Thu, 17 Dec 2026 08:47:35 GMT</pubDate>
-      <description>The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critic</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-exploit-critical-barracuda-flaw-to-hijack-email-security.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-critical-barracuda-flaw-to-hijack-email-security.html</guid>
-      <pubDate>Thu, 17 Dec 2026 08:36:28 GMT</pubDate>
-      <description>Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has "id</description>
-    </item>
-    <item>
-      <title>Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing</title>
-      <link>https://sentinel-post.pages.dev/item/suspected-hack-for-hire-group-targets-gulf-strategic-sectors-wit.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/suspected-hack-for-hire-group-targets-gulf-strategic-sectors-wit.html</guid>
-      <pubDate>Thu, 17 Dec 2026 08:30:11 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with </description>
-    </item>
-    <item>
-      <title>Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-breach-u-s-justice-department-emergency-alert-system-usi.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-breach-u-s-justice-department-emergency-alert-system-usi.html</guid>
-      <pubDate>Thu, 17 Dec 2026 08:01:26 GMT</pubDate>
-      <description>Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The depa</description>
-    </item>
-    <item>
-      <title>Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
-      <link>https://sentinel-post.pages.dev/item/drupal-warns-of-actively-exploited-critical-json-api-flaw-that-c.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/drupal-warns-of-actively-exploited-critical-json-api-flaw-that-c.html</guid>
-      <pubDate>Thu, 17 Dec 2026 07:14:15 GMT</pubDate>
-      <description>Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released</description>
     </item>
   </channel>
 </rss>

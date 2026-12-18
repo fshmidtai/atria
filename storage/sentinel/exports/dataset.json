@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:04:36+00:00",
+  "generated_at": "2026-12-18T20:39:59+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,11 +26,11 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 106,
-      "ai": 77,
-      "dev": 69,
-      "hardware": 28,
-      "crypto": 16,
+      "security": 105,
+      "ai": 76,
+      "dev": 67,
+      "hardware": 25,
+      "crypto": 15,
       "science": 12,
       "biz": 6
     },
@@ -174,6 +174,24 @@
       "date": "2025-03-24"
     },
     {
+      "uid": "cve:GHSA-x786-6gw9-p85p",
+      "source": "cve",
+      "title": "CVE-2026-143945: Node.js: V8's JSON parser has a use-after-free",
+      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+      "ts": 1797543287.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "node",
+      "summary": "Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-17"
+    },
+    {
       "uid": "cve:GHSA-qc22-rmgc-vg94",
       "source": "cve",
       "title": "CVE-2026-133968: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
@@ -247,24 +265,6 @@
         "dev"
       ],
       "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-hmvv-g278-4x95",
-      "source": "cve",
-      "title": "GHSA-hmvv-g278-4x95: Convex-dev/auth: Account takeover via verification-code brute force",
-      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
-      "ts": 1797034596.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: critical. ### Summary\n\n**We strongly recommend updating to `@convex-dev/auth@0.0.98` or later.**\n\n`@convex-dev/auth` from 0.0.25 up to 0.0.96 contains an authentication weakness in email and phone verification codes. In affected configurations, an unauthenticated attacker can sign in as another user of the ap",
-      "recipe": "gh_advisories",
-      "buzz": 6010,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-12"
     },
     {
       "uid": "hn:48997548",
@@ -374,6 +374,57 @@
         "security"
       ],
       "date": "2021-01-11"
+    },
+    {
+      "uid": "cve:GHSA-m257-f4fp-gr9f",
+      "source": "cve",
+      "title": "CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+      "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
+      "ts": 1797621677.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "io.github.ndsev:zserio-runtime",
+      "summary": "Severity: high. ## Summary\n\nThe fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those types the check i",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-w2xj-4v44-6rqr",
+      "source": "cve",
+      "title": "GHSA-w2xj-4v44-6rqr: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+      "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+      "ts": 1797616723.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "getplumber/plumber",
+      "summary": "Severity: high. ### Overview\n\nPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-5948-5q78-cvg6",
+      "source": "cve",
+      "title": "GHSA-5948-5q78-cvg6: pretalx: Stored Cross-Site Scripting in Organiser Backend",
+      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+      "ts": 1797615585.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "pretalx",
+      "summary": "Severity: high. ## Summary\n\nSeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:\n\n### Class A: submitter to organiser\n\nA proposal submitter (an unprivileged, self-registere",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [],
+      "date": "2026-12-18"
     },
     {
       "uid": "cve:GHSA-w8m6-r35w-9xrq",
@@ -499,7 +550,7 @@
       "author": "mint",
       "summary": "Severity: high. ### Summary\n\nMint (`Mint.HTTP1`) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a `chunked` response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the full declared chunk le",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -518,7 +569,7 @@
       "author": "mpp",
       "summary": "Severity: high. ## Impact\n\n`MPP.Methods.EVM.verify/2` (up to and including v0.6.2) verified an already-broadcast on-chain payment by fetching the transaction receipt and matching a transfer purely on `token`/`to`/`amount` (ERC-20) or `to`/`value` (native). It performed **no single-use binding** of the transaction-h",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "crypto"
@@ -536,7 +587,7 @@
       "author": "network-ai",
       "summary": "Severity: high. ### Summary\n\n`APSAdapter` in `network-ai` initialises with a `verificationMode` of `'local'` by default. When no custom `verifySignature` callback is provided, the built-in fallback verifier at `adapters/aps-adapter.ts:267–269` treats **any non-empty string** as a valid cryptographic signature. An u",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -555,7 +606,7 @@
       "author": "hpax",
       "summary": "Severity: high. ### Summary\n\n`hpax`, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of continuation octets. An unauthenticated remote attacker who can send an HTTP/2 header block to any ser",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security",
@@ -648,43 +699,6 @@
       "buzz": 3510,
       "topics": [
         "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-p8mc-r577-q897",
-      "source": "cve",
-      "title": "GHSA-p8mc-r577-q897: convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
-      "ts": 1797035929.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "convex",
-      "summary": "Severity: high. ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nFrom `convex` 1.22.0 to 1.40.0, `npx convex dev` in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) started a local HTTP server that returned the URL and admin key of every anonymous",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-8hq6-r8cw-gqwh",
-      "source": "cve",
-      "title": "CVE-2026-130175: Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess()",
-      "url": "https://github.com/advisories/GHSA-8hq6-r8cw-gqwh",
-      "ts": 1797035001.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "snipe/snipe-it",
-      "summary": "Severity: high. ### Summary\nAn authorization regression introduced in v8.7.0 allows any active user with **no company\nmembership** (empty `company_user` pivot) to pass the canonical FMCS instance-authorization\ngate `Company::isCurrentUserHasAccess()` for targets belonging to **any other company**,\nwhile identically",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
         "dev",
         "security"
       ],
@@ -984,40 +998,21 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-fr98-mjq9-7jmj",
+      "uid": "cve:GHSA-fv8q-rwj8-2c55",
       "source": "cve",
-      "title": "GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix",
-      "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
-      "ts": 1797536726.0,
+      "title": "GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure",
+      "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
+      "ts": 1797616365.0,
       "points": 1800,
       "comments": 0,
-      "author": "wwbn/avideo",
-      "summary": "Severity: medium. ## Summary\nAVideo's encoder download-by-URL flow was hardened for SSRF (CVE-[phone] -> CVE-[phone]) by adding an\nunconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`).\nHowever, a fallback added in the same hardening retries the fetch **w",
+      "author": "io.openremote:openremote-manager",
+      "summary": "Severity: medium. ## Summary\n\nThe `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvents()` method (line",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
-        "dev",
-        "security"
+        "dev"
       ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "cve:GHSA-rhpm-4qpj-gpx6",
-      "source": "cve",
-      "title": "GHSA-rhpm-4qpj-gpx6: Graby: Stored cross-site scripting via ineffective HTML sanitization",
-      "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
-      "ts": 1797536295.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "j0k3r/graby",
-      "summary": "Severity: medium. ### Summary\n\n`Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' => 'style srcdoc'` (space-separated).\n\nhtmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the single, non-matchin",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "science"
-      ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "uid": "hn:48166459",
@@ -1088,6 +1083,42 @@
       "date": "2016-12-15"
     },
     {
+      "uid": "cve:GHSA-fr98-mjq9-7jmj",
+      "source": "cve",
+      "title": "GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix",
+      "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
+      "ts": 1797536726.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "wwbn/avideo",
+      "summary": "Severity: medium. ## Summary\nAVideo's encoder download-by-URL flow was hardened for SSRF (CVE-[phone] -> CVE-[phone]) by adding an\nunconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`).\nHowever, a fallback added in the same hardening retries the fetch **w",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "cve:GHSA-rhpm-4qpj-gpx6",
+      "source": "cve",
+      "title": "GHSA-rhpm-4qpj-gpx6: Graby: Stored cross-site scripting via ineffective HTML sanitization",
+      "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
+      "ts": 1797536295.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "j0k3r/graby",
+      "summary": "Severity: medium. ### Summary\n\n`Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' => 'style srcdoc'` (space-separated).\n\nhtmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the single, non-matchin",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "science"
+      ],
+      "date": "2026-12-17"
+    },
+    {
       "uid": "cve:GHSA-984c-w4rc-mv87",
       "source": "cve",
       "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
@@ -1155,7 +1186,7 @@
       "author": "network-ai",
       "summary": "Severity: medium. ## Summary\n\nThe new `secret` / `checkAuth()` in v5.12.2 is sound, but it is wired into only the two POST mutating routes\n(`/approve`, `/deny`). The advisory's Recommended fix #1 (\"verify it … on the list/stats/SSE routes\") and #2 (\"Remove the hardcoded `Access-Control-Allow-Origin: *`\") were not imp",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai"
       ],
@@ -1177,43 +1208,6 @@
         "dev"
       ],
       "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-gmj2-gq3j-vqmj",
-      "source": "cve",
-      "title": "GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection",
-      "url": "https://github.com/advisories/GHSA-gmj2-gq3j-vqmj",
-      "ts": 1797035603.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/sparkle-project/Sparkle",
-      "summary": "Severity: medium. ## Summary\n\nThe CVE-[phone] fix walks intermediate path components but deliberately excludes the final one, which is safe for every delta sink that removes the item first except the binary-diff command, where a symlink-following writability check suppresses the defensive removal and bspatch then",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-wpxp-gqx6-4p5w",
-      "source": "cve",
-      "title": "GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls",
-      "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
-      "ts": 1797034884.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "convex-helpers",
-      "summary": "Severity: medium. ### Summary\n\nWhen row-level security (RLS) from `convex-helpers/server/rowLevelSecurity` was configured with `{ defaultPolicy: \"deny\" }`, the default-deny policy was not applied to `db.get(id)` calls that omit the table name when the document belongs to a table with no entry in the rules object. The",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-12"
     },
     {
       "uid": "hn:25843874",
@@ -1238,12 +1232,12 @@
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 837,
-      "comments": 287,
+      "points": 844,
+      "comments": 288,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1708,
+      "buzz": 1718,
       "topics": [
         "ai",
         "security"
@@ -1757,8 +1751,8 @@
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 55,
-      "comments": 12,
+      "points": 58,
+      "comments": 11,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
@@ -1774,33 +1768,15 @@
       "title": "nomukii/Mitmora",
       "url": "https://github.com/nomukii/Mitmora",
       "ts": 1797334681.0,
-      "points": 48,
+      "points": 51,
       "comments": 8,
       "author": "nomukii",
       "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
       "recipe": "github_sec",
-      "buzz": 82,
+      "buzz": 85,
       "topics": [
         "dev",
         "hardware"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "gh:NitpickCode/Nitpick",
-      "source": "github",
-      "title": "NitpickCode/Nitpick",
-      "url": "https://github.com/NitpickCode/Nitpick",
-      "ts": 1797366220.0,
-      "points": 42,
-      "comments": 3,
-      "author": "NitpickCode",
-      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
-      "recipe": "github_sec",
-      "buzz": 81,
-      "topics": [
-        "ai",
-        "security"
       ],
       "date": "2026-12-15"
     },
@@ -1822,23 +1798,40 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "rss:52682a9d59f90b",
+      "uid": "rss:88422f31fc6f1c",
       "source": "rss",
-      "title": "New Cryptanalytic Results Against ECC",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "ts": 1797534442.0,
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "ts": 1797615931.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/[phone]v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/[phone]v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> <p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
         "ai",
-        "crypto",
-        "science"
+        "dev",
+        "security"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "rss:e0040e1fafa6c6",
+      "source": "rss",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "ts": 1797615875.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-[phone] (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "rss:c3c0f0e52588f7",
@@ -2026,43 +2019,6 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "rss:82746cbd4799e4",
-      "source": "rss",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "ts": 1797536901.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:b44598bad5f951",
-      "source": "rss",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "ts": 1797533747.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-17"
-    },
-    {
       "uid": "gh:dkssudgo112/dynamic-immunity",
       "source": "github",
       "title": "dkssudgo112/dynamic-immunity",
@@ -2079,6 +2035,24 @@
         "dev"
       ],
       "date": "2026-12-11"
+    },
+    {
+      "uid": "gh:NitpickCode/Nitpick",
+      "source": "github",
+      "title": "NitpickCode/Nitpick",
+      "url": "https://github.com/NitpickCode/Nitpick",
+      "ts": 1797366220.0,
+      "points": 46,
+      "comments": 3,
+      "author": "NitpickCode",
+      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "recipe": "github_sec",
+      "buzz": 65,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "gh:vulpi-apps/vulpi",
@@ -2192,6 +2166,25 @@
       "date": "2026-12-16"
     },
     {
+      "uid": "rss:52682a9d59f90b",
+      "source": "rss",
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "ts": 1797534442.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/[phone]v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/[phone]v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> <p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-17"
+    },
+    {
       "uid": "rss:6d1f8f15a19ef3",
       "source": "rss",
       "title": "Hacking the Law",
@@ -2209,6 +2202,43 @@
         "security"
       ],
       "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:82746cbd4799e4",
+      "source": "rss",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "ts": 1797536901.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "rss:b44598bad5f951",
+      "source": "rss",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "ts": 1797533747.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:7d5ec1676312d6",
@@ -2500,45 +2530,6 @@
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "uid": "rss:aff98f133d5ab7",
-      "source": "rss",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "ts": 1797440177.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "uid": "rss:64bb06e8a579fc",
-      "source": "rss",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "ts": 1797434171.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
       "recipe": "hackersnews",
       "buzz": 30,
       "topics": [

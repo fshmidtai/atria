@@ -1,9 +1,12 @@
 cve_id,severity,package,title,url,date
+CVE-2026-143945,critical,node,CVE-2026-143945: Node.js: V8's JSON parser has a use-after-free,https://github.com/advisories/GHSA-x786-6gw9-p85p,2026-12-17
 CVE-2026-133968,critical,monailabel,CVE-2026-133968: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write,https://github.com/advisories/GHSA-qc22-rmgc-vg94,2026-12-16
 CVE-2026-140097,critical,vite,CVE-2026-140097: Vite: Network-exposed development server permits remote code execution,https://github.com/advisories/GHSA-p4f5-76q4-ffq7,2026-12-16
 GHSA-v5f6-vr9p-5pr6,critical,@convex-dev/auth,GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in,https://github.com/advisories/GHSA-v5f6-vr9p-5pr6,2026-12-14
 GHSA-8294-qrgq-r2pw,critical,@convex-dev/auth,GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit,https://github.com/advisories/GHSA-8294-qrgq-r2pw,2026-12-14
-GHSA-hmvv-g278-4x95,critical,@convex-dev/auth,GHSA-hmvv-g278-4x95: Convex-dev/auth: Account takeover via verification-code brute force,https://github.com/advisories/GHSA-hmvv-g278-4x95,2026-12-12
+CVE-2026-61657,high,io.github.ndsev:zserio-runtime,CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation,https://github.com/advisories/GHSA-m257-f4fp-gr9f,2026-12-18
+GHSA-w2xj-4v44-6rqr,high,getplumber/plumber,GHSA-w2xj-4v44-6rqr: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories,https://github.com/advisories/GHSA-w2xj-4v44-6rqr,2026-12-18
+GHSA-5948-5q78-cvg6,high,pretalx,GHSA-5948-5q78-cvg6: pretalx: Stored Cross-Site Scripting in Organiser Backend,https://github.com/advisories/GHSA-5948-5q78-cvg6,2026-12-18
 CVE-2026-59872,high,baserproject/basercms,CVE-2026-59872: baserCMS Admin API SQL injection via unvalidated query conditions,https://github.com/advisories/GHSA-w8m6-r35w-9xrq,2026-12-17
 CVE-2026-68540,high,fulgur,CVE-2026-68540: fulgur denial of service via quadratic style processing,https://github.com/advisories/GHSA-v8x5-rchq-jr47,2026-12-17
 CVE-2026-59719,high,vllm,CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service,https://github.com/advisories/GHSA-v267-gpq6-pvhv,2026-12-16
@@ -18,8 +21,7 @@ CVE-2026-150447,high,parse-nested-form-data,CVE-2026-150447: parse-nested-form-d
 GHSA-x7w9-v9f4-288p,high,convex,GHSA-x7w9-v9f4-288p: Convex CLI hardcoded local deployment secret enables code execution via malicious websites,https://github.com/advisories/GHSA-x7w9-v9f4-288p,2026-12-14
 GHSA-579h-4cfp-fh53,high,@convex-dev/auth,GHSA-579h-4cfp-fh53: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs,https://github.com/advisories/GHSA-579h-4cfp-fh53,2026-12-14
 GHSA-qw8j-4xj7-6f28,high,convex,GHSA-qw8j-4xj7-6f28: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode,https://github.com/advisories/GHSA-qw8j-4xj7-6f28,2026-12-12
-GHSA-p8mc-r577-q897,high,convex,GHSA-p8mc-r577-q897: convex: Cross-origin exposure of anonymous deployment keys enables local code execution,https://github.com/advisories/GHSA-p8mc-r577-q897,2026-12-12
-CVE-2026-130175,high,snipe/snipe-it,CVE-2026-130175: Snipe-IT: FMCS tenant isolation bypass for company-less users — regression of GHSA-jqgw-vpjc-86fc via Company::isCurrentUserHasAccess(),https://github.com/advisories/GHSA-8hq6-r8cw-gqwh,2026-12-12
+GHSA-fv8q-rwj8-2c55,medium,io.openremote:openremote-manager,GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure,https://github.com/advisories/GHSA-fv8q-rwj8-2c55,2026-12-18
 GHSA-fr98-mjq9-7jmj,medium,wwbn/avideo,GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix,https://github.com/advisories/GHSA-fr98-mjq9-7jmj,2026-12-17
 GHSA-rhpm-4qpj-gpx6,medium,j0k3r/graby,GHSA-rhpm-4qpj-gpx6: Graby: Stored cross-site scripting via ineffective HTML sanitization,https://github.com/advisories/GHSA-rhpm-4qpj-gpx6,2026-12-17
 CVE-2026-59718,medium,vllm,CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption,https://github.com/advisories/GHSA-984c-w4rc-mv87,2026-12-16
@@ -27,5 +29,3 @@ GHSA-6jjj-57g2-ph6c,medium,go.qbee.io/transport,GHSA-6jjj-57g2-ph6c: go.qbee.io/
 CVE-2026-137201,medium,semver,CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing,https://github.com/advisories/GHSA-rfgr-cjwv-66j6,2026-12-15
 GHSA-m4jg-6w3q-gm86,medium,network-ai,GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication,https://github.com/advisories/GHSA-m4jg-6w3q-gm86,2026-12-15
 GHSA-9mw5-7p28-rvv4,medium,convex,GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions,https://github.com/advisories/GHSA-9mw5-7p28-rvv4,2026-12-14
-GHSA-gmj2-gq3j-vqmj,medium,github.com/sparkle-project/Sparkle,GHSA-gmj2-gq3j-vqmj: Sparkle binary-diff symlink overwrite bypasses prior delta archive path protection,https://github.com/advisories/GHSA-gmj2-gq3j-vqmj,2026-12-12
-GHSA-wpxp-gqx6-4p5w,medium,convex-helpers,GHSA-wpxp-gqx6-4p5w: convex-helpers: Default-deny RLS bypass via ID-only database calls,https://github.com/advisories/GHSA-wpxp-gqx6-4p5w,2026-12-12
