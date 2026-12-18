@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:36:52+00:00",
+  "generated_at": "2026-12-18T05:30:08+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,12 +26,12 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 103,
-      "ai": 75,
+      "security": 105,
+      "ai": 76,
       "dev": 71,
-      "hardware": 27,
+      "hardware": 29,
       "crypto": 17,
-      "science": 13,
+      "science": 14,
       "biz": 5
     },
     "top_domains": [
@@ -184,7 +184,7 @@
       "author": "monailabel",
       "summary": "Severity: critical. Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622\n\nSolved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository. \n### Impact\n\nThe `PUT /datastore/image` endpoint accep",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "ai",
         "dev",
@@ -376,6 +376,44 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "cve:GHSA-w8m6-r35w-9xrq",
+      "source": "cve",
+      "title": "CVE-2026-59872: baserCMS Admin API SQL injection via unvalidated query conditions",
+      "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+      "ts": 1797546217.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "baserproject/basercms",
+      "summary": "Severity: high. ## Affected versions\n\n- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05)\n- Likely affects all 5.x versions\n\n## Vulnerability Description\n\n`UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "cve:GHSA-v8x5-rchq-jr47",
+      "source": "cve",
+      "title": "CVE-2026-68540: fulgur denial of service via quadratic style processing",
+      "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
+      "ts": 1797540197.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "fulgur",
+      "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.6.0 up to (but\nnot including) the patched release, resolving the containing block for\nabsolutely-positioned `::before` / `::after` pseudo-elements walked\npositioned a",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-17"
+    },
+    {
       "uid": "hn:50172041",
       "source": "hn",
       "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
@@ -536,7 +574,7 @@
       "author": "tedious",
       "summary": "Severity: high. ### Summary\n\nThe client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. `OutgoingMessageStream._write()` computes the payload length as `packetSize - 8`. With a packet size of 8 the length is 0, so `slice(0, 0)` and `consume(0)` never shrink the buffer and the `while` loop n",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "security",
         "hardware"
@@ -644,42 +682,6 @@
       "comments": 0,
       "author": "snipe/snipe-it",
       "summary": "Severity: high. ### Summary\nAn authorization regression introduced in v8.7.0 allows any active user with **no company\nmembership** (empty `company_user` pivot) to pass the canonical FMCS instance-authorization\ngate `Company::isCurrentUserHasAccess()` for targets belonging to **any other company**,\nwhile identically",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-g8h8-gjm6-rcx9",
-      "source": "cve",
-      "title": "GHSA-g8h8-gjm6-rcx9: Microsoft Security Advisory CVE-2026-139922 - Microsoft QUIC Remote Code Execution Vulnerability",
-      "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9",
-      "ts": 1797034301.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "Microsoft.NETCore.App.Runtime.win-arm64",
-      "summary": "Severity: high. ## Executive summary\n\nMicrosoft is releasing this security advisory to provide information about a vulnerability in .NET. This advisory provides guidance on updating affected applications and components.\n\nA vulnerability in MsQuic receive-path reference handling during path updates affects .NET QUIC",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "uid": "cve:GHSA-cq3q-3qc2-2cpx",
-      "source": "cve",
-      "title": "CVE-2026-139922: msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS",
-      "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx",
-      "ts": 1797034297.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "microsoft.native.quic.msquic.schannel",
-      "summary": "Severity: high. Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.\n\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-[phone]",
       "recipe": "gh_advisories",
       "buzz": 3510,
       "topics": [
@@ -1386,50 +1388,17 @@
       "date": "2016-07-21"
     },
     {
-      "uid": "gh:AvalancheTurkey/Claude-BugHunter-Lite",
-      "source": "github",
-      "title": "AvalancheTurkey/Claude-BugHunter-Lite",
-      "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
-      "ts": 1796343349.0,
-      "points": 201,
-      "comments": 151,
-      "author": "AvalancheTurkey",
-      "summary": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
-      "recipe": "github_sec",
-      "buzz": 654,
-      "topics": [],
-      "date": "2026-12-04"
-    },
-    {
-      "uid": "gh:Seren0721/Biaz",
-      "source": "github",
-      "title": "Seren0721/Biaz",
-      "url": "https://github.com/Seren0721/Biaz",
-      "ts": 1796378603.0,
-      "points": 306,
-      "comments": 98,
-      "author": "Seren0721",
-      "summary": "Baiz（白泽）· Android 应用与后端 API 本地安全审查工作台",
-      "recipe": "github_sec",
-      "buzz": 600,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-04"
-    },
-    {
       "uid": "gh:DrCintas/quantum-safe",
       "source": "github",
       "title": "DrCintas/quantum-safe",
       "url": "https://github.com/DrCintas/quantum-safe",
       "ts": 1796445814.0,
-      "points": 329,
+      "points": 331,
       "comments": 61,
       "author": "DrCintas",
       "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
       "recipe": "github_sec",
-      "buzz": 512,
+      "buzz": 514,
       "topics": [
         "ai",
         "crypto",
@@ -1443,12 +1412,12 @@
       "title": "mogons/post-quantum-cryptography-rs",
       "url": "https://github.com/mogons/post-quantum-cryptography-rs",
       "ts": 1796469647.0,
-      "points": 213,
+      "points": 214,
       "comments": 95,
       "author": "mogons",
       "summary": "Post Quantum Engineer, Developer, Quantum Resistance. Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
       "recipe": "github_sec",
-      "buzz": 498,
+      "buzz": 499,
       "topics": [
         "dev",
         "crypto",
@@ -1463,12 +1432,12 @@
       "title": "Falknat/VoxAuth",
       "url": "https://github.com/Falknat/VoxAuth",
       "ts": 1796952397.0,
-      "points": 211,
+      "points": 212,
       "comments": 5,
       "author": "Falknat",
       "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
       "recipe": "github_sec",
-      "buzz": 236,
+      "buzz": 227,
       "topics": [],
       "date": "2026-12-11"
     },
@@ -1607,6 +1576,23 @@
       "date": "2026-12-13"
     },
     {
+      "uid": "gh:craftkernelsouth/hopper-disassembler",
+      "source": "github",
+      "title": "craftkernelsouth/hopper-disassembler",
+      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+      "ts": 1797170498.0,
+      "points": 188,
+      "comments": 0,
+      "author": "craftkernelsouth",
+      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
+      "recipe": "github_sec",
+      "buzz": 198,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
       "uid": "gh:firehillsnow/strongdm",
       "source": "github",
       "title": "firehillsnow/strongdm",
@@ -1637,23 +1623,6 @@
       "recipe": "github_sec",
       "buzz": 198,
       "topics": [],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:craftkernelsouth/hopper-disassembler",
-      "source": "github",
-      "title": "craftkernelsouth/hopper-disassembler",
-      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
-      "ts": 1797170498.0,
-      "points": 188,
-      "comments": 0,
-      "author": "craftkernelsouth",
-      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
-      "recipe": "github_sec",
-      "buzz": 198,
-      "topics": [
-        "security"
-      ],
       "date": "2026-12-13"
     },
     {
@@ -1693,35 +1662,17 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:sahenjp/mekiki",
-      "source": "github",
-      "title": "sahenjp/mekiki",
-      "url": "https://github.com/sahenjp/mekiki",
-      "ts": 1796404726.0,
-      "points": 145,
-      "comments": 5,
-      "author": "sahenjp",
-      "summary": "Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server, CLI, and Agent Skill",
-      "recipe": "github_sec",
-      "buzz": 160,
-      "topics": [
-        "ai",
-        "hardware"
-      ],
-      "date": "2026-12-04"
-    },
-    {
       "uid": "gh:AIFansX/Antigravity-Chrome",
       "source": "github",
       "title": "AIFansX/Antigravity-Chrome",
       "url": "https://github.com/AIFansX/Antigravity-Chrome",
       "ts": 1796725232.0,
-      "points": 136,
+      "points": 137,
       "comments": 3,
       "author": "AIFansX",
       "summary": "反重力Chrome轻量化自动化插件 · Zero-dependency (<1MB), zero-debugger MV3 local MCP with ultra-low token workflows, 3-tab cap, background mode, allowlist/denylist & payment guard",
       "recipe": "github_sec",
-      "buzz": 145,
+      "buzz": 146,
       "topics": [
         "ai",
         "dev",
@@ -1769,16 +1720,35 @@
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 45,
-      "comments": 9,
+      "points": 48,
+      "comments": 10,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 102,
+      "buzz": 108,
       "topics": [
         "dev"
       ],
       "date": "2026-12-15"
+    },
+    {
+      "uid": "gh:sujalmallick/pqc-migration-skill",
+      "source": "github",
+      "title": "sujalmallick/pqc-migration-skill",
+      "url": "https://github.com/sujalmallick/pqc-migration-skill",
+      "ts": 1796567564.0,
+      "points": 26,
+      "comments": 26,
+      "author": "sujalmallick",
+      "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
+      "recipe": "github_sec",
+      "buzz": 104,
+      "topics": [
+        "ai",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-06"
     },
     {
       "uid": "gh:mosyahi/mydevice",
@@ -1786,12 +1756,12 @@
       "title": "mosyahi/mydevice",
       "url": "https://github.com/mosyahi/mydevice",
       "ts": 1796501981.0,
-      "points": 78,
-      "comments": 6,
+      "points": 81,
+      "comments": 7,
       "author": "mosyahi",
       "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
       "recipe": "github_sec",
-      "buzz": 96,
+      "buzz": 102,
       "topics": [
         "ai",
         "dev",
@@ -1800,20 +1770,20 @@
       "date": "2026-12-05"
     },
     {
-      "uid": "gh:NitpickCode/Nitpick",
+      "uid": "gh:nomukii/Mitmora",
       "source": "github",
-      "title": "NitpickCode/Nitpick",
-      "url": "https://github.com/NitpickCode/Nitpick",
-      "ts": 1797366220.0,
-      "points": 42,
-      "comments": 3,
-      "author": "NitpickCode",
-      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "title": "nomukii/Mitmora",
+      "url": "https://github.com/nomukii/Mitmora",
+      "ts": 1797334681.0,
+      "points": 37,
+      "comments": 7,
+      "author": "nomukii",
+      "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
       "recipe": "github_sec",
-      "buzz": 81,
+      "buzz": 88,
       "topics": [
-        "ai",
-        "security"
+        "dev",
+        "hardware"
       ],
       "date": "2026-12-15"
     },
@@ -1833,6 +1803,42 @@
         "ai",
         "crypto",
         "science"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "gh:NitpickCode/Nitpick",
+      "source": "github",
+      "title": "NitpickCode/Nitpick",
+      "url": "https://github.com/NitpickCode/Nitpick",
+      "ts": 1797366220.0,
+      "points": 41,
+      "comments": 3,
+      "author": "NitpickCode",
+      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "recipe": "github_sec",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:82746cbd4799e4",
+      "source": "rss",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "ts": 1797536901.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security",
+        "hardware"
       ],
       "date": "2026-12-17"
     },
@@ -2080,23 +2086,6 @@
       "date": "2026-12-17"
     },
     {
-      "uid": "rss:7b42b0b49ce3d6",
-      "source": "rss",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "ts": 1797484582.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
       "uid": "gh:dkssudgo112/dynamic-immunity",
       "source": "github",
       "title": "dkssudgo112/dynamic-immunity",
@@ -2190,6 +2179,24 @@
       "date": "2026-12-10"
     },
     {
+      "uid": "gh:Fanqi89/dsh-safe-anything",
+      "source": "github",
+      "title": "Fanqi89/dsh-safe-anything",
+      "url": "https://github.com/Fanqi89/dsh-safe-anything",
+      "ts": 1796480844.0,
+      "points": 39,
+      "comments": 2,
+      "author": "Fanqi89",
+      "summary": "safe-anything for DeepSeek Harness: scan code, secrets, mobile/cloud config, vulnerable dependencies and unsafe AI agent setups through MCP tools (mcp__safe-anything__scan), with a bilingual panel, verified one-click install, tool on/off switches and plugin self-update.",
+      "recipe": "github_sec",
+      "buzz": 45,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-05"
+    },
+    {
       "uid": "rss:5158dc35015154",
       "source": "rss",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -2244,6 +2251,23 @@
         "crypto"
       ],
       "date": "2026-12-15"
+    },
+    {
+      "uid": "rss:7b42b0b49ce3d6",
+      "source": "rss",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "ts": 1797484582.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:12a18e46da8426",
@@ -2526,23 +2550,6 @@
       "topics": [
         "ai",
         "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:bd66d51f40bd4a",
-      "source": "rss",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "ts": 1797338400.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "crypto"
       ],
       "date": "2026-12-15"
     },
