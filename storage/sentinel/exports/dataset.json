@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:52:29+00:00",
+  "generated_at": "2026-12-19T23:06:35+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,12 +26,12 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 107,
-      "ai": 74,
+      "security": 106,
+      "ai": 73,
       "dev": 61,
-      "hardware": 27,
-      "crypto": 13,
-      "science": 11,
+      "hardware": 26,
+      "crypto": 14,
+      "science": 12,
       "biz": 6
     },
     "top_domains": [
@@ -202,7 +202,7 @@
       "author": "monailabel",
       "summary": "Severity: critical. Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622\n\nSolved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository. \n### Impact\n\nThe `PUT /datastore/image` endpoint accep",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "dev",
@@ -947,40 +947,6 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "cve:GHSA-gwfx-7pfc-xg68",
-      "source": "cve",
-      "title": "CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
-      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
-      "ts": 1797630335.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to e",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-7574-87vg-px7c",
-      "source": "cve",
-      "title": "CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
-      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
-      "ts": 1797627106.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1047,6 +1013,40 @@
         "security"
       ],
       "date": "2016-12-15"
+    },
+    {
+      "uid": "cve:GHSA-gwfx-7pfc-xg68",
+      "source": "cve",
+      "title": "CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+      "ts": 1797630335.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to e",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-7574-87vg-px7c",
+      "source": "cve",
+      "title": "CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
+      "ts": 1797627106.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "cve:GHSA-fv8q-rwj8-2c55",
@@ -1565,6 +1565,23 @@
       "date": "2026-12-13"
     },
     {
+      "uid": "gh:craftkernelsouth/hopper-disassembler",
+      "source": "github",
+      "title": "craftkernelsouth/hopper-disassembler",
+      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+      "ts": 1797170498.0,
+      "points": 188,
+      "comments": 0,
+      "author": "craftkernelsouth",
+      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
+      "recipe": "github_sec",
+      "buzz": 198,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
       "uid": "gh:firehillsnow/strongdm",
       "source": "github",
       "title": "firehillsnow/strongdm",
@@ -1579,23 +1596,6 @@
       "topics": [
         "dev",
         "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:craftkernelsouth/hopper-disassembler",
-      "source": "github",
-      "title": "craftkernelsouth/hopper-disassembler",
-      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
-      "ts": 1797170498.0,
-      "points": 188,
-      "comments": 0,
-      "author": "craftkernelsouth",
-      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
-      "recipe": "github_sec",
-      "buzz": 198,
-      "topics": [
-        "security"
       ],
       "date": "2026-12-13"
     },
@@ -1655,6 +1655,42 @@
       "date": "2026-12-08"
     },
     {
+      "uid": "gh:manifold-security/chicane",
+      "source": "github",
+      "title": "manifold-security/chicane",
+      "url": "https://github.com/manifold-security/chicane",
+      "ts": 1797504699.0,
+      "points": 100,
+      "comments": 5,
+      "author": "manifold-security",
+      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "recipe": "github_sec",
+      "buzz": 145,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "gh:midudev/brechas.es",
+      "source": "github",
+      "title": "midudev/brechas.es",
+      "url": "https://github.com/midudev/brechas.es",
+      "ts": 1797328973.0,
+      "points": 70,
+      "comments": 13,
+      "author": "midudev",
+      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "recipe": "github_sec",
+      "buzz": 119,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-15"
+    },
+    {
       "uid": "gh:reoreprorol1979/raidbell",
       "source": "github",
       "title": "reoreprorol1979/raidbell",
@@ -1670,23 +1706,6 @@
         "ai"
       ],
       "date": "2026-12-07"
-    },
-    {
-      "uid": "gh:midudev/brechas.es",
-      "source": "github",
-      "title": "midudev/brechas.es",
-      "url": "https://github.com/midudev/brechas.es",
-      "ts": 1797328973.0,
-      "points": 69,
-      "comments": 12,
-      "author": "midudev",
-      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
-      "recipe": "github_sec",
-      "buzz": 115,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-15"
     },
     {
       "uid": "gh:JohnnyMarandy/fuckcaptcha-bypass-methods",
@@ -1725,23 +1744,22 @@
       "date": "2026-12-06"
     },
     {
-      "uid": "gh:manifold-security/chicane",
+      "uid": "gh:ur4ix/SolOS",
       "source": "github",
-      "title": "manifold-security/chicane",
-      "url": "https://github.com/manifold-security/chicane",
-      "ts": 1797504699.0,
+      "title": "ur4ix/SolOS",
+      "url": "https://github.com/ur4ix/SolOS",
+      "ts": 1797629444.0,
       "points": 62,
-      "comments": 2,
-      "author": "manifold-security",
-      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "comments": 0,
+      "author": "ur4ix",
+      "summary": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
       "recipe": "github_sec",
-      "buzz": 98,
+      "buzz": 92,
       "topics": [
-        "ai",
-        "dev",
-        "security"
+        "crypto",
+        "science"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "uid": "gh:nomukii/Mitmora",
@@ -1778,24 +1796,6 @@
         "dev"
       ],
       "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:f90d00b2a0439a",
-      "source": "rss",
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "ts": 1797631472.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p> <p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven",
-      "recipe": "schneier",
-      "buzz": 80,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-18"
     },
     {
       "uid": "rss:5ba3bfdccb9f71",
@@ -1858,12 +1858,12 @@
       "title": "NitpickCode/Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
-      "points": 49,
+      "points": 50,
       "comments": 4,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 71,
+      "buzz": 72,
       "topics": [
         "ai",
         "security"
@@ -1962,6 +1962,24 @@
         "dev"
       ],
       "date": "2026-12-12"
+    },
+    {
+      "uid": "rss:f90d00b2a0439a",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "ts": 1797631472.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p> <p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "rss:68af9f35c3cea2",
@@ -2497,25 +2515,6 @@
         "security"
       ],
       "date": "2026-12-17"
-    },
-    {
-      "uid": "gh:kerlos/cve-monitor",
-      "source": "github",
-      "title": "kerlos/cve-monitor",
-      "url": "https://github.com/kerlos/cve-monitor",
-      "ts": 1796531861.0,
-      "points": 21,
-      "comments": 0,
-      "author": "kerlos",
-      "summary": "cve-monitor: Agent Skill that watches your dependencies, servers and containers for critical/exploited CVEs (Windows, macOS, Linux)",
-      "recipe": "github_sec",
-      "buzz": 21,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-06"
     },
     {
       "uid": "rss:5158dc35015154",
