@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:16:27+00:00",
+  "generated_at": "2026-12-19T19:52:29+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -222,7 +222,7 @@
       "author": "vite",
       "summary": "Severity: critical. ### Summary\n\nBy sending an HTTP request to the dev server, a arbitrary code execution was possible.\n\n### Impact\n\nOnly apps that match the following condition are affected:\n\n- explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/con",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "dev",
         "security",
@@ -361,6 +361,23 @@
       "date": "2026-12-18"
     },
     {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-m257-f4fp-gr9f",
       "source": "cve",
       "title": "CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation",
@@ -371,7 +388,7 @@
       "author": "io.github.ndsev:zserio-runtime",
       "summary": "Severity: high. ## Summary\n\nThe fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those types the check i",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security"
@@ -389,7 +406,7 @@
       "author": "getplumber/plumber",
       "summary": "Severity: high. ### Overview\n\nPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev"
@@ -407,26 +424,9 @@
       "author": "pretalx",
       "summary": "Severity: high. ## Summary\n\nSeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:\n\n### Class A: submitter to organiser\n\nA proposal submitter (an unprivileged, self-registere",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [],
       "date": "2026-12-18"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "cve:GHSA-w8m6-r35w-9xrq",
@@ -477,7 +477,7 @@
       "author": "vllm",
       "summary": "Severity: high. ## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -497,7 +497,7 @@
       "author": "org.http4s:http4s-ember-core_2.12",
       "summary": "Severity: high. Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory:\n\n- Defragmentation accumulates fragments into an unbounded accumulator.\n- The frame transcoder accepts any declared length up to `Int.MaxValue`\n\n## Impact\n\nUnauthenticated (post-handshake) r",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "security",
@@ -981,23 +981,6 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "cve:GHSA-fv8q-rwj8-2c55",
-      "source": "cve",
-      "title": "GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure",
-      "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
-      "ts": 1797616365.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "io.openremote:openremote-manager",
-      "summary": "Severity: medium. ## Summary\n\nThe `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvents()` method (line",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1066,6 +1049,23 @@
       "date": "2016-12-15"
     },
     {
+      "uid": "cve:GHSA-fv8q-rwj8-2c55",
+      "source": "cve",
+      "title": "GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure",
+      "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
+      "ts": 1797616365.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "io.openremote:openremote-manager",
+      "summary": "Severity: medium. ## Summary\n\nThe `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvents()` method (line",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-18"
+    },
+    {
       "uid": "cve:GHSA-fr98-mjq9-7jmj",
       "source": "cve",
       "title": "GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix",
@@ -1112,7 +1112,7 @@
       "author": "vllm",
       "summary": "Severity: medium. ## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length chec",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -1198,12 +1198,12 @@
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 865,
-      "comments": 291,
+      "points": 869,
+      "comments": 292,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1738,
+      "buzz": 1745,
       "topics": [
         "ai",
         "security"
@@ -1565,23 +1565,6 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:craftkernelsouth/hopper-disassembler",
-      "source": "github",
-      "title": "craftkernelsouth/hopper-disassembler",
-      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
-      "ts": 1797170498.0,
-      "points": 188,
-      "comments": 0,
-      "author": "craftkernelsouth",
-      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
-      "recipe": "github_sec",
-      "buzz": 198,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
       "uid": "gh:firehillsnow/strongdm",
       "source": "github",
       "title": "firehillsnow/strongdm",
@@ -1596,6 +1579,23 @@
       "topics": [
         "dev",
         "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:craftkernelsouth/hopper-disassembler",
+      "source": "github",
+      "title": "craftkernelsouth/hopper-disassembler",
+      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+      "ts": 1797170498.0,
+      "points": 188,
+      "comments": 0,
+      "author": "craftkernelsouth",
+      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
+      "recipe": "github_sec",
+      "buzz": 198,
+      "topics": [
+        "security"
       ],
       "date": "2026-12-13"
     },
@@ -1677,12 +1677,12 @@
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 66,
+      "points": 69,
       "comments": 12,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 112,
+      "buzz": 115,
       "topics": [
         "dev"
       ],
@@ -1712,17 +1712,36 @@
       "url": "https://github.com/sujalmallick/pqc-migration-skill",
       "ts": 1796567564.0,
       "points": 27,
-      "comments": 27,
+      "comments": 26,
       "author": "sujalmallick",
       "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
       "recipe": "github_sec",
-      "buzz": 108,
+      "buzz": 105,
       "topics": [
         "ai",
         "crypto",
         "science"
       ],
       "date": "2026-12-06"
+    },
+    {
+      "uid": "gh:manifold-security/chicane",
+      "source": "github",
+      "title": "manifold-security/chicane",
+      "url": "https://github.com/manifold-security/chicane",
+      "ts": 1797504699.0,
+      "points": 62,
+      "comments": 2,
+      "author": "manifold-security",
+      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "recipe": "github_sec",
+      "buzz": 98,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "gh:nomukii/Mitmora",
@@ -1834,53 +1853,17 @@
       "date": "2026-12-19"
     },
     {
-      "uid": "rss:88422f31fc6f1c",
-      "source": "rss",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "ts": 1797615931.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:e0040e1fafa6c6",
-      "source": "rss",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "ts": 1797615875.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-[phone] (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "gh:NitpickCode/Nitpick",
       "source": "github",
       "title": "NitpickCode/Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
-      "points": 50,
-      "comments": 3,
+      "points": 49,
+      "comments": 4,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 69,
+      "buzz": 71,
       "topics": [
         "ai",
         "security"
@@ -1906,25 +1889,6 @@
       "date": "2026-12-11"
     },
     {
-      "uid": "gh:Hazrat-Ali9/Database-Engineering-Security",
-      "source": "github",
-      "title": "Hazrat-Ali9/Database-Engineering-Security",
-      "url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
-      "ts": 1796730572.0,
-      "points": 60,
-      "comments": 0,
-      "author": "Hazrat-Ali9",
-      "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
-      "recipe": "github_sec",
-      "buzz": 60,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-08"
-    },
-    {
       "uid": "gh:Hazrat-Ali9/Software-Security",
       "source": "github",
       "title": "Hazrat-Ali9/Software-Security",
@@ -1942,6 +1906,25 @@
         "hardware"
       ],
       "date": "2026-12-09"
+    },
+    {
+      "uid": "gh:Hazrat-Ali9/Database-Engineering-Security",
+      "source": "github",
+      "title": "Hazrat-Ali9/Database-Engineering-Security",
+      "url": "https://github.com/Hazrat-Ali9/Database-Engineering-Security",
+      "ts": 1796730572.0,
+      "points": 60,
+      "comments": 0,
+      "author": "Hazrat-Ali9",
+      "summary": "🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost 🛩 every 🛫 digital 🛬 application 🪂 From 🚙 financial ☂ platforms ⛱ healthcare 🛼 systems 🚅 to 🚤 enterprise 🚌 applications 🚍 AI 🛺 powered 🚧 services ⛴ distributed 🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩",
+      "recipe": "github_sec",
+      "buzz": 60,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-08"
     },
     {
       "uid": "gh:Hazrat-Ali9/API-Security-JWT",
@@ -1962,25 +1945,6 @@
         "hardware"
       ],
       "date": "2026-12-10"
-    },
-    {
-      "uid": "gh:manifold-security/chicane",
-      "source": "github",
-      "title": "manifold-security/chicane",
-      "url": "https://github.com/manifold-security/chicane",
-      "ts": 1797504699.0,
-      "points": 26,
-      "comments": 0,
-      "author": "manifold-security",
-      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "recipe": "github_sec",
-      "buzz": 56,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
     },
     {
       "uid": "gh:vulpi-apps/vulpi",
@@ -2034,6 +1998,42 @@
         "science"
       ],
       "date": "2026-12-17"
+    },
+    {
+      "uid": "rss:88422f31fc6f1c",
+      "source": "rss",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "ts": 1797615931.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "rss:e0040e1fafa6c6",
+      "source": "rss",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "ts": 1797615875.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-[phone] (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "rss:c3c0f0e52588f7",
