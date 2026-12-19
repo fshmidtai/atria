@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:39:34+00:00",
+  "generated_at": "2026-12-19T05:19:44+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,11 +18,11 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 45,
-      "ai": 41,
-      "dev": 35,
-      "hardware": 15,
-      "science": 5,
+      "security": 50,
+      "ai": 39,
+      "dev": 31,
+      "hardware": 16,
+      "science": 6,
       "crypto": 5,
       "biz": 2
     },
@@ -49,7 +49,7 @@
       "author": "node",
       "summary": "Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "ai",
         "security"
@@ -96,40 +96,25 @@
       "date": "2026-12-16"
     },
     {
-      "uid": "cve:GHSA-v5f6-vr9p-5pr6",
+      "uid": "cve:GHSA-r86g-382c-jjp2",
       "source": "cve",
-      "title": "GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in",
-      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
-      "ts": 1797265342.0,
-      "points": 6000,
+      "title": "CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+      "ts": 1797635601.0,
+      "points": 3500,
       "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: critical. ### Summary\n\nIn `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.\n\nConvex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self-hosted and local de",
+      "author": "terriajs-server",
+      "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
       "recipe": "gh_advisories",
-      "buzz": 6010,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-8294-qrgq-r2pw",
-      "source": "cve",
-      "title": "GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
-      "ts": 1797265254.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: critical. ### Summary\n\n**Convex  strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.**\n\n`@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email of an account can gue",
-      "recipe": "gh_advisories",
-      "buzz": 6010,
+      "buzz": 3580,
       "topics": [
         "ai",
-        "dev"
+        "dev",
+        "science",
+        "security",
+        "hardware"
       ],
-      "date": "2026-12-14"
+      "date": "2026-12-18"
     },
     {
       "uid": "cve:GHSA-m257-f4fp-gr9f",
@@ -193,7 +178,7 @@
       "author": "baserproject/basercms",
       "summary": "Severity: high. ## Affected versions\n\n- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05)\n- Likely affects all 5.x versions\n\n## Vulnerability Description\n\n`UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -211,7 +196,7 @@
       "author": "fulgur",
       "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.6.0 up to (but\nnot including) the patched release, resolving the containing block for\nabsolutely-positioned `::before` / `::after` pseudo-elements walked\npositioned a",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -270,7 +255,7 @@
       "author": "coder.coder-remote",
       "summary": "Severity: high. ### Impact\n\nThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`, which the extensi",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "science",
@@ -389,59 +374,57 @@
       "date": "2026-12-14"
     },
     {
-      "uid": "cve:GHSA-x7w9-v9f4-288p",
+      "uid": "cve:GHSA-25pm-c39m-65gr",
       "source": "cve",
-      "title": "GHSA-x7w9-v9f4-288p: Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
-      "ts": 1797265031.0,
-      "points": 3500,
+      "title": "CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+      "ts": 1797635973.0,
+      "points": 1800,
       "comments": 0,
-      "author": "convex",
-      "summary": "Severity: high. ## Summary\n**Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.**\n\nBefore `convex@1.41.0`, the Convex CLI started every local deployment with the same hardcoded instance secret. Anyone could use it",
+      "author": "@vaadin/rich-text-editor",
+      "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
       "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-579h-4cfp-fh53",
-      "source": "cve",
-      "title": "GHSA-579h-4cfp-fh53: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-      "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
-      "ts": 1797264680.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: high. ### Impact\nAn unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data.\n\n### Patches\nUpgrading to v0.0.96 closes the attack vector with no further changes required.\n\n### Workarounds\nIf unable to upgr",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-qw8j-4xj7-6f28",
-      "source": "cve",
-      "title": "GHSA-qw8j-4xj7-6f28: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
-      "ts": 1797036034.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "convex",
-      "summary": "Severity: high. ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nIn `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) was vulnerable to DNS rebinding. A malicious website",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
-      "date": "2026-12-12"
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-gwfx-7pfc-xg68",
+      "source": "cve",
+      "title": "CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+      "ts": 1797630335.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to e",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-7574-87vg-px7c",
+      "source": "cve",
+      "title": "CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
+      "ts": 1797627106.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "cve:GHSA-fv8q-rwj8-2c55",
@@ -527,7 +510,7 @@
       "author": "go.qbee.io/transport",
       "summary": "Severity: medium. ### Summary\n\ngo.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-[phone].\n\nWhile the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security"
@@ -545,7 +528,7 @@
       "author": "semver",
       "summary": "Severity: medium. ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.\n\n### Impact\n\nThe impact is den",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security",
@@ -571,21 +554,39 @@
       "date": "2026-12-15"
     },
     {
-      "uid": "cve:GHSA-9mw5-7p28-rvv4",
+      "uid": "cve:GHSA-4j9p-q6f9-vmwg",
       "source": "cve",
-      "title": "GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions",
-      "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
-      "ts": 1797264837.0,
-      "points": 1800,
+      "title": "CVE-2026-136173: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "ts": 1797636064.0,
+      "points": 700,
       "comments": 0,
-      "author": "convex",
-      "summary": "Severity: medium. ## Summary\n\n**Fix: upgrade to `convex@1.48.0` or later.**\n\nIn `convex` 1.32.0 through 1.47.x, the Convex CLI used the `backendVersion` field of a local deployment's `config.json` without validating it. Since 1.32.0, that file lives inside the project, at `.convex/local/default/config.json`. A crafte",
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: low. Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, s",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 780,
       "topics": [
-        "dev"
+        "security"
       ],
-      "date": "2026-12-14"
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-gw7g-m6j7-48mw",
+      "source": "cve",
+      "title": "CVE-2026-110737: Vaadin Flow push endpoint permits cross-origin reads",
+      "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw",
+      "ts": 1797635845.0,
+      "points": 700,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes wh",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "rss:88422f31fc6f1c",
@@ -801,7 +802,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "science",
         "security"

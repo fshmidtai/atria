@@ -5,7 +5,61 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:39:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:19:44 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-136173: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-136173-cross-site-scripting-in-vaadin-icon-via-an-svg-l.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136173-cross-site-scripting-in-vaadin-icon-via-an-svg-l.html</guid>
+      <pubDate>Fri, 18 Dec 2026 23:21:04 GMT</pubDate>
+      <description>Severity: low. Cross-site scripting in Vaadin Icon. &lt;vaadin-icon src&gt; fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src </description>
+    </item>
+    <item>
+      <title>CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-120350-vaadin-rich-text-editor-video-embeds-enable-stor.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-120350-vaadin-rich-text-editor-video-embeds-enable-stor.html</guid>
+      <pubDate>Fri, 18 Dec 2026 23:19:33 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+The Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.
+
+### Details
+
+The editor bundles Quill 2.0.3, whose video blot </description>
+    </item>
+    <item>
+      <title>CVE-2026-110737: Vaadin Flow push endpoint permits cross-origin reads</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-110737-vaadin-flow-push-endpoint-permits-cross-origin-r.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-110737-vaadin-flow-push-endpoint-permits-cross-origin-r.html</guid>
+      <pubDate>Fri, 18 Dec 2026 23:17:25 GMT</pubDate>
+      <description>Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor</description>
+    </item>
+    <item>
+      <title>CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-34583-terriajs-server-allows-server-side-request-forger.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-34583-terriajs-server-allows-server-side-request-forger.html</guid>
+      <pubDate>Fri, 18 Dec 2026 23:13:21 GMT</pubDate>
+      <description>Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.
+
+### Details
+
+The current blacklist includes common private ranges but omits several important blocks.
+
+#### Missi</description>
+    </item>
+    <item>
+      <title>CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-91860-prototype-pollution-in-vaadin-charts-and-componen.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-91860-prototype-pollution-in-vaadin-charts-and-componen.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:45:35 GMT</pubDate>
+      <description>Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected prope</description>
+    </item>
+    <item>
+      <title>CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-93547-vaadin-spreadsheet-allows-unauthorized-cell-comme.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-93547-vaadin-spreadsheet-allows-unauthorized-cell-comme.html</guid>
+      <pubDate>Fri, 18 Dec 2026 20:51:46 GMT</pubDate>
+      <description>Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that d</description>
+    </item>
     <item>
       <title>CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation</title>
       <link>https://cveradar-ah3.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</link>
@@ -202,48 +256,6 @@ htmLawed's config parser splits `deny_attribute` on commas only, after first str
       <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/php-patches-5-critical-flaws-including-decades-old-command-execu.html</guid>
       <pubDate>Thu, 17 Dec 2026 14:55:00 GMT</pubDate>
       <description>The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two l</description>
-    </item>
-    <item>
-      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
-      <link>https://cveradar-ah3.pages.dev/item/ai-agents-at-fortune-500-firms-download-researcher-planted-packa.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ai-agents-at-fortune-500-firms-download-researcher-planted-packa.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:49:19 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying age</description>
-    </item>
-    <item>
-      <title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
-      <link>https://cveradar-ah3.pages.dev/item/ai-generated-attack-on-bitcoin-and-ethereum-cryptography-goes-pu.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ai-generated-attack-on-bitcoin-and-ethereum-cryptography-goes-pu.html</guid>
-      <pubDate>Thu, 17 Dec 2026 14:24:20 GMT</pubDate>
-      <description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key</description>
-    </item>
-    <item>
-      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
-      <link>https://cveradar-ah3.pages.dev/item/candiru-linked-wechat-exploit-enabled-zero-click-code-execution-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/candiru-linked-wechat-exploit-enabled-zero-click-code-execution-.html</guid>
-      <pubDate>Thu, 17 Dec 2026 13:51:19 GMT</pubDate>
-      <description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, </description>
-    </item>
-    <item>
-      <title>Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-abuse-jsdelivr-and-lowe-s-cdns-to-deploy-webrtc-payment-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-abuse-jsdelivr-and-lowe-s-cdns-to-deploy-webrtc-payment-.html</guid>
-      <pubDate>Thu, 17 Dec 2026 12:57:41 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). "It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar sai</description>
-    </item>
-    <item>
-      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-      <link>https://cveradar-ah3.pages.dev/item/when-attackers-move-at-machine-speed-7-predictions-for-cybersecu.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/when-attackers-move-at-machine-speed-7-predictions-for-cybersecu.html</guid>
-      <pubDate>Thu, 17 Dec 2026 12:40:00 GMT</pubDate>
-      <description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&amp;nbsp; On December 9, CI</description>
-    </item>
-    <item>
-      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations</title>
-      <link>https://cveradar-ah3.pages.dev/item/google-agrees-to-record-1-billion-ftc-settlement-over-gemini-s-c.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/google-agrees-to-record-1-billion-ftc-settlement-over-gemini-s-c.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:30:39 GMT</pubDate>
-      <description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online</description>
     </item>
   </channel>
 </rss>

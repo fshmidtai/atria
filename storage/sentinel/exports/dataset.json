@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:39:59+00:00",
+  "generated_at": "2026-12-19T05:20:19+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 150,
+    "items": 149,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 30,
+      "github": 29,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
-      "github_sec": 30,
       "hackersnews": 30,
+      "github_sec": 29,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
-      "security": 105,
-      "ai": 76,
-      "dev": 67,
-      "hardware": 25,
-      "crypto": 15,
-      "science": 12,
+      "security": 108,
+      "ai": 73,
+      "dev": 63,
+      "hardware": 26,
+      "crypto": 13,
+      "science": 11,
       "biz": 6
     },
     "top_domains": [
       [
         "github.com",
-        62
+        61
       ],
       [
         "thehackernews.com",
@@ -184,7 +184,7 @@
       "author": "node",
       "summary": "Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "ai",
         "security"
@@ -229,42 +229,6 @@
         "hardware"
       ],
       "date": "2026-12-16"
-    },
-    {
-      "uid": "cve:GHSA-v5f6-vr9p-5pr6",
-      "source": "cve",
-      "title": "GHSA-v5f6-vr9p-5pr6: Convex Auth v1: Account takeover with phone sign-in",
-      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
-      "ts": 1797265342.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: critical. ### Summary\n\nIn `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider.\n\nConvex rolled out a temporary server-side fix to all Convex cloud deployments that applies the fix at runtime. Self-hosted and local de",
-      "recipe": "gh_advisories",
-      "buzz": 6010,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-8294-qrgq-r2pw",
-      "source": "cve",
-      "title": "GHSA-8294-qrgq-r2pw: Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
-      "ts": 1797265254.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: critical. ### Summary\n\n**Convex  strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.**\n\n`@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthenticated attacker who knows the email of an account can gue",
-      "recipe": "gh_advisories",
-      "buzz": 6010,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-14"
     },
     {
       "uid": "hn:48997548",
@@ -376,6 +340,27 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "cve:GHSA-r86g-382c-jjp2",
+      "source": "cve",
+      "title": "CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+      "ts": 1797635601.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "terriajs-server",
+      "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-18"
+    },
+    {
       "uid": "cve:GHSA-m257-f4fp-gr9f",
       "source": "cve",
       "title": "CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation",
@@ -427,6 +412,23 @@
       "date": "2026-12-18"
     },
     {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-w8m6-r35w-9xrq",
       "source": "cve",
       "title": "CVE-2026-59872: baserCMS Admin API SQL injection via unvalidated query conditions",
@@ -437,7 +439,7 @@
       "author": "baserproject/basercms",
       "summary": "Severity: high. ## Affected versions\n\n- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05)\n- Likely affects all 5.x versions\n\n## Vulnerability Description\n\n`UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -455,7 +457,7 @@
       "author": "fulgur",
       "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.6.0 up to (but\nnot including) the patched release, resolving the containing block for\nabsolutely-positioned `::before` / `::after` pseudo-elements walked\npositioned a",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -463,23 +465,6 @@
         "hardware"
       ],
       "date": "2026-12-17"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "cve:GHSA-v267-gpq6-pvhv",
@@ -531,7 +516,7 @@
       "author": "coder.coder-remote",
       "summary": "Severity: high. ### Impact\n\nThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`, which the extensi",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "science",
@@ -648,61 +633,6 @@
         "security"
       ],
       "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-x7w9-v9f4-288p",
-      "source": "cve",
-      "title": "GHSA-x7w9-v9f4-288p: Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-      "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
-      "ts": 1797265031.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "convex",
-      "summary": "Severity: high. ## Summary\n**Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.**\n\nBefore `convex@1.41.0`, the Convex CLI started every local deployment with the same hardcoded instance secret. Anyone could use it",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-579h-4cfp-fh53",
-      "source": "cve",
-      "title": "GHSA-579h-4cfp-fh53: convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-      "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
-      "ts": 1797264680.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@convex-dev/auth",
-      "summary": "Severity: high. ### Impact\nAn unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data.\n\n### Patches\nUpgrading to v0.0.96 closes the attack vector with no further changes required.\n\n### Workarounds\nIf unable to upgr",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "cve:GHSA-qw8j-4xj7-6f28",
-      "source": "cve",
-      "title": "GHSA-qw8j-4xj7-6f28: convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
-      "ts": 1797036034.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "convex",
-      "summary": "Severity: high. ## Summary\n**Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.**\n\nIn `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including [agent mode](https://docs.convex.dev/cli/agent-mode)) was vulnerable to DNS rebinding. A malicious website",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-12"
     },
     {
       "uid": "hn:32148218",
@@ -998,6 +928,59 @@
       "date": "2020-09-30"
     },
     {
+      "uid": "cve:GHSA-25pm-c39m-65gr",
+      "source": "cve",
+      "title": "CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+      "ts": 1797635973.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@vaadin/rich-text-editor",
+      "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-gwfx-7pfc-xg68",
+      "source": "cve",
+      "title": "CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
+      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
+      "ts": 1797630335.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to e",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-7574-87vg-px7c",
+      "source": "cve",
+      "title": "CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
+      "ts": 1797627106.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
       "uid": "cve:GHSA-fv8q-rwj8-2c55",
       "source": "cve",
       "title": "GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure",
@@ -1149,7 +1132,7 @@
       "author": "go.qbee.io/transport",
       "summary": "Severity: medium. ### Summary\n\ngo.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-[phone].\n\nWhile the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security"
@@ -1167,7 +1150,7 @@
       "author": "semver",
       "summary": "Severity: medium. ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.\n\n### Impact\n\nThe impact is den",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security",
@@ -1193,23 +1176,6 @@
       "date": "2026-12-15"
     },
     {
-      "uid": "cve:GHSA-9mw5-7p28-rvv4",
-      "source": "cve",
-      "title": "GHSA-9mw5-7p28-rvv4: Convex CLI improperly validates local deployment backend versions",
-      "url": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
-      "ts": 1797264837.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "convex",
-      "summary": "Severity: medium. ## Summary\n\n**Fix: upgrade to `convex@1.48.0` or later.**\n\nIn `convex` 1.32.0 through 1.47.x, the Convex CLI used the `backendVersion` field of a local deployment's `config.json` without validating it. Since 1.32.0, that file lives inside the project, at `.convex/local/default/config.json`. A crafte",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-14"
-    },
-    {
       "uid": "hn:25843874",
       "source": "hn",
       "title": "Kids find a security flaw in Linux Mint by mashing keys",
@@ -1232,12 +1198,12 @@
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 844,
-      "comments": 288,
+      "points": 856,
+      "comments": 291,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1718,
+      "buzz": 1739,
       "topics": [
         "ai",
         "security"
@@ -1400,43 +1366,39 @@
       "date": "2016-07-21"
     },
     {
-      "uid": "gh:DrCintas/quantum-safe",
-      "source": "github",
-      "title": "DrCintas/quantum-safe",
-      "url": "https://github.com/DrCintas/quantum-safe",
-      "ts": 1796445814.0,
-      "points": 331,
-      "comments": 61,
-      "author": "DrCintas",
-      "summary": "Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-KEM, ML-DSA, SLH-DSA) without breaking it. Finds weak crypto, fixes it, verifies with tests and TLS checks.",
-      "recipe": "github_sec",
-      "buzz": 514,
+      "uid": "cve:GHSA-4j9p-q6f9-vmwg",
+      "source": "cve",
+      "title": "CVE-2026-136173: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
+      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
+      "ts": 1797636064.0,
+      "points": 700,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: low. Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, s",
+      "recipe": "gh_advisories",
+      "buzz": 780,
       "topics": [
-        "ai",
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-05"
-    },
-    {
-      "uid": "gh:mogons/post-quantum-cryptography-rs",
-      "source": "github",
-      "title": "mogons/post-quantum-cryptography-rs",
-      "url": "https://github.com/mogons/post-quantum-cryptography-rs",
-      "ts": 1796469647.0,
-      "points": 215,
-      "comments": 95,
-      "author": "mogons",
-      "summary": "Post Quantum Engineer, Developer, Quantum Resistance. Opinionated post-quantum cryptography wrapper for Rust. A safe, unified, hard-to-misuse API over audited crypto libraries, with parameters chosen for matching quantum-resistant security levels",
-      "recipe": "github_sec",
-      "buzz": 500,
-      "topics": [
-        "dev",
-        "crypto",
-        "science",
         "security"
       ],
-      "date": "2026-12-05"
+      "date": "2026-12-18"
+    },
+    {
+      "uid": "cve:GHSA-gw7g-m6j7-48mw",
+      "source": "cve",
+      "title": "CVE-2026-110737: Vaadin Flow push endpoint permits cross-origin reads",
+      "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw",
+      "ts": 1797635845.0,
+      "points": 700,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes wh",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "gh:Falknat/VoxAuth",
@@ -1603,23 +1565,6 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:craftkernelsouth/hopper-disassembler",
-      "source": "github",
-      "title": "craftkernelsouth/hopper-disassembler",
-      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
-      "ts": 1797170498.0,
-      "points": 188,
-      "comments": 0,
-      "author": "craftkernelsouth",
-      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
-      "recipe": "github_sec",
-      "buzz": 198,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
       "uid": "gh:firehillsnow/strongdm",
       "source": "github",
       "title": "firehillsnow/strongdm",
@@ -1634,6 +1579,23 @@
       "topics": [
         "dev",
         "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:craftkernelsouth/hopper-disassembler",
+      "source": "github",
+      "title": "craftkernelsouth/hopper-disassembler",
+      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+      "ts": 1797170498.0,
+      "points": 188,
+      "comments": 0,
+      "author": "craftkernelsouth",
+      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
+      "recipe": "github_sec",
+      "buzz": 198,
+      "topics": [
+        "security"
       ],
       "date": "2026-12-13"
     },
@@ -1693,25 +1655,6 @@
       "date": "2026-12-08"
     },
     {
-      "uid": "gh:mosyahi/mydevice",
-      "source": "github",
-      "title": "mosyahi/mydevice",
-      "url": "https://github.com/mosyahi/mydevice",
-      "ts": 1796501981.0,
-      "points": 93,
-      "comments": 11,
-      "author": "mosyahi",
-      "summary": "Lightweight open-source Windows desktop suite for real-time system monitoring, safe storage cleaning, and local security auditing — built with Rust & Tauri v2",
-      "recipe": "github_sec",
-      "buzz": 126,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-05"
-    },
-    {
       "uid": "gh:reoreprorol1979/raidbell",
       "source": "github",
       "title": "reoreprorol1979/raidbell",
@@ -1746,17 +1689,36 @@
       "date": "2026-12-09"
     },
     {
+      "uid": "gh:sujalmallick/pqc-migration-skill",
+      "source": "github",
+      "title": "sujalmallick/pqc-migration-skill",
+      "url": "https://github.com/sujalmallick/pqc-migration-skill",
+      "ts": 1796567564.0,
+      "points": 27,
+      "comments": 27,
+      "author": "sujalmallick",
+      "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
+      "recipe": "github_sec",
+      "buzz": 108,
+      "topics": [
+        "ai",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-06"
+    },
+    {
       "uid": "gh:midudev/brechas.es",
       "source": "github",
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 58,
+      "points": 63,
       "comments": 11,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 101,
+      "buzz": 106,
       "topics": [
         "dev"
       ],
@@ -1768,17 +1730,53 @@
       "title": "nomukii/Mitmora",
       "url": "https://github.com/nomukii/Mitmora",
       "ts": 1797334681.0,
-      "points": 51,
+      "points": 53,
       "comments": 8,
       "author": "nomukii",
       "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
       "recipe": "github_sec",
-      "buzz": 85,
+      "buzz": 87,
       "topics": [
         "dev",
         "hardware"
       ],
       "date": "2026-12-15"
+    },
+    {
+      "uid": "gh:trustabl/shadow-ai",
+      "source": "github",
+      "title": "trustabl/shadow-ai",
+      "url": "https://github.com/trustabl/shadow-ai",
+      "ts": 1796864618.0,
+      "points": 22,
+      "comments": 21,
+      "author": "trustabl",
+      "summary": "Discover shadow AI agents, score their risk, build an agent inventory.",
+      "recipe": "github_sec",
+      "buzz": 85,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "uid": "rss:f90d00b2a0439a",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "ts": 1797631472.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p> <p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "rss:68af9f35c3cea2",
@@ -2001,24 +1999,6 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "rss:4f37e30981c331",
-      "source": "rss",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "ts": 1797571099.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "gh:dkssudgo112/dynamic-immunity",
       "source": "github",
       "title": "dkssudgo112/dynamic-immunity",
@@ -2042,34 +2022,17 @@
       "title": "NitpickCode/Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
-      "points": 46,
+      "points": 47,
       "comments": 3,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 65,
+      "buzz": 66,
       "topics": [
         "ai",
         "security"
       ],
       "date": "2026-12-15"
-    },
-    {
-      "uid": "gh:vulpi-apps/vulpi",
-      "source": "github",
-      "title": "vulpi-apps/vulpi",
-      "url": "https://github.com/vulpi-apps/vulpi",
-      "ts": 1797040942.0,
-      "points": 45,
-      "comments": 2,
-      "author": "vulpi-apps",
-      "summary": "Web technologies. Native power. Built with V. Cross-platform app framework using native OS webviews (WebKitGTK, WKWebView, WebView2), typed IPC, and deny-by-default capabilities.",
-      "recipe": "github_sec",
-      "buzz": 61,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-12"
     },
     {
       "uid": "gh:Hazrat-Ali9/Software-Security",
@@ -2130,40 +2093,40 @@
       "date": "2026-12-10"
     },
     {
-      "uid": "gh:Fanqi89/dsh-safe-anything",
+      "uid": "gh:vulpi-apps/vulpi",
       "source": "github",
-      "title": "Fanqi89/dsh-safe-anything",
-      "url": "https://github.com/Fanqi89/dsh-safe-anything",
-      "ts": 1796480844.0,
-      "points": 40,
-      "comments": 2,
-      "author": "Fanqi89",
-      "summary": "safe-anything for DeepSeek Harness: scan code, secrets, mobile/cloud config, vulnerable dependencies and unsafe AI agent setups through MCP tools (mcp__safe-anything__scan), with a bilingual panel, verified one-click install, tool on/off switches and plugin self-update.",
+      "title": "vulpi-apps/vulpi",
+      "url": "https://github.com/vulpi-apps/vulpi",
+      "ts": 1797040942.0,
+      "points": 45,
+      "comments": 3,
+      "author": "vulpi-apps",
+      "summary": "Web technologies. Native power. Built with V. Cross-platform app framework using native OS webviews (WebKitGTK, WKWebView, WebView2), typed IPC, and deny-by-default capabilities.",
       "recipe": "github_sec",
-      "buzz": 46,
+      "buzz": 54,
       "topics": [
-        "ai",
-        "security"
+        "dev"
       ],
-      "date": "2026-12-05"
+      "date": "2026-12-12"
     },
     {
-      "uid": "rss:5158dc35015154",
-      "source": "rss",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "ts": 1797390029.0,
-      "points": 0,
+      "uid": "gh:manifold-security/chicane",
+      "source": "github",
+      "title": "manifold-security/chicane",
+      "url": "https://github.com/manifold-security/chicane",
+      "ts": 1797504699.0,
+      "points": 23,
       "comments": 0,
-      "author": "BrianKrebs",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
-      "recipe": "krebs",
-      "buzz": 30,
+      "author": "manifold-security",
+      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "recipe": "github_sec",
+      "buzz": 53,
       "topics": [
         "ai",
+        "dev",
         "security"
       ],
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:52682a9d59f90b",
@@ -2202,6 +2165,24 @@
         "security"
       ],
       "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:4f37e30981c331",
+      "source": "rss",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "ts": 1797571099.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-[phone] (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "science",
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "rss:82746cbd4799e4",
@@ -2541,6 +2522,24 @@
       "date": "2026-12-16"
     },
     {
+      "uid": "rss:5158dc35015154",
+      "source": "rss",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "ts": 1797390029.0,
+      "points": 0,
+      "comments": 0,
+      "author": "BrianKrebs",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
+      "recipe": "krebs",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "uid": "rss:d70fed7982e2f3",
       "source": "rss",
       "title": "AI Recovers Typing from Audio",
@@ -2592,24 +2591,6 @@
         "ai"
       ],
       "date": "2026-12-14"
-    },
-    {
-      "uid": "rss:55b8f007abf507",
-      "source": "rss",
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "ts": 1797026807.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
-      "recipe": "schneier",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-11"
     },
     {
       "uid": "rss:f268b23120fc48",
@@ -2782,6 +2763,24 @@
       "date": "2026-11-03"
     },
     {
+      "uid": "rss:55b8f007abf507",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "ts": 1797026807.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p> <p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-11"
+    },
+    {
       "uid": "rss:1f849efb74f163",
       "source": "rss",
       "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
@@ -2816,27 +2815,6 @@
         "science"
       ],
       "date": "2026-12-10"
-    },
-    {
-      "uid": "rss:a52647969cb5e5",
-      "source": "rss",
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "ts": 1796817813.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p> <p>It&#8217;s been a crazy week for cryptography and AI.</p> <p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other trans",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-09"
     }
   ]
 }
