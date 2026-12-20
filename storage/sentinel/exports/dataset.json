@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:08:43+00:00",
+  "generated_at": "2026-12-20T23:38:33+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -184,7 +184,7 @@
       "author": "node",
       "summary": "Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "security"
@@ -439,7 +439,7 @@
       "author": "baserproject/basercms",
       "summary": "Severity: high. ## Affected versions\n\n- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05)\n- Likely affects all 5.x versions\n\n## Vulnerability Description\n\n`UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security"
@@ -457,7 +457,7 @@
       "author": "fulgur",
       "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.6.0 up to (but\nnot including) the patched release, resolving the containing block for\nabsolutely-positioned `::before` / `::after` pseudo-elements walked\npositioned a",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -1176,6 +1176,24 @@
       "date": "2026-12-15"
     },
     {
+      "uid": "gh:Exploit-Garbage/Plumb",
+      "source": "github",
+      "title": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "ts": 1797077204.0,
+      "points": 881,
+      "comments": 295,
+      "author": "Exploit-Garbage",
+      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "recipe": "github_sec",
+      "buzz": 1766,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-12"
+    },
+    {
       "uid": "hn:25843874",
       "source": "hn",
       "title": "Kids find a security flaw in Linux Mint by mashing keys",
@@ -1191,24 +1209,6 @@
         "security"
       ],
       "date": "2021-01-20"
-    },
-    {
-      "uid": "gh:Exploit-Garbage/Plumb",
-      "source": "github",
-      "title": "Exploit-Garbage/Plumb",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "ts": 1797077204.0,
-      "points": 876,
-      "comments": 294,
-      "author": "Exploit-Garbage",
-      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "recipe": "github_sec",
-      "buzz": 1758,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-12"
     },
     {
       "uid": "hn:12071098",
@@ -1439,12 +1439,12 @@
       "title": "manifold-security/chicane",
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
-      "points": 158,
-      "comments": 9,
+      "points": 162,
+      "comments": 10,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 195,
+      "buzz": 202,
       "topics": [
         "ai",
         "dev",
@@ -1698,11 +1698,11 @@
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
       "points": 75,
-      "comments": 14,
+      "comments": 15,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 127,
+      "buzz": 130,
       "topics": [
         "dev"
       ],
@@ -1724,6 +1724,24 @@
         "ai"
       ],
       "date": "2026-12-07"
+    },
+    {
+      "uid": "gh:kamalyes/ransom-guard",
+      "source": "github",
+      "title": "kamalyes/ransom-guard",
+      "url": "https://github.com/kamalyes/ransom-guard",
+      "ts": 1797665402.0,
+      "points": 87,
+      "comments": 0,
+      "author": "kamalyes",
+      "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
+      "recipe": "github_sec",
+      "buzz": 117,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-19"
     },
     {
       "uid": "gh:JohnnyMarandy/fuckcaptcha-bypass-methods",
@@ -1748,15 +1766,33 @@
       "title": "nomukii/Mitmora",
       "url": "https://github.com/nomukii/Mitmora",
       "ts": 1797334681.0,
-      "points": 58,
+      "points": 60,
       "comments": 8,
       "author": "nomukii",
       "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
       "recipe": "github_sec",
-      "buzz": 92,
+      "buzz": 94,
       "topics": [
         "dev",
         "hardware"
+      ],
+      "date": "2026-12-15"
+    },
+    {
+      "uid": "gh:NitpickCode/Nitpick",
+      "source": "github",
+      "title": "NitpickCode/Nitpick",
+      "url": "https://github.com/NitpickCode/Nitpick",
+      "ts": 1797366220.0,
+      "points": 52,
+      "comments": 8,
+      "author": "NitpickCode",
+      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "recipe": "github_sec",
+      "buzz": 86,
+      "topics": [
+        "ai",
+        "security"
       ],
       "date": "2026-12-15"
     },
@@ -1777,42 +1813,6 @@
         "dev"
       ],
       "date": "2026-12-10"
-    },
-    {
-      "uid": "gh:NitpickCode/Nitpick",
-      "source": "github",
-      "title": "NitpickCode/Nitpick",
-      "url": "https://github.com/NitpickCode/Nitpick",
-      "ts": 1797366220.0,
-      "points": 52,
-      "comments": 7,
-      "author": "NitpickCode",
-      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
-      "recipe": "github_sec",
-      "buzz": 83,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "gh:kamalyes/ransom-guard",
-      "source": "github",
-      "title": "kamalyes/ransom-guard",
-      "url": "https://github.com/kamalyes/ransom-guard",
-      "ts": 1797665402.0,
-      "points": 50,
-      "comments": 0,
-      "author": "kamalyes",
-      "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
-      "recipe": "github_sec",
-      "buzz": 80,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-19"
     },
     {
       "uid": "gh:dkssudgo112/dynamic-immunity",

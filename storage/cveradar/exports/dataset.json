@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:08:19+00:00",
+  "generated_at": "2026-12-20T23:38:08+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -49,7 +49,7 @@
       "author": "node",
       "summary": "Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "ai",
         "security"
@@ -178,7 +178,7 @@
       "author": "baserproject/basercms",
       "summary": "Severity: high. ## Affected versions\n\n- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05)\n- Likely affects all 5.x versions\n\n## Vulnerability Description\n\n`UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security"
@@ -196,7 +196,7 @@
       "author": "fulgur",
       "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.6.0 up to (but\nnot including) the patched release, resolving the containing block for\nabsolutely-positioned `::before` / `::after` pseudo-elements walked\npositioned a",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
