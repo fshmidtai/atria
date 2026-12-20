@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:37:35+00:00",
+  "generated_at": "2026-12-20T20:08:43+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -968,11 +968,11 @@
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "ts": 1796734635.0,
       "points": 802,
-      "comments": 351,
+      "comments": 352,
       "author": "Arqu",
       "summary": "",
       "recipe": "hn_sec",
-      "buzz": 1855,
+      "buzz": 1858,
       "topics": [
         "security"
       ],
@@ -1076,7 +1076,7 @@
       "author": "wwbn/avideo",
       "summary": "Severity: medium. ## Summary\nAVideo's encoder download-by-URL flow was hardened for SSRF (CVE-[phone] -> CVE-[phone]) by adding an\nunconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`).\nHowever, a fallback added in the same hardening retries the fetch **w",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev",
         "security"
@@ -1094,7 +1094,7 @@
       "author": "j0k3r/graby",
       "summary": "Severity: medium. ### Summary\n\n`Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' => 'style srcdoc'` (space-separated).\n\nhtmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the single, non-matchin",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "science"
@@ -1198,12 +1198,12 @@
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 875,
-      "comments": 293,
+      "points": 876,
+      "comments": 294,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1754,
+      "buzz": 1758,
       "topics": [
         "ai",
         "security"
@@ -1434,6 +1434,25 @@
       "date": "2026-12-11"
     },
     {
+      "uid": "gh:manifold-security/chicane",
+      "source": "github",
+      "title": "manifold-security/chicane",
+      "url": "https://github.com/manifold-security/chicane",
+      "ts": 1797504699.0,
+      "points": 158,
+      "comments": 9,
+      "author": "manifold-security",
+      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "recipe": "github_sec",
+      "buzz": 195,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
+    },
+    {
       "uid": "gh:antonaraujo28/gap",
       "source": "github",
       "title": "antonaraujo28/gap",
@@ -1444,7 +1463,7 @@
       "author": "antonaraujo28",
       "summary": "For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and why.",
       "recipe": "github_sec",
-      "buzz": 203,
+      "buzz": 193,
       "topics": [
         "dev"
       ],
@@ -1461,43 +1480,9 @@
       "author": "bearhawk2006",
       "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
       "recipe": "github_sec",
-      "buzz": 202,
+      "buzz": 192,
       "topics": [
         "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:cache-cli-api/mitmproxy",
-      "source": "github",
-      "title": "cache-cli-api/mitmproxy",
-      "url": "https://github.com/cache-cli-api/mitmproxy",
-      "ts": 1797173853.0,
-      "points": 189,
-      "comments": 0,
-      "author": "cache-cli-api",
-      "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
-      "recipe": "github_sec",
-      "buzz": 199,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Bit-group61/global-mapper",
-      "source": "github",
-      "title": "Bit-group61/global-mapper",
-      "url": "https://github.com/Bit-group61/global-mapper",
-      "ts": 1797173253.0,
-      "points": 188,
-      "comments": 0,
-      "author": "Bit-group61",
-      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
-      "recipe": "github_sec",
-      "buzz": 198,
-      "topics": [
-        "ai"
       ],
       "date": "2026-12-13"
     },
@@ -1585,6 +1570,41 @@
       "date": "2026-12-13"
     },
     {
+      "uid": "gh:cache-cli-api/mitmproxy",
+      "source": "github",
+      "title": "cache-cli-api/mitmproxy",
+      "url": "https://github.com/cache-cli-api/mitmproxy",
+      "ts": 1797173853.0,
+      "points": 189,
+      "comments": 0,
+      "author": "cache-cli-api",
+      "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
+      "recipe": "github_sec",
+      "buzz": 189,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:firehillsnow/strongdm",
+      "source": "github",
+      "title": "firehillsnow/strongdm",
+      "url": "https://github.com/firehillsnow/strongdm",
+      "ts": 1797171089.0,
+      "points": 188,
+      "comments": 0,
+      "author": "firehillsnow",
+      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
+      "recipe": "github_sec",
+      "buzz": 188,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
       "uid": "gh:chli04/capstone",
       "source": "github",
       "title": "chli04/capstone",
@@ -1617,20 +1637,19 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:firehillsnow/strongdm",
+      "uid": "gh:Bit-group61/global-mapper",
       "source": "github",
-      "title": "firehillsnow/strongdm",
-      "url": "https://github.com/firehillsnow/strongdm",
-      "ts": 1797171089.0,
+      "title": "Bit-group61/global-mapper",
+      "url": "https://github.com/Bit-group61/global-mapper",
+      "ts": 1797173253.0,
       "points": 188,
       "comments": 0,
-      "author": "firehillsnow",
-      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
+      "author": "Bit-group61",
+      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
       "recipe": "github_sec",
       "buzz": 188,
       "topics": [
-        "dev",
-        "hardware"
+        "ai"
       ],
       "date": "2026-12-13"
     },
@@ -1652,25 +1671,6 @@
         "security"
       ],
       "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:manifold-security/chicane",
-      "source": "github",
-      "title": "manifold-security/chicane",
-      "url": "https://github.com/manifold-security/chicane",
-      "ts": 1797504699.0,
-      "points": 152,
-      "comments": 8,
-      "author": "manifold-security",
-      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "recipe": "github_sec",
-      "buzz": 186,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
     },
     {
       "uid": "gh:AIFansX/Antigravity-Chrome",
@@ -1748,12 +1748,12 @@
       "title": "nomukii/Mitmora",
       "url": "https://github.com/nomukii/Mitmora",
       "ts": 1797334681.0,
-      "points": 56,
+      "points": 58,
       "comments": 8,
       "author": "nomukii",
       "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
       "recipe": "github_sec",
-      "buzz": 90,
+      "buzz": 92,
       "topics": [
         "dev",
         "hardware"
@@ -1784,17 +1784,35 @@
       "title": "NitpickCode/Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
-      "points": 51,
-      "comments": 5,
+      "points": 52,
+      "comments": 7,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 76,
+      "buzz": 83,
       "topics": [
         "ai",
         "security"
       ],
       "date": "2026-12-15"
+    },
+    {
+      "uid": "gh:kamalyes/ransom-guard",
+      "source": "github",
+      "title": "kamalyes/ransom-guard",
+      "url": "https://github.com/kamalyes/ransom-guard",
+      "ts": 1797665402.0,
+      "points": 50,
+      "comments": 0,
+      "author": "kamalyes",
+      "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
+      "recipe": "github_sec",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-19"
     },
     {
       "uid": "gh:dkssudgo112/dynamic-immunity",
@@ -1873,24 +1891,6 @@
       "date": "2026-12-10"
     },
     {
-      "uid": "gh:kamalyes/ransom-guard",
-      "source": "github",
-      "title": "kamalyes/ransom-guard",
-      "url": "https://github.com/kamalyes/ransom-guard",
-      "ts": 1797665402.0,
-      "points": 28,
-      "comments": 0,
-      "author": "kamalyes",
-      "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
-      "recipe": "github_sec",
-      "buzz": 58,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-19"
-    },
-    {
       "uid": "gh:vulpi-apps/vulpi",
       "source": "github",
       "title": "vulpi-apps/vulpi",
@@ -1941,25 +1941,6 @@
         "ai"
       ],
       "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:52682a9d59f90b",
-      "source": "rss",
-      "title": "New Cryptanalytic Results Against ECC",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "ts": 1797534442.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/[phone]v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/[phone]v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> <p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50",
-      "recipe": "schneier",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-17"
     },
     {
       "uid": "rss:5ba3bfdccb9f71",
@@ -2238,80 +2219,6 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "rss:82746cbd4799e4",
-      "source": "rss",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "ts": 1797536901.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:b44598bad5f951",
-      "source": "rss",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "ts": 1797533747.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:7d5ec1676312d6",
-      "source": "rss",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "ts": 1797519300.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:e4a39720c1a4fe",
-      "source": "rss",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "ts": 1797518959.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
       "uid": "rss:5158dc35015154",
       "source": "rss",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -2328,6 +2235,25 @@
         "security"
       ],
       "date": "2026-12-16"
+    },
+    {
+      "uid": "rss:52682a9d59f90b",
+      "source": "rss",
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "ts": 1797534442.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/[phone]v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/[phone]v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> <p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50",
+      "recipe": "schneier",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:6d1f8f15a19ef3",
@@ -2400,6 +2326,80 @@
         "ai"
       ],
       "date": "2026-12-14"
+    },
+    {
+      "uid": "rss:82746cbd4799e4",
+      "source": "rss",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "ts": 1797536901.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "rss:b44598bad5f951",
+      "source": "rss",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "ts": 1797533747.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "rss:7d5ec1676312d6",
+      "source": "rss",
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "ts": 1797519300.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "uid": "rss:e4a39720c1a4fe",
+      "source": "rss",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "ts": 1797518959.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:51a36dcbdb3037",
