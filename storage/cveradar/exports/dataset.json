@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:06:11+00:00",
+  "generated_at": "2026-12-20T05:09:28+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -106,7 +106,7 @@
       "author": "terriajs-server",
       "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -384,7 +384,7 @@
       "author": "@vaadin/rich-text-editor",
       "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
       "recipe": "gh_advisories",
-      "buzz": 1880,
+      "buzz": 1830,
       "topics": [
         "ai",
         "dev",
@@ -564,7 +564,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: low. Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, s",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -581,7 +581,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes wh",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security",
         "hardware"

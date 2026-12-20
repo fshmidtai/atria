@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:06:35+00:00",
+  "generated_at": "2026-12-20T05:09:56+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -10,34 +10,34 @@
     "rss"
   ],
   "totals": {
-    "items": 150,
+    "items": 149,
     "by_source": {
       "hn": 40,
       "cve": 30,
-      "github": 30,
+      "github": 29,
       "rss": 50
     },
     "by_recipe": {
       "hn_sec": 40,
       "gh_advisories": 30,
-      "github_sec": 30,
       "hackersnews": 30,
+      "github_sec": 29,
       "schneier": 10,
       "krebs": 10
     },
     "by_topic": {
       "security": 106,
-      "ai": 73,
+      "ai": 72,
       "dev": 61,
       "hardware": 26,
-      "crypto": 14,
-      "science": 12,
+      "crypto": 13,
+      "science": 11,
       "biz": 6
     },
     "top_domains": [
       [
         "github.com",
-        62
+        61
       ],
       [
         "thehackernews.com",
@@ -340,27 +340,6 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-r86g-382c-jjp2",
-      "source": "cve",
-      "title": "CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
-      "ts": 1797635601.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "terriajs-server",
-      "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "hn:50172041",
       "source": "hn",
       "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
@@ -376,6 +355,27 @@
         "security"
       ],
       "date": "2026-10-20"
+    },
+    {
+      "uid": "cve:GHSA-r86g-382c-jjp2",
+      "source": "cve",
+      "title": "CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+      "ts": 1797635601.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "terriajs-server",
+      "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
+      "recipe": "gh_advisories",
+      "buzz": 3530,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "cve:GHSA-m257-f4fp-gr9f",
@@ -928,25 +928,6 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-25pm-c39m-65gr",
-      "source": "cve",
-      "title": "CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
-      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
-      "ts": 1797635973.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@vaadin/rich-text-editor",
-      "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1013,6 +994,25 @@
         "security"
       ],
       "date": "2016-12-15"
+    },
+    {
+      "uid": "cve:GHSA-25pm-c39m-65gr",
+      "source": "cve",
+      "title": "CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
+      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
+      "ts": 1797635973.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@vaadin/rich-text-editor",
+      "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-18"
     },
     {
       "uid": "cve:GHSA-gwfx-7pfc-xg68",
@@ -1198,12 +1198,12 @@
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 869,
+      "points": 872,
       "comments": 292,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1745,
+      "buzz": 1748,
       "topics": [
         "ai",
         "security"
@@ -1376,7 +1376,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: low. Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, s",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -1393,7 +1393,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes wh",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security",
         "hardware"
@@ -1450,89 +1450,6 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:commitweb63/rizin-cutter",
-      "source": "github",
-      "title": "commitweb63/rizin-cutter",
-      "url": "https://github.com/commitweb63/rizin-cutter",
-      "ts": 1797133090.0,
-      "points": 191,
-      "comments": 0,
-      "author": "commitweb63",
-      "summary": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
-      "recipe": "github_sec",
-      "buzz": 201,
-      "topics": [],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Hillblackide95/the-pixel-farm-pftrack",
-      "source": "github",
-      "title": "Hillblackide95/the-pixel-farm-pftrack",
-      "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
-      "ts": 1797136178.0,
-      "points": 190,
-      "comments": 0,
-      "author": "Hillblackide95",
-      "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
-      "recipe": "github_sec",
-      "buzz": 200,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:dedimendoza/nsa-ghidra",
-      "source": "github",
-      "title": "dedimendoza/nsa-ghidra",
-      "url": "https://github.com/dedimendoza/nsa-ghidra",
-      "ts": 1797136683.0,
-      "points": 190,
-      "comments": 0,
-      "author": "dedimendoza",
-      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
-      "recipe": "github_sec",
-      "buzz": 200,
-      "topics": [
-        "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:franciscoonline6/hashicorp-vault",
-      "source": "github",
-      "title": "franciscoonline6/hashicorp-vault",
-      "url": "https://github.com/franciscoonline6/hashicorp-vault",
-      "ts": 1797134623.0,
-      "points": 189,
-      "comments": 0,
-      "author": "franciscoonline6",
-      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
-      "recipe": "github_sec",
-      "buzz": 199,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Hidayat-claudia/teleport",
-      "source": "github",
-      "title": "Hidayat-claudia/teleport",
-      "url": "https://github.com/Hidayat-claudia/teleport",
-      "ts": 1797138207.0,
-      "points": 189,
-      "comments": 0,
-      "author": "Hidayat-claudia",
-      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
-      "recipe": "github_sec",
-      "buzz": 199,
-      "topics": [
-        "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
       "uid": "gh:cache-cli-api/mitmproxy",
       "source": "github",
       "title": "cache-cli-api/mitmproxy",
@@ -1547,21 +1464,6 @@
       "topics": [
         "dev"
       ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:chli04/capstone",
-      "source": "github",
-      "title": "chli04/capstone",
-      "url": "https://github.com/chli04/capstone",
-      "ts": 1797127346.0,
-      "points": 188,
-      "comments": 0,
-      "author": "chli04",
-      "summary": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
-      "recipe": "github_sec",
-      "buzz": 198,
-      "topics": [],
       "date": "2026-12-13"
     },
     {
@@ -1617,6 +1519,104 @@
       "date": "2026-12-13"
     },
     {
+      "uid": "gh:commitweb63/rizin-cutter",
+      "source": "github",
+      "title": "commitweb63/rizin-cutter",
+      "url": "https://github.com/commitweb63/rizin-cutter",
+      "ts": 1797133090.0,
+      "points": 191,
+      "comments": 0,
+      "author": "commitweb63",
+      "summary": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
+      "recipe": "github_sec",
+      "buzz": 191,
+      "topics": [],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Hillblackide95/the-pixel-farm-pftrack",
+      "source": "github",
+      "title": "Hillblackide95/the-pixel-farm-pftrack",
+      "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
+      "ts": 1797136178.0,
+      "points": 190,
+      "comments": 0,
+      "author": "Hillblackide95",
+      "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
+      "recipe": "github_sec",
+      "buzz": 190,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:dedimendoza/nsa-ghidra",
+      "source": "github",
+      "title": "dedimendoza/nsa-ghidra",
+      "url": "https://github.com/dedimendoza/nsa-ghidra",
+      "ts": 1797136683.0,
+      "points": 190,
+      "comments": 0,
+      "author": "dedimendoza",
+      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
+      "recipe": "github_sec",
+      "buzz": 190,
+      "topics": [
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:franciscoonline6/hashicorp-vault",
+      "source": "github",
+      "title": "franciscoonline6/hashicorp-vault",
+      "url": "https://github.com/franciscoonline6/hashicorp-vault",
+      "ts": 1797134623.0,
+      "points": 189,
+      "comments": 0,
+      "author": "franciscoonline6",
+      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
+      "recipe": "github_sec",
+      "buzz": 189,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Hidayat-claudia/teleport",
+      "source": "github",
+      "title": "Hidayat-claudia/teleport",
+      "url": "https://github.com/Hidayat-claudia/teleport",
+      "ts": 1797138207.0,
+      "points": 189,
+      "comments": 0,
+      "author": "Hidayat-claudia",
+      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
+      "recipe": "github_sec",
+      "buzz": 189,
+      "topics": [
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:chli04/capstone",
+      "source": "github",
+      "title": "chli04/capstone",
+      "url": "https://github.com/chli04/capstone",
+      "ts": 1797127346.0,
+      "points": 188,
+      "comments": 0,
+      "author": "chli04",
+      "summary": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
+      "recipe": "github_sec",
+      "buzz": 188,
+      "topics": [],
+      "date": "2026-12-13"
+    },
+    {
       "uid": "gh:Eugenehenderson751/radare2",
       "source": "github",
       "title": "Eugenehenderson751/radare2",
@@ -1627,13 +1627,32 @@
       "author": "Eugenehenderson751",
       "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
       "recipe": "github_sec",
-      "buzz": 197,
+      "buzz": 187,
       "topics": [
         "dev",
         "science",
         "security"
       ],
       "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:manifold-security/chicane",
+      "source": "github",
+      "title": "manifold-security/chicane",
+      "url": "https://github.com/manifold-security/chicane",
+      "ts": 1797504699.0,
+      "points": 126,
+      "comments": 7,
+      "author": "manifold-security",
+      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "recipe": "github_sec",
+      "buzz": 177,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "gh:AIFansX/Antigravity-Chrome",
@@ -1655,23 +1674,22 @@
       "date": "2026-12-08"
     },
     {
-      "uid": "gh:manifold-security/chicane",
+      "uid": "gh:ur4ix/SolOS",
       "source": "github",
-      "title": "manifold-security/chicane",
-      "url": "https://github.com/manifold-security/chicane",
-      "ts": 1797504699.0,
-      "points": 100,
-      "comments": 5,
-      "author": "manifold-security",
-      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "title": "ur4ix/SolOS",
+      "url": "https://github.com/ur4ix/SolOS",
+      "ts": 1797629444.0,
+      "points": 102,
+      "comments": 1,
+      "author": "ur4ix",
+      "summary": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
       "recipe": "github_sec",
-      "buzz": 145,
+      "buzz": 135,
       "topics": [
-        "ai",
-        "dev",
-        "security"
+        "crypto",
+        "science"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "uid": "gh:midudev/brechas.es",
@@ -1679,12 +1697,12 @@
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 70,
+      "points": 73,
       "comments": 13,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 119,
+      "buzz": 122,
       "topics": [
         "dev"
       ],
@@ -1723,43 +1741,6 @@
         "dev"
       ],
       "date": "2026-12-09"
-    },
-    {
-      "uid": "gh:sujalmallick/pqc-migration-skill",
-      "source": "github",
-      "title": "sujalmallick/pqc-migration-skill",
-      "url": "https://github.com/sujalmallick/pqc-migration-skill",
-      "ts": 1796567564.0,
-      "points": 27,
-      "comments": 26,
-      "author": "sujalmallick",
-      "summary": "Post-quantum cryptography (PQC) audit & migration Agent Skill: scans RSA, ECDSA, ECDH, DH, and Ed25519, probes TLS 1.3 X25519MLKEM768, and builds NIST ML-KEM / ML-DSA migration plans.",
-      "recipe": "github_sec",
-      "buzz": 105,
-      "topics": [
-        "ai",
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "uid": "gh:ur4ix/SolOS",
-      "source": "github",
-      "title": "ur4ix/SolOS",
-      "url": "https://github.com/ur4ix/SolOS",
-      "ts": 1797629444.0,
-      "points": 62,
-      "comments": 0,
-      "author": "ur4ix",
-      "summary": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
-      "recipe": "github_sec",
-      "buzz": 92,
-      "topics": [
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-18"
     },
     {
       "uid": "gh:nomukii/Mitmora",
