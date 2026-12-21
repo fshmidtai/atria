@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:46:54+00:00",
+  "generated_at": "2026-12-21T17:57:51+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,13 +18,13 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 48,
-      "ai": 39,
-      "dev": 29,
+      "security": 45,
+      "ai": 41,
+      "dev": 33,
       "hardware": 16,
-      "science": 6,
-      "crypto": 5,
-      "biz": 2
+      "science": 8,
+      "crypto": 8,
+      "biz": 3
     },
     "top_domains": [
       [
@@ -163,7 +163,7 @@
       "author": "pretalx",
       "summary": "Severity: high. ## Summary\n\nSeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:\n\n### Class A: submitter to organiser\n\nA proposal submitter (an unprivileged, self-registere",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [],
       "date": "2026-12-18"
     },
@@ -339,39 +339,42 @@
       "date": "2026-12-15"
     },
     {
-      "uid": "cve:GHSA-2mw9-3rwf-qwcg",
+      "uid": "cve:GHSA-22pj-m7g6-rh43",
       "source": "cve",
-      "title": "CVE-2026-150442: tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
-      "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
-      "ts": 1797286043.0,
-      "points": 3500,
+      "title": "CVE-2026-59182: ShellHub passes untrusted environment variables into SSH sessions",
+      "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
+      "ts": 1797865320.0,
+      "points": 1800,
       "comments": 0,
-      "author": "tedious",
-      "summary": "Severity: high. ### Summary\n\nThe client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. `OutgoingMessageStream._write()` computes the payload length as `packetSize - 8`. With a packet size of 8 the length is 0, so `slice(0, 0)` and `consume(0)` never shrink the buffer and the `while` loop n",
+      "author": "github.com/shellhub-io/shellhub",
+      "summary": "Severity: medium. ## Summary\n\nShellHub SSH server is vulnerable to environment variable injection attacks, allowing authenticated users to set dangerous environment variables that can expose sensitive system information and potentially compromise security.\n\n## Vulnerability Details\n\n- **Type:** Environment Variable I",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
+        "ai",
+        "dev",
         "security",
         "hardware"
       ],
-      "date": "2026-12-14"
+      "date": "2026-12-21"
     },
     {
-      "uid": "cve:GHSA-27g4-8gfp-mm2j",
+      "uid": "cve:GHSA-v4w4-w6jm-frqw",
       "source": "cve",
-      "title": "CVE-2026-150447: parse-nested-form-data vulnerable to denial of service via large array indices",
-      "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
-      "ts": 1797271520.0,
-      "points": 3500,
+      "title": "CVE-2024-52808: Minder emails have HTML injection through organization names",
+      "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
+      "ts": 1797865242.0,
+      "points": 1800,
       "comments": 0,
-      "author": "parse-nested-form-data",
-      "summary": "Severity: high. ### Impact\n\nA single form field with a large array index in its name, such as `a[[phone]]`, blocks the JavaScript event loop while `parseFormData` runs. The time grows with the index: about 1.4 s for `a[[phone]]`, about 14 s for `a[[phone]]`, and minutes for `a[[phone]]`. The field name is a",
+      "author": "github.com/mindersec/minder",
+      "summary": "Severity: medium. Issue:\nDetails of following issue where attackers are able to inject HTML into the organization field at https://cloud.stacklok.com/\n\nSteps to reproduce:\nRegister at https://cloud.stacklok.com/ \nInject the organization with fake login  HTML payload.\nOpen the victim's test email, HTML will be rendere",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
+        "ai",
         "security"
       ],
-      "date": "2026-12-14"
+      "date": "2026-12-21"
     },
     {
       "uid": "cve:GHSA-25pm-c39m-65gr",
@@ -437,7 +440,7 @@
       "author": "io.openremote:openremote-manager",
       "summary": "Severity: medium. ## Summary\n\nThe `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvents()` method (line",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev"
       ],
@@ -589,6 +592,123 @@
       "date": "2026-12-18"
     },
     {
+      "uid": "rss:fefe91dd7ec38e",
+      "source": "rss",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "ts": 1797865841.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:6e8bc44ef59143",
+      "source": "rss",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "ts": 1797856194.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:e615a1cccd15ac",
+      "source": "rss",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "ts": 1797855696.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "science"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:d34fd71bc062be",
+      "source": "rss",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "ts": 1797852625.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "biz",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:a4fa20d34d925d",
+      "source": "rss",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "ts": 1797852600.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:a7460454cd1e0e",
+      "source": "rss",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "ts": 1797838043.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "biz"
+      ],
+      "date": "2026-12-21"
+    },
+    {
       "uid": "rss:5ba3bfdccb9f71",
       "source": "rss",
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -654,7 +774,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -673,7 +793,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-[phone] (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "security"
       ],
@@ -690,7 +810,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -709,7 +829,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev"
@@ -727,7 +847,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "security"
@@ -745,7 +865,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "security",
         "hardware"
@@ -763,7 +883,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-[phone] (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -782,7 +902,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -801,7 +921,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "security",
@@ -1027,117 +1147,6 @@
       "buzz": 10,
       "topics": [
         "ai",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:53bbe7895aeb26",
-      "source": "rss",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "ts": 1797497255.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:8e320fa91ce977",
-      "source": "rss",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "ts": 1797496588.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:fa495c0443ceea",
-      "source": "rss",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "ts": 1797496211.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:b51edaaa5b08a8",
-      "source": "rss",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "ts": 1797494486.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:92cb53436663c3",
-      "source": "rss",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "ts": 1797491655.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:7b42b0b49ce3d6",
-      "source": "rss",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "ts": 1797484582.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
         "security"
       ],
       "date": "2026-12-17"
