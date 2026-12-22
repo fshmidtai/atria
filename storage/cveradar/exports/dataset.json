@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:41:50+00:00",
+  "generated_at": "2026-12-22T19:23:53+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,13 +18,13 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 45,
-      "ai": 38,
-      "dev": 35,
-      "hardware": 10,
+      "security": 49,
+      "ai": 45,
+      "dev": 38,
+      "hardware": 7,
       "science": 5,
-      "crypto": 5,
-      "biz": 5
+      "biz": 4,
+      "crypto": 3
     },
     "top_domains": [
       [
@@ -39,22 +39,166 @@
   },
   "items": [
     {
-      "uid": "cve:GHSA-x786-6gw9-p85p",
+      "uid": "cve:GHSA-jg5c-8mvg-5wph",
       "source": "cve",
-      "title": "CVE-2026-143945: Node.js: V8's JSON parser has a use-after-free",
-      "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
-      "ts": 1797543287.0,
+      "title": "CVE-2026-145650: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph",
+      "ts": 1797965050.0,
       "points": 6000,
       "comments": 0,
-      "author": "node",
-      "summary": "Severity: critical. A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths",
+      "author": "pnpm",
+      "summary": "Severity: critical. ## Summary\n\nOn the Rust pnpm v12 install path, a dependency's `package.json` `version` string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a project runs with `enable-global-virtual-store=true`, a fresh or resolving install (`pnpm install",
       "recipe": "gh_advisories",
-      "buzz": 6010,
+      "buzz": 6080,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-6454-5x88-m6jw",
+      "source": "cve",
+      "title": "CVE-2026-93606: vm2 host Promise species handling allows sandbox escape",
+      "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw",
+      "ts": 1797964568.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "vm2",
+      "summary": "Severity: critical. ### Summary\nWhen the embedder hands the sandbox a **host-realm `Promise`** (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that:\n\n1. The sandbox-side `.then/.catch/.finally` species n",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-j89j-5m6r-cr2q",
+      "source": "cve",
+      "title": "CVE-2026-93603: vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+      "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q",
+      "ts": 1797964566.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "vm2",
+      "summary": "Severity: critical. **Affected:** vm2 3.11.8 (fork), Node.js 26\n**Impact:** Full host code execution from sandboxed script\n**Requires:** the embedder exposes a non-strict (sloppy-mode) host function to the sandbox\n\n## Summary\n\nIf the host exposes an ordinary function into the sandbox and sandboxed code calls it without",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-42h4-gpjh-8xhf",
+      "source": "cve",
+      "title": "CVE-2026-145165: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+      "url": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf",
+      "ts": 1797965456.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "domutils",
+      "summary": "Severity: high. ### Impact\n\nApplications that pass many nodes of untrusted HTML or XML documents to domutils' `removeSubsets()` are affected. css-select calls it on the context nodes whenever a query is given an array of roots, such as `selectAll(query, nodes)` and cheerio's `.find()`. For each node, `removeSubsets",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-vxwm-8m4v-3m2w",
+      "source": "cve",
+      "title": "CVE-2026-150312:  pypdf allows excessive memory use through crafted CMap entries",
+      "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w",
+      "ts": 1797965144.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "pypdf",
+      "summary": "Severity: high. ### Impact\n\nAn attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already splitting the input.\n\n### Patches\n\nThis has been fixed in [pypdf==7.2.0](https://github.com/py-",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-mc5p-3gj7-h877",
+      "source": "cve",
+      "title": "CVE-2026-144776: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
+      "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
+      "ts": 1797965011.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "es-toolkit",
+      "summary": "Severity: high. ### Summary\n\n`template` in `es-toolkit/compat` assembles the body of a JavaScript function as\na string and compiles it with `new Function`. Three separate values taken from\nthe caller's `options` object are spliced into that source with no validation:\n\n1. **`options.variable`** — spliced into the ge",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-q747-mqgr-4gh7",
+      "source": "cve",
+      "title": "CVE-2026-141323: better-auth: Phone numbers can be claimed before they are verified",
+      "url": "https://github.com/advisories/GHSA-q747-mqgr-4gh7",
+      "ts": 1797964911.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "better-auth",
+      "summary": "Severity: high. ## Am I affected?\n\nYou are affected if you use the phone number plugin from `better-auth` 0.4.12-beta.7 or later.\n\nThe shared code problem below affects 1.2.6-beta.8 and later, when you have not set a custom `verifyOTP` function.\n\n## Summary\n\n**Unverified numbers.** Sign-up and other flows could sav",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-6746-99mh-37fc",
+      "source": "cve",
+      "title": "CVE-2026-139876: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+      "url": "https://github.com/advisories/GHSA-6746-99mh-37fc",
+      "ts": 1797964697.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "axios",
+      "summary": "Severity: high. ## Summary\n\naxios versions 1.7.6 through 1.20.0 contain an unsafe prototype-chain method lookup in fetch-adapter signal cleanup. If another vulnerability has polluted Object.prototype.unsubscribe, axios may treat that inherited value as a signal method when a request uses the fetch adapter with a re",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-cmj4-5g24-pp37",
+      "source": "cve",
+      "title": "CVE-2026-137952: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
+      "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37",
+      "ts": 1797964667.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "svglib",
+      "summary": "Severity: high. ### Summary\nIn `svglib <= 2.4.0` (`HEAD` commit `b1f78e7`), `SvgRenderer.renderNode()` (`src/svglib/svglib.py:1636-1652`) allows `<image xlink:href=\"#...\">` / `<image href=\"#...\">` elements to resolve and recursively render arbitrary internal document fragments (`self.renderNode(target)`) without en",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
     },
     {
       "uid": "cve:GHSA-g2p2-75pc-2pm6",
@@ -129,151 +273,175 @@
       "date": "2026-12-21"
     },
     {
-      "uid": "cve:GHSA-7cfq-22r6-qp73",
+      "uid": "cve:GHSA-qx47-vpjg-465w",
       "source": "cve",
-      "title": "CVE-2026-92543: Docker Engine insecure-registry fallback via malicious DNS responses",
-      "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73",
-      "ts": 1797892586.0,
-      "points": 3500,
+      "title": "CVE-2026-145168: domutils: Deeply nested documents make find() and findAll() take quadratic time",
+      "url": "https://github.com/advisories/GHSA-qx47-vpjg-465w",
+      "ts": 1797965350.0,
+      "points": 1800,
       "comments": 0,
-      "author": "github.com/moby/moby/v2",
-      "summary": "Severity: high. Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. `loadInsecureRegistries()` injects `127.0.0.0/8` and `::1/128` as insecure CIDRs by default. `isCIDRMatch` resolves all of the hostname's addresses and returns true if a singl",
+      "author": "domutils",
+      "summary": "Severity: medium. ### Impact\n\nApplications that search untrusted HTML or XML documents with domutils' `find()` or `findAll()`, or with the helpers built on `find()` (`filter()`, `getElements()`, `getElementsByTagName()`, `getElementsByClassName()` and `getElementsByTagType()`), are affected. These functions kept the",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 1880,
       "topics": [
+        "ai",
         "dev",
         "security"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-f763-mv98-7rv9",
+      "uid": "cve:GHSA-f3vc-4w2g-4762",
       "source": "cve",
-      "title": "CVE-2026-139877: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
-      "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
-      "ts": 1797881533.0,
-      "points": 3500,
+      "title": "CVE-2026-145167: domutils: Deeply nested documents overflow the call stack during text extraction",
+      "url": "https://github.com/advisories/GHSA-f3vc-4w2g-4762",
+      "ts": 1797965340.0,
+      "points": 1800,
       "comments": 0,
-      "author": "mysql2",
-      "summary": "Severity: high. ## Summary\n\nWhen a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s\nclient-side escaping is unsafe and values passed to `connection.query()` are\nvulnerable to SQL injection - including through the standard parameterised\n`connection.query('… WHERE x = ?', [value])` pattern that",
+      "author": "domutils",
+      "summary": "Severity: medium. ### Impact\n\nApplications that extract text from untrusted HTML or XML documents with domutils' `getText()`, `textContent()` or `innerText()` are affected. These functions called themselves once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them t",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-5pwf-qwq7-cwxj",
+      "source": "cve",
+      "title": "CVE-2026-145166: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+      "url": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj",
+      "ts": 1797965330.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "domutils",
+      "summary": "Severity: medium. ### Impact\n\nApplications that search untrusted HTML or XML documents with domutils' `findOne()`, `existsOne()` or `getElementById()` are affected. These functions recursed once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a `RangeErro",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-pvqx-4ghw-x6gp",
+      "source": "cve",
+      "title": "CVE-2026-145158: domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+      "url": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp",
+      "ts": 1797965310.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "domutils",
+      "summary": "Severity: medium. ### Impact\n\nApplications that call domutils' `compareDocumentPosition()` or `uniqueSort()` on nodes of untrusted HTML or XML documents are affected. `compareDocumentPosition()` built each node's chain of ancestors with `unshift()`, which moves every entry already in the chain, so comparing two nodes",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-mrxc-hhfq-r2qm",
+      "source": "cve",
+      "title": "CVE-2026-152641: Contao: Stored cross-site scripting via the CSV import",
+      "url": "https://github.com/advisories/GHSA-mrxc-hhfq-r2qm",
+      "ts": 1797965178.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "contao/core-bundle",
+      "summary": "Severity: medium. Backend users who can edit list or table content elements can inject arbitrary HTML via the CSV import.",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-2g6w-c7gx-fxj8",
+      "source": "cve",
+      "title": "CVE-2026-147643: Guzzle: Reparsed URI string can bypass host-based checks",
+      "url": "https://github.com/advisories/GHSA-2g6w-c7gx-fxj8",
+      "ts": 1797965101.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "guzzlehttp/guzzle",
+      "summary": "Severity: medium. ### Summary\n\nIn affected versions, the client can parse a URI string twice: as given, and again from the string form of the URI it built. When another PSR-7 implementation supplies that URI, through the `uri_factory` option or a `base_uri` object, it can hold a host that is not a valid URI host, and",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-67xj-gfww-g738",
+      "source": "cve",
+      "title": "CVE-2026-144684: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
+      "url": "https://github.com/advisories/GHSA-67xj-gfww-g738",
+      "ts": 1797964971.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "postcss-selector-parser",
+      "summary": "Severity: medium. ### Summary\n\nFour code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untrusted selectors synchronously are exposed. Build-time use on trusted CSS is not affected.\n\n###",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
       "topics": [
         "dev",
         "security",
         "hardware"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-r86g-382c-jjp2",
+      "uid": "cve:GHSA-5fhc-4v76-7q52",
       "source": "cve",
-      "title": "CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-      "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
-      "ts": 1797635601.0,
-      "points": 3500,
+      "title": "CVE-2026-141598: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
+      "url": "https://github.com/advisories/GHSA-5fhc-4v76-7q52",
+      "ts": 1797964939.0,
+      "points": 1800,
       "comments": 0,
-      "author": "terriajs-server",
-      "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
+      "author": "wcmatch",
+      "summary": "Severity: medium. ### Summary\n\nWhen the `GLOBSTAR` flag is enabled, matching a long path against a pattern that has three or more `**` separated by other text, such as `**/src/**/test/**/*.py`, takes time that grows as a high power of the path length. A path of a few kilobytes can keep one CPU core busy for seconds t",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-xmww-55xg-h3vc",
+      "source": "cve",
+      "title": "CVE-2026-112307: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
+      "url": "https://github.com/advisories/GHSA-xmww-55xg-h3vc",
+      "ts": 1797964639.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "sqlparse",
+      "summary": "Severity: medium. ## Summary\n\nThe fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two output languages are not symmetric.\n\nA Python single-quoted string can only be escaped from vi",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
       "topics": [
         "ai",
         "dev",
         "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-m257-f4fp-gr9f",
-      "source": "cve",
-      "title": "CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-      "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
-      "ts": 1797621677.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "io.github.ndsev:zserio-runtime",
-      "summary": "Severity: high. ## Summary\n\nThe fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those types the check i",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
         "security"
       ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-w2xj-4v44-6rqr",
-      "source": "cve",
-      "title": "GHSA-w2xj-4v44-6rqr: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-      "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
-      "ts": 1797616723.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "getplumber/plumber",
-      "summary": "Severity: high. ### Overview\n\nPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-5948-5q78-cvg6",
-      "source": "cve",
-      "title": "GHSA-5948-5q78-cvg6: pretalx: Stored Cross-Site Scripting in Organiser Backend",
-      "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-      "ts": 1797615585.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "pretalx",
-      "summary": "Severity: high. ## Summary\n\nSeveral stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:\n\n### Class A: submitter to organiser\n\nA proposal submitter (an unprivileged, self-registere",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-w8m6-r35w-9xrq",
-      "source": "cve",
-      "title": "CVE-2026-59872: baserCMS Admin API SQL injection via unvalidated query conditions",
-      "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
-      "ts": 1797546217.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "baserproject/basercms",
-      "summary": "Severity: high. ## Affected versions\n\n- baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05)\n- Likely affects all 5.x versions\n\n## Vulnerability Description\n\n`UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array from user-supplied query parameters and passes it directly to",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "cve:GHSA-v8x5-rchq-jr47",
-      "source": "cve",
-      "title": "CVE-2026-68540: fulgur denial of service via quadratic style processing",
-      "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
-      "ts": 1797540197.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "fulgur",
-      "summary": "Severity: high. `fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that\nprocesses input supplied by many tenants. In versions from 0.6.0 up to (but\nnot including) the patched release, resolving the containing block for\nabsolutely-positioned `::before` / `::after` pseudo-elements walked\npositioned a",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-17"
+      "date": "2026-12-22"
     },
     {
       "uid": "cve:GHSA-rr9w-vmjp-9cg9",
@@ -296,148 +464,23 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-r9w7-75q6-r884",
+      "uid": "cve:GHSA-fchq-xxfc-3c5m",
       "source": "cve",
-      "title": "CVE-2026-137058: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
-      "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884",
-      "ts": 1797892887.0,
-      "points": 1800,
+      "title": "CVE-2026-154431: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
+      "url": "https://github.com/advisories/GHSA-fchq-xxfc-3c5m",
+      "ts": 1797965247.0,
+      "points": 700,
       "comments": 0,
-      "author": "cron-parser",
-      "summary": "Severity: medium. ## Summary\n\nA crafted cron expression whose single field repeats a wildcard-list token\n(`*,*,*,…`) makes `CronExpressionParser.parse()` expand that field, at parse time, into an\narray of ~30 elements per input byte (~240× memory at 8 bytes/element), with no length or\nelement cap. A ~1.6 MB expressio",
+      "author": "@hono/aws-lambda",
+      "summary": "Severity: low. ### Summary\n\nThe AWS Lambda adapter joined the `Host` header and the path as text to build the request URL, and did not check the `Host` value. A value such as `x/admin#` changed the path that Hono routes on.\n\n### Details\n\nWhen the event has no `requestContext.domainName`, the adapter takes the host",
       "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-22pj-m7g6-rh43",
-      "source": "cve",
-      "title": "CVE-2026-59182: ShellHub passes untrusted environment variables into SSH sessions",
-      "url": "https://github.com/advisories/GHSA-22pj-m7g6-rh43",
-      "ts": 1797865320.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/shellhub-io/shellhub",
-      "summary": "Severity: medium. ## Summary\n\nShellHub SSH server is vulnerable to environment variable injection attacks, allowing authenticated users to set dangerous environment variables that can expose sensitive system information and potentially compromise security.\n\n## Vulnerability Details\n\n- **Type:** Environment Variable I",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
+      "buzz": 780,
       "topics": [
         "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-v4w4-w6jm-frqw",
-      "source": "cve",
-      "title": "CVE-2024-52808: Minder emails have HTML injection through organization names",
-      "url": "https://github.com/advisories/GHSA-v4w4-w6jm-frqw",
-      "ts": 1797865242.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/mindersec/minder",
-      "summary": "Severity: medium. Issue:\nDetails of following issue where attackers are able to inject HTML into the organization field at https://cloud.stacklok.com/\n\nSteps to reproduce:\nRegister at https://cloud.stacklok.com/ \nInject the organization with fake login  HTML payload.\nOpen the victim's test email, HTML will be rendere",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
+        "science",
         "security"
       ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-25pm-c39m-65gr",
-      "source": "cve",
-      "title": "CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting",
-      "url": "https://github.com/advisories/GHSA-25pm-c39m-65gr",
-      "ts": 1797635973.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@vaadin/rich-text-editor",
-      "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-gwfx-7pfc-xg68",
-      "source": "cve",
-      "title": "CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers",
-      "url": "https://github.com/advisories/GHSA-gwfx-7pfc-xg68",
-      "ts": 1797630335.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to e",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-7574-87vg-px7c",
-      "source": "cve",
-      "title": "CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
-      "url": "https://github.com/advisories/GHSA-7574-87vg-px7c",
-      "ts": 1797627106.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-fv8q-rwj8-2c55",
-      "source": "cve",
-      "title": "GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure",
-      "url": "https://github.com/advisories/GHSA-fv8q-rwj8-2c55",
-      "ts": 1797616365.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "io.openremote:openremote-manager",
-      "summary": "Severity: medium. ## Summary\n\nThe `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvents()` method (line",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "cve:GHSA-fr98-mjq9-7jmj",
-      "source": "cve",
-      "title": "GHSA-fr98-mjq9-7jmj: AVideo: SSRF in encoder URL fetch after incomplete fix",
-      "url": "https://github.com/advisories/GHSA-fr98-mjq9-7jmj",
-      "ts": 1797536726.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "wwbn/avideo",
-      "summary": "Severity: medium. ## Summary\nAVideo's encoder download-by-URL flow was hardened for SSRF (CVE-[phone] -> CVE-[phone]) by adding an\nunconditional `isSSRFSafeURL()` check and a DNS-pinned, per-redirect-validated fetch (`ssrfPinnedFetchToFile`).\nHowever, a fallback added in the same hardening retries the fetch **w",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
+      "date": "2026-12-22"
     },
     {
       "uid": "cve:GHSA-q4r3-45q2-2846",
@@ -548,39 +591,98 @@
       "date": "2026-12-21"
     },
     {
-      "uid": "cve:GHSA-4j9p-q6f9-vmwg",
-      "source": "cve",
-      "title": "CVE-2026-136173: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property",
-      "url": "https://github.com/advisories/GHSA-4j9p-q6f9-vmwg",
-      "ts": 1797636064.0,
-      "points": 700,
+      "uid": "rss:a5c14ef9e2630d",
+      "source": "rss",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "ts": 1797961361.0,
+      "points": 0,
       "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: low. Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, s",
-      "recipe": "gh_advisories",
-      "buzz": 710,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
+        "ai",
+        "dev",
         "security"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-gw7g-m6j7-48mw",
-      "source": "cve",
-      "title": "CVE-2026-110737: Vaadin Flow push endpoint permits cross-origin reads",
-      "url": "https://github.com/advisories/GHSA-gw7g-m6j7-48mw",
-      "ts": 1797635845.0,
-      "points": 700,
+      "uid": "rss:06424b11b53bf3",
+      "source": "rss",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "ts": 1797960680.0,
+      "points": 0,
       "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes wh",
-      "recipe": "gh_advisories",
-      "buzz": 710,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
-        "security",
-        "hardware"
+        "ai",
+        "dev",
+        "security"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "rss:f13510dd1d73cf",
+      "source": "rss",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "ts": 1797951218.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "rss:f9dc90624b0997",
+      "source": "rss",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "ts": 1797940864.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "rss:14ac54cd37f8ae",
+      "source": "rss",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "ts": 1797940800.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
     },
     {
       "uid": "rss:33e7d28f6bcf5b",
@@ -684,7 +786,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -703,7 +805,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -722,7 +824,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -741,7 +843,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "security"
       ],
@@ -758,7 +860,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -777,7 +879,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -796,7 +898,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "dev",
         "science"
@@ -1043,99 +1145,6 @@
       "topics": [
         "ai",
         "dev",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:0d14d561361457",
-      "source": "rss",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "ts": 1797573898.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:2bf3e29d8fa56c",
-      "source": "rss",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "ts": 1797573654.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:fc3cadf8b7d62c",
-      "source": "rss",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "ts": 1797571303.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-[phone] (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:440f5302eacbc9",
-      "source": "rss",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "ts": 1797571286.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "biz",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:4f37e30981c331",
-      "source": "rss",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "ts": 1797571099.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-[phone] (CVSS score:",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "science",
         "security"
       ],
       "date": "2026-12-18"
