@@ -5,7 +5,177 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:59:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:13:28 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-149638: Vaadin Flow does not enforce configured upload limits on non-multipart requests</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-149638-vaadin-flow-does-not-enforce-configured-upload-l.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-149638-vaadin-flow-does-not-enforce-configured-upload-l.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:58:44 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+The request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an `UploadHandler` or on the legacy `StreamReceiver`, were only enforced for `multipart/form-data` requests. An upload sent as the raw request body was not check</description>
+    </item>
+    <item>
+      <title>CVE-2026-137940: Pillow: ImageMath integer division and modulo can trigger a hardware exception</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-137940-pillow-imagemath-integer-division-and-modulo-can.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-137940-pillow-imagemath-integer-division-and-modulo-can.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:26:04 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+ImageMath's integer divide and modulo operators guard against a zero divisor but not against `INT32_MIN` divided by `-1`, which overflows and raises a hardware divide exception. A mode-`I` image carrying `INT32_MIN` is obtainable from a crafted TIFF, so an application t</description>
+    </item>
+    <item>
+      <title>CVE-2026-149639: Vaadin Flow allows forged JavaScript parameter types and cross-site scripting</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-149639-vaadin-flow-allows-forged-javascript-parameter-t.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-149639-vaadin-flow-allows-forged-javascript-parameter-t.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:23:56 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of `Element.executeJs`, `callJsFunction` or a `JsFunction` capture. An application that passes a `JsonNode`, a `Map` or a bean whose keys come from data lets who</description>
+    </item>
+    <item>
+      <title>CVE-2026-120326: Vaadin Flow allows Content-Disposition parameter injection through download filenames</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-120326-vaadin-flow-allows-content-disposition-parameter.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-120326-vaadin-flow-allows-content-disposition-parameter.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:15:37 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+`DownloadEvent.setFileName(String)` writes the download file name into the `Content-Disposition` header without escaping it. For a pure US-ASCII name the header is built as `attachment; filename="&lt;name&gt;"` with the name inserted verbatim, so a double quote in the name clos</description>
+    </item>
+    <item>
+      <title>CVE-2026-107588: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-107588-highcharts-library-bundled-with-vaadin-charts-ha.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-107588-highcharts-library-bundled-with-vaadin-charts-ha.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:15:23 GMT</pubDate>
+      <description>Severity: low. Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclosed on 29 September 2026 reach acoss the bundled versions: writes to Object.prototype t</description>
+    </item>
+    <item>
+      <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
+      <link>https://sentinel-post.pages.dev/item/alleged-shinyhunters-members-indicted-as-murder-for-hire-details.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/alleged-shinyhunters-members-indicted-as-murder-for-hire-details.html</guid>
+      <pubDate>Mon, 21 Dec 2026 23:05:56 GMT</pubDate>
+      <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today</description>
+    </item>
+    <item>
+      <title>CVE-2026-149205: numcodecs: Arbitrary code execution when decoding data with the Pickle codec</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-149205-numcodecs-arbitrary-code-execution-when-decoding.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-149205-numcodecs-arbitrary-code-execution-when-decoding.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:57:01 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+The `numcodecs.pickles.Pickle` codec decodes data by calling `pickle.loads` on
+the input buffer. Deserializing untrusted pickle data can execute arbitrary code
+during decoding. Because the `Pickle` codec is registered by default and is
+selected from the codec id stored i</description>
+    </item>
+    <item>
+      <title>CVE-2026-145573: ultrajson leaks objects returned by a recursive `default` handler</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-145573-ultrajson-leaks-objects-returned-by-a-recursive-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-145573-ultrajson-leaks-objects-returned-by-a-recursive-.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:56:07 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+ultrajson leaks one reference on every failed `ujson.dumps()`/`ujson.dump()`/`ujson.encode()` call if it uses a `default=` handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.
+
+### Details
+
+ultrajson's serialisa</description>
+    </item>
+    <item>
+      <title>CVE-2026-134166: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-134166-probe-image-size-webp-stream-parser-buffers-an-a.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-134166-probe-image-size-webp-stream-parser-buffers-an-a.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:55:17 GMT</pubDate>
+      <description>Severity: low. Found with AploSec and confirmed by execution.
+
+## Summary
+In the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent ga</description>
+    </item>
+    <item>
+      <title>CVE-2026-134165: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-134165-probe-image-size-avif-stream-parser-buffers-an-a.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-134165-probe-image-size-avif-stream-parser-buffers-an-a.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:55:04 GMT</pubDate>
+      <description>Severity: low. ## Summary
+In the stream and URL paths, an AVIF file whose first `ftyp` box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory.
+
+## Affected vers</description>
+    </item>
+    <item>
+      <title>CVE-2026-134164: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-134164-probe-image-size-exif-sub-ifd-fan-out-blocks-the.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-134164-probe-image-size-exif-sub-ifd-fan-out-blocks-the.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:54:31 GMT</pubDate>
+      <description>Severity: high. Found with AploSec and confirmed by execution.
+
+## Summary
+A 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes `probe.sync` block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for `pr</description>
+    </item>
+    <item>
+      <title>CVE-2026-110803: Vaadin Framework 8 session lock leak allows denial of service</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-110803-vaadin-framework-8-session-lock-leak-allows-deni.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-110803-vaadin-framework-8-session-lock-leak-allows-deni.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:42:02 GMT</pubDate>
+      <description>Severity: high. VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is held, so the lock is never released and the </description>
+    </item>
+    <item>
+      <title>CVE-2026-137058: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-137058-cron-parser-unbounded-cron-field-expansion-cause.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-137058-cron-parser-unbounded-cron-field-expansion-cause.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:41:27 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+A crafted cron expression whose single field repeats a wildcard-list token
+(`*,*,*,…`) makes `CronExpressionParser.parse()` expand that field, at parse time, into an
+array of ~30 elements per input byte (~240× memory at 8 bytes/element), with no length or
+element cap. A</description>
+    </item>
+    <item>
+      <title>CVE-2026-92543: Docker Engine insecure-registry fallback via malicious DNS responses</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-92543-docker-engine-insecure-registry-fallback-via-mali.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-92543-docker-engine-insecure-registry-fallback-via-mali.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:36:26 GMT</pubDate>
+      <description>Severity: high. Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. `loadInsecureRegistries()` injects `127.0.0.0/8` and `::1/128` as insecure CIDRs by default. `isCIDRMatch` resolves all of the hostname's addresses and returns</description>
+    </item>
+    <item>
+      <title>CVE-2026-139877: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-139877-mysql2-sql-injection-under-the-server-s-no-backs.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-139877-mysql2-sql-injection-under-the-server-s-no-backs.html</guid>
+      <pubDate>Mon, 21 Dec 2026 19:32:13 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+When a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s
+client-side escaping is unsafe and values passed to `connection.query()` are
+vulnerable to SQL injection - including through the standard parameterised
+`connection.query('… WHERE x = ?', [value]</description>
+    </item>
+    <item>
+      <title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
+      <link>https://sentinel-post.pages.dev/item/ivanti-takes-cloud-itsm-offline-after-attackers-use-stolen-crede.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ivanti-takes-cloud-itsm-offline-after-attackers-use-stolen-crede.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:53:31 GMT</pubDate>
+      <description>Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer envi</description>
+    </item>
+    <item>
+      <title>ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
+      <link>https://sentinel-post.pages.dev/item/shinyhunters-suspect-accused-of-plotting-to-kill-former-google-r.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/shinyhunters-suspect-accused-of-plotting-to-kill-former-google-r.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:33:29 GMT</pubDate>
+      <description>A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterda</description>
+    </item>
+    <item>
+      <title>Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
+      <link>https://sentinel-post.pages.dev/item/researcher-chains-rcs-attachment-flaw-to-zero-click-code-executi.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/researcher-chains-rcs-attachment-flaw-to-zero-click-code-executi.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:09:44 GMT</pubDate>
+      <description>A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains s</description>
+    </item>
+    <item>
+      <title>Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
+      <link>https://sentinel-post.pages.dev/item/suspected-silver-fox-hackers-target-belarus-with-valleyrat-in-te.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/suspected-silver-fox-hackers-target-belarus-with-valleyrat-in-te.html</guid>
+      <pubDate>Mon, 21 Dec 2026 17:56:57 GMT</pubDate>
+      <description>A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Wi</description>
+    </item>
     <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://sentinel-post.pages.dev/item/recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-passco.html</link>
@@ -75,6 +245,13 @@ Open the victim's test email, HT</description>
       <description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not </description>
     </item>
     <item>
+      <title>Limbo0x01/osm</title>
+      <link>https://sentinel-post.pages.dev/item/limbo0x01-osm.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/limbo0x01-osm.html</guid>
+      <pubDate>Mon, 21 Dec 2026 11:06:27 GMT</pubDate>
+      <description>The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.</description>
+    </item>
+    <item>
       <title>EstebanHartman68/solana-security-kit</title>
       <link>https://sentinel-post.pages.dev/item/estebanhartman68-solana-security-kit.html</link>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/estebanhartman68-solana-security-kit.html</guid>
@@ -87,170 +264,6 @@ Open the victim's test email, HT</description>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-to-6-.html</guid>
       <pubDate>Mon, 21 Dec 2026 07:27:23 GMT</pubDate>
       <description>The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies w</description>
-    </item>
-    <item>
-      <title>gouzikit/claude-defender</title>
-      <link>https://sentinel-post.pages.dev/item/gouzikit-claude-defender.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/gouzikit-claude-defender.html</guid>
-      <pubDate>Sun, 20 Dec 2026 06:39:53 GMT</pubDate>
-      <description>Claude / Claude Code multi-account anti-ban &amp; isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers &amp; HTML audit dashboard). Claude多账号防封隔离工具</description>
-    </item>
-    <item>
-      <title>kamalyes/ransom-guard</title>
-      <link>https://sentinel-post.pages.dev/item/kamalyes-ransom-guard.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/kamalyes-ransom-guard.html</guid>
-      <pubDate>Sat, 19 Dec 2026 07:30:02 GMT</pubDate>
-      <description>轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）</description>
-    </item>
-    <item>
-      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
-      <link>https://sentinel-post.pages.dev/item/google-finds-new-way-to-trigger-critical-linux-kernel-flaw-witho.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/google-finds-new-way-to-trigger-critical-linux-kernel-flaw-witho.html</guid>
-      <pubDate>Sat, 19 Dec 2026 07:23:54 GMT</pubDate>
-      <description>A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel</description>
-    </item>
-    <item>
-      <title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
-      <link>https://sentinel-post.pages.dev/item/five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-ac.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-ac.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:57:04 GMT</pubDate>
-      <description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads an</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-exploit-two-acronis-backup-plugin-flaws-threatening-linu.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-two-acronis-backup-plugin-flaws-threatening-linu.html</guid>
-      <pubDate>Sat, 19 Dec 2026 06:49:06 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.</description>
-    </item>
-    <item>
-      <title>CVE-2026-136173: Cross-Site Scripting in Vaadin Icon via an SVG Loaded Through the src Property</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-136173-cross-site-scripting-in-vaadin-icon-via-an-svg-l.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-136173-cross-site-scripting-in-vaadin-icon-via-an-svg-l.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:21:04 GMT</pubDate>
-      <description>Severity: low. Cross-site scripting in Vaadin Icon. &lt;vaadin-icon src&gt; fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src </description>
-    </item>
-    <item>
-      <title>CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-120350-vaadin-rich-text-editor-video-embeds-enable-stor.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-120350-vaadin-rich-text-editor-video-embeds-enable-stor.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:19:33 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-The Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.
-
-### Details
-
-The editor bundles Quill 2.0.3, whose video blot </description>
-    </item>
-    <item>
-      <title>CVE-2026-110737: Vaadin Flow push endpoint permits cross-origin reads</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-110737-vaadin-flow-push-endpoint-permits-cross-origin-r.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-110737-vaadin-flow-push-endpoint-permits-cross-origin-r.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:17:25 GMT</pubDate>
-      <description>Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor</description>
-    </item>
-    <item>
-      <title>CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-34583-terriajs-server-allows-server-side-request-forger.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-34583-terriajs-server-allows-server-side-request-forger.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:13:21 GMT</pubDate>
-      <description>Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.
-
-### Details
-
-The current blacklist includes common private ranges but omits several important blocks.
-
-#### Missi</description>
-    </item>
-    <item>
-      <title>Friday Squid Blogging: Two Hours of Squid</title>
-      <link>https://sentinel-post.pages.dev/item/friday-squid-blogging-two-hours-of-squid.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/friday-squid-blogging-two-hours-of-squid.html</guid>
-      <pubDate>Fri, 18 Dec 2026 22:04:32 GMT</pubDate>
-      <description>&lt;p&gt;The Monterey Bay Aquarium has a &lt;a href="https://www.youtube.com/watch?v=J2UyOTS3UCE"&gt;two-hour&lt;/a&gt; video from their squid tank. Perfect background video for whatever you&amp;#8217;re doing.&lt;/p&gt; &lt;p&gt;One comment: &amp;#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&amp;#8221;&lt;/p&gt; &lt;p&gt;As</description>
-    </item>
-    <item>
-      <title>CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-91860-prototype-pollution-in-vaadin-charts-and-componen.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-91860-prototype-pollution-in-vaadin-charts-and-componen.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:45:35 GMT</pubDate>
-      <description>Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected prope</description>
-    </item>
-    <item>
-      <title>ur4ix/SolOS</title>
-      <link>https://sentinel-post.pages.dev/item/ur4ix-solos.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ur4ix-solos.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:30:44 GMT</pubDate>
-      <description>Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.</description>
-    </item>
-    <item>
-      <title>CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-93547-vaadin-spreadsheet-allows-unauthorized-cell-comme.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-93547-vaadin-spreadsheet-allows-unauthorized-cell-comme.html</guid>
-      <pubDate>Fri, 18 Dec 2026 20:51:46 GMT</pubDate>
-      <description>Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that d</description>
-    </item>
-    <item>
-      <title>CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</guid>
-      <pubDate>Fri, 18 Dec 2026 19:21:17 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those t</description>
-    </item>
-    <item>
-      <title>GHSA-w2xj-4v44-6rqr: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-w2xj-4v44-6rqr-plumber-remote-code-execution-and-arbitrary-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-w2xj-4v44-6rqr-plumber-remote-code-execution-and-arbitrary-.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:58:43 GMT</pubDate>
-      <description>Severity: high. ### Overview
-
-Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on </description>
-    </item>
-    <item>
-      <title>GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-fv8q-rwj8-2c55-openremote-cross-realm-syslog-information-di.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-fv8q-rwj8-2c55-openremote-cross-realm-syslog-information-di.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:52:45 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-The `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvent</description>
-    </item>
-    <item>
-      <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
-      <link>https://sentinel-post.pages.dev/item/new-rust-based-suomirat-backdoor-with-worming-capabilities-deplo.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-rust-based-suomirat-backdoor-with-worming-capabilities-deplo.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:45:31 GMT</pubDate>
-      <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:44:35 GMT</pubDate>
-      <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV</description>
-    </item>
-    <item>
-      <title>GHSA-5948-5q78-cvg6: pretalx: Stored Cross-Site Scripting in Organiser Backend</title>
-      <link>https://sentinel-post.pages.dev/item/ghsa-5948-5q78-cvg6-pretalx-stored-cross-site-scripting-in-organ.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-5948-5q78-cvg6-pretalx-stored-cross-site-scripting-in-organ.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:39:45 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:
-
-### Class A: submitter to organiser
-
-A proposal submitter (an unprivileged</description>
-    </item>
-    <item>
-      <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
-      <link>https://sentinel-post.pages.dev/item/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provid.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provid.html</guid>
-      <pubDate>Fri, 18 Dec 2026 12:02:23 GMT</pubDate>
-      <description>Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t</description>
     </item>
   </channel>
 </rss>

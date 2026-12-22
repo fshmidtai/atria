@@ -5,7 +5,170 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:57:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:12:11 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-149638: Vaadin Flow does not enforce configured upload limits on non-multipart requests</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-149638-vaadin-flow-does-not-enforce-configured-upload-l.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-149638-vaadin-flow-does-not-enforce-configured-upload-l.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:58:44 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+The request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an `UploadHandler` or on the legacy `StreamReceiver`, were only enforced for `multipart/form-data` requests. An upload sent as the raw request body was not check</description>
+    </item>
+    <item>
+      <title>CVE-2026-137940: Pillow: ImageMath integer division and modulo can trigger a hardware exception</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137940-pillow-imagemath-integer-division-and-modulo-can.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137940-pillow-imagemath-integer-division-and-modulo-can.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:26:04 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+ImageMath's integer divide and modulo operators guard against a zero divisor but not against `INT32_MIN` divided by `-1`, which overflows and raises a hardware divide exception. A mode-`I` image carrying `INT32_MIN` is obtainable from a crafted TIFF, so an application t</description>
+    </item>
+    <item>
+      <title>CVE-2026-149639: Vaadin Flow allows forged JavaScript parameter types and cross-site scripting</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-149639-vaadin-flow-allows-forged-javascript-parameter-t.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-149639-vaadin-flow-allows-forged-javascript-parameter-t.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:23:56 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+Vaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of `Element.executeJs`, `callJsFunction` or a `JsFunction` capture. An application that passes a `JsonNode`, a `Map` or a bean whose keys come from data lets who</description>
+    </item>
+    <item>
+      <title>CVE-2026-120326: Vaadin Flow allows Content-Disposition parameter injection through download filenames</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-120326-vaadin-flow-allows-content-disposition-parameter.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-120326-vaadin-flow-allows-content-disposition-parameter.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:15:37 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+`DownloadEvent.setFileName(String)` writes the download file name into the `Content-Disposition` header without escaping it. For a pure US-ASCII name the header is built as `attachment; filename="&lt;name&gt;"` with the name inserted verbatim, so a double quote in the name clos</description>
+    </item>
+    <item>
+      <title>CVE-2026-107588: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-107588-highcharts-library-bundled-with-vaadin-charts-ha.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-107588-highcharts-library-bundled-with-vaadin-charts-ha.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:15:23 GMT</pubDate>
+      <description>Severity: low. Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclosed on 29 September 2026 reach acoss the bundled versions: writes to Object.prototype t</description>
+    </item>
+    <item>
+      <title>CVE-2026-149205: numcodecs: Arbitrary code execution when decoding data with the Pickle codec</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-149205-numcodecs-arbitrary-code-execution-when-decoding.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-149205-numcodecs-arbitrary-code-execution-when-decoding.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:57:01 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+The `numcodecs.pickles.Pickle` codec decodes data by calling `pickle.loads` on
+the input buffer. Deserializing untrusted pickle data can execute arbitrary code
+during decoding. Because the `Pickle` codec is registered by default and is
+selected from the codec id stored i</description>
+    </item>
+    <item>
+      <title>CVE-2026-145573: ultrajson leaks objects returned by a recursive `default` handler</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-145573-ultrajson-leaks-objects-returned-by-a-recursive-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-145573-ultrajson-leaks-objects-returned-by-a-recursive-.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:56:07 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+ultrajson leaks one reference on every failed `ujson.dumps()`/`ujson.dump()`/`ujson.encode()` call if it uses a `default=` handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.
+
+### Details
+
+ultrajson's serialisa</description>
+    </item>
+    <item>
+      <title>CVE-2026-134166: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134166-probe-image-size-webp-stream-parser-buffers-an-a.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134166-probe-image-size-webp-stream-parser-buffers-an-a.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:55:17 GMT</pubDate>
+      <description>Severity: low. Found with AploSec and confirmed by execution.
+
+## Summary
+In the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent ga</description>
+    </item>
+    <item>
+      <title>CVE-2026-134165: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134165-probe-image-size-avif-stream-parser-buffers-an-a.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134165-probe-image-size-avif-stream-parser-buffers-an-a.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:55:04 GMT</pubDate>
+      <description>Severity: low. ## Summary
+In the stream and URL paths, an AVIF file whose first `ftyp` box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory.
+
+## Affected vers</description>
+    </item>
+    <item>
+      <title>CVE-2026-134164: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-134164-probe-image-size-exif-sub-ifd-fan-out-blocks-the.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-134164-probe-image-size-exif-sub-ifd-fan-out-blocks-the.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:54:31 GMT</pubDate>
+      <description>Severity: high. Found with AploSec and confirmed by execution.
+
+## Summary
+A 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes `probe.sync` block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for `pr</description>
+    </item>
+    <item>
+      <title>CVE-2026-110803: Vaadin Framework 8 session lock leak allows denial of service</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-110803-vaadin-framework-8-session-lock-leak-allows-deni.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-110803-vaadin-framework-8-session-lock-leak-allows-deni.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:42:02 GMT</pubDate>
+      <description>Severity: high. VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is held, so the lock is never released and the </description>
+    </item>
+    <item>
+      <title>CVE-2026-137058: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-137058-cron-parser-unbounded-cron-field-expansion-cause.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-137058-cron-parser-unbounded-cron-field-expansion-cause.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:41:27 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+A crafted cron expression whose single field repeats a wildcard-list token
+(`*,*,*,…`) makes `CronExpressionParser.parse()` expand that field, at parse time, into an
+array of ~30 elements per input byte (~240× memory at 8 bytes/element), with no length or
+element cap. A</description>
+    </item>
+    <item>
+      <title>CVE-2026-92543: Docker Engine insecure-registry fallback via malicious DNS responses</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-92543-docker-engine-insecure-registry-fallback-via-mali.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-92543-docker-engine-insecure-registry-fallback-via-mali.html</guid>
+      <pubDate>Mon, 21 Dec 2026 22:36:26 GMT</pubDate>
+      <description>Severity: high. Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. `loadInsecureRegistries()` injects `127.0.0.0/8` and `::1/128` as insecure CIDRs by default. `isCIDRMatch` resolves all of the hostname's addresses and returns</description>
+    </item>
+    <item>
+      <title>CVE-2026-139877: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-139877-mysql2-sql-injection-under-the-server-s-no-backs.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-139877-mysql2-sql-injection-under-the-server-s-no-backs.html</guid>
+      <pubDate>Mon, 21 Dec 2026 19:32:13 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+When a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s
+client-side escaping is unsafe and values passed to `connection.query()` are
+vulnerable to SQL injection - including through the standard parameterised
+`connection.query('… WHERE x = ?', [value]</description>
+    </item>
+    <item>
+      <title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
+      <link>https://cveradar-ah3.pages.dev/item/ivanti-takes-cloud-itsm-offline-after-attackers-use-stolen-crede.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ivanti-takes-cloud-itsm-offline-after-attackers-use-stolen-crede.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:53:31 GMT</pubDate>
+      <description>Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer envi</description>
+    </item>
+    <item>
+      <title>ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
+      <link>https://cveradar-ah3.pages.dev/item/shinyhunters-suspect-accused-of-plotting-to-kill-former-google-r.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/shinyhunters-suspect-accused-of-plotting-to-kill-former-google-r.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:33:29 GMT</pubDate>
+      <description>A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterda</description>
+    </item>
+    <item>
+      <title>Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
+      <link>https://cveradar-ah3.pages.dev/item/researcher-chains-rcs-attachment-flaw-to-zero-click-code-executi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/researcher-chains-rcs-attachment-flaw-to-zero-click-code-executi.html</guid>
+      <pubDate>Mon, 21 Dec 2026 18:09:44 GMT</pubDate>
+      <description>A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains s</description>
+    </item>
+    <item>
+      <title>Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
+      <link>https://cveradar-ah3.pages.dev/item/suspected-silver-fox-hackers-target-belarus-with-valleyrat-in-te.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/suspected-silver-fox-hackers-target-belarus-with-valleyrat-in-te.html</guid>
+      <pubDate>Mon, 21 Dec 2026 17:56:57 GMT</pubDate>
+      <description>A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Wi</description>
+    </item>
     <item>
       <title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
       <link>https://cveradar-ah3.pages.dev/item/recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-passco.html</link>
@@ -101,156 +264,6 @@ Open the victim's test email, HT</description>
       <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-136173-cross-site-scripting-in-vaadin-icon-via-an-svg-l.html</guid>
       <pubDate>Fri, 18 Dec 2026 23:21:04 GMT</pubDate>
       <description>Severity: low. Cross-site scripting in Vaadin Icon. &lt;vaadin-icon src&gt; fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src </description>
-    </item>
-    <item>
-      <title>CVE-2026-120350: Vaadin Rich Text Editor video embeds enable stored cross-site scripting</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-120350-vaadin-rich-text-editor-video-embeds-enable-stor.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-120350-vaadin-rich-text-editor-video-embeds-enable-stor.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:19:33 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-The Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.
-
-### Details
-
-The editor bundles Quill 2.0.3, whose video blot </description>
-    </item>
-    <item>
-      <title>CVE-2026-110737: Vaadin Flow push endpoint permits cross-origin reads</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-110737-vaadin-flow-push-endpoint-permits-cross-origin-r.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-110737-vaadin-flow-push-endpoint-permits-cross-origin-r.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:17:25 GMT</pubDate>
-      <description>Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor</description>
-    </item>
-    <item>
-      <title>CVE-2026-34583: TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-34583-terriajs-server-allows-server-side-request-forger.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-34583-terriajs-server-allows-server-side-request-forger.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:13:21 GMT</pubDate>
-      <description>Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.
-
-### Details
-
-The current blacklist includes common private ranges but omits several important blocks.
-
-#### Missi</description>
-    </item>
-    <item>
-      <title>CVE-2026-91860: Prototype pollution in Vaadin Charts and Component Base deep merge helpers</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-91860-prototype-pollution-in-vaadin-charts-and-componen.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-91860-prototype-pollution-in-vaadin-charts-and-componen.html</guid>
-      <pubDate>Fri, 18 Dec 2026 21:45:35 GMT</pubDate>
-      <description>Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected prope</description>
-    </item>
-    <item>
-      <title>CVE-2026-93547: Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-93547-vaadin-spreadsheet-allows-unauthorized-cell-comme.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-93547-vaadin-spreadsheet-allows-unauthorized-cell-comme.html</guid>
-      <pubDate>Fri, 18 Dec 2026 20:51:46 GMT</pubDate>
-      <description>Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that d</description>
-    </item>
-    <item>
-      <title>CVE-2026-61657: zserio-runtime: Denial of service via unchecked variable-size array preallocation</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-61657-zserio-runtime-denial-of-service-via-unchecked-va.html</guid>
-      <pubDate>Fri, 18 Dec 2026 19:21:17 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those t</description>
-    </item>
-    <item>
-      <title>GHSA-w2xj-4v44-6rqr: plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-w2xj-4v44-6rqr-plumber-remote-code-execution-and-arbitrary-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-w2xj-4v44-6rqr-plumber-remote-code-execution-and-arbitrary-.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:58:43 GMT</pubDate>
-      <description>Severity: high. ### Overview
-
-Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on </description>
-    </item>
-    <item>
-      <title>GHSA-fv8q-rwj8-2c55: OpenRemote: Cross-Realm Syslog Information Disclosure</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-fv8q-rwj8-2c55-openremote-cross-realm-syslog-information-di.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-fv8q-rwj8-2c55-openremote-cross-realm-syslog-information-di.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:52:45 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-The `SyslogResource` REST endpoint at `GET /api/{realm}/syslog/event` uses the weaker `READ_RULES_ROLE` (read:rules) for access control instead of the `READ_LOGS_ROLE` used by the equivalent WebSocket subscription. More critically, the underlying `SyslogService.getEvent</description>
-    </item>
-    <item>
-      <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
-      <link>https://cveradar-ah3.pages.dev/item/new-rust-based-suomirat-backdoor-with-worming-capabilities-deplo.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-rust-based-suomirat-backdoor-with-worming-capabilities-deplo.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:45:31 GMT</pubDate>
-      <description>ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:44:35 GMT</pubDate>
-      <description>Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV</description>
-    </item>
-    <item>
-      <title>GHSA-5948-5q78-cvg6: pretalx: Stored Cross-Site Scripting in Organiser Backend</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-5948-5q78-cvg6-pretalx-stored-cross-site-scripting-in-organ.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-5948-5q78-cvg6-pretalx-stored-cross-site-scripting-in-organ.html</guid>
-      <pubDate>Fri, 18 Dec 2026 17:39:45 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack:
-
-### Class A: submitter to organiser
-
-A proposal submitter (an unprivileged</description>
-    </item>
-    <item>
-      <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
-      <link>https://cveradar-ah3.pages.dev/item/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provid.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provid.html</guid>
-      <pubDate>Fri, 18 Dec 2026 12:02:23 GMT</pubDate>
-      <description>Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t</description>
-    </item>
-    <item>
-      <title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</title>
-      <link>https://cveradar-ah3.pages.dev/item/suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-news.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-news.html</guid>
-      <pubDate>Fri, 18 Dec 2026 11:37:38 GMT</pubDate>
-      <description>A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs</description>
-    </item>
-    <item>
-      <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
-      <link>https://cveradar-ah3.pages.dev/item/how-to-prove-your-ai-guardrails-stop-real-attacks.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/how-to-prove-your-ai-guardrails-stop-real-attacks.html</guid>
-      <pubDate>Fri, 18 Dec 2026 11:25:19 GMT</pubDate>
-      <description>Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured,</description>
-    </item>
-    <item>
-      <title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</title>
-      <link>https://cveradar-ah3.pages.dev/item/apache-traffic-server-patches-39-vulnerabilities-including-two-c.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/apache-traffic-server-patches-39-vulnerabilities-including-two-c.html</guid>
-      <pubDate>Fri, 18 Dec 2026 11:13:35 GMT</pubDate>
-      <description>The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules</description>
-    </item>
-    <item>
-      <title>CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</title>
-      <link>https://cveradar-ah3.pages.dev/item/cisa-flags-21-flaws-under-active-attack-including-pingam-barracu.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cisa-flags-21-flaws-under-active-attack-including-pingam-barracu.html</guid>
-      <pubDate>Fri, 18 Dec 2026 08:56:08 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerabilit</description>
-    </item>
-    <item>
-      <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
-      <link>https://cveradar-ah3.pages.dev/item/1password-hack-began-with-a-fake-job-interview-and-led-to-custom.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/1password-hack-began-with-a-fake-job-interview-and-led-to-custom.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:04:58 GMT</pubDate>
-      <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaul</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-two-more-acronis-backup-flaws-in-cpanel-privileg.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-two-more-acronis-backup-flaws-in-cpanel-privileg.html</guid>
-      <pubDate>Fri, 18 Dec 2026 06:00:54 GMT</pubDate>
-      <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp;amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on a</description>
     </item>
   </channel>
 </rss>

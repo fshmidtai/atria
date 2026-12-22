@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:57:51+00:00",
+  "generated_at": "2026-12-22T02:12:11+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -18,13 +18,13 @@
       "the_hacker_news": 30
     },
     "by_topic": {
-      "security": 45,
-      "ai": 41,
-      "dev": 33,
-      "hardware": 16,
-      "science": 8,
-      "crypto": 8,
-      "biz": 3
+      "security": 48,
+      "ai": 36,
+      "dev": 34,
+      "hardware": 12,
+      "science": 6,
+      "crypto": 6,
+      "biz": 4
     },
     "top_domains": [
       [
@@ -57,43 +57,113 @@
       "date": "2026-12-17"
     },
     {
-      "uid": "cve:GHSA-qc22-rmgc-vg94",
+      "uid": "cve:GHSA-g2p2-75pc-2pm6",
       "source": "cve",
-      "title": "CVE-2026-133968: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
-      "ts": 1797457675.0,
-      "points": 6000,
+      "title": "CVE-2026-149638: Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+      "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
+      "ts": 1797901124.0,
+      "points": 3500,
       "comments": 0,
-      "author": "monailabel",
-      "summary": "Severity: critical. Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622\n\nSolved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct repository. \n### Impact\n\nThe `PUT /datastore/image` endpoint accep",
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: high. ### Summary\n\nThe request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an `UploadHandler` or on the legacy `StreamReceiver`, were only enforced for `multipart/form-data` requests. An upload sent as the raw request body was not checked against them.",
       "recipe": "gh_advisories",
-      "buzz": 6010,
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-jqc8-qjfv-5m6r",
+      "source": "cve",
+      "title": "CVE-2026-149205: numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+      "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
+      "ts": 1797893821.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "numcodecs",
+      "summary": "Severity: high. ### Summary\n\nThe `numcodecs.pickles.Pickle` codec decodes data by calling `pickle.loads` on\nthe input buffer. Deserializing untrusted pickle data can execute arbitrary code\nduring decoding. Because the `Pickle` codec is registered by default and is\nselected from the codec id stored in array metadata",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "cve:GHSA-gvwc-5hr5-44p8",
+      "source": "cve",
+      "title": "CVE-2026-134164: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+      "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
+      "ts": 1797893671.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "probe-image-size",
+      "summary": "Severity: high. Found with AploSec and confirmed by execution.\n\n## Summary\nA 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes `probe.sync` block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for `probe(stream)` and",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "cve:GHSA-xfv2-cqh5-2wc4",
+      "source": "cve",
+      "title": "CVE-2026-110803: Vaadin Framework 8 session lock leak allows denial of service",
+      "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4",
+      "ts": 1797892922.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "com.vaadin:vaadin-server",
+      "summary": "Severity: high. VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is held, so the lock is never released and the container thread",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
       "topics": [
         "ai",
         "dev",
-        "science",
         "security"
       ],
-      "date": "2026-12-16"
+      "date": "2026-12-21"
     },
     {
-      "uid": "cve:GHSA-p4f5-76q4-ffq7",
+      "uid": "cve:GHSA-7cfq-22r6-qp73",
       "source": "cve",
-      "title": "CVE-2026-140097: Vite: Network-exposed development server permits remote code execution",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
-      "ts": 1797441997.0,
-      "points": 6000,
+      "title": "CVE-2026-92543: Docker Engine insecure-registry fallback via malicious DNS responses",
+      "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73",
+      "ts": 1797892586.0,
+      "points": 3500,
       "comments": 0,
-      "author": "vite",
-      "summary": "Severity: critical. ### Summary\n\nBy sending an HTTP request to the dev server, a arbitrary code execution was possible.\n\n### Impact\n\nOnly apps that match the following condition are affected:\n\n- explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/con",
+      "author": "github.com/moby/moby/v2",
+      "summary": "Severity: high. Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. `loadInsecureRegistries()` injects `127.0.0.0/8` and `::1/128` as insecure CIDRs by default. `isCIDRMatch` resolves all of the hostname's addresses and returns true if a singl",
       "recipe": "gh_advisories",
-      "buzz": 6010,
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "cve:GHSA-f763-mv98-7rv9",
+      "source": "cve",
+      "title": "CVE-2026-139877: mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+      "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
+      "ts": 1797881533.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "mysql2",
+      "summary": "Severity: high. ## Summary\n\nWhen a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s\nclient-side escaping is unsafe and values passed to `connection.query()` are\nvulnerable to SQL injection - including through the standard parameterised\n`connection.query('… WHERE x = ?', [value])` pattern that",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
       "topics": [
         "dev",
         "security",
         "hardware"
       ],
-      "date": "2026-12-16"
+      "date": "2026-12-21"
     },
     {
       "uid": "cve:GHSA-r86g-382c-jjp2",
@@ -106,7 +176,7 @@
       "author": "terriajs-server",
       "summary": "Severity: high. The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces.\n\n### Details\n\nThe current blacklist includes common private ranges but omits several important blocks.\n\n#### Missing IPv4 ranges",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -127,7 +197,7 @@
       "author": "io.github.ndsev:zserio-runtime",
       "summary": "Severity: high. ## Summary\n\nThe fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types including strings and complex structs. For those types the check i",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "security"
@@ -145,7 +215,7 @@
       "author": "getplumber/plumber",
       "summary": "Severity: high. ### Overview\n\nPlumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two separate flaws let a crafted repository act on the machine that",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev"
@@ -206,137 +276,42 @@
       "date": "2026-12-17"
     },
     {
-      "uid": "cve:GHSA-v267-gpq6-pvhv",
+      "uid": "cve:GHSA-rr9w-vmjp-9cg9",
       "source": "cve",
-      "title": "CVE-2026-59719: vllm: Oversized images can exhaust server memory and disrupt service",
-      "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
-      "ts": 1797445848.0,
-      "points": 3500,
+      "title": "CVE-2026-137940: Pillow: ImageMath integer division and modulo can trigger a hardware exception",
+      "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+      "ts": 1797899164.0,
+      "points": 1800,
       "comments": 0,
-      "author": "vllm",
-      "summary": "Severity: high. ## Summary\n\nThe vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected.\n\n## Details\n\nThe loader opened images with Pillow and proceeded to normalization and pixel decoding without enforcing",
+      "author": "pillow",
+      "summary": "Severity: medium. ### Summary\nImageMath's integer divide and modulo operators guard against a zero divisor but not against `INT32_MIN` divided by `-1`, which overflows and raises a hardware divide exception. A mode-`I` image carrying `INT32_MIN` is obtainable from a crafted TIFF, so an application that runs an ImageM",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
         "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "uid": "cve:GHSA-jrxx-w2m8-5hf5",
-      "source": "cve",
-      "title": "CVE-2026-69209: http4s: Unbounded WebSocket message buffering enables denial of service",
-      "url": "https://github.com/advisories/GHSA-jrxx-w2m8-5hf5",
-      "ts": 1797445454.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.http4s:http4s-ember-core_2.12",
-      "summary": "Severity: high. Two related WebSocket buffering defects allow a client that completes the handshake to exhaust server memory:\n\n- Defragmentation accumulates fragments into an unbounded accumulator.\n- The frame transcoder accepts any declared length up to `Int.MaxValue`\n\n## Impact\n\nUnauthenticated (post-handshake) r",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "uid": "cve:GHSA-9q2g-22gh-hmgg",
-      "source": "cve",
-      "title": "CVE-2026-69154: Coder VS Code extension allowed workspace settings to trigger command execution",
-      "url": "https://github.com/advisories/GHSA-9q2g-22gh-hmgg",
-      "ts": 1797369156.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "coder.coder-remote",
-      "summary": "Severity: high. ### Impact\n\nThe Coder extension for VS Code allowed workspace and folder settings to override security-sensitive Coder settings. A malicious repository could include a `.vscode/settings.json` file that changed settings such as `coder.headerCommand` or `coder.tlsCertRefreshCommand`, which the extensi",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
         "dev",
         "science",
         "security"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-c59h-fq4p-r36r",
+      "uid": "cve:GHSA-r9w7-75q6-r884",
       "source": "cve",
-      "title": "CVE-2026-56810: Mint HTTP/1 chunked response decoder allows unbounded memory consumption",
-      "url": "https://github.com/advisories/GHSA-c59h-fq4p-r36r",
-      "ts": 1797363837.0,
-      "points": 3500,
+      "title": "CVE-2026-137058: cron-parser: Unbounded cron field expansion causes heap exhaustion (DoS) in `CronExpressionParser.parse()`",
+      "url": "https://github.com/advisories/GHSA-r9w7-75q6-r884",
+      "ts": 1797892887.0,
+      "points": 1800,
       "comments": 0,
-      "author": "mint",
-      "summary": "Severity: high. ### Summary\n\nMint (`Mint.HTTP1`) contains an unbounded-memory denial of service in its chunked transfer-encoding decoder. When decoding a `chunked` response body, Mint buffers every partial fragment of the current chunk in memory and does not release it to the caller until the full declared chunk le",
+      "author": "cron-parser",
+      "summary": "Severity: medium. ## Summary\n\nA crafted cron expression whose single field repeats a wildcard-list token\n(`*,*,*,…`) makes `CronExpressionParser.parse()` expand that field, at parse time, into an\narray of ~30 elements per input byte (~240× memory at 8 bytes/element), with no length or\nelement cap. A ~1.6 MB expressio",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
-        "ai",
-        "dev",
+        "crypto",
         "security"
       ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-vp5h-xh25-44wf",
-      "source": "cve",
-      "title": "GHSA-vp5h-xh25-44wf: MPP EVM payment proofs can be replayed across challenges",
-      "url": "https://github.com/advisories/GHSA-vp5h-xh25-44wf",
-      "ts": 1797353851.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "mpp",
-      "summary": "Severity: high. ## Impact\n\n`MPP.Methods.EVM.verify/2` (up to and including v0.6.2) verified an already-broadcast on-chain payment by fetching the transaction receipt and matching a transfer purely on `token`/`to`/`amount` (ERC-20) or `to`/`value` (native). It performed **no single-use binding** of the transaction-h",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "crypto"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-3jf7-33vc-hgf4",
-      "source": "cve",
-      "title": "GHSA-3jf7-33vc-hgf4: network-ai: APSAdapter fail-open signature verification enables privilege escalation",
-      "url": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
-      "ts": 1797352233.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "network-ai",
-      "summary": "Severity: high. ### Summary\n\n`APSAdapter` in `network-ai` initialises with a `verificationMode` of `'local'` by default. When no custom `verifySignature` callback is provided, the built-in fallback verifier at `adapters/aps-adapter.ts:267–269` treats **any non-empty string** as a valid cryptographic signature. An u",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-jj2p-32j7-whj2",
-      "source": "cve",
-      "title": "CVE-2026-58226: hpax: Unbounded HPACK integer decoding can cause CPU denial of service",
-      "url": "https://github.com/advisories/GHSA-jj2p-32j7-whj2",
-      "ts": 1797351726.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "hpax",
-      "summary": "Severity: high. ### Summary\n\n`hpax`, the Elixir HPACK (HTTP/2 header compression) decoder used by the Mint/Bandit ecosystem, decodes HPACK variable-length integers with no cap on the decoded value or the number of continuation octets. An unauthenticated remote attacker who can send an HTTP/2 header block to any ser",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-15"
+      "date": "2026-12-21"
     },
     {
       "uid": "cve:GHSA-22pj-m7g6-rh43",
@@ -387,7 +362,7 @@
       "author": "@vaadin/rich-text-editor",
       "summary": "Severity: medium. ### Summary\n\nThe Vaadin Rich Text Editor exports a video embed without escaping its value and then parses the resulting HTML into live DOM, so a crafted embed runs script in the browser of anyone who opens the content.\n\n### Details\n\nThe editor bundles Quill 2.0.3, whose video blot writes its value i",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -406,7 +381,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: medium. A prototype pollution vulnerability exists in the deep merge helpers of Vaadin Charts and Vaadin Component Base. Merging an object the application does not control into a chart configuration or into a component's i18n property writes onto Object.prototype, making the injected properties visible to e",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -423,7 +398,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: medium. A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -465,96 +440,112 @@
       "date": "2026-12-17"
     },
     {
-      "uid": "cve:GHSA-rhpm-4qpj-gpx6",
+      "uid": "cve:GHSA-q4r3-45q2-2846",
       "source": "cve",
-      "title": "GHSA-rhpm-4qpj-gpx6: Graby: Stored cross-site scripting via ineffective HTML sanitization",
-      "url": "https://github.com/advisories/GHSA-rhpm-4qpj-gpx6",
-      "ts": 1797536295.0,
-      "points": 1800,
+      "title": "CVE-2026-149639: Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
+      "url": "https://github.com/advisories/GHSA-q4r3-45q2-2846",
+      "ts": 1797899036.0,
+      "points": 700,
       "comments": 0,
-      "author": "j0k3r/graby",
-      "summary": "Severity: medium. ### Summary\n\n`Graby::cleanupXss()` (`src/Graby.php:1038-1048`) configures htmLawed with `'deny_attribute' => 'style srcdoc'` (space-separated).\n\nhtmLawed's config parser splits `deny_attribute` on commas only, after first stripping all whitespace. So this value collapses into the single, non-matchin",
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: low. ### Summary\n\nVaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of `Element.executeJs`, `callJsFunction` or a `JsFunction` capture. An application that passes a `JsonNode`, a `Map` or a bean whose keys come from data lets whoever wrote that",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 780,
       "topics": [
-        "ai",
-        "science"
+        "security"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-984c-w4rc-mv87",
+      "uid": "cve:GHSA-hcrc-q55c-m29x",
       "source": "cve",
-      "title": "CVE-2026-59718: vllm explicit truncation-side handling can cause excessive tokenizer resource consumption",
-      "url": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
-      "ts": 1797445757.0,
-      "points": 1800,
+      "title": "CVE-2026-120326: Vaadin Flow allows Content-Disposition parameter injection through download filenames",
+      "url": "https://github.com/advisories/GHSA-hcrc-q55c-m29x",
+      "ts": 1797898537.0,
+      "points": 700,
       "comments": 0,
-      "author": "vllm",
-      "summary": "Severity: medium. ## Summary\n\nAn explicit prompt truncation side can cause the vLLM frontend to tokenize more text than the configured context requires.\n\n## Details\n\nThe frontend performed truncation after tokenization when a request selected a truncation side explicitly. That path skipped an earlier text-length chec",
+      "author": "com.vaadin:flow-server",
+      "summary": "Severity: low. ### Summary\n\n`DownloadEvent.setFileName(String)` writes the download file name into the `Content-Disposition` header without escaping it. For a pure US-ASCII name the header is built as `attachment; filename=\"<name>\"` with the name inserted verbatim, so a double quote in the name closes the quoted s",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-cfx6-c7xx-c77g",
+      "source": "cve",
+      "title": "CVE-2026-107588: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
+      "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
+      "ts": 1797898523.0,
+      "points": 700,
+      "comments": 0,
+      "author": "com.vaadin:vaadin",
+      "summary": "Severity: low. Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclosed on 29 September 2026 reach acoss the bundled versions: writes to Object.prototype through dotted s",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-8g3h-c45c-7pg3",
+      "source": "cve",
+      "title": "CVE-2026-145573: ultrajson leaks objects returned by a recursive `default` handler",
+      "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
+      "ts": 1797893767.0,
+      "points": 700,
+      "comments": 0,
+      "author": "ultrajson",
+      "summary": "Severity: low. ### Summary\n\nultrajson leaks one reference on every failed `ujson.dumps()`/`ujson.dump()`/`ujson.encode()` call if it uses a `default=` handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.\n\n### Details\n\nultrajson's serialisation functions",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "cve:GHSA-5v8x-rm7w-m4c7",
+      "source": "cve",
+      "title": "CVE-2026-134166: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+      "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
+      "ts": 1797893717.0,
+      "points": 700,
+      "comments": 0,
+      "author": "probe-image-size",
+      "summary": "Severity: low. Found with AploSec and confirmed by execution.\n\n## Summary\nIn the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent gave 1,564 MB of",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "cve:GHSA-7pqp-3q23-mwr8",
+      "source": "cve",
+      "title": "CVE-2026-134165: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
+      "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
+      "ts": 1797893704.0,
+      "points": 700,
+      "comments": 0,
+      "author": "probe-image-size",
+      "summary": "Severity: low. ## Summary\nIn the stream and URL paths, an AVIF file whose first `ftyp` box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory.\n\n## Affected versions\n- probe-im",
+      "recipe": "gh_advisories",
+      "buzz": 780,
       "topics": [
         "ai",
         "dev",
-        "crypto",
         "security"
       ],
-      "date": "2026-12-16"
-    },
-    {
-      "uid": "cve:GHSA-6jjj-57g2-ph6c",
-      "source": "cve",
-      "title": "GHSA-6jjj-57g2-ph6c: go.qbee.io/transport: Symlink-chain path traversal in TAR extraction",
-      "url": "https://github.com/advisories/GHSA-6jjj-57g2-ph6c",
-      "ts": 1797373684.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "go.qbee.io/transport",
-      "summary": "Severity: medium. ### Summary\n\ngo.qbee.io/transport contains an incomplete fix for the symlink-chain path traversal issue previously tracked as GHSA-f9m7-vc86-p6jj / CVE-[phone].\n\nWhile the patch in v1.26.25 successfully blocked the final-symlink overwrite variant, it remained possible to bypass this validation by",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-rfgr-cjwv-66j6",
-      "source": "cve",
-      "title": "CVE-2026-137201: node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-      "url": "https://github.com/advisories/GHSA-rfgr-cjwv-66j6",
-      "ts": 1797369418.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "semver",
-      "summary": "Severity: medium. ### Summary\n\nParsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process.\n\n### Impact\n\nThe impact is den",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "cve:GHSA-m4jg-6w3q-gm86",
-      "source": "cve",
-      "title": "GHSA-m4jg-6w3q-gm86: Network AI: ApprovalInbox read endpoints expose queued action details despite configured authentication",
-      "url": "https://github.com/advisories/GHSA-m4jg-6w3q-gm86",
-      "ts": 1797352137.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "network-ai",
-      "summary": "Severity: medium. ## Summary\n\nThe new `secret` / `checkAuth()` in v5.12.2 is sound, but it is wired into only the two POST mutating routes\n(`/approve`, `/deny`). The advisory's Recommended fix #1 (\"verify it … on the list/stats/SSE routes\") and #2 (\"Remove the hardcoded `Access-Control-Allow-Origin: *`\") were not imp",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-15"
+      "date": "2026-12-21"
     },
     {
       "uid": "cve:GHSA-4j9p-q6f9-vmwg",
@@ -567,7 +558,7 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: low. Cross-site scripting in Vaadin Icon. <vaadin-icon src> fetches an SVG and renders its markup with Lit unsafeSVG without sanitization, so SVG event-handler attributes execute script in the application origin when the application binds src to attacker-influenced data. Flow SvgIcon (src constructors, s",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "security"
       ],
@@ -584,12 +575,86 @@
       "author": "com.vaadin:vaadin",
       "summary": "Severity: low. The push endpoint of a Vaadin application that uses server push reflects the request Origin into the Access-Control-Allow-Origin response header and allows credentials, because Flow configures Atmosphere with DROP_ACCESS_CONTROL_ALLOW_ORIGIN_HEADER set to false and its CorsInterceptor then echoes wh",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "security",
         "hardware"
       ],
       "date": "2026-12-18"
+    },
+    {
+      "uid": "rss:f7b8ee97d8d7fa",
+      "source": "rss",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "ts": 1797879211.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:8821d632ef80e0",
+      "source": "rss",
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "ts": 1797878009.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "biz"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:5525700b04c7e7",
+      "source": "rss",
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "ts": 1797876584.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "uid": "rss:72cdb3e490347c",
+      "source": "rss",
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "ts": 1797875817.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-21"
     },
     {
       "uid": "rss:fefe91dd7ec38e",
@@ -1075,79 +1140,6 @@
         "dev",
         "crypto",
         "science"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:9b574b7a902e18",
-      "source": "rss",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "ts": 1797515479.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:3f422fc48cd59e",
-      "source": "rss",
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "ts": 1797512261.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:8b0af180341b83",
-      "source": "rss",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "ts": 1797511200.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp; On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:96f02348b07eae",
-      "source": "rss",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "ts": 1797507039.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
       ],
       "date": "2026-12-17"
     }
