@@ -5,7 +5,28 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:32:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:34:20 GMT</lastBuildDate>
+    <item>
+      <title>Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</title>
+      <link>https://sentinel-post.pages.dev/item/scylla-attacker-got-back-in-using-stolen-credentials-scylladb-ha.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/scylla-attacker-got-back-in-using-stolen-credentials-scylladb-ha.html</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:46 GMT</pubDate>
+      <description>The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credent</description>
+    </item>
+    <item>
+      <title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
+      <link>https://sentinel-post.pages.dev/item/whatsapp-begins-rolling-out-hybrid-post-quantum-encryption-for-o.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/whatsapp-begins-rolling-out-hybrid-post-quantum-encryption-for-o.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:21:46 GMT</pubDate>
+      <description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresse</description>
+    </item>
+    <item>
+      <title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+      <link>https://sentinel-post.pages.dev/item/hackers-behind-ivanti-breach-signed-in-to-microsoft-tenants-usin.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-behind-ivanti-breach-signed-in-to-microsoft-tenants-usin.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:06:55 GMT</pubDate>
+      <description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way b</description>
+    </item>
     <item>
       <title>CVE-2026-59261: OpenClaw : Workspace dotenv files could override provider credentials</title>
       <link>https://sentinel-post.pages.dev/item/cve-2026-59261-openclaw-workspace-dotenv-files-could-override-pr.html</link>
@@ -82,6 +103,13 @@ This advisory is scoped to fetches that use the trust</description>
 Workspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher passed it as arguments to Python.
 
 This advi</description>
+    </item>
+    <item>
+      <title>marselnenaj/agentwall</title>
+      <link>https://sentinel-post.pages.dev/item/marselnenaj-agentwall.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/marselnenaj-agentwall.html</guid>
+      <pubDate>Tue, 22 Dec 2026 20:26:17 GMT</pubDate>
+      <description>Zero-dependency defensive firewall, stealth HMAC honeytokens, distributed anti-recon, unsolvable passive LLM tarpit, host sentinel &amp; break-glass CLI for any web stack (Caddy, Nginx, Traefik, Cloudflare Workers, Next.js, Node, Python, Go).</description>
     </item>
     <item>
       <title>CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification</title>
@@ -279,42 +307,6 @@ The certificate authentication module builds LDAP search filters from certificat
       <description>Severity: high. ## Summary
 
 The entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacte</description>
-    </item>
-    <item>
-      <title>CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-63485-openam-has-pre-authentication-ssrf-crl-distributi.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-63485-openam-has-pre-authentication-ssrf-crl-distributi.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:40:07 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-When CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certif</description>
-    </item>
-    <item>
-      <title>CVE-2026-63484: OpenAM has stored SSRF via entitlement listener registration</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-63484-openam-has-stored-ssrf-via-entitlement-listener-r.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-63484-openam-has-stored-ssrf-via-entitlement-listener-r.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:39:42 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-The entitlement listener REST endpoint (`POST /openam/ws/1/entitlement/listener`) registers a client-supplied `url` as a policy-change notification callback without validating its scheme, host or address. When any entitlement policy is created, modified or deleted, Open</description>
-    </item>
-    <item>
-      <title>CVE-2026-63468: OpenAM has remote code execution via XACML policy import</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-63468-openam-has-remote-code-execution-via-xacml-policy.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-63468-openam-has-remote-code-execution-via-xacml-policy.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:38:36 GMT</pubDate>
-      <description>Severity: critical. ## Summary
-
-The XACML policy import endpoint (`/xacml/policies`) instantiates arbitrary classes from attacker-controlled XACML XML. `XACMLPrivilegeUtils.createDefaultObject()` calls `Class.forName(className).newInstance()`, where `className` is taken from the `DataType` attribute</description>
-    </item>
-    <item>
-      <title>CVE-2026-63467: OpenAM has SSRF in OIDC dynamic client registration</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-63467-openam-has-ssrf-in-oidc-dynamic-client-registrati.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-63467-openam-has-ssrf-in-oidc-dynamic-client-registrati.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:38:13 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-The OpenID Connect dynamic client registration endpoint (`POST /oauth2/connect/register`) fetches the client-supplied `sector_identifier_uri` without validating the URL's scheme, host, or address. This lets an attacker make the server issue an HTTP GET to an arbitrary U</description>
     </item>
   </channel>
 </rss>
