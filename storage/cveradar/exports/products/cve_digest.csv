@@ -1,31 +1,31 @@
 cve_id,severity,package,title,url,date
-CVE-2026-145650,critical,pnpm,CVE-2026-145650: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store,https://github.com/advisories/GHSA-jg5c-8mvg-5wph,2026-12-22
-CVE-2026-93606,critical,vm2,CVE-2026-93606: vm2 host Promise species handling allows sandbox escape,https://github.com/advisories/GHSA-6454-5x88-m6jw,2026-12-22
-CVE-2026-93603,critical,vm2,CVE-2026-93603: vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function,https://github.com/advisories/GHSA-j89j-5m6r-cr2q,2026-12-22
-CVE-2026-145165,high,domutils,CVE-2026-145165: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets(),https://github.com/advisories/GHSA-42h4-gpjh-8xhf,2026-12-22
-CVE-2026-150312,high,pypdf,CVE-2026-150312:  pypdf allows excessive memory use through crafted CMap entries,https://github.com/advisories/GHSA-vxwm-8m4v-3m2w,2026-12-22
-CVE-2026-144776,high,es-toolkit,CVE-2026-144776: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites),https://github.com/advisories/GHSA-mc5p-3gj7-h877,2026-12-22
-CVE-2026-141323,high,better-auth,CVE-2026-141323: better-auth: Phone numbers can be claimed before they are verified,https://github.com/advisories/GHSA-q747-mqgr-4gh7,2026-12-22
-CVE-2026-139876,high,axios,CVE-2026-139876: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup,https://github.com/advisories/GHSA-6746-99mh-37fc,2026-12-22
-CVE-2026-137952,high,svglib,"CVE-2026-137952: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=""#...""> Vector References in SvgRenderer.renderNode()",https://github.com/advisories/GHSA-cmj4-5g24-pp37,2026-12-22
-CVE-2026-149638,high,com.vaadin:vaadin,CVE-2026-149638: Vaadin Flow does not enforce configured upload limits on non-multipart requests,https://github.com/advisories/GHSA-g2p2-75pc-2pm6,2026-12-22
-CVE-2026-149205,high,numcodecs,CVE-2026-149205: numcodecs: Arbitrary code execution when decoding data with the Pickle codec,https://github.com/advisories/GHSA-jqc8-qjfv-5m6r,2026-12-21
-CVE-2026-134164,high,probe-image-size,"CVE-2026-134164: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",https://github.com/advisories/GHSA-gvwc-5hr5-44p8,2026-12-21
-CVE-2026-110803,high,com.vaadin:vaadin-server,CVE-2026-110803: Vaadin Framework 8 session lock leak allows denial of service,https://github.com/advisories/GHSA-xfv2-cqh5-2wc4,2026-12-21
-CVE-2026-145168,medium,domutils,CVE-2026-145168: domutils: Deeply nested documents make find() and findAll() take quadratic time,https://github.com/advisories/GHSA-qx47-vpjg-465w,2026-12-22
-CVE-2026-145167,medium,domutils,CVE-2026-145167: domutils: Deeply nested documents overflow the call stack during text extraction,https://github.com/advisories/GHSA-f3vc-4w2g-4762,2026-12-22
-CVE-2026-145166,medium,domutils,"CVE-2026-145166: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",https://github.com/advisories/GHSA-5pwf-qwq7-cwxj,2026-12-22
-CVE-2026-145158,medium,domutils,CVE-2026-145158: domutils: Comparing the positions of deeply nested nodes takes quadratic time,https://github.com/advisories/GHSA-pvqx-4ghw-x6gp,2026-12-22
-CVE-2026-152641,medium,contao/core-bundle,CVE-2026-152641: Contao: Stored cross-site scripting via the CSV import,https://github.com/advisories/GHSA-mrxc-hhfq-r2qm,2026-12-22
-CVE-2026-147643,medium,guzzlehttp/guzzle,CVE-2026-147643: Guzzle: Reparsed URI string can bypass host-based checks,https://github.com/advisories/GHSA-2g6w-c7gx-fxj8,2026-12-22
-CVE-2026-144684,medium,postcss-selector-parser,CVE-2026-144684: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion,https://github.com/advisories/GHSA-67xj-gfww-g738,2026-12-22
-CVE-2026-141598,medium,wcmatch,CVE-2026-141598: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`),https://github.com/advisories/GHSA-5fhc-4v76-7q52,2026-12-22
-CVE-2026-112307,medium,sqlparse,CVE-2026-112307: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation,https://github.com/advisories/GHSA-xmww-55xg-h3vc,2026-12-22
-CVE-2026-137940,medium,pillow,CVE-2026-137940: Pillow: ImageMath integer division and modulo can trigger a hardware exception,https://github.com/advisories/GHSA-rr9w-vmjp-9cg9,2026-12-22
-CVE-2026-154431,low,@hono/aws-lambda,"CVE-2026-154431: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",https://github.com/advisories/GHSA-fchq-xxfc-3c5m,2026-12-22
-CVE-2026-149639,low,com.vaadin:vaadin,CVE-2026-149639: Vaadin Flow allows forged JavaScript parameter types and cross-site scripting,https://github.com/advisories/GHSA-q4r3-45q2-2846,2026-12-22
-CVE-2026-120326,low,com.vaadin:flow-server,CVE-2026-120326: Vaadin Flow allows Content-Disposition parameter injection through download filenames,https://github.com/advisories/GHSA-hcrc-q55c-m29x,2026-12-22
-CVE-2026-107588,low,com.vaadin:vaadin,CVE-2026-107588: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities,https://github.com/advisories/GHSA-cfx6-c7xx-c77g,2026-12-22
-CVE-2026-145573,low,ultrajson,CVE-2026-145573: ultrajson leaks objects returned by a recursive `default` handler,https://github.com/advisories/GHSA-8g3h-c45c-7pg3,2026-12-21
-CVE-2026-134166,low,probe-image-size,CVE-2026-134166: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit,https://github.com/advisories/GHSA-5v8x-rm7w-m4c7,2026-12-21
-CVE-2026-134165,low,probe-image-size,CVE-2026-134165: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit,https://github.com/advisories/GHSA-7pqp-3q23-mwr8,2026-12-21
+CVE-2026-97386,critical,AbstractIntegratedModule,CVE-2026-97386: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer,https://github.com/advisories/GHSA-cj6c-8r52-wgg4,2026-12-22
+CVE-2026-63468,critical,org.openidentityplatform.openam:openam-entitlements,CVE-2026-63468: OpenAM has remote code execution via XACML policy import,https://github.com/advisories/GHSA-f4gj-9m66-8rcx,2026-12-22
+CVE-2026-59261,high,openclaw,CVE-2026-59261: OpenClaw : Workspace dotenv files could override provider credentials,https://github.com/advisories/GHSA-4pqj-3c56-5fqq,2026-12-22
+CVE-2026-100597,high,openclaw,CVE-2026-100597: OpenClaw : OpenShell filesystem mutations could race path validation,https://github.com/advisories/GHSA-crg9-c62w-j2p5,2026-12-22
+CVE-2026-100580,high,openclaw,CVE-2026-100580: OpenClaw : Cron tool could accept mixed-case command payloads,https://github.com/advisories/GHSA-8xxh-v4vc-qvm4,2026-12-22
+CVE-2026-100579,high,openclaw,CVE-2026-100579: OpenClaw : message.action could trust spoofed requester provenance,https://github.com/advisories/GHSA-4wvr-f35r-f8w4,2026-12-22
+CVE-2026-100570,high,openclaw,CVE-2026-100570: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup,https://github.com/advisories/GHSA-5mrc-77hj-xjxv,2026-12-22
+CVE-2026-150361,high,zeep,CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification,https://github.com/advisories/GHSA-26xg-pprf-xrpv,2026-12-22
+CVE-2026-145164,high,domutils,CVE-2026-145164: domutils: Nested feed items multiply media objects in getFeed(),https://github.com/advisories/GHSA-67qx-9g9r-35qr,2026-12-22
+CVE-2026-104878,high,org.openidentityplatform.openam:openam-federation-library,CVE-2026-104878: OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints,https://github.com/advisories/GHSA-qcqm-7432-wg7r,2026-12-22
+CVE-2026-86600,high,snowflake-sdk,CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation,https://github.com/advisories/GHSA-q57w-g8rw-8595,2026-12-22
+CVE-2026-102343,high,chrome-devtools-axi,CVE-2026-102343: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands,https://github.com/advisories/GHSA-x439-jhfh-v9x2,2026-12-22
+CVE-2026-102288,high,crw-server,"CVE-2026-102288: fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",https://github.com/advisories/GHSA-qq8c-fch4-cxq7,2026-12-22
+CVE-2026-85735,high,mcp-shell-server,"CVE-2026-85735: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",https://github.com/advisories/GHSA-56qh-7rgp-wfgr,2026-12-22
+CVE-2026-63488,high,org.openidentityplatform.openam:openam-core,CVE-2026-63488: OpenAM: Pre-authentication LDAP injection (certificate authentication),https://github.com/advisories/GHSA-q49f-qmq2-hgc9,2026-12-22
+CVE-2026-63487,high,org.openidentityplatform.openam:openam-entitlements,CVE-2026-63487: OpenAM: LDAP injection in entitlement REST API,https://github.com/advisories/GHSA-vm58-h4v3-qw6w,2026-12-22
+CVE-2026-100593,medium,openclaw,CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization,https://github.com/advisories/GHSA-q9j5-4xr6-xqqw,2026-12-22
+CVE-2026-100574,medium,openclaw,CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses,https://github.com/advisories/GHSA-72p2-79fg-pvph,2026-12-22
+CVE-2026-129313,medium,@enclave-vm/core,CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed,https://github.com/advisories/GHSA-5hp9-7522-fv96,2026-12-22
+CVE-2026-145156,medium,sanitize-html,"CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. ""xlink:href:x"") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",https://github.com/advisories/GHSA-8g6g-w2rq-xcmc,2026-12-22
+CVE-2026-102648,medium,org.openidentityplatform.opendj:opendj-dsml-servlet,CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass,https://github.com/advisories/GHSA-97x5-8pm7-xfp7,2026-12-22
+CVE-2026-102689,medium,org.openidentityplatform.openam:openam-shared,CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo),https://github.com/advisories/GHSA-xq25-2x9w-94w9,2026-12-22
+CVE-2026-104197,medium,org.openidentityplatform.openam:openam-entitlements,CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint,https://github.com/advisories/GHSA-6jpj-522x-53vv,2026-12-22
+CVE-2026-149154,medium,github.com/netbirdio/netbird,CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket,https://github.com/advisories/GHSA-28q5-j9qm-gx35,2026-12-22
+CVE-2026-97385,medium,AbstractIntegratedModule,CVE-2026-97385: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer,https://github.com/advisories/GHSA-38q3-4r84-crr8,2026-12-22
+CVE-2026-63485,medium,org.openidentityplatform.openam:openam-certs,CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch),https://github.com/advisories/GHSA-4cw7-9wf6-5536,2026-12-22
+CVE-2026-63484,medium,org.openidentityplatform.openam:openam-rest,CVE-2026-63484: OpenAM has stored SSRF via entitlement listener registration,https://github.com/advisories/GHSA-g499-5qm8-4grm,2026-12-22
+CVE-2026-63467,medium,org.openidentityplatform.openam:openam-oauth2,CVE-2026-63467: OpenAM has SSRF in OIDC dynamic client registration,https://github.com/advisories/GHSA-7c7p-4mff-c9vg,2026-12-22
+CVE-2026-77565,low,github.com/l3montree-dev/devguard,CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent,https://github.com/advisories/GHSA-m62h-gqp7-9jrw,2026-12-22
+CVE-2026-97384,low,AbstractIntegratedModule,CVE-2026-97384: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer,https://github.com/advisories/GHSA-qmjv-pqjf-57mh,2026-12-22

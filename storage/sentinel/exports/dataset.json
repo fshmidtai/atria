@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:24:25+00:00",
+  "generated_at": "2026-12-23T00:32:48+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,11 +26,11 @@
       "schneier": 10
     },
     "by_topic": {
-      "security": 109,
-      "ai": 77,
-      "dev": 70,
-      "hardware": 17,
-      "crypto": 10,
+      "security": 108,
+      "dev": 71,
+      "ai": 67,
+      "hardware": 20,
+      "crypto": 12,
       "science": 9,
       "biz": 8
     },
@@ -174,54 +174,36 @@
       "date": "2025-03-24"
     },
     {
-      "uid": "cve:GHSA-jg5c-8mvg-5wph",
+      "uid": "cve:GHSA-cj6c-8r52-wgg4",
       "source": "cve",
-      "title": "CVE-2026-145650: pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
-      "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph",
-      "ts": 1797965050.0,
+      "title": "CVE-2026-97386: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+      "ts": 1797968658.0,
       "points": 6000,
       "comments": 0,
-      "author": "pnpm",
-      "summary": "Severity: critical. ## Summary\n\nOn the Rust pnpm v12 install path, a dependency's `package.json` `version` string is copied verbatim into the global-virtual-store slot directory and never checked for path traversal. When a project runs with `enable-global-virtual-store=true`, a fresh or resolving install (`pnpm install",
+      "author": "AbstractIntegratedModule",
+      "summary": "Severity: critical. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n- Vulnerability — pickle.loads() before signature verification (line 6797)\nCONFIRMED. The exact sequence is:\nmessage = pickle.loads(data) # line 6797 — d",
       "recipe": "gh_advisories",
       "buzz": 6080,
       "topics": [
-        "dev",
         "security"
       ],
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-6454-5x88-m6jw",
+      "uid": "cve:GHSA-f4gj-9m66-8rcx",
       "source": "cve",
-      "title": "CVE-2026-93606: vm2 host Promise species handling allows sandbox escape",
-      "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw",
-      "ts": 1797964568.0,
+      "title": "CVE-2026-63468: OpenAM has remote code execution via XACML policy import",
+      "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx",
+      "ts": 1797968316.0,
       "points": 6000,
       "comments": 0,
-      "author": "vm2",
-      "summary": "Severity: critical. ### Summary\nWhen the embedder hands the sandbox a **host-realm `Promise`** (the return value of any exposed async host API), vm2 relies on its bridge to sanitize rejection reasons before they reach sandbox code. Two facts combine to bypass that:\n\n1. The sandbox-side `.then/.catch/.finally` species n",
+      "author": "org.openidentityplatform.openam:openam-entitlements",
+      "summary": "Severity: critical. ## Summary\n\nThe XACML policy import endpoint (`/xacml/policies`) instantiates arbitrary classes from attacker-controlled XACML XML. `XACMLPrivilegeUtils.createDefaultObject()` calls `Class.forName(className).newInstance()`, where `className` is taken from the `DataType` attribute of `<AttributeValue",
       "recipe": "gh_advisories",
       "buzz": 6080,
       "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-j89j-5m6r-cr2q",
-      "source": "cve",
-      "title": "CVE-2026-93603: vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
-      "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q",
-      "ts": 1797964566.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "vm2",
-      "summary": "Severity: critical. **Affected:** vm2 3.11.8 (fork), Node.js 26\n**Impact:** Full host code execution from sandboxed script\n**Requires:** the embedder exposes a non-strict (sloppy-mode) host function to the sandbox\n\n## Summary\n\nIf the host exposes an ordinary function into the sandbox and sandboxed code calls it without",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
+        "ai",
         "security"
       ],
       "date": "2026-12-22"
@@ -336,15 +318,183 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-42h4-gpjh-8xhf",
+      "uid": "cve:GHSA-4pqj-3c56-5fqq",
       "source": "cve",
-      "title": "CVE-2026-145165: domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
-      "url": "https://github.com/advisories/GHSA-42h4-gpjh-8xhf",
-      "ts": 1797965456.0,
+      "title": "CVE-2026-59261: OpenClaw : Workspace dotenv files could override provider credentials",
+      "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+      "ts": 1797979614.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: high. ### Summary\n\nWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary.\n\nThis advisory is scoped to the named feature and configuration. It doe",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-crg9-c62w-j2p5",
+      "source": "cve",
+      "title": "CVE-2026-100597: OpenClaw : OpenShell filesystem mutations could race path validation",
+      "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+      "ts": 1797979583.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: high. ### Summary\n\nOpenShell filesystem mutations could race path validation. In affected versions, `remove`, `mkdir`, or `rename` could act on a different filesystem target after OpenClaw completed its sandbox path-safety check.\n\nThis advisory is scoped to OpenShell local mirror mutations during a concur",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-8xxh-v4vc-qvm4",
+      "source": "cve",
+      "title": "CVE-2026-100580: OpenClaw : Cron tool could accept mixed-case command payloads",
+      "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+      "ts": 1797979516.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: high. ### Summary\n\nCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.\n\nThis advisory is scoped to cron jobs created or edited through the model-facing `cron` tool. Dir",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-4wvr-f35r-f8w4",
+      "source": "cve",
+      "title": "CVE-2026-100579: OpenClaw : message.action could trust spoofed requester provenance",
+      "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+      "ts": 1797979484.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: high. ### Summary\n\n`message.action` could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks.\n\nThis advisory is scoped to Gateway authentication modes that honor",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-5mrc-77hj-xjxv",
+      "source": "cve",
+      "title": "CVE-2026-100570: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+      "ts": 1797979427.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: high. ### Summary\n\nWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher passed it as arguments to Python.\n\nThis advisory is scoped t",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-26xg-pprf-xrpv",
+      "source": "cve",
+      "title": "CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification",
+      "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+      "ts": 1797968935.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "zeep",
+      "summary": "Severity: high. ### Summary\n\nzeep's WS-Security signature verification (`zeep.wsse.signature.Signature`,\n`MemorySignature`, `BinarySignature` and `verify_envelope()`) is vulnerable to\nXML Signature Wrapping (XSW). Verification checked that the signature was\ncryptographically valid for the elements it referenced, bu",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-67qx-9g9r-35qr",
+      "source": "cve",
+      "title": "CVE-2026-145164: domutils: Nested feed items multiply media objects in getFeed()",
+      "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+      "ts": 1797968932.0,
       "points": 3500,
       "comments": 0,
       "author": "domutils",
-      "summary": "Severity: high. ### Impact\n\nApplications that pass many nodes of untrusted HTML or XML documents to domutils' `removeSubsets()` are affected. css-select calls it on the context nodes whenever a query is given an array of roots, such as `selectAll(query, nodes)` and cheerio's `.find()`. For each node, `removeSubsets",
+      "summary": "Severity: high. ### Impact\n\nApplications that read RSS or Atom feeds from untrusted input with domutils' `getFeed()`, including through htmlparser2's `parseFeed()`, are affected. `getFeed()` collected `item` and `entry` elements at any depth, and the media elements at any depth below each of them. An item nested in",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-qcqm-7432-wg7r",
+      "source": "cve",
+      "title": "CVE-2026-104878: OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
+      "ts": 1797968828.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-federation-library",
+      "summary": "Severity: high. ## Summary\n\nOpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller. With the default configuration these requests are not required to be signed, so",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-q57w-g8rw-8595",
+      "source": "cve",
+      "title": "CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation",
+      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+      "ts": 1797968753.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "snowflake-sdk",
+      "summary": "Severity: high. In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fre",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-x439-jhfh-v9x2",
+      "source": "cve",
+      "title": "CVE-2026-102343: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
+      "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
+      "ts": 1797968690.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "chrome-devtools-axi",
+      "summary": "Severity: high. ### Summary\n\n`chrome-devtools-axi` runs a long-lived local \"bridge\" HTTP server (default `http://127.0.0.1:9224`) that proxies requests straight into `chrome-devtools-mcp`, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP). The server's request handler dispatches purely on",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -356,15 +506,53 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-vxwm-8m4v-3m2w",
+      "uid": "cve:GHSA-qq8c-fch4-cxq7",
       "source": "cve",
-      "title": "CVE-2026-150312:  pypdf allows excessive memory use through crafted CMap entries",
-      "url": "https://github.com/advisories/GHSA-vxwm-8m4v-3m2w",
-      "ts": 1797965144.0,
+      "title": "CVE-2026-102288: fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
+      "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
+      "ts": 1797968679.0,
       "points": 3500,
       "comments": 0,
-      "author": "pypdf",
-      "summary": "Severity: high. ### Impact\n\nAn attacker who uses this vulnerability can craft a PDF which leads to large memory usage. This requires loading the cmaps of the file, where too large entries were only rejected after already splitting the input.\n\n### Patches\n\nThis has been fixed in [pypdf==7.2.0](https://github.com/py-",
+      "author": "crw-server",
+      "summary": "Severity: high. ### Impact\n\nIn `crw-server` before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary:\n\n- `POST /admin/breakers/reset`\n- `GET /metrics`\n- `GET /metrics/renderer-breakers`\n\nOn a d",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-56qh-7rgp-wfgr",
+      "source": "cve",
+      "title": "CVE-2026-85735: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
+      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+      "ts": 1797968485.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "mcp-shell-server",
+      "summary": "Severity: high. ### Summary\nmcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands. Its SECURITY.md states that defaul",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-q49f-qmq2-hgc9",
+      "source": "cve",
+      "title": "CVE-2026-63488: OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+      "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9",
+      "ts": 1797968430.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-core",
+      "summary": "Severity: high. ## Summary\n\nThe certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (`AMCertStore.setSearchFilter`). An attacker who can present a client certificate with LDAP filter metach",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -374,147 +562,22 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-mc5p-3gj7-h877",
+      "uid": "cve:GHSA-vm58-h4v3-qw6w",
       "source": "cve",
-      "title": "CVE-2026-144776: es-toolkit `compat` `template` compiles attacker-controlled options into executable source (three injection sites)",
-      "url": "https://github.com/advisories/GHSA-mc5p-3gj7-h877",
-      "ts": 1797965011.0,
+      "title": "CVE-2026-63487: OpenAM: LDAP injection in entitlement REST API",
+      "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w",
+      "ts": 1797968422.0,
       "points": 3500,
       "comments": 0,
-      "author": "es-toolkit",
-      "summary": "Severity: high. ### Summary\n\n`template` in `es-toolkit/compat` assembles the body of a JavaScript function as\na string and compiles it with `new Function`. Three separate values taken from\nthe caller's `options` object are spliced into that source with no validation:\n\n1. **`options.variable`** — spliced into the ge",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-q747-mqgr-4gh7",
-      "source": "cve",
-      "title": "CVE-2026-141323: better-auth: Phone numbers can be claimed before they are verified",
-      "url": "https://github.com/advisories/GHSA-q747-mqgr-4gh7",
-      "ts": 1797964911.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "better-auth",
-      "summary": "Severity: high. ## Am I affected?\n\nYou are affected if you use the phone number plugin from `better-auth` 0.4.12-beta.7 or later.\n\nThe shared code problem below affects 1.2.6-beta.8 and later, when you have not set a custom `verifyOTP` function.\n\n## Summary\n\n**Unverified numbers.** Sign-up and other flows could sav",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-6746-99mh-37fc",
-      "source": "cve",
-      "title": "CVE-2026-139876: axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
-      "url": "https://github.com/advisories/GHSA-6746-99mh-37fc",
-      "ts": 1797964697.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "axios",
-      "summary": "Severity: high. ## Summary\n\naxios versions 1.7.6 through 1.20.0 contain an unsafe prototype-chain method lookup in fetch-adapter signal cleanup. If another vulnerability has polluted Object.prototype.unsubscribe, axios may treat that inherited value as a signal method when a request uses the fetch adapter with a re",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-cmj4-5g24-pp37",
-      "source": "cve",
-      "title": "CVE-2026-137952: svglib: Unbounded Recursive Fragment Expansion and Exponential DoS via Internal <image href=\"#...\"> Vector References in SvgRenderer.renderNode()",
-      "url": "https://github.com/advisories/GHSA-cmj4-5g24-pp37",
-      "ts": 1797964667.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "svglib",
-      "summary": "Severity: high. ### Summary\nIn `svglib <= 2.4.0` (`HEAD` commit `b1f78e7`), `SvgRenderer.renderNode()` (`src/svglib/svglib.py:1636-1652`) allows `<image xlink:href=\"#...\">` / `<image href=\"#...\">` elements to resolve and recursively render arbitrary internal document fragments (`self.renderNode(target)`) without en",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-g2p2-75pc-2pm6",
-      "source": "cve",
-      "title": "CVE-2026-149638: Vaadin Flow does not enforce configured upload limits on non-multipart requests",
-      "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
-      "ts": 1797901124.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: high. ### Summary\n\nThe request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an `UploadHandler` or on the legacy `StreamReceiver`, were only enforced for `multipart/form-data` requests. An upload sent as the raw request body was not checked against them.",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-jqc8-qjfv-5m6r",
-      "source": "cve",
-      "title": "CVE-2026-149205: numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
-      "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
-      "ts": 1797893821.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "numcodecs",
-      "summary": "Severity: high. ### Summary\n\nThe `numcodecs.pickles.Pickle` codec decodes data by calling `pickle.loads` on\nthe input buffer. Deserializing untrusted pickle data can execute arbitrary code\nduring decoding. Because the `Pickle` codec is registered by default and is\nselected from the codec id stored in array metadata",
+      "author": "org.openidentityplatform.openam:openam-entitlements",
+      "summary": "Severity: high. ## Summary\n\nThe entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacters (`*`, `(`, `)",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-gvwc-5hr5-44p8",
-      "source": "cve",
-      "title": "CVE-2026-134164: probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
-      "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
-      "ts": 1797893671.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "probe-image-size",
-      "summary": "Severity: high. Found with AploSec and confirmed by execution.\n\n## Summary\nA 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes `probe.sync` block the event loop for about 23 seconds. The cost grows about 15x each time the entry count doubles. The same code runs for `probe(stream)` and",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-xfv2-cqh5-2wc4",
-      "source": "cve",
-      "title": "CVE-2026-110803: Vaadin Framework 8 session lock leak allows denial of service",
-      "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4",
-      "ts": 1797892922.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "com.vaadin:vaadin-server",
-      "summary": "Severity: high. VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is held, so the lock is never released and the container thread",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "uid": "hn:50172041",
@@ -827,146 +890,86 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-qx47-vpjg-465w",
+      "uid": "cve:GHSA-q9j5-4xr6-xqqw",
       "source": "cve",
-      "title": "CVE-2026-145168: domutils: Deeply nested documents make find() and findAll() take quadratic time",
-      "url": "https://github.com/advisories/GHSA-qx47-vpjg-465w",
-      "ts": 1797965350.0,
+      "title": "CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization",
+      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+      "ts": 1797979548.0,
       "points": 1800,
       "comments": 0,
-      "author": "domutils",
-      "summary": "Severity: medium. ### Impact\n\nApplications that search untrusted HTML or XML documents with domutils' `find()` or `findAll()`, or with the helpers built on `find()` (`filter()`, `getElements()`, `getElementsByTagName()`, `getElementsByClassName()` and `getElementsByTagType()`), are affected. These functions kept the",
+      "author": "openclaw",
+      "summary": "Severity: medium. ### Summary\n\nGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.\n\nThis advisory is scoped to persistent `/activation` policy changes. It does not make session presence or",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
-        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-72p2-79fg-pvph",
+      "source": "cve",
+      "title": "CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+      "ts": 1797979456.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: medium. ### Summary\n\nTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to `0.0.0.0` or `::` could connect to a loopback service despite OpenClaw's SSRF destination checks.\n\nThis advisory is scoped to fetches that use the trusted-host DNS rechec",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
         "dev",
         "security"
       ],
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-f3vc-4w2g-4762",
+      "uid": "cve:GHSA-5hp9-7522-fv96",
       "source": "cve",
-      "title": "CVE-2026-145167: domutils: Deeply nested documents overflow the call stack during text extraction",
-      "url": "https://github.com/advisories/GHSA-f3vc-4w2g-4762",
-      "ts": 1797965340.0,
+      "title": "CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+      "ts": 1797968925.0,
       "points": 1800,
       "comments": 0,
-      "author": "domutils",
-      "summary": "Severity: medium. ### Impact\n\nApplications that extract text from untrusted HTML or XML documents with domutils' `getText()`, `textContent()` or `innerText()` are affected. These functions called themselves once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them t",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-5pwf-qwq7-cwxj",
-      "source": "cve",
-      "title": "CVE-2026-145166: domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-      "url": "https://github.com/advisories/GHSA-5pwf-qwq7-cwxj",
-      "ts": 1797965330.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "domutils",
-      "summary": "Severity: medium. ### Impact\n\nApplications that search untrusted HTML or XML documents with domutils' `findOne()`, `existsOne()` or `getElementById()` are affected. These functions recursed once per level of the document, so a deeply nested document exhausts the JavaScript call stack and makes them throw a `RangeErro",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-pvqx-4ghw-x6gp",
-      "source": "cve",
-      "title": "CVE-2026-145158: domutils: Comparing the positions of deeply nested nodes takes quadratic time",
-      "url": "https://github.com/advisories/GHSA-pvqx-4ghw-x6gp",
-      "ts": 1797965310.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "domutils",
-      "summary": "Severity: medium. ### Impact\n\nApplications that call domutils' `compareDocumentPosition()` or `uniqueSort()` on nodes of untrusted HTML or XML documents are affected. `compareDocumentPosition()` built each node's chain of ancestors with `unshift()`, which moves every entry already in the chain, so comparing two nodes",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-mrxc-hhfq-r2qm",
-      "source": "cve",
-      "title": "CVE-2026-152641: Contao: Stored cross-site scripting via the CSV import",
-      "url": "https://github.com/advisories/GHSA-mrxc-hhfq-r2qm",
-      "ts": 1797965178.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "contao/core-bundle",
-      "summary": "Severity: medium. Backend users who can edit list or table content elements can inject arbitrary HTML via the CSV import.",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-2g6w-c7gx-fxj8",
-      "source": "cve",
-      "title": "CVE-2026-147643: Guzzle: Reparsed URI string can bypass host-based checks",
-      "url": "https://github.com/advisories/GHSA-2g6w-c7gx-fxj8",
-      "ts": 1797965101.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "guzzlehttp/guzzle",
-      "summary": "Severity: medium. ### Summary\n\nIn affected versions, the client can parse a URI string twice: as given, and again from the string form of the URI it built. When another PSR-7 implementation supplies that URI, through the `uri_factory` option or a `base_uri` object, it can hold a host that is not a valid URI host, and",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-67xj-gfww-g738",
-      "source": "cve",
-      "title": "CVE-2026-144684: postcss-selector-parser: Quadratic complexity in selector parsing allows CPU exhaustion",
-      "url": "https://github.com/advisories/GHSA-67xj-gfww-g738",
-      "ts": 1797964971.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "postcss-selector-parser",
-      "summary": "Severity: medium. ### Summary\n\nFour code paths made selector parsing quadratic, so a crafted selector of tens of kilobytes can occupy a CPU core for seconds (a 48 KB selector takes about 21 s). Only services that parse untrusted selectors synchronously are exposed. Build-time use on trusted CSS is not affected.\n\n###",
+      "author": "@enclave-vm/core",
+      "summary": "Severity: medium. ### Summary\n\nWith the reference sidecar enabled and `allowComposites: false` (the default at `STRICT` and `SECURE`), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the `+` operator, not where it is resolved.\n\n### Deta",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "dev",
-        "security",
-        "hardware"
+        "security"
       ],
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-5fhc-4v76-7q52",
+      "uid": "cve:GHSA-8g6g-w2rq-xcmc",
       "source": "cve",
-      "title": "CVE-2026-141598: Wildcard Match: Polynomial-time ReDoS when matching untrusted paths against patterns with several `**` (`GLOBSTAR`)",
-      "url": "https://github.com/advisories/GHSA-5fhc-4v76-7q52",
-      "ts": 1797964939.0,
+      "title": "CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+      "ts": 1797968879.0,
       "points": 1800,
       "comments": 0,
-      "author": "wcmatch",
-      "summary": "Severity: medium. ### Summary\n\nWhen the `GLOBSTAR` flag is enabled, matching a long path against a pattern that has three or more `**` separated by other text, such as `**/src/**/test/**/*.py`, takes time that grows as a high power of the path length. A path of a few kilobytes can keep one CPU core busy for seconds t",
+      "author": "sanitize-html",
+      "summary": "Severity: medium. ### Summary\n\nsanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `<animate>` or `<set>` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set whe",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-97x5-8pm7-xfp7",
+      "source": "cve",
+      "title": "CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+      "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
+      "ts": 1797968854.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.opendj:opendj-dsml-servlet",
+      "summary": "Severity: medium. ### Impact\n\nThe DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9).\n\nThat c",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
@@ -978,42 +981,128 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-xmww-55xg-h3vc",
+      "uid": "cve:GHSA-xq25-2x9w-94w9",
       "source": "cve",
-      "title": "CVE-2026-112307: sqlparse: Generated PHP snippets allow code injection through unescaped `$` interpolation",
-      "url": "https://github.com/advisories/GHSA-xmww-55xg-h3vc",
-      "ts": 1797964639.0,
+      "title": "CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
+      "ts": 1797968844.0,
       "points": 1800,
       "comments": 0,
-      "author": "sqlparse",
-      "summary": "Severity: medium. ## Summary\n\nThe fix for GHSA-3496-9g83-7v6x escapes backslashes before quotes in both output filters, and it correctly closes the backslash-neutralisation primitive it was written against. However, the two output languages are not symmetric.\n\nA Python single-quoted string can only be escaped from vi",
+      "author": "org.openidentityplatform.openam:openam-shared",
+      "summary": "Severity: medium. ## Summary\n\nOpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL registered thro",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
-        "ai",
         "dev",
-        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-6jpj-522x-53vv",
+      "source": "cve",
+      "title": "CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
+      "ts": 1797968795.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-entitlements",
+      "summary": "Severity: medium. ## Summary\n\nThe entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, statically initialis",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
         "security"
       ],
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-rr9w-vmjp-9cg9",
+      "uid": "cve:GHSA-28q5-j9qm-gx35",
       "source": "cve",
-      "title": "CVE-2026-137940: Pillow: ImageMath integer division and modulo can trigger a hardware exception",
-      "url": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
-      "ts": 1797899164.0,
+      "title": "CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+      "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
+      "ts": 1797968723.0,
       "points": 1800,
       "comments": 0,
-      "author": "pillow",
-      "summary": "Severity: medium. ### Summary\nImageMath's integer divide and modulo operators guard against a zero divisor but not against `INT32_MIN` divided by `-1`, which overflows and raises a hardware divide exception. A mode-`I` image carrying `INT32_MIN` is obtainable from a crafted TIFF, so an application that runs an ImageM",
+      "author": "github.com/netbirdio/netbird",
+      "summary": "Severity: medium. ### Summary\n\nAny unprivileged local user can make the NetBird daemon read arbitrary files as root.\n\nThe daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attacker can cause the",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-38q3-4r84-crr8",
+      "source": "cve",
+      "title": "CVE-2026-97385: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
+      "ts": 1797968589.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "AbstractIntegratedModule",
+      "summary": "Severity: medium. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n✅ Vulnerability — allowed_ips empty = allow all (line 5714)\nCONFIRMED. The logic:\nif self.allowed_ips and ip not in self.allowed_ips:\nreturn False\nWhen a",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-4cw7-9wf6-5536",
+      "source": "cve",
+      "title": "CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+      "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
+      "ts": 1797968407.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-certs",
+      "summary": "Severity: medium. ## Summary\n\nWhen CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certificate carrying a c",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
         "dev",
-        "science",
         "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-g499-5qm8-4grm",
+      "source": "cve",
+      "title": "CVE-2026-63484: OpenAM has stored SSRF via entitlement listener registration",
+      "url": "https://github.com/advisories/GHSA-g499-5qm8-4grm",
+      "ts": 1797968382.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-rest",
+      "summary": "Severity: medium. ## Summary\n\nThe entitlement listener REST endpoint (`POST /openam/ws/1/entitlement/listener`) registers a client-supplied `url` as a policy-change notification callback without validating its scheme, host or address. When any entitlement policy is created, modified or deleted, OpenAM issues an HTTP",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-7c7p-4mff-c9vg",
+      "source": "cve",
+      "title": "CVE-2026-63467: OpenAM has SSRF in OIDC dynamic client registration",
+      "url": "https://github.com/advisories/GHSA-7c7p-4mff-c9vg",
+      "ts": 1797968293.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-oauth2",
+      "summary": "Severity: medium. ## Summary\n\nThe OpenID Connect dynamic client registration endpoint (`POST /oauth2/connect/register`) fetches the client-supplied `sector_identifier_uri` without validating the URL's scheme, host, or address. This lets an attacker make the server issue an HTTP GET to an arbitrary URL — a **server-si",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
       ],
       "date": "2026-12-22"
     },
@@ -1091,12 +1180,12 @@
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 895,
-      "comments": 300,
+      "points": 897,
+      "comments": 301,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1795,
+      "buzz": 1800,
       "topics": [
         "ai",
         "security"
@@ -1276,51 +1365,15 @@
       "date": "2016-07-21"
     },
     {
-      "uid": "cve:GHSA-fchq-xxfc-3c5m",
+      "uid": "cve:GHSA-m62h-gqp7-9jrw",
       "source": "cve",
-      "title": "CVE-2026-154431: Hono: AWS Lambda adapters put the `Host` header into the request URL without a check, leading to path confusion behind an Application Load Balancer",
-      "url": "https://github.com/advisories/GHSA-fchq-xxfc-3c5m",
-      "ts": 1797965247.0,
+      "title": "CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent",
+      "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw",
+      "ts": 1797968714.0,
       "points": 700,
       "comments": 0,
-      "author": "@hono/aws-lambda",
-      "summary": "Severity: low. ### Summary\n\nThe AWS Lambda adapter joined the `Host` header and the path as text to build the request URL, and did not check the `Host` value. A value such as `x/admin#` changed the path that Hono routes on.\n\n### Details\n\nWhen the event has no `requestContext.domainName`, the adapter takes the host",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-q4r3-45q2-2846",
-      "source": "cve",
-      "title": "CVE-2026-149639: Vaadin Flow allows forged JavaScript parameter types and cross-site scripting",
-      "url": "https://github.com/advisories/GHSA-q4r3-45q2-2846",
-      "ts": 1797899036.0,
-      "points": 700,
-      "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: low. ### Summary\n\nVaadin Flow did not prevent application data from using the reserved keys of JSON objects passed as parameters of `Element.executeJs`, `callJsFunction` or a `JsFunction` capture. An application that passes a `JsonNode`, a `Map` or a bean whose keys come from data lets whoever wrote that",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-hcrc-q55c-m29x",
-      "source": "cve",
-      "title": "CVE-2026-120326: Vaadin Flow allows Content-Disposition parameter injection through download filenames",
-      "url": "https://github.com/advisories/GHSA-hcrc-q55c-m29x",
-      "ts": 1797898537.0,
-      "points": 700,
-      "comments": 0,
-      "author": "com.vaadin:flow-server",
-      "summary": "Severity: low. ### Summary\n\n`DownloadEvent.setFileName(String)` writes the download file name into the `Content-Disposition` header without escaping it. For a pure US-ASCII name the header is built as `attachment; filename=\"<name>\"` with the name inserted verbatim, so a double quote in the name closes the quoted s",
+      "author": "github.com/l3montree-dev/devguard",
+      "summary": "Severity: low. ### Impact\n\nThe organization “change role” endpoint grants a role to any user ID passed in the\nURL path without verifying that the user was ever invited to, or is already a member\nof, the organization:\n\n```\nPUT /api/v1/organizations/{org}/members/{userID}\n```\n\n\n`OrgController.ChangeRole` (controller",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
@@ -1330,77 +1383,21 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-cfx6-c7xx-c77g",
+      "uid": "cve:GHSA-qmjv-pqjf-57mh",
       "source": "cve",
-      "title": "CVE-2026-107588: Highcharts library bundled with Vaadin Charts has multiple vulnerabilities",
-      "url": "https://github.com/advisories/GHSA-cfx6-c7xx-c77g",
-      "ts": 1797898523.0,
+      "title": "CVE-2026-97384: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
+      "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
+      "ts": 1797968499.0,
       "points": 700,
       "comments": 0,
-      "author": "com.vaadin:vaadin",
-      "summary": "Severity: low. Vaadin Charts bundles Highcharts pinned to an exact version, so an application cannot remove these vulnerabilities by upgrading Highcharts on its own. Five of the six vulnerabilities Highsoft disclosed on 29 September 2026 reach acoss the bundled versions: writes to Object.prototype through dotted s",
+      "author": "AbstractIntegratedModule",
+      "summary": "Severity: low. ### Vulnerabilities and Impacts\n- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n- Vulnerability — binds to 0.0.0.0 (line 6010)\nCONFIRMED. No IP restriction at the bind level in beta version.\n\n- Patches\nThe Problem Has been Patched",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
-        "dev",
         "security"
       ],
       "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-8g3h-c45c-7pg3",
-      "source": "cve",
-      "title": "CVE-2026-145573: ultrajson leaks objects returned by a recursive `default` handler",
-      "url": "https://github.com/advisories/GHSA-8g3h-c45c-7pg3",
-      "ts": 1797893767.0,
-      "points": 700,
-      "comments": 0,
-      "author": "ultrajson",
-      "summary": "Severity: low. ### Summary\n\nultrajson leaks one reference on every failed `ujson.dumps()`/`ujson.dump()`/`ujson.encode()` call if it uses a `default=` handler and that handler recursively returns an unserializable object until ultrajson's recursion limit kicks in.\n\n### Details\n\nultrajson's serialisation functions",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-5v8x-rm7w-m4c7",
-      "source": "cve",
-      "title": "CVE-2026-134166: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
-      "url": "https://github.com/advisories/GHSA-5v8x-rm7w-m4c7",
-      "ts": 1797893717.0,
-      "points": 700,
-      "comments": 0,
-      "author": "probe-image-size",
-      "summary": "Severity: low. Found with AploSec and confirmed by execution.\n\n## Summary\nIn the stream and URL paths, a WebP file that declares an EXIF chunk of length 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that chunk, and the probe never resolves. In the test, 1,500 MB sent gave 1,564 MB of",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "cve:GHSA-7pqp-3q23-mwr8",
-      "source": "cve",
-      "title": "CVE-2026-134165: probe-image-size AVIF stream parser buffers an attacker-declared ftyp box without limit",
-      "url": "https://github.com/advisories/GHSA-7pqp-3q23-mwr8",
-      "ts": 1797893704.0,
-      "points": 700,
-      "comments": 0,
-      "author": "probe-image-size",
-      "summary": "Severity: low. ## Summary\nIn the stream and URL paths, an AVIF file whose first `ftyp` box declares a size of 0xFFFFFFF0 makes the parser buffer every byte it receives while waiting for that box, and the probe never resolves. In the test, 800 MB sent gave 860 MB of resident memory.\n\n## Affected versions\n- probe-im",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-21"
     },
     {
       "uid": "gh:binkljinokef/rea",
@@ -1408,12 +1405,12 @@
       "title": "binkljinokef/rea",
       "url": "https://github.com/binkljinokef/rea",
       "ts": 1797624468.0,
-      "points": 395,
-      "comments": 9,
+      "points": 500,
+      "comments": 11,
       "author": "binkljinokef",
       "summary": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.",
       "recipe": "github_sec",
-      "buzz": 432,
+      "buzz": 543,
       "topics": [],
       "date": "2026-12-18"
     },
@@ -1441,12 +1438,12 @@
       "title": "manifold-security/chicane",
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
-      "points": 213,
+      "points": 215,
       "comments": 12,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 259,
+      "buzz": 261,
       "topics": [
         "ai",
         "dev",
@@ -1695,12 +1692,12 @@
       "title": "kamalyes/ransom-guard",
       "url": "https://github.com/kamalyes/ransom-guard",
       "ts": 1797665402.0,
-      "points": 156,
+      "points": 165,
       "comments": 1,
       "author": "kamalyes",
       "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
       "recipe": "github_sec",
-      "buzz": 169,
+      "buzz": 178,
       "topics": [
         "dev",
         "security"
@@ -1713,12 +1710,12 @@
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 91,
-      "comments": 23,
+      "points": 96,
+      "comments": 26,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 160,
+      "buzz": 174,
       "topics": [
         "dev"
       ],
@@ -1730,12 +1727,12 @@
       "title": "Limbo0x01/osm",
       "url": "https://github.com/Limbo0x01/osm",
       "ts": 1797851187.0,
-      "points": 80,
+      "points": 83,
       "comments": 10,
       "author": "Limbo0x01",
       "summary": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
       "recipe": "github_sec",
-      "buzz": 140,
+      "buzz": 143,
       "topics": [
         "ai",
         "dev"
@@ -1761,34 +1758,17 @@
       "date": "2026-12-20"
     },
     {
-      "uid": "gh:JohnnyMarandy/fuckcaptcha-bypass-methods",
-      "source": "github",
-      "title": "JohnnyMarandy/fuckcaptcha-bypass-methods",
-      "url": "https://github.com/JohnnyMarandy/fuckcaptcha-bypass-methods",
-      "ts": 1796853244.0,
-      "points": 108,
-      "comments": 0,
-      "author": "JohnnyMarandy",
-      "summary": "FuckCaptcha Bypass Methods lets you identify CAPTCHA families and compare documented approaches.",
-      "recipe": "github_sec",
-      "buzz": 108,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-09"
-    },
-    {
       "uid": "gh:NitpickCode/Nitpick",
       "source": "github",
       "title": "NitpickCode/Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
-      "points": 57,
+      "points": 58,
       "comments": 11,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 100,
+      "buzz": 91,
       "topics": [
         "ai",
         "security"
@@ -1814,22 +1794,22 @@
       "date": "2026-12-15"
     },
     {
-      "uid": "rss:e7069175cd37c0",
-      "source": "rss",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "ts": 1797894356.0,
-      "points": 0,
-      "comments": 0,
-      "author": "BrianKrebs",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
-      "recipe": "krebs",
-      "buzz": 80,
+      "uid": "gh:trustabl/shadow-ai",
+      "source": "github",
+      "title": "trustabl/shadow-ai",
+      "url": "https://github.com/trustabl/shadow-ai",
+      "ts": 1796864618.0,
+      "points": 22,
+      "comments": 21,
+      "author": "trustabl",
+      "summary": "Discover: detects shadow AI agents, scores risk and builds an agent inventory.",
+      "recipe": "github_sec",
+      "buzz": 85,
       "topics": [
         "ai",
-        "security"
+        "dev"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-10"
     },
     {
       "uid": "rss:a5c14ef9e2630d",
@@ -2017,24 +1997,6 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "gh:cyberplayground-bench/cyberplayground",
-      "source": "github",
-      "title": "cyberplayground-bench/cyberplayground",
-      "url": "https://github.com/cyberplayground-bench/cyberplayground",
-      "ts": 1796817625.0,
-      "points": 51,
-      "comments": 8,
-      "author": "cyberplayground-bench",
-      "summary": "A controllable benchmark for repository-level agentic vulnerability discovery: 178 blind audit tasks with 501 synthesized vulnerabilities in 90 real open-source projects.",
-      "recipe": "github_sec",
-      "buzz": 75,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-09"
-    },
-    {
       "uid": "gh:dkssudgo112/dynamic-immunity",
       "source": "github",
       "title": "dkssudgo112/dynamic-immunity",
@@ -2053,23 +2015,21 @@
       "date": "2026-12-11"
     },
     {
-      "uid": "gh:Hazrat-Ali9/Software-Security",
+      "uid": "gh:Shivay00001/reverse-otp",
       "source": "github",
-      "title": "Hazrat-Ali9/Software-Security",
-      "url": "https://github.com/Hazrat-Ali9/Software-Security",
-      "ts": 1796790593.0,
-      "points": 60,
-      "comments": 0,
-      "author": "Hazrat-Ali9",
-      "summary": "🚀 Software ✈ Security 🛩 Engineering 🛬 is 🚁 a 🛸 knowledge 🛼 hub 🏠 dedicated 🏭 to 🏬 understanding 🏫 designing 🏩 implementing 🏦 testing 🏢 and 🕌 maintaining ⚽ secure ⚾ software 🥎 systems 🏀",
+      "title": "Shivay00001/reverse-otp",
+      "url": "https://github.com/Shivay00001/reverse-otp",
+      "ts": 1797758290.0,
+      "points": 27,
+      "comments": 4,
+      "author": "Shivay00001",
+      "summary": "Verify a phone number by making the user send YOU a WhatsApp code. Zero outbound SMS cost. Stdlib-only Python, hashed codes, HMAC webhook verification.",
       "recipe": "github_sec",
-      "buzz": 60,
+      "buzz": 69,
       "topics": [
-        "ai",
-        "security",
-        "hardware"
+        "dev"
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-20"
     },
     {
       "uid": "gh:Hazrat-Ali9/API-Security-JWT",
@@ -2107,6 +2067,24 @@
         "dev"
       ],
       "date": "2026-12-12"
+    },
+    {
+      "uid": "rss:e7069175cd37c0",
+      "source": "rss",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "ts": 1797894356.0,
+      "points": 0,
+      "comments": 0,
+      "author": "BrianKrebs",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
+      "recipe": "krebs",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-21"
     },
     {
       "uid": "rss:011925ba2dbd7d",
@@ -2315,6 +2293,23 @@
         "biz"
       ],
       "date": "2026-12-21"
+    },
+    {
+      "uid": "gh:abdullahguch/vps-hardening-audit",
+      "source": "github",
+      "title": "abdullahguch/vps-hardening-audit",
+      "url": "https://github.com/abdullahguch/vps-hardening-audit",
+      "ts": 1797083963.0,
+      "points": 23,
+      "comments": 2,
+      "author": "abdullahguch",
+      "summary": "Read-only security & configuration audit for Linux VPS — 46 checks, zero dependencies",
+      "recipe": "github_sec",
+      "buzz": 29,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-12"
     },
     {
       "uid": "rss:5158dc35015154",
