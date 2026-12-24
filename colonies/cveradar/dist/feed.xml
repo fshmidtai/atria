@@ -5,7 +5,29 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:03:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:26:53 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-55560-wsgidav-intermediate-symlink-escape-bypasses-file.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-55560-wsgidav-intermediate-symlink-escape-bypasses-file.html</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:01 GMT</pubDate>
+      <description>Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbol</description>
+    </item>
+    <item>
+      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+      <link>https://cveradar-ah3.pages.dev/item/anthropic-says-open-source-maintainers-patched-21-337-flaws-foun.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/anthropic-says-open-source-maintainers-patched-21-337-flaws-foun.html</guid>
+      <pubDate>Wed, 23 Dec 2026 19:36:16 GMT</pubDate>
+      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a</description>
+    </item>
+    <item>
+      <title>GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows</title>
+      <link>https://cveradar-ah3.pages.dev/item/ghsa-f37j-mqhm-fvh9-novu-environment-scoped-api-keys-can-read-si.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-f37j-mqhm-fvh9-novu-environment-scoped-api-keys-can-read-si.html</guid>
+      <pubDate>Wed, 23 Dec 2026 19:16:05 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and do</description>
+    </item>
     <item>
       <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
       <link>https://cveradar-ah3.pages.dev/item/new-wa-sync-malware-steals-whatsapp-web-sessions-browser-cookies.html</link>
@@ -243,33 +265,6 @@ OpenAM 16.1.2 added a URL validator that is meant to stop server-side request fo
       <description>Severity: high. ## Summary
 
 OpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller. With the default configuration these requests are not required t</description>
-    </item>
-    <item>
-      <title>CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-104197-openam-arbitrary-class-loading-and-instantiation.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-104197-openam-arbitrary-class-loading-and-instantiation.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:46:35 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-The entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, st</description>
-    </item>
-    <item>
-      <title>CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-86600-snowflake-drivers-workload-identity-attestation-g.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-86600-snowflake-drivers-workload-identity-attestation-g.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:45:53 GMT</pubDate>
-      <description>Severity: high. In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driv</description>
-    </item>
-    <item>
-      <title>CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-149154-netbird-arbitrary-root-file-read-via-unauthentic.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-149154-netbird-arbitrary-root-file-read-via-unauthentic.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:45:23 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Any unprivileged local user can make the NetBird daemon read arbitrary files as root.
-
-The daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attac</description>
     </item>
   </channel>
 </rss>

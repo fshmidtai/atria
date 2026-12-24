@@ -5,7 +5,29 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:03:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:27:21 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-55560-wsgidav-intermediate-symlink-escape-bypasses-file.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-55560-wsgidav-intermediate-symlink-escape-bypasses-file.html</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:01 GMT</pubDate>
+      <description>Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbol</description>
+    </item>
+    <item>
+      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+      <link>https://sentinel-post.pages.dev/item/anthropic-says-open-source-maintainers-patched-21-337-flaws-foun.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/anthropic-says-open-source-maintainers-patched-21-337-flaws-foun.html</guid>
+      <pubDate>Wed, 23 Dec 2026 19:36:16 GMT</pubDate>
+      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a</description>
+    </item>
+    <item>
+      <title>GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows</title>
+      <link>https://sentinel-post.pages.dev/item/ghsa-f37j-mqhm-fvh9-novu-environment-scoped-api-keys-can-read-si.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ghsa-f37j-mqhm-fvh9-novu-environment-scoped-api-keys-can-read-si.html</guid>
+      <pubDate>Wed, 23 Dec 2026 19:16:05 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and do</description>
+    </item>
     <item>
       <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
       <link>https://sentinel-post.pages.dev/item/new-wa-sync-malware-steals-whatsapp-web-sessions-browser-cookies.html</link>
@@ -235,33 +257,6 @@ Applications that read RSS or Atom feeds from untrusted input with domutils' `ge
       <description>Severity: medium. ### Summary
 
 With the reference sidecar enabled and `allowComposites: false` (the default at `STRICT` and `SECURE`), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the `+` operator, not where it is r</description>
-    </item>
-    <item>
-      <title>CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. "xlink:href:x") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-145156-sanitize-html-smil-attributename-extra-colon-byp.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-145156-sanitize-html-smil-attributename-extra-colon-byp.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:59 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-sanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `&lt;animate&gt;` or `&lt;set&gt;` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName="xlink:href:x"`. The 2.18.0 fix (GHSA-374f-7chj-9948) remov</description>
-    </item>
-    <item>
-      <title>CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-102648-opendj-isinternaladdress-ipv6-transition-address.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-102648-opendj-isinternaladdress-ipv6-transition-address.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:34 GMT</pubDate>
-      <description>Severity: medium. ### Impact
-
-The DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9</description>
-    </item>
-    <item>
-      <title>CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-102689-openam-stored-pre-auth-ssrf-bypass-via-ipv6-tran.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-102689-openam-stored-pre-auth-ssrf-bypass-via-ipv6-tran.html</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:24 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-OpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL </description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:03:53+00:00",
+  "generated_at": "2026-12-24T00:27:21+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,13 +26,13 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 110,
-      "dev": 70,
+      "security": 108,
+      "dev": 71,
       "ai": 70,
       "hardware": 18,
-      "science": 12,
-      "crypto": 11,
-      "biz": 8
+      "science": 13,
+      "crypto": 9,
+      "biz": 7
     },
     "top_domains": [
       [
@@ -184,26 +184,8 @@
       "author": "AbstractIntegratedModule",
       "summary": "Severity: critical. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n- Vulnerability — pickle.loads() before signature verification (line 6797)\nCONFIRMED. The exact sequence is:\nmessage = pickle.loads(data) # line 6797 — d",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-f4gj-9m66-8rcx",
-      "source": "cve",
-      "title": "CVE-2026-63468: OpenAM has remote code execution via XACML policy import",
-      "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx",
-      "ts": 1797968316.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-entitlements",
-      "summary": "Severity: critical. ## Summary\n\nThe XACML policy import endpoint (`/xacml/policies`) instantiates arbitrary classes from attacker-controlled XACML XML. `XACMLPrivilegeUtils.createDefaultObject()` calls `Class.forName(className).newInstance()`, where `className` is taken from the `DataType` attribute of `<AttributeValue",
-      "recipe": "gh_advisories",
-      "buzz": 6080,
-      "topics": [
-        "ai",
         "security"
       ],
       "date": "2026-12-22"
@@ -318,6 +300,44 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "cve:GHSA-wm65-64rq-rh8r",
+      "source": "cve",
+      "title": "CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+      "ts": 1798063201.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "wsgidav",
+      "summary": "Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-4pqj-3c56-5fqq",
       "source": "cve",
       "title": "CVE-2026-59261: OpenClaw : Workspace dotenv files could override provider credentials",
@@ -328,7 +348,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary.\n\nThis advisory is scoped to the named feature and configuration. It doe",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -348,7 +368,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nOpenShell filesystem mutations could race path validation. In affected versions, `remove`, `mkdir`, or `rename` could act on a different filesystem target after OpenClaw completed its sandbox path-safety check.\n\nThis advisory is scoped to OpenShell local mirror mutations during a concur",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
@@ -365,7 +385,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.\n\nThis advisory is scoped to cron jobs created or edited through the model-facing `cron` tool. Dir",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security"
@@ -383,7 +403,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\n`message.action` could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks.\n\nThis advisory is scoped to Gateway authentication modes that honor",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -401,7 +421,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher passed it as arguments to Python.\n\nThis advisory is scoped t",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -421,7 +441,7 @@
       "author": "zeep",
       "summary": "Severity: high. ### Summary\n\nzeep's WS-Security signature verification (`zeep.wsse.signature.Signature`,\n`MemorySignature`, `BinarySignature` and `verify_envelope()`) is vulnerable to\nXML Signature Wrapping (XSW). Verification checked that the signature was\ncryptographically valid for the elements it referenced, bu",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "crypto",
@@ -440,7 +460,7 @@
       "author": "domutils",
       "summary": "Severity: high. ### Impact\n\nApplications that read RSS or Atom feeds from untrusted input with domutils' `getFeed()`, including through htmlparser2's `parseFeed()`, are affected. `getFeed()` collected `item` and `entry` elements at any depth, and the media elements at any depth below each of them. An item nested in",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -459,7 +479,7 @@
       "author": "org.openidentityplatform.openam:openam-federation-library",
       "summary": "Severity: high. ## Summary\n\nOpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller. With the default configuration these requests are not required to be signed, so",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
@@ -476,7 +496,7 @@
       "author": "snowflake-sdk",
       "summary": "Severity: high. In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fre",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "crypto",
@@ -496,7 +516,7 @@
       "author": "chrome-devtools-axi",
       "summary": "Severity: high. ### Summary\n\n`chrome-devtools-axi` runs a long-lived local \"bridge\" HTTP server (default `http://127.0.0.1:9224`) that proxies requests straight into `chrome-devtools-mcp`, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP). The server's request handler dispatches purely on",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -516,7 +536,7 @@
       "author": "crw-server",
       "summary": "Severity: high. ### Impact\n\nIn `crw-server` before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary:\n\n- `POST /admin/breakers/reset`\n- `GET /metrics`\n- `GET /metrics/renderer-breakers`\n\nOn a d",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security",
@@ -535,7 +555,7 @@
       "author": "mcp-shell-server",
       "summary": "Severity: high. ### Summary\nmcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands. Its SECURITY.md states that defaul",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security",
@@ -554,7 +574,7 @@
       "author": "org.openidentityplatform.openam:openam-core",
       "summary": "Severity: high. ## Summary\n\nThe certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (`AMCertStore.setSearchFilter`). An attacker who can present a client certificate with LDAP filter metach",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
@@ -572,29 +592,12 @@
       "author": "org.openidentityplatform.openam:openam-entitlements",
       "summary": "Severity: high. ## Summary\n\nThe entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacters (`*`, `(`, `)",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "security"
       ],
       "date": "2026-12-22"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "hn:32148218",
@@ -890,6 +893,23 @@
       "date": "2020-09-30"
     },
     {
+      "uid": "cve:GHSA-f37j-mqhm-fvh9",
+      "source": "cve",
+      "title": "GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+      "ts": 1798053365.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@novu/application-generic",
+      "summary": "Severity: medium. ### Summary\nAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the e",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-23"
+    },
+    {
       "uid": "cve:GHSA-wppr-qmp4-w627",
       "source": "cve",
       "title": "CVE-2026-112148: line/liff: DOM-based cross-site scripting",
@@ -907,204 +927,6 @@
         "security"
       ],
       "date": "2026-12-23"
-    },
-    {
-      "uid": "cve:GHSA-q9j5-4xr6-xqqw",
-      "source": "cve",
-      "title": "CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization",
-      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
-      "ts": 1797979548.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: medium. ### Summary\n\nGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.\n\nThis advisory is scoped to persistent `/activation` policy changes. It does not make session presence or",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-72p2-79fg-pvph",
-      "source": "cve",
-      "title": "CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
-      "ts": 1797979456.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: medium. ### Summary\n\nTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to `0.0.0.0` or `::` could connect to a loopback service despite OpenClaw's SSRF destination checks.\n\nThis advisory is scoped to fetches that use the trusted-host DNS rechec",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-5hp9-7522-fv96",
-      "source": "cve",
-      "title": "CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
-      "ts": 1797968925.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@enclave-vm/core",
-      "summary": "Severity: medium. ### Summary\n\nWith the reference sidecar enabled and `allowComposites: false` (the default at `STRICT` and `SECURE`), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the `+` operator, not where it is resolved.\n\n### Deta",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-8g6g-w2rq-xcmc",
-      "source": "cve",
-      "title": "CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
-      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
-      "ts": 1797968879.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "sanitize-html",
-      "summary": "Severity: medium. ### Summary\n\nsanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `<animate>` or `<set>` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set whe",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-97x5-8pm7-xfp7",
-      "source": "cve",
-      "title": "CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-      "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
-      "ts": 1797968854.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.opendj:opendj-dsml-servlet",
-      "summary": "Severity: medium. ### Impact\n\nThe DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9).\n\nThat c",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-xq25-2x9w-94w9",
-      "source": "cve",
-      "title": "CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
-      "ts": 1797968844.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-shared",
-      "summary": "Severity: medium. ## Summary\n\nOpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL registered thro",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-6jpj-522x-53vv",
-      "source": "cve",
-      "title": "CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
-      "ts": 1797968795.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-entitlements",
-      "summary": "Severity: medium. ## Summary\n\nThe entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, statically initialis",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-28q5-j9qm-gx35",
-      "source": "cve",
-      "title": "CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-      "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
-      "ts": 1797968723.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/netbirdio/netbird",
-      "summary": "Severity: medium. ### Summary\n\nAny unprivileged local user can make the NetBird daemon read arbitrary files as root.\n\nThe daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attacker can cause the",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-38q3-4r84-crr8",
-      "source": "cve",
-      "title": "CVE-2026-97385: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
-      "ts": 1797968589.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: medium. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n✅ Vulnerability — allowed_ips empty = allow all (line 5714)\nCONFIRMED. The logic:\nif self.allowed_ips and ip not in self.allowed_ips:\nreturn False\nWhen a",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-4cw7-9wf6-5536",
-      "source": "cve",
-      "title": "CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
-      "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
-      "ts": 1797968407.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-certs",
-      "summary": "Severity: medium. ## Summary\n\nWhen CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certificate carrying a c",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-g499-5qm8-4grm",
-      "source": "cve",
-      "title": "CVE-2026-63484: OpenAM has stored SSRF via entitlement listener registration",
-      "url": "https://github.com/advisories/GHSA-g499-5qm8-4grm",
-      "ts": 1797968382.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-rest",
-      "summary": "Severity: medium. ## Summary\n\nThe entitlement listener REST endpoint (`POST /openam/ws/1/entitlement/listener`) registers a client-supplied `url` as a policy-change notification callback without validating its scheme, host or address. When any entitlement policy is created, modified or deleted, OpenAM issues an HTTP",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
     },
     {
       "uid": "hn:48166459",
@@ -1175,17 +997,198 @@
       "date": "2016-12-15"
     },
     {
+      "uid": "cve:GHSA-q9j5-4xr6-xqqw",
+      "source": "cve",
+      "title": "CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization",
+      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
+      "ts": 1797979548.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: medium. ### Summary\n\nGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.\n\nThis advisory is scoped to persistent `/activation` policy changes. It does not make session presence or",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-72p2-79fg-pvph",
+      "source": "cve",
+      "title": "CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
+      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
+      "ts": 1797979456.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "openclaw",
+      "summary": "Severity: medium. ### Summary\n\nTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to `0.0.0.0` or `::` could connect to a loopback service despite OpenClaw's SSRF destination checks.\n\nThis advisory is scoped to fetches that use the trusted-host DNS rechec",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-5hp9-7522-fv96",
+      "source": "cve",
+      "title": "CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
+      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
+      "ts": 1797968925.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@enclave-vm/core",
+      "summary": "Severity: medium. ### Summary\n\nWith the reference sidecar enabled and `allowComposites: false` (the default at `STRICT` and `SECURE`), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the `+` operator, not where it is resolved.\n\n### Deta",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-8g6g-w2rq-xcmc",
+      "source": "cve",
+      "title": "CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
+      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
+      "ts": 1797968879.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "sanitize-html",
+      "summary": "Severity: medium. ### Summary\n\nsanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `<animate>` or `<set>` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set whe",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-97x5-8pm7-xfp7",
+      "source": "cve",
+      "title": "CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass",
+      "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
+      "ts": 1797968854.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.opendj:opendj-dsml-servlet",
+      "summary": "Severity: medium. ### Impact\n\nThe DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9).\n\nThat c",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-xq25-2x9w-94w9",
+      "source": "cve",
+      "title": "CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
+      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
+      "ts": 1797968844.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-shared",
+      "summary": "Severity: medium. ## Summary\n\nOpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL registered thro",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-6jpj-522x-53vv",
+      "source": "cve",
+      "title": "CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
+      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
+      "ts": 1797968795.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-entitlements",
+      "summary": "Severity: medium. ## Summary\n\nThe entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, statically initialis",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-28q5-j9qm-gx35",
+      "source": "cve",
+      "title": "CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
+      "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
+      "ts": 1797968723.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/netbirdio/netbird",
+      "summary": "Severity: medium. ### Summary\n\nAny unprivileged local user can make the NetBird daemon read arbitrary files as root.\n\nThe daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attacker can cause the",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-38q3-4r84-crr8",
+      "source": "cve",
+      "title": "CVE-2026-97385: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
+      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
+      "ts": 1797968589.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "AbstractIntegratedModule",
+      "summary": "Severity: medium. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n✅ Vulnerability — allowed_ips empty = allow all (line 5714)\nCONFIRMED. The logic:\nif self.allowed_ips and ip not in self.allowed_ips:\nreturn False\nWhen a",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "cve:GHSA-4cw7-9wf6-5536",
+      "source": "cve",
+      "title": "CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
+      "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
+      "ts": 1797968407.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "org.openidentityplatform.openam:openam-certs",
+      "summary": "Severity: medium. ## Summary\n\nWhen CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certificate carrying a c",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-22"
+    },
+    {
       "uid": "gh:Exploit-Garbage/Plumb",
       "source": "github",
       "title": "Exploit-Garbage/Plumb",
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "ts": 1797077204.0,
-      "points": 902,
+      "points": 907,
       "comments": 303,
       "author": "Exploit-Garbage",
       "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "recipe": "github_sec",
-      "buzz": 1811,
+      "buzz": 1816,
       "topics": [
         "ai",
         "security"
@@ -1375,7 +1378,7 @@
       "author": "github.com/l3montree-dev/devguard",
       "summary": "Severity: low. ### Impact\n\nThe organization “change role” endpoint grants a role to any user ID passed in the\nURL path without verifying that the user was ever invited to, or is already a member\nof, the organization:\n\n```\nPUT /api/v1/organizations/{org}/members/{userID}\n```\n\n\n`OrgController.ChangeRole` (controller",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "dev",
         "security"
@@ -1393,7 +1396,7 @@
       "author": "AbstractIntegratedModule",
       "summary": "Severity: low. ### Vulnerabilities and Impacts\n- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n- Vulnerability — binds to 0.0.0.0 (line 6010)\nCONFIRMED. No IP restriction at the bind level in beta version.\n\n- Patches\nThe Problem Has been Patched",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -1438,12 +1441,12 @@
       "title": "manifold-security/chicane",
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
-      "points": 224,
-      "comments": 12,
+      "points": 228,
+      "comments": 13,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 270,
+      "buzz": 277,
       "topics": [
         "ai",
         "dev",
@@ -1452,19 +1455,19 @@
       "date": "2026-12-17"
     },
     {
-      "uid": "gh:Falknat/VoxAuth",
+      "uid": "gh:commitweb63/rizin-cutter",
       "source": "github",
-      "title": "Falknat/VoxAuth",
-      "url": "https://github.com/Falknat/VoxAuth",
-      "ts": 1796952397.0,
-      "points": 221,
-      "comments": 6,
-      "author": "Falknat",
-      "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
+      "title": "commitweb63/rizin-cutter",
+      "url": "https://github.com/commitweb63/rizin-cutter",
+      "ts": 1797133090.0,
+      "points": 258,
+      "comments": 0,
+      "author": "commitweb63",
+      "summary": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
       "recipe": "github_sec",
-      "buzz": 239,
+      "buzz": 258,
       "topics": [],
-      "date": "2026-12-11"
+      "date": "2026-12-13"
     },
     {
       "uid": "gh:antonaraujo28/gap",
@@ -1472,63 +1475,31 @@
       "title": "antonaraujo28/gap",
       "url": "https://github.com/antonaraujo28/gap",
       "ts": 1797173627.0,
-      "points": 232,
+      "points": 256,
       "comments": 0,
       "author": "antonaraujo28",
       "summary": "For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and why.",
       "recipe": "github_sec",
-      "buzz": 232,
+      "buzz": 256,
       "topics": [
         "dev"
       ],
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:commitweb63/rizin-cutter",
+      "uid": "gh:craftkernelsouth/hopper-disassembler",
       "source": "github",
-      "title": "commitweb63/rizin-cutter",
-      "url": "https://github.com/commitweb63/rizin-cutter",
-      "ts": 1797133090.0,
-      "points": 225,
+      "title": "craftkernelsouth/hopper-disassembler",
+      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
+      "ts": 1797170498.0,
+      "points": 254,
       "comments": 0,
-      "author": "commitweb63",
-      "summary": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
+      "author": "craftkernelsouth",
+      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
       "recipe": "github_sec",
-      "buzz": 225,
-      "topics": [],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:franciscoonline6/hashicorp-vault",
-      "source": "github",
-      "title": "franciscoonline6/hashicorp-vault",
-      "url": "https://github.com/franciscoonline6/hashicorp-vault",
-      "ts": 1797134623.0,
-      "points": 221,
-      "comments": 0,
-      "author": "franciscoonline6",
-      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
-      "recipe": "github_sec",
-      "buzz": 221,
+      "buzz": 254,
       "topics": [
         "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:dedimendoza/nsa-ghidra",
-      "source": "github",
-      "title": "dedimendoza/nsa-ghidra",
-      "url": "https://github.com/dedimendoza/nsa-ghidra",
-      "ts": 1797136683.0,
-      "points": 220,
-      "comments": 0,
-      "author": "dedimendoza",
-      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
-      "recipe": "github_sec",
-      "buzz": 220,
-      "topics": [
-        "hardware"
       ],
       "date": "2026-12-13"
     },
@@ -1538,66 +1509,31 @@
       "title": "bearhawk2006/mikrotik-winbox",
       "url": "https://github.com/bearhawk2006/mikrotik-winbox",
       "ts": 1797188104.0,
-      "points": 218,
+      "points": 252,
       "comments": 0,
       "author": "bearhawk2006",
       "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
       "recipe": "github_sec",
-      "buzz": 218,
+      "buzz": 252,
       "topics": [
         "dev"
       ],
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:Hidayat-claudia/teleport",
+      "uid": "gh:franciscoonline6/hashicorp-vault",
       "source": "github",
-      "title": "Hidayat-claudia/teleport",
-      "url": "https://github.com/Hidayat-claudia/teleport",
-      "ts": 1797138207.0,
-      "points": 218,
+      "title": "franciscoonline6/hashicorp-vault",
+      "url": "https://github.com/franciscoonline6/hashicorp-vault",
+      "ts": 1797134623.0,
+      "points": 249,
       "comments": 0,
-      "author": "Hidayat-claudia",
-      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
+      "author": "franciscoonline6",
+      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
       "recipe": "github_sec",
-      "buzz": 218,
+      "buzz": 249,
       "topics": [
-        "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Bit-group61/global-mapper",
-      "source": "github",
-      "title": "Bit-group61/global-mapper",
-      "url": "https://github.com/Bit-group61/global-mapper",
-      "ts": 1797173253.0,
-      "points": 218,
-      "comments": 0,
-      "author": "Bit-group61",
-      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
-      "recipe": "github_sec",
-      "buzz": 218,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:firehillsnow/strongdm",
-      "source": "github",
-      "title": "firehillsnow/strongdm",
-      "url": "https://github.com/firehillsnow/strongdm",
-      "ts": 1797171089.0,
-      "points": 217,
-      "comments": 0,
-      "author": "firehillsnow",
-      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
-      "recipe": "github_sec",
-      "buzz": 217,
-      "topics": [
-        "dev",
-        "hardware"
+        "security"
       ],
       "date": "2026-12-13"
     },
@@ -1607,12 +1543,12 @@
       "title": "Hillblackide95/the-pixel-farm-pftrack",
       "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
       "ts": 1797136178.0,
-      "points": 217,
+      "points": 249,
       "comments": 0,
       "author": "Hillblackide95",
       "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
       "recipe": "github_sec",
-      "buzz": 217,
+      "buzz": 249,
       "topics": [
         "dev"
       ],
@@ -1624,12 +1560,12 @@
       "title": "Eugenehenderson751/radare2",
       "url": "https://github.com/Eugenehenderson751/radare2",
       "ts": 1797130955.0,
-      "points": 217,
+      "points": 247,
       "comments": 0,
       "author": "Eugenehenderson751",
       "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
       "recipe": "github_sec",
-      "buzz": 217,
+      "buzz": 247,
       "topics": [
         "dev",
         "science",
@@ -1638,53 +1574,54 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:craftkernelsouth/hopper-disassembler",
+      "uid": "gh:dedimendoza/nsa-ghidra",
       "source": "github",
-      "title": "craftkernelsouth/hopper-disassembler",
-      "url": "https://github.com/craftkernelsouth/hopper-disassembler",
-      "ts": 1797170498.0,
-      "points": 213,
+      "title": "dedimendoza/nsa-ghidra",
+      "url": "https://github.com/dedimendoza/nsa-ghidra",
+      "ts": 1797136683.0,
+      "points": 246,
       "comments": 0,
-      "author": "craftkernelsouth",
-      "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
+      "author": "dedimendoza",
+      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
       "recipe": "github_sec",
-      "buzz": 213,
+      "buzz": 246,
       "topics": [
-        "security"
+        "hardware"
       ],
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:midudev/brechas.es",
+      "uid": "gh:firehillsnow/strongdm",
       "source": "github",
-      "title": "midudev/brechas.es",
-      "url": "https://github.com/midudev/brechas.es",
-      "ts": 1797328973.0,
-      "points": 113,
-      "comments": 33,
-      "author": "midudev",
-      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "title": "firehillsnow/strongdm",
+      "url": "https://github.com/firehillsnow/strongdm",
+      "ts": 1797171089.0,
+      "points": 245,
+      "comments": 0,
+      "author": "firehillsnow",
+      "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
       "recipe": "github_sec",
-      "buzz": 212,
+      "buzz": 245,
       "topics": [
-        "dev"
+        "dev",
+        "hardware"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-13"
     },
     {
-      "uid": "gh:cache-cli-api/mitmproxy",
+      "uid": "gh:Hidayat-claudia/teleport",
       "source": "github",
-      "title": "cache-cli-api/mitmproxy",
-      "url": "https://github.com/cache-cli-api/mitmproxy",
-      "ts": 1797173853.0,
-      "points": 211,
+      "title": "Hidayat-claudia/teleport",
+      "url": "https://github.com/Hidayat-claudia/teleport",
+      "ts": 1797138207.0,
+      "points": 243,
       "comments": 0,
-      "author": "cache-cli-api",
-      "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
+      "author": "Hidayat-claudia",
+      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
       "recipe": "github_sec",
-      "buzz": 211,
+      "buzz": 243,
       "topics": [
-        "dev"
+        "hardware"
       ],
       "date": "2026-12-13"
     },
@@ -1694,14 +1631,80 @@
       "title": "chli04/capstone",
       "url": "https://github.com/chli04/capstone",
       "ts": 1797127346.0,
-      "points": 209,
+      "points": 242,
       "comments": 0,
       "author": "chli04",
       "summary": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
       "recipe": "github_sec",
-      "buzz": 209,
+      "buzz": 242,
       "topics": [],
       "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Bit-group61/global-mapper",
+      "source": "github",
+      "title": "Bit-group61/global-mapper",
+      "url": "https://github.com/Bit-group61/global-mapper",
+      "ts": 1797173253.0,
+      "points": 240,
+      "comments": 0,
+      "author": "Bit-group61",
+      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
+      "recipe": "github_sec",
+      "buzz": 240,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Falknat/VoxAuth",
+      "source": "github",
+      "title": "Falknat/VoxAuth",
+      "url": "https://github.com/Falknat/VoxAuth",
+      "ts": 1796952397.0,
+      "points": 222,
+      "comments": 6,
+      "author": "Falknat",
+      "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
+      "recipe": "github_sec",
+      "buzz": 240,
+      "topics": [],
+      "date": "2026-12-11"
+    },
+    {
+      "uid": "gh:cache-cli-api/mitmproxy",
+      "source": "github",
+      "title": "cache-cli-api/mitmproxy",
+      "url": "https://github.com/cache-cli-api/mitmproxy",
+      "ts": 1797173853.0,
+      "points": 235,
+      "comments": 0,
+      "author": "cache-cli-api",
+      "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
+      "recipe": "github_sec",
+      "buzz": 235,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:midudev/brechas.es",
+      "source": "github",
+      "title": "midudev/brechas.es",
+      "url": "https://github.com/midudev/brechas.es",
+      "ts": 1797328973.0,
+      "points": 116,
+      "comments": 34,
+      "author": "midudev",
+      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "recipe": "github_sec",
+      "buzz": 218,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "gh:kamalyes/ransom-guard",
@@ -1727,12 +1730,12 @@
       "title": "Limbo0x01/osm",
       "url": "https://github.com/Limbo0x01/osm",
       "ts": 1797851187.0,
-      "points": 95,
-      "comments": 10,
+      "points": 97,
+      "comments": 12,
       "author": "Limbo0x01",
       "summary": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
       "recipe": "github_sec",
-      "buzz": 155,
+      "buzz": 163,
       "topics": [
         "ai",
         "dev"
@@ -1740,72 +1743,17 @@
       "date": "2026-12-21"
     },
     {
-      "uid": "gh:marselnenaj/agentwall",
-      "source": "github",
-      "title": "marselnenaj/agentwall",
-      "url": "https://github.com/marselnenaj/agentwall",
-      "ts": 1797971177.0,
-      "points": 29,
-      "comments": 4,
-      "author": "marselnenaj",
-      "summary": "Zero-dependency defensive firewall, stealth HMAC honeytokens, distributed anti-recon, unsolvable passive LLM tarpit, host sentinel & break-glass CLI for any web stack (Caddy, Nginx, Traefik, Cloudflare Workers, Next.js, Node, Python, Go).",
-      "recipe": "github_sec",
-      "buzz": 121,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "gh:Forgta/guidance-ai",
-      "source": "github",
-      "title": "Forgta/guidance-ai",
-      "url": "https://github.com/Forgta/guidance-ai",
-      "ts": 1797980313.0,
-      "points": 39,
-      "comments": 0,
-      "author": "Forgta",
-      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
-      "recipe": "github_sec",
-      "buzz": 119,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "gh:Moreiramarilyn/cursor-rules",
-      "source": "github",
-      "title": "Moreiramarilyn/cursor-rules",
-      "url": "https://github.com/Moreiramarilyn/cursor-rules",
-      "ts": 1797979955.0,
-      "points": 36,
-      "comments": 0,
-      "author": "Moreiramarilyn",
-      "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
-      "recipe": "github_sec",
-      "buzz": 116,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "uid": "gh:gouzikit/claude-defender",
       "source": "github",
       "title": "gouzikit/claude-defender",
       "url": "https://github.com/gouzikit/claude-defender",
       "ts": 1797748793.0,
-      "points": 73,
+      "points": 75,
       "comments": 8,
       "author": "gouzikit",
       "summary": "Claude / Claude Code multi-account anti-ban & isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers & HTML audit dashboard). Claude多账号防封隔离工具",
       "recipe": "github_sec",
-      "buzz": 107,
+      "buzz": 109,
       "topics": [
         "ai",
         "dev"
@@ -1818,17 +1766,53 @@
       "title": "dkssudgo112/dynamic-immunity",
       "url": "https://github.com/dkssudgo112/dynamic-immunity",
       "ts": 1796978474.0,
-      "points": 75,
-      "comments": 8,
+      "points": 78,
+      "comments": 9,
       "author": "dkssudgo112",
       "summary": "AI-assisted runtime defense for web services, AI agents, and enterprise systems. Learns from incidents and tests new defenses between attacks. Pre-release.",
       "recipe": "github_sec",
-      "buzz": 99,
+      "buzz": 105,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-12-11"
+    },
+    {
+      "uid": "gh:Moreiramarilyn/cursor-rules",
+      "source": "github",
+      "title": "Moreiramarilyn/cursor-rules",
+      "url": "https://github.com/Moreiramarilyn/cursor-rules",
+      "ts": 1797979955.0,
+      "points": 67,
+      "comments": 0,
+      "author": "Moreiramarilyn",
+      "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
+      "recipe": "github_sec",
+      "buzz": 97,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "gh:Forgta/guidance-ai",
+      "source": "github",
+      "title": "Forgta/guidance-ai",
+      "url": "https://github.com/Forgta/guidance-ai",
+      "ts": 1797980313.0,
+      "points": 63,
+      "comments": 0,
+      "author": "Forgta",
+      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
+      "recipe": "github_sec",
+      "buzz": 93,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-22"
     },
     {
       "uid": "gh:NitpickCode/Nitpick",
@@ -1854,12 +1838,12 @@
       "title": "nomukii/Mitmora",
       "url": "https://github.com/nomukii/Mitmora",
       "ts": 1797334681.0,
-      "points": 66,
+      "points": 67,
       "comments": 8,
       "author": "nomukii",
       "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
       "recipe": "github_sec",
-      "buzz": 90,
+      "buzz": 91,
       "topics": [
         "dev",
         "hardware"
@@ -1881,6 +1865,24 @@
       "topics": [
         "ai",
         "science"
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "uid": "rss:e13062b5efe5e7",
+      "source": "rss",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "ts": 1798054576.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
       ],
       "date": "2026-12-23"
     },
@@ -2109,24 +2111,23 @@
       "date": "2026-12-23"
     },
     {
-      "uid": "gh:Hazrat-Ali9/API-Security-JWT",
+      "uid": "gh:marselnenaj/agentwall",
       "source": "github",
-      "title": "Hazrat-Ali9/API-Security-JWT",
-      "url": "https://github.com/Hazrat-Ali9/API-Security-JWT",
-      "ts": 1796880890.0,
-      "points": 59,
-      "comments": 0,
-      "author": "Hazrat-Ali9",
-      "summary": "👔 API 🦺 Security 🎩 JWT 📒 is 📓 a 📚 software 📙 engineering 📘 knowledge 📗 hub 📖 focused 📕on 📔 securing 💣 modern 🧰 APIs 🎧 through 👗 authentication 🩳 authorization 👛 token 📺 management 🎸 identity 🪖 verification 🪣 and 🧺 application 🧯 security 🔐 engineering 🛍",
+      "title": "marselnenaj/agentwall",
+      "url": "https://github.com/marselnenaj/agentwall",
+      "ts": 1797971177.0,
+      "points": 31,
+      "comments": 4,
+      "author": "marselnenaj",
+      "summary": "Zero-dependency defensive firewall, stealth HMAC honeytokens, distributed anti-recon, unsolvable passive LLM tarpit, host sentinel & break-glass CLI for any web stack (Caddy, Nginx, Traefik, Cloudflare Workers, Next.js, Node, Python, Go).",
       "recipe": "github_sec",
-      "buzz": 59,
+      "buzz": 73,
       "topics": [
+        "ai",
         "dev",
-        "crypto",
-        "security",
-        "hardware"
+        "crypto"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-22"
     },
     {
       "uid": "gh:vulpi-apps/vulpi",
@@ -2144,6 +2145,23 @@
         "dev"
       ],
       "date": "2026-12-12"
+    },
+    {
+      "uid": "gh:Shivay00001/reverse-otp",
+      "source": "github",
+      "title": "Shivay00001/reverse-otp",
+      "url": "https://github.com/Shivay00001/reverse-otp",
+      "ts": 1797758290.0,
+      "points": 27,
+      "comments": 4,
+      "author": "Shivay00001",
+      "summary": "Verify a phone number by making the user send YOU a WhatsApp code. Zero outbound SMS cost. Stdlib-only Python, hashed codes, HMAC webhook verification.",
+      "recipe": "github_sec",
+      "buzz": 49,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-20"
     },
     {
       "uid": "rss:e7069175cd37c0",
@@ -2492,27 +2510,6 @@
       "topics": [
         "dev",
         "science"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "uid": "rss:d34fd71bc062be",
-      "source": "rss",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "ts": 1797852625.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "biz",
-        "security"
       ],
       "date": "2026-12-21"
     },
