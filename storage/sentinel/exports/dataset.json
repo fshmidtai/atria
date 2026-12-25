@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:49:52+00:00",
+  "generated_at": "2026-12-25T00:19:26+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -27,11 +27,11 @@
     },
     "by_topic": {
       "security": 108,
-      "dev": 70,
-      "ai": 70,
-      "hardware": 23,
+      "dev": 71,
+      "ai": 69,
+      "hardware": 25,
       "science": 16,
-      "crypto": 10,
+      "crypto": 11,
       "biz": 6
     },
     "top_domains": [
@@ -300,27 +300,6 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-wm65-64rq-rh8r",
-      "source": "cve",
-      "title": "CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
-      "ts": 1798063201.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "wsgidav",
-      "summary": "Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-23"
-    },
-    {
       "uid": "hn:50172041",
       "source": "hn",
       "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
@@ -336,6 +315,27 @@
         "security"
       ],
       "date": "2026-10-20"
+    },
+    {
+      "uid": "cve:GHSA-wm65-64rq-rh8r",
+      "source": "cve",
+      "title": "CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
+      "ts": 1798063201.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "wsgidav",
+      "summary": "Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the",
+      "recipe": "gh_advisories",
+      "buzz": 3530,
+      "topics": [
+        "ai",
+        "dev",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-23"
     },
     {
       "uid": "cve:GHSA-4pqj-3c56-5fqq",
@@ -893,23 +893,6 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-f37j-mqhm-fvh9",
-      "source": "cve",
-      "title": "GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows",
-      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
-      "ts": 1798053365.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@novu/application-generic",
-      "summary": "Severity: medium. ### Summary\nAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the e",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-23"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -961,6 +944,24 @@
       "date": "2026-12-08"
     },
     {
+      "uid": "gh:Exploit-Garbage/Plumb",
+      "source": "github",
+      "title": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "ts": 1797077204.0,
+      "points": 927,
+      "comments": 310,
+      "author": "Exploit-Garbage",
+      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "recipe": "github_sec",
+      "buzz": 1857,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-12"
+    },
+    {
       "uid": "hn:13182120",
       "source": "hn",
       "title": "Yahoo installed a backdoor for the NSA behind the back of the security team",
@@ -978,22 +979,21 @@
       "date": "2016-12-15"
     },
     {
-      "uid": "gh:Exploit-Garbage/Plumb",
-      "source": "github",
-      "title": "Exploit-Garbage/Plumb",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "ts": 1797077204.0,
-      "points": 919,
-      "comments": 307,
-      "author": "Exploit-Garbage",
-      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "recipe": "github_sec",
-      "buzz": 1840,
+      "uid": "cve:GHSA-f37j-mqhm-fvh9",
+      "source": "cve",
+      "title": "GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows",
+      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
+      "ts": 1798053365.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@novu/application-generic",
+      "summary": "Severity: medium. ### Summary\nAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the e",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
       "topics": [
-        "ai",
-        "security"
+        "dev"
       ],
-      "date": "2026-12-12"
+      "date": "2026-12-23"
     },
     {
       "uid": "cve:GHSA-wppr-qmp4-w627",
@@ -1403,85 +1403,19 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "gh:binkljinokef/rea",
-      "source": "github",
-      "title": "binkljinokef/rea",
-      "url": "https://github.com/binkljinokef/rea",
-      "ts": 1797624468.0,
-      "points": 502,
-      "comments": 12,
-      "author": "binkljinokef",
-      "summary": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.",
-      "recipe": "github_sec",
-      "buzz": 548,
-      "topics": [],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "gh:antonaraujo28/gap",
       "source": "github",
       "title": "antonaraujo28/gap",
       "url": "https://github.com/antonaraujo28/gap",
       "ts": 1797173627.0,
-      "points": 339,
+      "points": 367,
       "comments": 0,
       "author": "antonaraujo28",
       "summary": "For developers comparing package versions, Gap is a Windows tool that diffs two releases and shows exactly which dependencies changed and why.",
       "recipe": "github_sec",
-      "buzz": 339,
+      "buzz": 367,
       "topics": [
         "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:franciscoonline6/hashicorp-vault",
-      "source": "github",
-      "title": "franciscoonline6/hashicorp-vault",
-      "url": "https://github.com/franciscoonline6/hashicorp-vault",
-      "ts": 1797134623.0,
-      "points": 338,
-      "comments": 0,
-      "author": "franciscoonline6",
-      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
-      "recipe": "github_sec",
-      "buzz": 338,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Hidayat-claudia/teleport",
-      "source": "github",
-      "title": "Hidayat-claudia/teleport",
-      "url": "https://github.com/Hidayat-claudia/teleport",
-      "ts": 1797138207.0,
-      "points": 338,
-      "comments": 0,
-      "author": "Hidayat-claudia",
-      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
-      "recipe": "github_sec",
-      "buzz": 338,
-      "topics": [
-        "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:dedimendoza/nsa-ghidra",
-      "source": "github",
-      "title": "dedimendoza/nsa-ghidra",
-      "url": "https://github.com/dedimendoza/nsa-ghidra",
-      "ts": 1797136683.0,
-      "points": 337,
-      "comments": 0,
-      "author": "dedimendoza",
-      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
-      "recipe": "github_sec",
-      "buzz": 337,
-      "topics": [
-        "hardware"
       ],
       "date": "2026-12-13"
     },
@@ -1491,12 +1425,12 @@
       "title": "craftkernelsouth/hopper-disassembler",
       "url": "https://github.com/craftkernelsouth/hopper-disassembler",
       "ts": 1797170498.0,
-      "points": 334,
+      "points": 364,
       "comments": 1,
       "author": "craftkernelsouth",
       "summary": "Hopper Disassembler is a reverse engineering tool that analyzes compiled binaries and produces readable assembly code for debugging and security research.",
       "recipe": "github_sec",
-      "buzz": 337,
+      "buzz": 367,
       "topics": [
         "security"
       ],
@@ -1508,13 +1442,30 @@
       "title": "commitweb63/rizin-cutter",
       "url": "https://github.com/commitweb63/rizin-cutter",
       "ts": 1797133090.0,
-      "points": 332,
+      "points": 365,
       "comments": 0,
       "author": "commitweb63",
       "summary": "Rizin Cutter is a reverse engineering GUI that disassembles and debugs binaries across multiple architectures on Windows and Linux.",
       "recipe": "github_sec",
-      "buzz": 332,
+      "buzz": 365,
       "topics": [],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:franciscoonline6/hashicorp-vault",
+      "source": "github",
+      "title": "franciscoonline6/hashicorp-vault",
+      "url": "https://github.com/franciscoonline6/hashicorp-vault",
+      "ts": 1797134623.0,
+      "points": 361,
+      "comments": 0,
+      "author": "franciscoonline6",
+      "summary": "HashiCorp Vault; secrets management and encryption platform for the Windows desktop; dynamic secrets, transit encryption and audit logging. Security and platform engineering teams.",
+      "recipe": "github_sec",
+      "buzz": 361,
+      "topics": [
+        "security"
+      ],
       "date": "2026-12-13"
     },
     {
@@ -1523,14 +1474,31 @@
       "title": "Hillblackide95/the-pixel-farm-pftrack",
       "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
       "ts": 1797136178.0,
-      "points": 331,
+      "points": 359,
       "comments": 0,
       "author": "Hillblackide95",
       "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
       "recipe": "github_sec",
-      "buzz": 331,
+      "buzz": 359,
       "topics": [
         "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:dedimendoza/nsa-ghidra",
+      "source": "github",
+      "title": "dedimendoza/nsa-ghidra",
+      "url": "https://github.com/dedimendoza/nsa-ghidra",
+      "ts": 1797136683.0,
+      "points": 358,
+      "comments": 0,
+      "author": "dedimendoza",
+      "summary": "Nsa Ghidra is a reverse engineering suite from the NSA for Windows that disassembles binaries and decompiles machine code, with a collaborative project server and version tracking for analysis teams.",
+      "recipe": "github_sec",
+      "buzz": 358,
+      "topics": [
+        "hardware"
       ],
       "date": "2026-12-13"
     },
@@ -1540,64 +1508,15 @@
       "title": "firehillsnow/strongdm",
       "url": "https://github.com/firehillsnow/strongdm",
       "ts": 1797171089.0,
-      "points": 330,
+      "points": 355,
       "comments": 0,
       "author": "firehillsnow",
       "summary": "StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy without sharing credentials.",
       "recipe": "github_sec",
-      "buzz": 330,
+      "buzz": 355,
       "topics": [
         "dev",
         "hardware"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:chli04/capstone",
-      "source": "github",
-      "title": "chli04/capstone",
-      "url": "https://github.com/chli04/capstone",
-      "ts": 1797127346.0,
-      "points": 326,
-      "comments": 0,
-      "author": "chli04",
-      "summary": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
-      "recipe": "github_sec",
-      "buzz": 326,
-      "topics": [],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:Bit-group61/global-mapper",
-      "source": "github",
-      "title": "Bit-group61/global-mapper",
-      "url": "https://github.com/Bit-group61/global-mapper",
-      "ts": 1797173253.0,
-      "points": 326,
-      "comments": 0,
-      "author": "Bit-group61",
-      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
-      "recipe": "github_sec",
-      "buzz": 326,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-13"
-    },
-    {
-      "uid": "gh:bearhawk2006/mikrotik-winbox",
-      "source": "github",
-      "title": "bearhawk2006/mikrotik-winbox",
-      "url": "https://github.com/bearhawk2006/mikrotik-winbox",
-      "ts": 1797188104.0,
-      "points": 324,
-      "comments": 0,
-      "author": "bearhawk2006",
-      "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
-      "recipe": "github_sec",
-      "buzz": 324,
-      "topics": [
-        "dev"
       ],
       "date": "2026-12-13"
     },
@@ -1607,14 +1526,48 @@
       "title": "cache-cli-api/mitmproxy",
       "url": "https://github.com/cache-cli-api/mitmproxy",
       "ts": 1797173853.0,
-      "points": 322,
+      "points": 354,
       "comments": 0,
       "author": "cache-cli-api",
       "summary": "Mitmproxy is an interactive HTTPS proxy and traffic inspection tool for Windows. Supports live traffic interception, request and response rewriting, and scriptable Python addons.",
       "recipe": "github_sec",
-      "buzz": 322,
+      "buzz": 354,
       "topics": [
         "dev"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Hidayat-claudia/teleport",
+      "source": "github",
+      "title": "Hidayat-claudia/teleport",
+      "url": "https://github.com/Hidayat-claudia/teleport",
+      "ts": 1797138207.0,
+      "points": 354,
+      "comments": 0,
+      "author": "Hidayat-claudia",
+      "summary": "Teleport is an SSH and infrastructure access gateway for server fleets. Supports certificate-based access, session recording and audit logging, Windows and Linux host connectivity.",
+      "recipe": "github_sec",
+      "buzz": 354,
+      "topics": [
+        "hardware"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Bit-group61/global-mapper",
+      "source": "github",
+      "title": "Bit-group61/global-mapper",
+      "url": "https://github.com/Bit-group61/global-mapper",
+      "ts": 1797173253.0,
+      "points": 353,
+      "comments": 0,
+      "author": "Bit-group61",
+      "summary": "Blue Marble Geographics offers Global Mapper as a GIS data conversion and mapping tool for Windows users, with terrain analysis and format support across vector and raster datasets.",
+      "recipe": "github_sec",
+      "buzz": 353,
+      "topics": [
+        "ai"
       ],
       "date": "2026-12-13"
     },
@@ -1624,16 +1577,48 @@
       "title": "Eugenehenderson751/radare2",
       "url": "https://github.com/Eugenehenderson751/radare2",
       "ts": 1797130955.0,
-      "points": 320,
+      "points": 349,
       "comments": 0,
       "author": "Eugenehenderson751",
       "summary": "For reverse engineers and malware analysts, Radare2 is the open-source framework that disassembles, debugs, and patches binaries across many architectures.",
       "recipe": "github_sec",
-      "buzz": 320,
+      "buzz": 349,
       "topics": [
         "dev",
         "science",
         "security"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:chli04/capstone",
+      "source": "github",
+      "title": "chli04/capstone",
+      "url": "https://github.com/chli04/capstone",
+      "ts": 1797127346.0,
+      "points": 346,
+      "comments": 0,
+      "author": "chli04",
+      "summary": "Capstone is a Windows tool that lets you build and execute multi-step automation workflows from a single config file.",
+      "recipe": "github_sec",
+      "buzz": 346,
+      "topics": [],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:bearhawk2006/mikrotik-winbox",
+      "source": "github",
+      "title": "bearhawk2006/mikrotik-winbox",
+      "url": "https://github.com/bearhawk2006/mikrotik-winbox",
+      "ts": 1797188104.0,
+      "points": 345,
+      "comments": 0,
+      "author": "bearhawk2006",
+      "summary": "Configures RouterOS devices with bandwidth tests, firewall rules and wireless settings using the Windows client Mikrotik Winbox.",
+      "recipe": "github_sec",
+      "buzz": 345,
+      "topics": [
+        "dev"
       ],
       "date": "2026-12-13"
     },
@@ -1662,11 +1647,11 @@
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
       "points": 237,
-      "comments": 13,
+      "comments": 14,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 276,
+      "buzz": 279,
       "topics": [
         "ai",
         "dev",
@@ -1680,12 +1665,12 @@
       "title": "abdelrahmanwesamgad/agentaudit",
       "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
       "ts": 1797877836.0,
-      "points": 245,
+      "points": 246,
       "comments": 0,
       "author": "abdelrahmanwesamgad",
       "summary": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
       "recipe": "github_sec",
-      "buzz": 255,
+      "buzz": 256,
       "topics": [
         "ai",
         "dev",
@@ -1695,19 +1680,40 @@
       "date": "2026-12-21"
     },
     {
-      "uid": "gh:Falknat/VoxAuth",
+      "uid": "gh:Forgta/guidance-ai",
       "source": "github",
-      "title": "Falknat/VoxAuth",
-      "url": "https://github.com/Falknat/VoxAuth",
-      "ts": 1796952397.0,
-      "points": 225,
-      "comments": 7,
-      "author": "Falknat",
-      "summary": "Confirm logins and actions on your site from your phone — with one swipe.",
+      "title": "Forgta/guidance-ai",
+      "url": "https://github.com/Forgta/guidance-ai",
+      "ts": 1797980313.0,
+      "points": 206,
+      "comments": 0,
+      "author": "Forgta",
+      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
       "recipe": "github_sec",
-      "buzz": 246,
-      "topics": [],
-      "date": "2026-12-11"
+      "buzz": 236,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "gh:Moreiramarilyn/cursor-rules",
+      "source": "github",
+      "title": "Moreiramarilyn/cursor-rules",
+      "url": "https://github.com/Moreiramarilyn/cursor-rules",
+      "ts": 1797979955.0,
+      "points": 201,
+      "comments": 0,
+      "author": "Moreiramarilyn",
+      "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
+      "recipe": "github_sec",
+      "buzz": 231,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-22"
     },
     {
       "uid": "gh:sunhalthq/vestigonhq",
@@ -1732,52 +1738,16 @@
       "title": "midudev/brechas.es",
       "url": "https://github.com/midudev/brechas.es",
       "ts": 1797328973.0,
-      "points": 127,
+      "points": 129,
       "comments": 34,
       "author": "midudev",
       "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
       "recipe": "github_sec",
-      "buzz": 229,
+      "buzz": 231,
       "topics": [
         "dev"
       ],
       "date": "2026-12-15"
-    },
-    {
-      "uid": "gh:Forgta/guidance-ai",
-      "source": "github",
-      "title": "Forgta/guidance-ai",
-      "url": "https://github.com/Forgta/guidance-ai",
-      "ts": 1797980313.0,
-      "points": 179,
-      "comments": 0,
-      "author": "Forgta",
-      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
-      "recipe": "github_sec",
-      "buzz": 209,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "gh:Moreiramarilyn/cursor-rules",
-      "source": "github",
-      "title": "Moreiramarilyn/cursor-rules",
-      "url": "https://github.com/Moreiramarilyn/cursor-rules",
-      "ts": 1797979955.0,
-      "points": 170,
-      "comments": 0,
-      "author": "Moreiramarilyn",
-      "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
-      "recipe": "github_sec",
-      "buzz": 200,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-22"
     },
     {
       "uid": "gh:kamalyes/ransom-guard",
@@ -1796,24 +1766,6 @@
         "security"
       ],
       "date": "2026-12-19"
-    },
-    {
-      "uid": "gh:dkssudgo112/dynamic-immunity",
-      "source": "github",
-      "title": "dkssudgo112/dynamic-immunity",
-      "url": "https://github.com/dkssudgo112/dynamic-immunity",
-      "ts": 1796978474.0,
-      "points": 83,
-      "comments": 13,
-      "author": "dkssudgo112",
-      "summary": "AI-assisted runtime defense for web services, AI agents, and enterprise systems. Learns from incidents and tests new defenses between attacks. Pre-release.",
-      "recipe": "github_sec",
-      "buzz": 122,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-11"
     },
     {
       "uid": "gh:gouzikit/claude-defender",
@@ -1857,12 +1809,12 @@
       "title": "NitpickCode/Nitpick",
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
-      "points": 59,
+      "points": 60,
       "comments": 11,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 92,
+      "buzz": 93,
       "topics": [
         "ai",
         "security"
@@ -1892,13 +1844,13 @@
     {
       "uid": "rss:fee3f48e39a2ac",
       "source": "rss",
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "ts": 1798128150.0,
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
       "recipe": "hackersnews",
       "buzz": 80,
       "topics": [
@@ -2023,24 +1975,6 @@
       "date": "2026-12-24"
     },
     {
-      "uid": "rss:e13062b5efe5e7",
-      "source": "rss",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "ts": 1798054576.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
       "uid": "gh:marselnenaj/agentwall",
       "source": "github",
       "title": "marselnenaj/agentwall",
@@ -2056,6 +1990,24 @@
         "ai",
         "dev",
         "crypto"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "gh:Alameen1433/canary-lite",
+      "source": "github",
+      "title": "Alameen1433/canary-lite",
+      "url": "https://github.com/Alameen1433/canary-lite",
+      "ts": 1797948998.0,
+      "points": 28,
+      "comments": 0,
+      "author": "Alameen1433",
+      "summary": "A minimal self-hosted canary token server",
+      "recipe": "github_sec",
+      "buzz": 58,
+      "topics": [
+        "crypto",
+        "hardware"
       ],
       "date": "2026-12-22"
     },
@@ -2077,22 +2029,39 @@
       "date": "2026-12-12"
     },
     {
-      "uid": "rss:e7069175cd37c0",
-      "source": "rss",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "ts": 1797894356.0,
-      "points": 0,
+      "uid": "gh:svviitzerland/nginr",
+      "source": "github",
+      "title": "svviitzerland/nginr",
+      "url": "https://github.com/svviitzerland/nginr",
+      "ts": 1797754510.0,
+      "points": 39,
       "comments": 0,
-      "author": "BrianKrebs",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
-      "recipe": "krebs",
-      "buzz": 30,
+      "author": "svviitzerland",
+      "summary": "Fast as nginx. Easy as Caddy. Secure by default. A web server, reverse proxy and load balancer in Rust.",
+      "recipe": "github_sec",
+      "buzz": 49,
       "topics": [
-        "ai",
-        "security"
+        "dev",
+        "hardware"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-20"
+    },
+    {
+      "uid": "gh:Shivay00001/reverse-otp",
+      "source": "github",
+      "title": "Shivay00001/reverse-otp",
+      "url": "https://github.com/Shivay00001/reverse-otp",
+      "ts": 1797758290.0,
+      "points": 27,
+      "comments": 4,
+      "author": "Shivay00001",
+      "summary": "Verify a phone number by making the user send YOU a WhatsApp code. Zero outbound SMS cost. Stdlib-only Python, hashed codes, HMAC webhook verification.",
+      "recipe": "github_sec",
+      "buzz": 49,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-20"
     },
     {
       "uid": "rss:54918e5e83fd54",
@@ -2109,6 +2078,24 @@
       "topics": [
         "ai",
         "science"
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "uid": "rss:e13062b5efe5e7",
+      "source": "rss",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "ts": 1798054576.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "security"
       ],
       "date": "2026-12-23"
     },
@@ -2522,6 +2509,24 @@
       "date": "2026-12-22"
     },
     {
+      "uid": "rss:e7069175cd37c0",
+      "source": "rss",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "ts": 1797894356.0,
+      "points": 0,
+      "comments": 0,
+      "author": "BrianKrebs",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
+      "recipe": "krebs",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-21"
+    },
+    {
       "uid": "rss:011925ba2dbd7d",
       "source": "rss",
       "title": "Meta Spies on Muse Conversations",
@@ -2572,25 +2577,6 @@
         "ai"
       ],
       "date": "2026-12-18"
-    },
-    {
-      "uid": "rss:52682a9d59f90b",
-      "source": "rss",
-      "title": "New Cryptanalytic Results Against ECC",
-      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-      "ts": 1797534442.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/[phone]v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/[phone]v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> <p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50",
-      "recipe": "schneier",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-17"
     },
     {
       "uid": "rss:5158dc35015154",
@@ -2762,6 +2748,25 @@
         "security"
       ],
       "date": "2026-11-05"
+    },
+    {
+      "uid": "rss:52682a9d59f90b",
+      "source": "rss",
+      "title": "New Cryptanalytic Results Against ECC",
+      "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+      "ts": 1797534442.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/[phone]v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/[phone]v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> <p>Thomas Ptacek&#8217;s <a href=\"https://news.ycombinator.com/item?id=50",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "ai",
+        "crypto",
+        "science"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "rss:6d1f8f15a19ef3",
