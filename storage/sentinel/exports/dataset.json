@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:46:18+00:00",
+  "generated_at": "2026-12-26T00:07:11+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,10 +26,10 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 112,
-      "ai": 71,
+      "security": 110,
       "dev": 69,
-      "hardware": 26,
+      "ai": 69,
+      "hardware": 27,
       "science": 17,
       "crypto": 12,
       "biz": 6
@@ -184,7 +184,7 @@
       "author": "AbstractIntegratedModule",
       "summary": "Severity: critical. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n- Vulnerability — pickle.loads() before signature verification (line 6797)\nCONFIRMED. The exact sequence is:\nmessage = pickle.loads(data) # line 6797 — d",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "security"
       ],
@@ -348,7 +348,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary.\n\nThis advisory is scoped to the named feature and configuration. It doe",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -368,7 +368,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nOpenShell filesystem mutations could race path validation. In affected versions, `remove`, `mkdir`, or `rename` could act on a different filesystem target after OpenClaw completed its sandbox path-safety check.\n\nThis advisory is scoped to OpenShell local mirror mutations during a concur",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "security"
       ],
@@ -385,7 +385,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.\n\nThis advisory is scoped to cron jobs created or edited through the model-facing `cron` tool. Dir",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "security"
@@ -403,7 +403,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\n`message.action` could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks.\n\nThis advisory is scoped to Gateway authentication modes that honor",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security"
@@ -421,7 +421,7 @@
       "author": "openclaw",
       "summary": "Severity: high. ### Summary\n\nWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher passed it as arguments to Python.\n\nThis advisory is scoped t",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -441,7 +441,7 @@
       "author": "zeep",
       "summary": "Severity: high. ### Summary\n\nzeep's WS-Security signature verification (`zeep.wsse.signature.Signature`,\n`MemorySignature`, `BinarySignature` and `verify_envelope()`) is vulnerable to\nXML Signature Wrapping (XSW). Verification checked that the signature was\ncryptographically valid for the elements it referenced, bu",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "crypto",
@@ -460,7 +460,7 @@
       "author": "domutils",
       "summary": "Severity: high. ### Impact\n\nApplications that read RSS or Atom feeds from untrusted input with domutils' `getFeed()`, including through htmlparser2's `parseFeed()`, are affected. `getFeed()` collected `item` and `entry` elements at any depth, and the media elements at any depth below each of them. An item nested in",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -479,7 +479,7 @@
       "author": "org.openidentityplatform.openam:openam-federation-library",
       "summary": "Severity: high. ## Summary\n\nOpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller. With the default configuration these requests are not required to be signed, so",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "security"
       ],
@@ -496,7 +496,7 @@
       "author": "snowflake-sdk",
       "summary": "Severity: high. In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fre",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "crypto",
@@ -516,7 +516,7 @@
       "author": "chrome-devtools-axi",
       "summary": "Severity: high. ### Summary\n\n`chrome-devtools-axi` runs a long-lived local \"bridge\" HTTP server (default `http://127.0.0.1:9224`) that proxies requests straight into `chrome-devtools-mcp`, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP). The server's request handler dispatches purely on",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -536,7 +536,7 @@
       "author": "crw-server",
       "summary": "Severity: high. ### Impact\n\nIn `crw-server` before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary:\n\n- `POST /admin/breakers/reset`\n- `GET /metrics`\n- `GET /metrics/renderer-breakers`\n\nOn a d",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security",
@@ -555,7 +555,7 @@
       "author": "mcp-shell-server",
       "summary": "Severity: high. ### Summary\nmcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands. Its SECURITY.md states that defaul",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security",
@@ -574,7 +574,7 @@
       "author": "org.openidentityplatform.openam:openam-core",
       "summary": "Severity: high. ## Summary\n\nThe certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (`AMCertStore.setSearchFilter`). An attacker who can present a client certificate with LDAP filter metach",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security"
@@ -592,7 +592,7 @@
       "author": "org.openidentityplatform.openam:openam-entitlements",
       "summary": "Severity: high. ## Summary\n\nThe entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacters (`*`, `(`, `)",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "dev",
         "security"
@@ -893,24 +893,6 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "gh:Exploit-Garbage/Plumb",
-      "source": "github",
-      "title": "Exploit-Garbage/Plumb",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "ts": 1797077204.0,
-      "points": 940,
-      "comments": 313,
-      "author": "Exploit-Garbage",
-      "summary": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "recipe": "github_sec",
-      "buzz": 1879,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-12"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1025,7 +1007,7 @@
       "author": "openclaw",
       "summary": "Severity: medium. ### Summary\n\nGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.\n\nThis advisory is scoped to persistent `/activation` policy changes. It does not make session presence or",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -1042,7 +1024,7 @@
       "author": "openclaw",
       "summary": "Severity: medium. ### Summary\n\nTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to `0.0.0.0` or `::` could connect to a loopback service despite OpenClaw's SSRF destination checks.\n\nThis advisory is scoped to fetches that use the trusted-host DNS rechec",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev",
         "security"
@@ -1060,7 +1042,7 @@
       "author": "@enclave-vm/core",
       "summary": "Severity: medium. ### Summary\n\nWith the reference sidecar enabled and `allowComposites: false` (the default at `STRICT` and `SECURE`), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the `+` operator, not where it is resolved.\n\n### Deta",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev",
         "security"
@@ -1078,7 +1060,7 @@
       "author": "sanitize-html",
       "summary": "Severity: medium. ### Summary\n\nsanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `<animate>` or `<set>` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set whe",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security"
@@ -1096,7 +1078,7 @@
       "author": "org.openidentityplatform.opendj:opendj-dsml-servlet",
       "summary": "Severity: medium. ### Impact\n\nThe DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9).\n\nThat c",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -1116,7 +1098,7 @@
       "author": "org.openidentityplatform.openam:openam-shared",
       "summary": "Severity: medium. ## Summary\n\nOpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL registered thro",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "dev",
         "security",
@@ -1135,7 +1117,7 @@
       "author": "org.openidentityplatform.openam:openam-entitlements",
       "summary": "Severity: medium. ## Summary\n\nThe entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, statically initialis",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -1152,7 +1134,7 @@
       "author": "github.com/netbirdio/netbird",
       "summary": "Severity: medium. ### Summary\n\nAny unprivileged local user can make the NetBird daemon read arbitrary files as root.\n\nThe daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attacker can cause the",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -1169,7 +1151,7 @@
       "author": "AbstractIntegratedModule",
       "summary": "Severity: medium. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n✅ Vulnerability — allowed_ips empty = allow all (line 5714)\nCONFIRMED. The logic:\nif self.allowed_ips and ip not in self.allowed_ips:\nreturn False\nWhen a",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security",
         "hardware"
@@ -1187,7 +1169,7 @@
       "author": "org.openidentityplatform.openam:openam-certs",
       "summary": "Severity: medium. ## Summary\n\nWhen CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certificate carrying a c",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -1378,7 +1360,7 @@
       "author": "github.com/l3montree-dev/devguard",
       "summary": "Severity: low. ### Impact\n\nThe organization “change role” endpoint grants a role to any user ID passed in the\nURL path without verifying that the user was ever invited to, or is already a member\nof, the organization:\n\n```\nPUT /api/v1/organizations/{org}/members/{userID}\n```\n\n\n`OrgController.ChangeRole` (controller",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "dev",
         "security"
@@ -1396,7 +1378,7 @@
       "author": "AbstractIntegratedModule",
       "summary": "Severity: low. ### Vulnerabilities and Impacts\n- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n- Vulnerability — binds to 0.0.0.0 (line 6010)\nCONFIRMED. No IP restriction at the bind level in beta version.\n\n- Patches\nThe Problem Has been Patched",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "security"
       ],
@@ -1454,23 +1436,6 @@
       "date": "2026-12-13"
     },
     {
-      "uid": "gh:Hillblackide95/the-pixel-farm-pftrack",
-      "source": "github",
-      "title": "Hillblackide95/the-pixel-farm-pftrack",
-      "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
-      "ts": 1797136178.0,
-      "points": 406,
-      "comments": 0,
-      "author": "Hillblackide95",
-      "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
-      "recipe": "github_sec",
-      "buzz": 406,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-13"
-    },
-    {
       "uid": "gh:Bit-group61/global-mapper",
       "source": "github",
       "title": "Bit-group61/global-mapper",
@@ -1484,6 +1449,23 @@
       "buzz": 406,
       "topics": [
         "ai"
+      ],
+      "date": "2026-12-13"
+    },
+    {
+      "uid": "gh:Hillblackide95/the-pixel-farm-pftrack",
+      "source": "github",
+      "title": "Hillblackide95/the-pixel-farm-pftrack",
+      "url": "https://github.com/Hillblackide95/the-pixel-farm-pftrack",
+      "ts": 1797136178.0,
+      "points": 406,
+      "comments": 0,
+      "author": "Hillblackide95",
+      "summary": "Tracks and solves camera motion from live-action footage with 3D point cloud reconstruction and matchmoving in Pftrack.",
+      "recipe": "github_sec",
+      "buzz": 406,
+      "topics": [
+        "dev"
       ],
       "date": "2026-12-13"
     },
@@ -1653,12 +1635,31 @@
       "author": "ur4ix",
       "summary": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
       "recipe": "github_sec",
-      "buzz": 308,
+      "buzz": 298,
       "topics": [
         "crypto",
         "science"
       ],
       "date": "2026-12-18"
+    },
+    {
+      "uid": "gh:manifold-security/chicane",
+      "source": "github",
+      "title": "manifold-security/chicane",
+      "url": "https://github.com/manifold-security/chicane",
+      "ts": 1797504699.0,
+      "points": 246,
+      "comments": 17,
+      "author": "manifold-security",
+      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
+      "recipe": "github_sec",
+      "buzz": 297,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-17"
     },
     {
       "uid": "gh:Forgta/guidance-ai",
@@ -1671,31 +1672,12 @@
       "author": "Forgta",
       "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
       "recipe": "github_sec",
-      "buzz": 296,
+      "buzz": 276,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-12-22"
-    },
-    {
-      "uid": "gh:manifold-security/chicane",
-      "source": "github",
-      "title": "manifold-security/chicane",
-      "url": "https://github.com/manifold-security/chicane",
-      "ts": 1797504699.0,
-      "points": 241,
-      "comments": 17,
-      "author": "manifold-security",
-      "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
-      "recipe": "github_sec",
-      "buzz": 292,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
     },
     {
       "uid": "gh:Moreiramarilyn/cursor-rules",
@@ -1708,7 +1690,7 @@
       "author": "Moreiramarilyn",
       "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
       "recipe": "github_sec",
-      "buzz": 288,
+      "buzz": 268,
       "topics": [
         "ai",
         "dev"
@@ -1733,39 +1715,37 @@
       "date": "2026-12-15"
     },
     {
+      "uid": "gh:zackedys95/bit-warden-prem",
+      "source": "github",
+      "title": "zackedys95/bit-warden-prem",
+      "url": "https://github.com/zackedys95/bit-warden-prem",
+      "ts": 1798214454.0,
+      "points": 133,
+      "comments": 0,
+      "author": "zackedys95",
+      "summary": "Flag weak, reused, and exposed passwords with vault health reports.",
+      "recipe": "github_sec",
+      "buzz": 213,
+      "topics": [],
+      "date": "2026-12-25"
+    },
+    {
       "uid": "gh:kamalyes/ransom-guard",
       "source": "github",
       "title": "kamalyes/ransom-guard",
       "url": "https://github.com/kamalyes/ransom-guard",
       "ts": 1797665402.0,
-      "points": 177,
+      "points": 178,
       "comments": 1,
       "author": "kamalyes",
       "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
       "recipe": "github_sec",
-      "buzz": 190,
+      "buzz": 191,
       "topics": [
         "dev",
         "security"
       ],
       "date": "2026-12-19"
-    },
-    {
-      "uid": "gh:EynaExp/reva",
-      "source": "github",
-      "title": "EynaExp/reva",
-      "url": "https://github.com/EynaExp/reva",
-      "ts": 1798150515.0,
-      "points": 46,
-      "comments": 11,
-      "author": "EynaExp",
-      "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-      "recipe": "github_sec",
-      "buzz": 159,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-24"
     },
     {
       "uid": "gh:gouzikit/claude-defender",
@@ -1784,6 +1764,23 @@
         "dev"
       ],
       "date": "2026-12-20"
+    },
+    {
+      "uid": "gh:EynaExp/reva",
+      "source": "github",
+      "title": "EynaExp/reva",
+      "url": "https://github.com/EynaExp/reva",
+      "ts": 1798150515.0,
+      "points": 48,
+      "comments": 12,
+      "author": "EynaExp",
+      "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+      "recipe": "github_sec",
+      "buzz": 114,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-24"
     },
     {
       "uid": "gh:nomukii/Mitmora",
@@ -1827,17 +1824,49 @@
       "title": "Mr-xn/mitmcap-CVE-2026-114015",
       "url": "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
       "ts": 1798033687.0,
-      "points": 33,
+      "points": 35,
       "comments": 7,
       "author": "Mr-xn",
       "summary": "OpenWrt MITM capture proxy PoC for CVE-[phone] (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
       "recipe": "github_sec",
-      "buzz": 84,
+      "buzz": 86,
       "topics": [
         "ai",
         "security"
       ],
       "date": "2026-12-23"
+    },
+    {
+      "uid": "rss:234148664ced89",
+      "source": "rss",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "ts": 1798236105.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [],
+      "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:eebd3e4ceaf553",
+      "source": "rss",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "ts": 1798236654.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-25"
     },
     {
       "uid": "rss:85ef2fcf0e5823",
@@ -1992,6 +2021,25 @@
       "date": "2026-12-25"
     },
     {
+      "uid": "gh:vzdr/cantic-maze",
+      "source": "github",
+      "title": "vzdr/cantic-maze",
+      "url": "https://github.com/vzdr/cantic-maze",
+      "ts": 1798145752.0,
+      "points": 31,
+      "comments": 4,
+      "author": "vzdr",
+      "summary": "Shuts AI agents and scanners out of your website without telling them, and leads them into a maze of fakes. Free plugin for Next.js, Express, any Node server, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.",
+      "recipe": "github_sec",
+      "buzz": 73,
+      "topics": [
+        "ai",
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-24"
+    },
+    {
       "uid": "gh:marselnenaj/agentwall",
       "source": "github",
       "title": "marselnenaj/agentwall",
@@ -2002,7 +2050,7 @@
       "author": "marselnenaj",
       "summary": "Zero-dependency defensive firewall, stealth HMAC honeytokens, distributed anti-recon, unsolvable passive LLM tarpit, host sentinel & break-glass CLI for any web stack (Caddy, Nginx, Traefik, Cloudflare Workers, Next.js, Node, Python, Go).",
       "recipe": "github_sec",
-      "buzz": 79,
+      "buzz": 59,
       "topics": [
         "ai",
         "dev",
@@ -2030,34 +2078,17 @@
       "date": "2026-12-20"
     },
     {
-      "uid": "gh:vulpi-apps/vulpi",
-      "source": "github",
-      "title": "vulpi-apps/vulpi",
-      "url": "https://github.com/vulpi-apps/vulpi",
-      "ts": 1797040942.0,
-      "points": 45,
-      "comments": 4,
-      "author": "vulpi-apps",
-      "summary": "Web technologies. Native power. Built with V. Cross-platform app framework using native OS webviews (WebKitGTK, WKWebView, WebView2), typed IPC, and deny-by-default capabilities.",
-      "recipe": "github_sec",
-      "buzz": 57,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-12"
-    },
-    {
       "uid": "gh:Alameen1433/canary-lite",
       "source": "github",
       "title": "Alameen1433/canary-lite",
       "url": "https://github.com/Alameen1433/canary-lite",
       "ts": 1797948998.0,
-      "points": 31,
+      "points": 32,
       "comments": 0,
       "author": "Alameen1433",
       "summary": "A minimal self-hosted canary token server",
       "recipe": "github_sec",
-      "buzz": 41,
+      "buzz": 42,
       "topics": [
         "crypto",
         "hardware"
@@ -2513,24 +2544,6 @@
       "date": "2026-12-21"
     },
     {
-      "uid": "rss:f90d00b2a0439a",
-      "source": "rss",
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "ts": 1797631472.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p> <p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven",
-      "recipe": "schneier",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "rss:a5c14ef9e2630d",
       "source": "rss",
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -2540,25 +2553,6 @@
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "rss:06424b11b53bf3",
-      "source": "rss",
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "ts": 1797960680.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
       "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
@@ -2740,6 +2734,24 @@
       "date": "2026-11-05"
     },
     {
+      "uid": "rss:f90d00b2a0439a",
+      "source": "rss",
+      "title": "Friday Squid Blogging: Two Hours of Squid",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "ts": 1797631472.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>The Monterey Bay Aquarium has a <a href=\"https://www.youtube.com/watch?v=J2UyOTS3UCE\">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p> <p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p> <p>As usual, you can also use this squid post to talk about the security stories in the news that I haven",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-18"
+    },
+    {
       "uid": "rss:68af9f35c3cea2",
       "source": "rss",
       "title": "AI Used to Recover Shredded Documents",
@@ -2823,23 +2835,6 @@
       "comments": 0,
       "author": "B. Schneier",
       "summary": "<p>This is a current list of where and when I am scheduled to speak:</p> <ul> <li>I’m speaking at <a href=\"https://capricon.org/\">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li> </ul> <p>The list is maintained on <a href=\"https://www.schneier.com/events/\">this page</a>.</p>",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-14"
-    },
-    {
-      "uid": "rss:5c7de6d367cd72",
-      "source": "rss",
-      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "ts": 1797249932.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Another historical cipher is <a href=\"https://cyphersolver.com/mauborgne1915.html\">solved</a> using AI.</p> <blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelo",
       "recipe": "schneier",
       "buzz": 0,
       "topics": [
