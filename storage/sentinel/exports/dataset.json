@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:46:11+00:00",
+  "generated_at": "2026-12-28T19:08:59+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,10 +26,10 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 109,
-      "ai": 75,
+      "security": 113,
+      "ai": 76,
       "dev": 68,
-      "hardware": 24,
+      "hardware": 18,
       "science": 16,
       "crypto": 12,
       "biz": 5
@@ -174,23 +174,6 @@
       "date": "2025-03-24"
     },
     {
-      "uid": "cve:GHSA-cj6c-8r52-wgg4",
-      "source": "cve",
-      "title": "CVE-2026-97386: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
-      "ts": 1797968658.0,
-      "points": 6000,
-      "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: critical. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n- Vulnerability — pickle.loads() before signature verification (line 6797)\nCONFIRMED. The exact sequence is:\nmessage = pickle.loads(data) # line 6797 — d",
-      "recipe": "gh_advisories",
-      "buzz": 6010,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "uid": "hn:48997548",
       "source": "hn",
       "title": "OpenAI and Hugging Face address security incident during model evaluation",
@@ -298,6 +281,61 @@
         "security"
       ],
       "date": "2021-01-11"
+    },
+    {
+      "uid": "cve:GHSA-x376-cmxx-85c7",
+      "source": "cve",
+      "title": "CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+      "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+      "ts": 1798484833.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "python-arango-async",
+      "summary": "Severity: high. ### Vendor advisory\n\n**Fixed in python-arango-async 1.2.4.**\n\nAffected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).\n\n### Details\n\n`StandardCollection._build_filter_conditions` in `arangoasync",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-jpf2-wjmq-x6cf",
+      "source": "cve",
+      "title": "CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+      "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+      "ts": 1798484710.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: high. ### Summary\n\nA low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.\n\nHidden parent notes are also copied into the child i",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-3rhv-q43w-vpjg",
+      "source": "cve",
+      "title": "CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "ts": 1798483436.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tapflow",
+      "summary": "Severity: high. ### Summary\n\nPOST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.\n\n### Details\n\n`Re",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "hn:50172041",
@@ -501,100 +539,6 @@
         "dev",
         "crypto",
         "science",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-x439-jhfh-v9x2",
-      "source": "cve",
-      "title": "CVE-2026-102343: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
-      "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
-      "ts": 1797968690.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "chrome-devtools-axi",
-      "summary": "Severity: high. ### Summary\n\n`chrome-devtools-axi` runs a long-lived local \"bridge\" HTTP server (default `http://127.0.0.1:9224`) that proxies requests straight into `chrome-devtools-mcp`, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP). The server's request handler dispatches purely on",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-qq8c-fch4-cxq7",
-      "source": "cve",
-      "title": "CVE-2026-102288: fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
-      "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
-      "ts": 1797968679.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "crw-server",
-      "summary": "Severity: high. ### Impact\n\nIn `crw-server` before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary:\n\n- `POST /admin/breakers/reset`\n- `GET /metrics`\n- `GET /metrics/renderer-breakers`\n\nOn a d",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-56qh-7rgp-wfgr",
-      "source": "cve",
-      "title": "CVE-2026-85735: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
-      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
-      "ts": 1797968485.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "mcp-shell-server",
-      "summary": "Severity: high. ### Summary\nmcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands. Its SECURITY.md states that defaul",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-q49f-qmq2-hgc9",
-      "source": "cve",
-      "title": "CVE-2026-63488: OpenAM: Pre-authentication LDAP injection (certificate authentication)",
-      "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9",
-      "ts": 1797968430.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-core",
-      "summary": "Severity: high. ## Summary\n\nThe certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (`AMCertStore.setSearchFilter`). An attacker who can present a client certificate with LDAP filter metach",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-vm58-h4v3-qw6w",
-      "source": "cve",
-      "title": "CVE-2026-63487: OpenAM: LDAP injection in entitlement REST API",
-      "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w",
-      "ts": 1797968422.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-entitlements",
-      "summary": "Severity: high. ## Summary\n\nThe entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacters (`*`, `(`, `)",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
         "security"
       ],
       "date": "2026-12-22"
@@ -893,6 +837,60 @@
       "date": "2020-09-30"
     },
     {
+      "uid": "cve:GHSA-6x7h-hm8p-xch9",
+      "source": "cve",
+      "title": "CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+      "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+      "ts": 1798484768.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: medium. The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with `!$t_user_can_update_own_bugnote`, which always evaluates to false so the access denial cond",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-5xh9-366r-7965",
+      "source": "cve",
+      "title": "CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions",
+      "url": "https://github.com/advisories/GHSA-5xh9-366r-7965",
+      "ts": 1798483584.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: medium. The bulk group-action handler *bug_actiongroup.php* processes custom field update action (`CUSTOM`) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read access to, including t",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-jj96-5xwq-j8mx",
+      "source": "cve",
+      "title": "CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "ts": 1798483391.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@tapflowio/relay",
+      "summary": "Severity: medium. ### Summary\n\nAny signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creating an app or upload",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1141,43 +1139,6 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-38q3-4r84-crr8",
-      "source": "cve",
-      "title": "CVE-2026-97385: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
-      "ts": 1797968589.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: medium. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n✅ Vulnerability — allowed_ips empty = allow all (line 5714)\nCONFIRMED. The logic:\nif self.allowed_ips and ip not in self.allowed_ips:\nreturn False\nWhen a",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-4cw7-9wf6-5536",
-      "source": "cve",
-      "title": "CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
-      "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
-      "ts": 1797968407.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-certs",
-      "summary": "Severity: medium. ## Summary\n\nWhen CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certificate carrying a c",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "uid": "hn:25843874",
       "source": "hn",
       "title": "Kids find a security flaw in Linux Mint by mashing keys",
@@ -1350,6 +1311,59 @@
       "date": "2016-07-21"
     },
     {
+      "uid": "cve:GHSA-9p8q-vwgp-hx32",
+      "source": "cve",
+      "title": "CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+      "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
+      "ts": 1798484639.0,
+      "points": 700,
+      "comments": 0,
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: low. Because of incorrect access checks, when *$g_allow_delete_own_attachments* configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another project). \n\nThe",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-8vcw-c7rf-mfwq",
+      "source": "cve",
+      "title": "CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+      "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+      "ts": 1798481814.0,
+      "points": 700,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.\n\n### Details\nSmtpUTF8Mailbox (R",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-4f24-j528-49r3",
+      "source": "cve",
+      "title": "CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding",
+      "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+      "ts": 1798477210.0,
+      "points": 700,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\nnode-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fixed in node-for",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
       "uid": "cve:GHSA-m62h-gqp7-9jrw",
       "source": "cve",
       "title": "CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent",
@@ -1368,19 +1382,20 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-qmjv-pqjf-57mh",
-      "source": "cve",
-      "title": "CVE-2026-97384: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
-      "ts": 1797968499.0,
-      "points": 700,
+      "uid": "gh:Forgta/guidance-ai",
+      "source": "github",
+      "title": "Forgta/guidance-ai",
+      "url": "https://github.com/Forgta/guidance-ai",
+      "ts": 1797980313.0,
+      "points": 464,
       "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: low. ### Vulnerabilities and Impacts\n- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n- Vulnerability — binds to 0.0.0.0 (line 6010)\nCONFIRMED. No IP restriction at the bind level in beta version.\n\n- Patches\nThe Problem Has been Patched",
-      "recipe": "gh_advisories",
-      "buzz": 710,
+      "author": "Forgta",
+      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
+      "recipe": "github_sec",
+      "buzz": 474,
       "topics": [
-        "security"
+        "ai",
+        "dev"
       ],
       "date": "2026-12-22"
     },
@@ -1390,30 +1405,12 @@
       "title": "Moreiramarilyn/cursor-rules",
       "url": "https://github.com/Moreiramarilyn/cursor-rules",
       "ts": 1797979955.0,
-      "points": 445,
+      "points": 463,
       "comments": 0,
       "author": "Moreiramarilyn",
       "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
       "recipe": "github_sec",
-      "buzz": 455,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "gh:Forgta/guidance-ai",
-      "source": "github",
-      "title": "Forgta/guidance-ai",
-      "url": "https://github.com/Forgta/guidance-ai",
-      "ts": 1797980313.0,
-      "points": 443,
-      "comments": 0,
-      "author": "Forgta",
-      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
-      "recipe": "github_sec",
-      "buzz": 453,
+      "buzz": 473,
       "topics": [
         "ai",
         "dev"
@@ -1426,12 +1423,12 @@
       "title": "manifold-security/chicane",
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
-      "points": 276,
+      "points": 278,
       "comments": 24,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 348,
+      "buzz": 350,
       "topics": [
         "ai",
         "dev",
@@ -1440,17 +1437,34 @@
       "date": "2026-12-17"
     },
     {
+      "uid": "gh:EynaExp/reva",
+      "source": "github",
+      "title": "EynaExp/reva",
+      "url": "https://github.com/EynaExp/reva",
+      "ts": 1798150515.0,
+      "points": 221,
+      "comments": 36,
+      "author": "EynaExp",
+      "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
+      "recipe": "github_sec",
+      "buzz": 339,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-24"
+    },
+    {
       "uid": "gh:abdelrahmanwesamgad/agentaudit",
       "source": "github",
       "title": "abdelrahmanwesamgad/agentaudit",
       "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
       "ts": 1797877836.0,
-      "points": 263,
+      "points": 264,
       "comments": 23,
       "author": "abdelrahmanwesamgad",
       "summary": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
       "recipe": "github_sec",
-      "buzz": 342,
+      "buzz": 333,
       "topics": [
         "ai",
         "dev",
@@ -1458,23 +1472,6 @@
         "hardware"
       ],
       "date": "2026-12-21"
-    },
-    {
-      "uid": "gh:EynaExp/reva",
-      "source": "github",
-      "title": "EynaExp/reva",
-      "url": "https://github.com/EynaExp/reva",
-      "ts": 1798150515.0,
-      "points": 207,
-      "comments": 33,
-      "author": "EynaExp",
-      "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
-      "recipe": "github_sec",
-      "buzz": 316,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-24"
     },
     {
       "uid": "gh:ur4ix/SolOS",
@@ -1493,6 +1490,23 @@
         "science"
       ],
       "date": "2026-12-18"
+    },
+    {
+      "uid": "gh:midudev/brechas.es",
+      "source": "github",
+      "title": "midudev/brechas.es",
+      "url": "https://github.com/midudev/brechas.es",
+      "ts": 1797328973.0,
+      "points": 152,
+      "comments": 42,
+      "author": "midudev",
+      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "recipe": "github_sec",
+      "buzz": 278,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "gh:bharinosha/security-audit-skill",
@@ -1527,21 +1541,21 @@
       "date": "2026-12-26"
     },
     {
-      "uid": "gh:midudev/brechas.es",
+      "uid": "gh:kathaleenprahm/Sentinel-edr-lite",
       "source": "github",
-      "title": "midudev/brechas.es",
-      "url": "https://github.com/midudev/brechas.es",
-      "ts": 1797328973.0,
-      "points": 148,
-      "comments": 39,
-      "author": "midudev",
-      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
+      "title": "kathaleenprahm/Sentinel-edr-lite",
+      "url": "https://github.com/kathaleenprahm/Sentinel-edr-lite",
+      "ts": 1798474761.0,
+      "points": 134,
+      "comments": 14,
+      "author": "kathaleenprahm",
+      "summary": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
       "recipe": "github_sec",
-      "buzz": 265,
+      "buzz": 256,
       "topics": [
-        "dev"
+        "ai"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-28"
     },
     {
       "uid": "gh:kamalyes/ransom-guard",
@@ -1549,17 +1563,53 @@
       "title": "kamalyes/ransom-guard",
       "url": "https://github.com/kamalyes/ransom-guard",
       "ts": 1797665402.0,
-      "points": 179,
-      "comments": 1,
+      "points": 180,
+      "comments": 2,
       "author": "kamalyes",
       "summary": "轻量级终端勒索防护与响应（EDR）：实时进程/网络/文件监控、蜜罐诱饵、本地病毒库与全量哈希（MalwareBazaar）、威胁情报联动与自动处置，支持 Windows / macOS（Rust + egui）",
       "recipe": "github_sec",
-      "buzz": 182,
+      "buzz": 186,
       "topics": [
         "dev",
         "security"
       ],
       "date": "2026-12-19"
+    },
+    {
+      "uid": "gh:vzdr/cantic-maze",
+      "source": "github",
+      "title": "vzdr/cantic-maze",
+      "url": "https://github.com/vzdr/cantic-maze",
+      "ts": 1798145752.0,
+      "points": 108,
+      "comments": 16,
+      "author": "vzdr",
+      "summary": "Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.",
+      "recipe": "github_sec",
+      "buzz": 166,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-24"
+    },
+    {
+      "uid": "gh:nomukii/Mitmora",
+      "source": "github",
+      "title": "nomukii/Mitmora",
+      "url": "https://github.com/nomukii/Mitmora",
+      "ts": 1797334681.0,
+      "points": 111,
+      "comments": 11,
+      "author": "nomukii",
+      "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
+      "recipe": "github_sec",
+      "buzz": 144,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-15"
     },
     {
       "uid": "gh:zackedys95/bit-warden-prem",
@@ -1572,27 +1622,9 @@
       "author": "zackedys95",
       "summary": "Flag weak, reused, and exposed passwords with vault health reports.",
       "recipe": "github_sec",
-      "buzz": 163,
+      "buzz": 143,
       "topics": [],
       "date": "2026-12-25"
-    },
-    {
-      "uid": "gh:vzdr/cantic-maze",
-      "source": "github",
-      "title": "vzdr/cantic-maze",
-      "url": "https://github.com/vzdr/cantic-maze",
-      "ts": 1798145752.0,
-      "points": 95,
-      "comments": 15,
-      "author": "vzdr",
-      "summary": "Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.",
-      "recipe": "github_sec",
-      "buzz": 150,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-24"
     },
     {
       "uid": "gh:gouzikit/claude-defender",
@@ -1600,53 +1632,17 @@
       "title": "gouzikit/claude-defender",
       "url": "https://github.com/gouzikit/claude-defender",
       "ts": 1797748793.0,
-      "points": 98,
+      "points": 101,
       "comments": 13,
       "author": "gouzikit",
       "summary": "Claude / Claude Code multi-account anti-ban & isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers & HTML audit dashboard). Claude多账号防封隔离工具",
       "recipe": "github_sec",
-      "buzz": 137,
+      "buzz": 140,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-12-20"
-    },
-    {
-      "uid": "gh:nomukii/Mitmora",
-      "source": "github",
-      "title": "nomukii/Mitmora",
-      "url": "https://github.com/nomukii/Mitmora",
-      "ts": 1797334681.0,
-      "points": 106,
-      "comments": 10,
-      "author": "nomukii",
-      "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
-      "recipe": "github_sec",
-      "buzz": 136,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-15"
-    },
-    {
-      "uid": "gh:Kuldeeep18/fullstack-audit-skill",
-      "source": "github",
-      "title": "Kuldeeep18/fullstack-audit-skill",
-      "url": "https://github.com/Kuldeeep18/fullstack-audit-skill",
-      "ts": 1797485902.0,
-      "points": 28,
-      "comments": 24,
-      "author": "Kuldeeep18",
-      "summary": "Claude skill that finds evidence-backed security vulnerabilities and frontend bugs in web apps, with proof, severity and fixes. React/Next.js, Node, Python, PHP, Supabase/Firebase.",
-      "recipe": "github_sec",
-      "buzz": 100,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-17"
     },
     {
       "uid": "gh:NitpickCode/Nitpick",
@@ -1655,16 +1651,147 @@
       "url": "https://github.com/NitpickCode/Nitpick",
       "ts": 1797366220.0,
       "points": 61,
-      "comments": 12,
+      "comments": 13,
       "author": "NitpickCode",
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "recipe": "github_sec",
-      "buzz": 97,
+      "buzz": 100,
       "topics": [
         "ai",
         "security"
       ],
       "date": "2026-12-15"
+    },
+    {
+      "uid": "gh:Mr-xn/mitmcap-CVE-2026-114015",
+      "source": "github",
+      "title": "Mr-xn/mitmcap-CVE-2026-114015",
+      "url": "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
+      "ts": 1798033687.0,
+      "points": 42,
+      "comments": 10,
+      "author": "Mr-xn",
+      "summary": "OpenWrt MITM capture proxy PoC for CVE-[phone] (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
+      "recipe": "github_sec",
+      "buzz": 82,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "uid": "rss:867b11e57c9468",
+      "source": "rss",
+      "title": "Backdoor in Debian Linux",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "ts": 1798459478.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Google just discovered a <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">backdoor</a> in Debian Linux:</p> <blockquote><p>During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumabl",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:257aeb3a1b682c",
+      "source": "rss",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "ts": 1798477239.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:e03e8ba4c53380",
+      "source": "rss",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "ts": 1798475260.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:3dae958e581fb2",
+      "source": "rss",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "ts": 1798474164.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:3c16bd4c6b36e9",
+      "source": "rss",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "ts": 1798473890.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:aa9a0cc138866f",
+      "source": "rss",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "ts": 1798472825.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "rss:d0d70e0f4e27bb",
@@ -1762,22 +1889,40 @@
       "date": "2026-12-28"
     },
     {
-      "uid": "gh:Mr-xn/mitmcap-CVE-2026-114015",
+      "uid": "gh:simsekemeka/kaspersky-standard",
       "source": "github",
-      "title": "Mr-xn/mitmcap-CVE-2026-114015",
-      "url": "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
-      "ts": 1798033687.0,
-      "points": 41,
-      "comments": 9,
-      "author": "Mr-xn",
-      "summary": "OpenWrt MITM capture proxy PoC for CVE-[phone] (Apple libboringssl malformed-leaf fail-open), inspired by mitmproxy PR #8731",
+      "title": "simsekemeka/kaspersky-standard",
+      "url": "https://github.com/simsekemeka/kaspersky-standard",
+      "ts": 1798332847.0,
+      "points": 39,
+      "comments": 0,
+      "author": "simsekemeka",
+      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
       "recipe": "github_sec",
-      "buzz": 78,
+      "buzz": 69,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:hemantpowell66/1password-individual-8",
+      "source": "github",
+      "title": "hemantpowell66/1password-individual-8",
+      "url": "https://github.com/hemantpowell66/1password-individual-8",
+      "ts": 1798331842.0,
+      "points": 39,
+      "comments": 0,
+      "author": "hemantpowell66",
+      "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
+      "recipe": "github_sec",
+      "buzz": 69,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
     },
     {
       "uid": "gh:Escape-Technologies/clewless",
@@ -1795,6 +1940,87 @@
         "ai"
       ],
       "date": "2026-12-20"
+    },
+    {
+      "uid": "gh:olgatang/mcafee-plus-advanced",
+      "source": "github",
+      "title": "olgatang/mcafee-plus-advanced",
+      "url": "https://github.com/olgatang/mcafee-plus-advanced",
+      "ts": 1798332438.0,
+      "points": 34,
+      "comments": 0,
+      "author": "olgatang",
+      "summary": "For home users protecting their PCs, McAfee Plus Advanced is the Windows security suite that blocks malware, guards browsing, and covers devices with one subscription.",
+      "recipe": "github_sec",
+      "buzz": 64,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:westshortloop/norton-mobile-security-premium",
+      "source": "github",
+      "title": "westshortloop/norton-mobile-security-premium",
+      "url": "https://github.com/westshortloop/norton-mobile-security-premium",
+      "ts": 1798333136.0,
+      "points": 33,
+      "comments": 0,
+      "author": "westshortloop",
+      "summary": "Norton Mobile Security Premium; mobile threat protection for Android and iOS; app privacy controls, Wi-Fi security scanning and device theft recovery. Consumers and small business users.",
+      "recipe": "github_sec",
+      "buzz": 63,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
+      "source": "github",
+      "title": "bongani-wibowo/norton-password-manager-standalone",
+      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
+      "ts": 1798331298.0,
+      "points": 32,
+      "comments": 0,
+      "author": "bongani-wibowo",
+      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
+      "recipe": "github_sec",
+      "buzz": 62,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:Cachebignet8552/eset-nod32-antivirus-18",
+      "source": "github",
+      "title": "Cachebignet8552/eset-nod32-antivirus-18",
+      "url": "https://github.com/Cachebignet8552/eset-nod32-antivirus-18",
+      "ts": 1798331365.0,
+      "points": 32,
+      "comments": 0,
+      "author": "Cachebignet8552",
+      "summary": "Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.",
+      "recipe": "github_sec",
+      "buzz": 62,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:greenpixel346/avg-secure-vpn",
+      "source": "github",
+      "title": "greenpixel346/avg-secure-vpn",
+      "url": "https://github.com/greenpixel346/avg-secure-vpn",
+      "ts": 1798331779.0,
+      "points": 31,
+      "comments": 0,
+      "author": "greenpixel346",
+      "summary": "Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.",
+      "recipe": "github_sec",
+      "buzz": 61,
+      "topics": [],
+      "date": "2026-12-27"
     },
     {
       "uid": "gh:marselnenaj/agentwall",
@@ -1816,21 +2042,6 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "gh:ropsxninja/artex-arsenal-kit-public",
-      "source": "github",
-      "title": "ropsxninja/artex-arsenal-kit-public",
-      "url": "https://github.com/ropsxninja/artex-arsenal-kit-public",
-      "ts": 1797635898.0,
-      "points": 21,
-      "comments": 13,
-      "author": "ropsxninja",
-      "summary": "Public community build of artex-arsenal-kit (MIT, derived): 27 skills, 29 custom tools, 9 MCP presets, 6 hardening rules. C2 adapters and redirector not included.",
-      "recipe": "github_sec",
-      "buzz": 60,
-      "topics": [],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "gh:svviitzerland/nginr",
       "source": "github",
       "title": "svviitzerland/nginr",
@@ -1850,6 +2061,41 @@
       "date": "2026-12-20"
     },
     {
+      "uid": "gh:leverage-computer/lacuna",
+      "source": "github",
+      "title": "leverage-computer/lacuna",
+      "url": "https://github.com/leverage-computer/lacuna",
+      "ts": 1798024425.0,
+      "points": 36,
+      "comments": 1,
+      "author": "leverage-computer",
+      "summary": "Secret scanning, built for AI agents. One tiny trained model checks every turn in about 11 ms. Native Agent support for Codex, Claude, OpenCode",
+      "recipe": "github_sec",
+      "buzz": 49,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-23"
+    },
+    {
+      "uid": "gh:likeslines-maker/SymFSM",
+      "source": "github",
+      "title": "likeslines-maker/SymFSM",
+      "url": "https://github.com/likeslines-maker/SymFSM",
+      "ts": 1797423207.0,
+      "points": 47,
+      "comments": 0,
+      "author": "likeslines-maker",
+      "summary": "SymFSM — ultra-fast .NET library for analyzing finite automata and transition graphs. Binary lifting gives O(log N) jumps, plus O(1) reachability, attractor, and CTL model-checking indexes. Supports functional and nondeterministic systems, Aho-Corasick, and defense models.",
+      "recipe": "github_sec",
+      "buzz": 47,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "uid": "gh:Alameen1433/canary-lite",
       "source": "github",
       "title": "Alameen1433/canary-lite",
@@ -1866,109 +2112,6 @@
         "hardware"
       ],
       "date": "2026-12-22"
-    },
-    {
-      "uid": "gh:leverage-computer/lacuna",
-      "source": "github",
-      "title": "leverage-computer/lacuna",
-      "url": "https://github.com/leverage-computer/lacuna",
-      "ts": 1798024425.0,
-      "points": 31,
-      "comments": 0,
-      "author": "leverage-computer",
-      "summary": "Secret scanning, built for AI agents. One tiny trained model checks every turn in about 11 ms. Native Agent support for Codex, Claude, OpenCode",
-      "recipe": "github_sec",
-      "buzz": 41,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "gh:x0arch/sonde",
-      "source": "github",
-      "title": "x0arch/sonde",
-      "url": "https://github.com/x0arch/sonde",
-      "ts": 1798132980.0,
-      "points": 30,
-      "comments": 0,
-      "author": "x0arch",
-      "summary": "Monochrome OSINT, forensics, and perimeter audit station in a single static binary.",
-      "recipe": "github_sec",
-      "buzz": 40,
-      "topics": [],
-      "date": "2026-12-24"
-    },
-    {
-      "uid": "gh:Shivay00001/reverse-otp",
-      "source": "github",
-      "title": "Shivay00001/reverse-otp",
-      "url": "https://github.com/Shivay00001/reverse-otp",
-      "ts": 1797758290.0,
-      "points": 27,
-      "comments": 4,
-      "author": "Shivay00001",
-      "summary": "Verify a phone number by making the user send YOU a WhatsApp code. Zero outbound SMS cost. Stdlib-only Python, hashed codes, HMAC webhook verification.",
-      "recipe": "github_sec",
-      "buzz": 39,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-20"
-    },
-    {
-      "uid": "gh:b44x/mir4ge-nginx",
-      "source": "github",
-      "title": "b44x/mir4ge-nginx",
-      "url": "https://github.com/b44x/mir4ge-nginx",
-      "ts": 1797458179.0,
-      "points": 27,
-      "comments": 4,
-      "author": "b44x",
-      "summary": "nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans.",
-      "recipe": "github_sec",
-      "buzz": 39,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "uid": "gh:skyhook-io/redact",
-      "source": "github",
-      "title": "skyhook-io/redact",
-      "url": "https://github.com/skyhook-io/redact",
-      "ts": 1797629887.0,
-      "points": 29,
-      "comments": 1,
-      "author": "skyhook-io",
-      "summary": "Fast, zero-dependency Go library and CLI that redacts secrets — passwords, API keys and tokens — from logs, JSON and Kubernetes YAML before AI agents read them. Also works in CI pipelines and application logging.",
-      "recipe": "github_sec",
-      "buzz": 32,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "gh:rinke-zk/muse-doctor",
-      "source": "github",
-      "title": "rinke-zk/muse-doctor",
-      "url": "https://github.com/rinke-zk/muse-doctor",
-      "ts": 1797363960.0,
-      "points": 22,
-      "comments": 3,
-      "author": "rinke-zk",
-      "summary": "Health-check your Muse / AI-agent workspace: leaked secrets, dangerous instructions, broken skills, oversized context, dead links.",
-      "recipe": "github_sec",
-      "buzz": 31,
-      "topics": [
-        "ai",
-        "science"
-      ],
-      "date": "2026-12-15"
     },
     {
       "uid": "rss:234148664ced89",
@@ -2039,156 +2182,6 @@
       "date": "2026-12-25"
     },
     {
-      "uid": "rss:85ef2fcf0e5823",
-      "source": "rss",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "ts": 1798223332.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:72d25f67027f44",
-      "source": "rss",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "ts": 1798219161.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:bfae15680a52a0",
-      "source": "rss",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "ts": 1798214027.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:f327cc72103ce0",
-      "source": "rss",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "ts": 1798192861.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:9eabc044e1f297",
-      "source": "rss",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "ts": 1798190138.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:ac79277a2c63e2",
-      "source": "rss",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "ts": 1798181614.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-[phone], on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "gh:AgentFlick/agentflick",
-      "source": "github",
-      "title": "AgentFlick/agentflick",
-      "url": "https://github.com/AgentFlick/agentflick",
-      "ts": 1797599368.0,
-      "points": 25,
-      "comments": 1,
-      "author": "AgentFlick",
-      "summary": "Network shield for AI agents on Agent Substrate: a Relay, a Gate and a Sensor that limit data leaks caused by prompt injection. Does not decrypt TLS by default.",
-      "recipe": "github_sec",
-      "buzz": 28,
-      "topics": [
-        "ai",
-        "hardware"
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "uid": "gh:baiaiKouun/PassKeeper",
-      "source": "github",
-      "title": "baiaiKouun/PassKeeper",
-      "url": "https://github.com/baiaiKouun/PassKeeper",
-      "ts": 1797563853.0,
-      "points": 21,
-      "comments": 1,
-      "author": "baiaiKouun",
-      "summary": "🔐 轻量、离线的 Windows 密码与卡片管理器，后台内存仅约 6 MB。A lightweight, offline password manager for Windows.",
-      "recipe": "github_sec",
-      "buzz": 24,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-18"
-    },
-    {
       "uid": "rss:e7069175cd37c0",
       "source": "rss",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -2245,21 +2238,119 @@
       "date": "2026-12-23"
     },
     {
-      "uid": "rss:011925ba2dbd7d",
+      "uid": "rss:85ef2fcf0e5823",
       "source": "rss",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "ts": 1797854535.0,
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "ts": 1798223332.0,
       "points": 0,
       "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>&#8220;:</p> <blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including In",
-      "recipe": "schneier",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "recipe": "hackersnews",
       "buzz": 10,
       "topics": [
-        "ai"
+        "ai",
+        "security"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:72d25f67027f44",
+      "source": "rss",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "ts": 1798219161.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:bfae15680a52a0",
+      "source": "rss",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "ts": 1798214027.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:f327cc72103ce0",
+      "source": "rss",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "ts": 1798192861.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev",
+        "science",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:9eabc044e1f297",
+      "source": "rss",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "ts": 1798190138.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:ac79277a2c63e2",
+      "source": "rss",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "ts": 1798181614.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-[phone], on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-25"
     },
     {
       "uid": "rss:25a1a6db7c409d",
@@ -2468,99 +2559,6 @@
       "date": "2026-12-23"
     },
     {
-      "uid": "rss:be06581a45cb33",
-      "source": "rss",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "ts": 1798042140.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-[phone], yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:23db16423d66d2",
-      "source": "rss",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "ts": 1798040605.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:a8be00e587fa41",
-      "source": "rss",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "ts": 1798039746.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:057283dd8978cb",
-      "source": "rss",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "ts": 1798030564.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:323a1f4c13f589",
-      "source": "rss",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "ts": 1798028208.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
       "uid": "rss:5158dc35015154",
       "source": "rss",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -2732,6 +2730,23 @@
       "date": "2026-11-05"
     },
     {
+      "uid": "rss:011925ba2dbd7d",
+      "source": "rss",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "ts": 1797854535.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>&#8220;:</p> <blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including In",
+      "recipe": "schneier",
+      "buzz": 0,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-21"
+    },
+    {
       "uid": "rss:f90d00b2a0439a",
       "source": "rss",
       "title": "Friday Squid Blogging: Two Hours of Squid",
@@ -2822,23 +2837,6 @@
         "crypto"
       ],
       "date": "2026-12-15"
-    },
-    {
-      "uid": "rss:17f5bdd29f4b94",
-      "source": "rss",
-      "title": "Upcoming Speaking Engagements",
-      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-      "ts": 1797268206.0,
-      "points": 0,
-      "comments": 0,
-      "author": "B. Schneier",
-      "summary": "<p>This is a current list of where and when I am scheduled to speak:</p> <ul> <li>I’m speaking at <a href=\"https://capricon.org/\">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li> </ul> <p>The list is maintained on <a href=\"https://www.schneier.com/events/\">this page</a>.</p>",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-14"
     }
   ]
 }

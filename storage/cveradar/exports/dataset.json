@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:45:24+00:00",
+  "generated_at": "2026-12-28T19:08:34+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -20,10 +20,10 @@
     "by_topic": {
       "security": 53,
       "dev": 38,
-      "ai": 34,
-      "hardware": 15,
-      "science": 10,
-      "crypto": 3,
+      "ai": 37,
+      "science": 11,
+      "hardware": 10,
+      "crypto": 4,
       "biz": 1
     },
     "top_domains": [
@@ -39,21 +39,59 @@
   },
   "items": [
     {
-      "uid": "cve:GHSA-cj6c-8r52-wgg4",
+      "uid": "cve:GHSA-x376-cmxx-85c7",
       "source": "cve",
-      "title": "CVE-2026-97386: AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
-      "ts": 1797968658.0,
-      "points": 6000,
+      "title": "CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+      "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+      "ts": 1798484833.0,
+      "points": 3500,
       "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: critical. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n- Vulnerability — pickle.loads() before signature verification (line 6797)\nCONFIRMED. The exact sequence is:\nmessage = pickle.loads(data) # line 6797 — d",
+      "author": "python-arango-async",
+      "summary": "Severity: high. ### Vendor advisory\n\n**Fixed in python-arango-async 1.2.4.**\n\nAffected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).\n\n### Details\n\n`StandardCollection._build_filter_conditions` in `arangoasync",
       "recipe": "gh_advisories",
-      "buzz": 6010,
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-jpf2-wjmq-x6cf",
+      "source": "cve",
+      "title": "CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
+      "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+      "ts": 1798484710.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: high. ### Summary\n\nA low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.\n\nHidden parent notes are also copied into the child i",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
       "topics": [
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-3rhv-q43w-vpjg",
+      "source": "cve",
+      "title": "CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
+      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
+      "ts": 1798483436.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tapflow",
+      "summary": "Severity: high. ### Summary\n\nPOST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.\n\n### Details\n\n`Re",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "cve:GHSA-wm65-64rq-rh8r",
@@ -245,98 +283,58 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-x439-jhfh-v9x2",
+      "uid": "cve:GHSA-6x7h-hm8p-xch9",
       "source": "cve",
-      "title": "CVE-2026-102343: chrome-devtools-axi: DNS rebinding against the unauthenticated local bridge yields full control of the user's Chrome session via arbitrary CDP commands",
-      "url": "https://github.com/advisories/GHSA-x439-jhfh-v9x2",
-      "ts": 1797968690.0,
-      "points": 3500,
+      "title": "CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
+      "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
+      "ts": 1798484768.0,
+      "points": 1800,
       "comments": 0,
-      "author": "chrome-devtools-axi",
-      "summary": "Severity: high. ### Summary\n\n`chrome-devtools-axi` runs a long-lived local \"bridge\" HTTP server (default `http://127.0.0.1:9224`) that proxies requests straight into `chrome-devtools-mcp`, which drives a real Chrome instance over the Chrome DevTools Protocol (CDP). The server's request handler dispatches purely on",
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: medium. The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with `!$t_user_can_update_own_bugnote`, which always evaluates to false so the access denial cond",
       "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-qq8c-fch4-cxq7",
-      "source": "cve",
-      "title": "CVE-2026-102288: fastCRW: Admin and metrics routes are not covered by API key authentication, and CORS defaults to permissive",
-      "url": "https://github.com/advisories/GHSA-qq8c-fch4-cxq7",
-      "ts": 1797968679.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "crw-server",
-      "summary": "Severity: high. ### Impact\n\nIn `crw-server` before 0.26.1 the API key authentication layer was applied only to the API router. Three operational routes were mounted on the base router and therefore sat outside that boundary:\n\n- `POST /admin/breakers/reset`\n- `GET /metrics`\n- `GET /metrics/renderer-breakers`\n\nOn a d",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-56qh-7rgp-wfgr",
-      "source": "cve",
-      "title": "CVE-2026-85735: mcp-shell-server: Allowlisted `git` permits arbitrary command execution via unfiltered `git -c` config keys (core.fsmonitor, diff.external)",
-      "url": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
-      "ts": 1797968485.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "mcp-shell-server",
-      "summary": "Severity: high. ### Summary\nmcp-shell-server runs shell commands for MCP clients and relies on a command allowlist plus per command argument hardening to stay safe. The project explicitly promises that even when git is on the allowlist, it cannot be used to run arbitrary commands. Its SECURITY.md states that defaul",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-q49f-qmq2-hgc9",
-      "source": "cve",
-      "title": "CVE-2026-63488: OpenAM: Pre-authentication LDAP injection (certificate authentication)",
-      "url": "https://github.com/advisories/GHSA-q49f-qmq2-hgc9",
-      "ts": 1797968430.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-core",
-      "summary": "Severity: high. ## Summary\n\nThe certificate authentication module builds LDAP search filters from certificate Subject DN attribute values (e.g. CN, UID) by direct string concatenation, without RFC 4515 escaping (`AMCertStore.setSearchFilter`). An attacker who can present a client certificate with LDAP filter metach",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
     },
     {
-      "uid": "cve:GHSA-vm58-h4v3-qw6w",
+      "uid": "cve:GHSA-5xh9-366r-7965",
       "source": "cve",
-      "title": "CVE-2026-63487: OpenAM: LDAP injection in entitlement REST API",
-      "url": "https://github.com/advisories/GHSA-vm58-h4v3-qw6w",
-      "ts": 1797968422.0,
-      "points": 3500,
+      "title": "CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions",
+      "url": "https://github.com/advisories/GHSA-5xh9-366r-7965",
+      "ts": 1798483584.0,
+      "points": 1800,
       "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-entitlements",
-      "summary": "Severity: high. ## Summary\n\nThe entitlement REST API (`/ws/1/entitlement/privilege`) builds LDAP search filters by directly concatenating the user-supplied `filter` query-parameter value, without RFC 4515 escaping (`SearchFilter.getFilter`). Any authenticated user can inject LDAP filter metacharacters (`*`, `(`, `)",
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: medium. The bulk group-action handler *bug_actiongroup.php* processes custom field update action (`CUSTOM`) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read access to, including t",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
-        "dev",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-jj96-5xwq-j8mx",
+      "source": "cve",
+      "title": "CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
+      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
+      "ts": 1798483391.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "@tapflowio/relay",
+      "summary": "Severity: medium. ### Summary\n\nAny signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creating an app or upload",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "cve:GHSA-f37j-mqhm-fvh9",
@@ -519,41 +517,57 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-38q3-4r84-crr8",
+      "uid": "cve:GHSA-9p8q-vwgp-hx32",
       "source": "cve",
-      "title": "CVE-2026-97385: AbstractIntegratedModule: Any IPs Allowed in specific edge Case Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-38q3-4r84-crr8",
-      "ts": 1797968589.0,
-      "points": 1800,
+      "title": "CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
+      "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
+      "ts": 1798484639.0,
+      "points": 700,
       "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: medium. - Vulnerabilities and Impacts\nAbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n\n✅ Vulnerability — allowed_ips empty = allow all (line 5714)\nCONFIRMED. The logic:\nif self.allowed_ips and ip not in self.allowed_ips:\nreturn False\nWhen a",
+      "author": "mantisbt/mantisbt",
+      "summary": "Severity: low. Because of incorrect access checks, when *$g_allow_delete_own_attachments* configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another project). \n\nThe",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 780,
       "topics": [
-        "security",
-        "hardware"
+        "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
     },
     {
-      "uid": "cve:GHSA-4cw7-9wf6-5536",
+      "uid": "cve:GHSA-8vcw-c7rf-mfwq",
       "source": "cve",
-      "title": "CVE-2026-63485: OpenAM has pre-authentication SSRF (CRL Distribution Point fetch)",
-      "url": "https://github.com/advisories/GHSA-4cw7-9wf6-5536",
-      "ts": 1797968407.0,
-      "points": 1800,
+      "title": "CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
+      "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
+      "ts": 1798481814.0,
+      "points": 700,
       "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-certs",
-      "summary": "Severity: medium. ## Summary\n\nWhen CRL checking is enabled in the certificate authentication module, OpenAM fetches the CRL Distribution Point URL taken from a presented client certificate **before** completing PKIX trust-chain validation. An unauthenticated attacker can present a self-signed certificate carrying a c",
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.\n\n### Details\nSmtpUTF8Mailbox (R",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 780,
       "topics": [
         "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-4f24-j528-49r3",
+      "source": "cve",
+      "title": "CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding",
+      "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
+      "ts": 1798477210.0,
+      "points": 700,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\nnode-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fixed in node-for",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
     },
     {
       "uid": "cve:GHSA-m62h-gqp7-9jrw",
@@ -574,21 +588,100 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-qmjv-pqjf-57mh",
-      "source": "cve",
-      "title": "CVE-2026-97384: AbstractIntegratedModule: Unrestricted binding Security Vulnerability in the P2P Layer",
-      "url": "https://github.com/advisories/GHSA-qmjv-pqjf-57mh",
-      "ts": 1797968499.0,
-      "points": 700,
+      "uid": "rss:257aeb3a1b682c",
+      "source": "rss",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "ts": 1798477239.0,
+      "points": 0,
       "comments": 0,
-      "author": "AbstractIntegratedModule",
-      "summary": "Severity: low. ### Vulnerabilities and Impacts\n- AbstractIntegratedModule has a Vulnerability in its P2P Layer using Socket based comms, The Vulnerability includes:\n- Vulnerability — binds to 0.0.0.0 (line 6010)\nCONFIRMED. No IP restriction at the bind level in beta version.\n\n- Patches\nThe Problem Has been Patched",
-      "recipe": "gh_advisories",
-      "buzz": 710,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
+        "ai",
+        "dev",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:e03e8ba4c53380",
+      "source": "rss",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "ts": 1798475260.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:3dae958e581fb2",
+      "source": "rss",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "ts": 1798474164.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:3c16bd4c6b36e9",
+      "source": "rss",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "ts": 1798473890.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "rss:aa9a0cc138866f",
+      "source": "rss",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "ts": 1798472825.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "crypto",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "rss:d0d70e0f4e27bb",
@@ -749,7 +842,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "security"
@@ -767,7 +860,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "crypto",
@@ -786,7 +879,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -806,7 +899,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "dev",
         "science",
@@ -826,7 +919,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -846,7 +939,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-[phone], on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "security"
@@ -1055,99 +1148,6 @@
       "buzz": 10,
       "topics": [
         "ai",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:be06581a45cb33",
-      "source": "rss",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "ts": 1798042140.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-[phone], yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:23db16423d66d2",
-      "source": "rss",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "ts": 1798040605.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:a8be00e587fa41",
-      "source": "rss",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "ts": 1798039746.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:057283dd8978cb",
-      "source": "rss",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "ts": 1798030564.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "rss:323a1f4c13f589",
-      "source": "rss",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "ts": 1798028208.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "science",
         "security"
       ],
       "date": "2026-12-23"

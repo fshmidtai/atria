@@ -5,7 +5,142 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:46:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:08:59 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:07:13 GMT</pubDate>
+      <description>Severity: high. ### Vendor advisory
+
+**Fixed in python-arango-async 1.2.4.**
+
+Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).
+
+### Details
+
+`StandardCollection._build_filter_conditions`</description>
+    </item>
+    <item>
+      <title>CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161173-mantisbt-authorization-bypass-in-mc-issue-note-u.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161173-mantisbt-authorization-bypass-in-mc-issue-note-u.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:06:08 GMT</pubDate>
+      <description>Severity: medium. The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with `!$t_user_can_update_own_bugnote`, which always evaluates to false so the </description>
+    </item>
+    <item>
+      <title>CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161167-mantisbt-private-bugnote-files-disclosure-via-is.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161167-mantisbt-private-bugnote-files-disclosure-via-is.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:05:10 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.
+
+Hidden parent notes are also copied </description>
+    </item>
+    <item>
+      <title>CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161172-mantisbt-unauthorized-attachments-deletion-by-ow.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161172-mantisbt-unauthorized-attachments-deletion-by-ow.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:03:59 GMT</pubDate>
+      <description>Severity: low. Because of incorrect access checks, when *$g_allow_delete_own_attachments* configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another p</description>
+    </item>
+    <item>
+      <title>CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161168-mantisbt-custom-field-write-access-control-bypas.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161168-mantisbt-custom-field-write-access-control-bypas.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:46:24 GMT</pubDate>
+      <description>Severity: medium. The bulk group-action handler *bug_actiongroup.php* processes custom field update action (`CUSTOM`) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read acce</description>
+    </item>
+    <item>
+      <title>CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161176-tapflow-unauthenticated-memory-exhaustion-via-po.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161176-tapflow-unauthenticated-memory-exhaustion-via-po.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:43:56 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+POST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.
+
+</description>
+    </item>
+    <item>
+      <title>CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161177-tapflow-authenticated-users-can-exhaust-relay-di.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161177-tapflow-authenticated-users-can-exhaust-relay-di.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:43:11 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Any signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creatin</description>
+    </item>
+    <item>
+      <title>CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-159084-forge-x-509-name-constraints-are-not-applied-to-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159084-forge-x-509-name-constraints-are-not-applied-to-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:16:54 GMT</pubDate>
+      <description>Severity: low. ### Summary
+`pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.
+
+### Details
+Smt</description>
+    </item>
+    <item>
+      <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+      <link>https://sentinel-post.pages.dev/item/recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-co.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-co.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:39 GMT</pubDate>
+      <description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w</description>
+    </item>
+    <item>
+      <title>CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-159115-forge-certificates-can-be-changed-without-invali.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159115-forge-certificates-can-be-changed-without-invali.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:10 GMT</pubDate>
+      <description>Severity: low. ### Summary
+node-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fi</description>
+    </item>
+    <item>
+      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
+      <link>https://sentinel-post.pages.dev/item/react2shell-attacker-steals-litellm-master-key-creates-virtual-k.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/react2shell-attacker-steals-litellm-master-key-creates-virtual-k.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybers</description>
+    </item>
+    <item>
+      <title>kathaleenprahm/Sentinel-edr-lite</title>
+      <link>https://sentinel-post.pages.dev/item/kathaleenprahm-sentinel-edr-lite.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/kathaleenprahm-sentinel-edr-lite.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:19:21 GMT</pubDate>
+      <description>Lightweight behavioral Endpoint Detection &amp; Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.</description>
+    </item>
+    <item>
+      <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+      <link>https://sentinel-post.pages.dev/item/hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-c.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-c.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:09:24 GMT</pubDate>
+      <description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run </description>
+    </item>
+    <item>
+      <title>CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo</title>
+      <link>https://sentinel-post.pages.dev/item/cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-npm-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-npm-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single pac</description>
+    </item>
+    <item>
+      <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
+      <link>https://sentinel-post.pages.dev/item/google-bans-use-of-gemini-to-crack-encryption-following-openai-a.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/google-bans-use-of-gemini-to-crack-encryption-following-openai-a.html</guid>
+      <pubDate>Mon, 28 Dec 2026 15:47:05 GMT</pubDate>
+      <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI P</description>
+    </item>
+    <item>
+      <title>Backdoor in Debian Linux</title>
+      <link>https://sentinel-post.pages.dev/item/backdoor-in-debian-linux.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/backdoor-in-debian-linux.html</guid>
+      <pubDate>Mon, 28 Dec 2026 12:04:38 GMT</pubDate>
+      <description>&lt;p&gt;Google just discovered a &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/12"&gt;backdoor&lt;/a&gt; in Debian Linux:&lt;/p&gt; &lt;blockquote&gt;&lt;p&gt;During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a</description>
+    </item>
     <item>
       <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
       <link>https://sentinel-post.pages.dev/item/critical-cacti-flaw-lets-attackers-create-admin-accounts-without.html</link>
@@ -42,6 +177,55 @@
       <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.</description>
     </item>
     <item>
+      <title>westshortloop/norton-mobile-security-premium</title>
+      <link>https://sentinel-post.pages.dev/item/westshortloop-norton-mobile-security-premium.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/westshortloop-norton-mobile-security-premium.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:58:56 GMT</pubDate>
+      <description>Norton Mobile Security Premium; mobile threat protection for Android and iOS; app privacy controls, Wi-Fi security scanning and device theft recovery. Consumers and small business users.</description>
+    </item>
+    <item>
+      <title>simsekemeka/kaspersky-standard</title>
+      <link>https://sentinel-post.pages.dev/item/simsekemeka-kaspersky-standard.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/simsekemeka-kaspersky-standard.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:54:07 GMT</pubDate>
+      <description>For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.</description>
+    </item>
+    <item>
+      <title>olgatang/mcafee-plus-advanced</title>
+      <link>https://sentinel-post.pages.dev/item/olgatang-mcafee-plus-advanced.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/olgatang-mcafee-plus-advanced.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:47:18 GMT</pubDate>
+      <description>For home users protecting their PCs, McAfee Plus Advanced is the Windows security suite that blocks malware, guards browsing, and covers devices with one subscription.</description>
+    </item>
+    <item>
+      <title>hemantpowell66/1password-individual-8</title>
+      <link>https://sentinel-post.pages.dev/item/hemantpowell66-1password-individual-8.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hemantpowell66-1password-individual-8.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:37:22 GMT</pubDate>
+      <description>1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.</description>
+    </item>
+    <item>
+      <title>greenpixel346/avg-secure-vpn</title>
+      <link>https://sentinel-post.pages.dev/item/greenpixel346-avg-secure-vpn.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/greenpixel346-avg-secure-vpn.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:36:19 GMT</pubDate>
+      <description>Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.</description>
+    </item>
+    <item>
+      <title>Cachebignet8552/eset-nod32-antivirus-18</title>
+      <link>https://sentinel-post.pages.dev/item/cachebignet8552-eset-nod32-antivirus-18.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cachebignet8552-eset-nod32-antivirus-18.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:29:25 GMT</pubDate>
+      <description>Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.</description>
+    </item>
+    <item>
+      <title>bongani-wibowo/norton-password-manager-standalone</title>
+      <link>https://sentinel-post.pages.dev/item/bongani-wibowo-norton-password-manager-standalone.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/bongani-wibowo-norton-password-manager-standalone.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:28:18 GMT</pubDate>
+      <description>Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.</description>
+    </item>
+    <item>
       <title>bharinosha/security-audit-skill</title>
       <link>https://sentinel-post.pages.dev/item/bharinosha-security-audit-skill.html</link>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/bharinosha-security-audit-skill.html</guid>
@@ -54,167 +238,6 @@
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/yyexee-pyrit.html</guid>
       <pubDate>Sat, 26 Dec 2026 20:18:58 GMT</pubDate>
       <description>What is PyRIT?</description>
-    </item>
-    <item>
-      <title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
-      <link>https://sentinel-post.pages.dev/item/nexi-breach-exposes-card-data-from-about-42-000-transactions-inc.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/nexi-breach-exposes-card-data-from-about-42-000-transactions-inc.html</guid>
-      <pubDate>Sat, 26 Dec 2026 08:47:44 GMT</pubDate>
-      <description>Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p</description>
-    </item>
-    <item>
-      <title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
-      <link>https://sentinel-post.pages.dev/item/webrtc-skimmer-may-have-stolen-32-000-supr-customers-credit-card.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/webrtc-skimmer-may-have-stolen-32-000-supr-customers-credit-card.html</guid>
-      <pubDate>Sat, 26 Dec 2026 06:46:11 GMT</pubDate>
-      <description>Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10</description>
-    </item>
-    <item>
-      <title>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
-      <link>https://sentinel-post.pages.dev/item/interpol-led-cyber-fraud-operation-seizes-142-million-identifies.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/interpol-led-cyber-fraud-operation-seizes-142-million-identifies.html</guid>
-      <pubDate>Fri, 25 Dec 2026 22:10:54 GMT</pubDate>
-      <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an</description>
-    </item>
-    <item>
-      <title>Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</title>
-      <link>https://sentinel-post.pages.dev/item/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-calif.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-calif.html</guid>
-      <pubDate>Fri, 25 Dec 2026 22:01:45 GMT</pubDate>
-      <description>&lt;p&gt;Scientists are &lt;a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino"&gt;warning&lt;/a&gt; that this season&amp;#8217;s El Nino will result in more jumbo squid off the Calfornia coast.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-      <link>https://sentinel-post.pages.dev/item/attacker-abuses-university-s-firewall-in-wordpress-campaign-that.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/attacker-abuses-university-s-firewall-in-wordpress-campaign-that.html</guid>
-      <pubDate>Fri, 25 Dec 2026 18:28:52 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-exploit-coinbase-deposit-processing-bug-to-steal-corpora.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-coinbase-deposit-processing-bug-to-steal-corpora.html</guid>
-      <pubDate>Fri, 25 Dec 2026 17:19:21 GMT</pubDate>
-      <description>Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w</description>
-    </item>
-    <item>
-      <title>zackedys95/bit-warden-prem</title>
-      <link>https://sentinel-post.pages.dev/item/zackedys95-bit-warden-prem.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/zackedys95-bit-warden-prem.html</guid>
-      <pubDate>Fri, 25 Dec 2026 16:00:54 GMT</pubDate>
-      <description>Flag weak, reused, and exposed passwords with vault health reports.</description>
-    </item>
-    <item>
-      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
-      <link>https://sentinel-post.pages.dev/item/adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-ima.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-ima.html</guid>
-      <pubDate>Fri, 25 Dec 2026 15:53:47 GMT</pubDate>
-      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor</description>
-    </item>
-    <item>
-      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
-      <link>https://sentinel-post.pages.dev/item/lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chro.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chro.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:01:01 GMT</pubDate>
-      <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. "It keeps the command set and response formats of earlier builds, but its co</description>
-    </item>
-    <item>
-      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
-      <link>https://sentinel-post.pages.dev/item/researcher-finds-3-wolfssl-client-certificate-bypasses-all-patch.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/researcher-finds-3-wolfssl-client-certificate-bypasses-all-patch.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:15:38 GMT</pubDate>
-      <description>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa</description>
-    </item>
-    <item>
-      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
-      <link>https://sentinel-post.pages.dev/item/ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to.html</guid>
-      <pubDate>Fri, 25 Dec 2026 06:53:34 GMT</pubDate>
-      <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-[phone], on Monday in iOS 27.3.1. The adviso</description>
-    </item>
-    <item>
-      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
-      <link>https://sentinel-post.pages.dev/item/leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-.html</guid>
-      <pubDate>Fri, 25 Dec 2026 06:09:38 GMT</pubDate>
-      <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against</description>
-    </item>
-    <item>
-      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
-      <link>https://sentinel-post.pages.dev/item/google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped.html</guid>
-      <pubDate>Fri, 25 Dec 2026 05:46:28 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher </description>
-    </item>
-    <item>
-      <title>EynaExp/reva</title>
-      <link>https://sentinel-post.pages.dev/item/eynaexp-reva.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/eynaexp-reva.html</guid>
-      <pubDate>Thu, 24 Dec 2026 22:15:15 GMT</pubDate>
-      <description>REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.</description>
-    </item>
-    <item>
-      <title>vzdr/cantic-maze</title>
-      <link>https://sentinel-post.pages.dev/item/vzdr-cantic-maze.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/vzdr-cantic-maze.html</guid>
-      <pubDate>Thu, 24 Dec 2026 20:55:52 GMT</pubDate>
-      <description>Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.</description>
-    </item>
-    <item>
-      <title>x0arch/sonde</title>
-      <link>https://sentinel-post.pages.dev/item/x0arch-sonde.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/x0arch-sonde.html</guid>
-      <pubDate>Thu, 24 Dec 2026 17:23:00 GMT</pubDate>
-      <description>Monochrome OSINT, forensics, and perimeter audit station in a single static binary.</description>
-    </item>
-    <item>
-      <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
-      <link>https://sentinel-post.pages.dev/item/papercut-warns-of-active-exploitation-of-multiple-unpatched-flaw.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/papercut-warns-of-active-exploitation-of-multiple-unpatched-flaw.html</guid>
-      <pubDate>Thu, 24 Dec 2026 16:02:30 GMT</pubDate>
-      <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf</description>
-    </item>
-    <item>
-      <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-plant-card-skimming-loaders-on-300-payment-pages-includi.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-plant-card-skimming-loaders-on-300-payment-pages-includi.html</guid>
-      <pubDate>Thu, 24 Dec 2026 14:09:37 GMT</pubDate>
-      <description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead </description>
-    </item>
-    <item>
-      <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
-      <link>https://sentinel-post.pages.dev/item/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-cou.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-cou.html</guid>
-      <pubDate>Thu, 24 Dec 2026 14:06:20 GMT</pubDate>
-      <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of</description>
-    </item>
-    <item>
-      <title>Anthropic’s 222 Cryptography Research Results</title>
-      <link>https://sentinel-post.pages.dev/item/anthropic-s-222-cryptography-research-results.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/anthropic-s-222-cryptography-research-results.html</guid>
-      <pubDate>Thu, 24 Dec 2026 12:07:47 GMT</pubDate>
-      <description>&lt;p&gt;Without fanfare or explanation, Anthropic created a &lt;a href="https://github.com/anthropics/crypto-notes/tree/main/notes"&gt;Github repository&lt;/a&gt; with 222 cryptography research papers. &lt;a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"&gt;Initial perusals&lt;/a&gt; aren&amp;#8217;t very p</description>
-    </item>
-    <item>
-      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
-      <link>https://sentinel-post.pages.dev/item/researchers-uncover-40-hugging-face-repositories-used-to-test-at.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/researchers-uncover-40-hugging-face-repositories-used-to-test-at.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:24:19 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m</description>
-    </item>
-    <item>
-      <title>Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
-      <link>https://sentinel-post.pages.dev/item/attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-1.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-1.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:24:16 GMT</pubDate>
-      <description>Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-[phone] (CVSS score: 9.2) - An authentication bypass via host header injection vulnera</description>
-    </item>
-    <item>
-      <title>sunhalthq/vestigonhq</title>
-      <link>https://sentinel-post.pages.dev/item/sunhalthq-vestigonhq.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/sunhalthq-vestigonhq.html</guid>
-      <pubDate>Thu, 24 Dec 2026 06:48:14 GMT</pubDate>
-      <description>Find the wallet keys your MCP clients left behind, and check server updates before they run.</description>
     </item>
   </channel>
 </rss>

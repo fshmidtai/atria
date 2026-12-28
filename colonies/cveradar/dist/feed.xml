@@ -5,7 +5,128 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:45:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:08:34 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:07:13 GMT</pubDate>
+      <description>Severity: high. ### Vendor advisory
+
+**Fixed in python-arango-async 1.2.4.**
+
+Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).
+
+### Details
+
+`StandardCollection._build_filter_conditions`</description>
+    </item>
+    <item>
+      <title>CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161173-mantisbt-authorization-bypass-in-mc-issue-note-u.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161173-mantisbt-authorization-bypass-in-mc-issue-note-u.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:06:08 GMT</pubDate>
+      <description>Severity: medium. The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with `!$t_user_can_update_own_bugnote`, which always evaluates to false so the </description>
+    </item>
+    <item>
+      <title>CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161167-mantisbt-private-bugnote-files-disclosure-via-is.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161167-mantisbt-private-bugnote-files-disclosure-via-is.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:05:10 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.
+
+Hidden parent notes are also copied </description>
+    </item>
+    <item>
+      <title>CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161172-mantisbt-unauthorized-attachments-deletion-by-ow.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161172-mantisbt-unauthorized-attachments-deletion-by-ow.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:03:59 GMT</pubDate>
+      <description>Severity: low. Because of incorrect access checks, when *$g_allow_delete_own_attachments* configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another p</description>
+    </item>
+    <item>
+      <title>CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161168-mantisbt-custom-field-write-access-control-bypas.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161168-mantisbt-custom-field-write-access-control-bypas.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:46:24 GMT</pubDate>
+      <description>Severity: medium. The bulk group-action handler *bug_actiongroup.php* processes custom field update action (`CUSTOM`) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read acce</description>
+    </item>
+    <item>
+      <title>CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161176-tapflow-unauthenticated-memory-exhaustion-via-po.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161176-tapflow-unauthenticated-memory-exhaustion-via-po.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:43:56 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+POST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.
+
+</description>
+    </item>
+    <item>
+      <title>CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161177-tapflow-authenticated-users-can-exhaust-relay-di.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161177-tapflow-authenticated-users-can-exhaust-relay-di.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:43:11 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Any signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creatin</description>
+    </item>
+    <item>
+      <title>CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159084-forge-x-509-name-constraints-are-not-applied-to-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159084-forge-x-509-name-constraints-are-not-applied-to-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 18:16:54 GMT</pubDate>
+      <description>Severity: low. ### Summary
+`pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.
+
+### Details
+Smt</description>
+    </item>
+    <item>
+      <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+      <link>https://cveradar-ah3.pages.dev/item/recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-co.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-co.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:39 GMT</pubDate>
+      <description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w</description>
+    </item>
+    <item>
+      <title>CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159115-forge-certificates-can-be-changed-without-invali.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159115-forge-certificates-can-be-changed-without-invali.html</guid>
+      <pubDate>Mon, 28 Dec 2026 17:00:10 GMT</pubDate>
+      <description>Severity: low. ### Summary
+node-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fi</description>
+    </item>
+    <item>
+      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
+      <link>https://cveradar-ah3.pages.dev/item/react2shell-attacker-steals-litellm-master-key-creates-virtual-k.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/react2shell-attacker-steals-litellm-master-key-creates-virtual-k.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybers</description>
+    </item>
+    <item>
+      <title>Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</title>
+      <link>https://cveradar-ah3.pages.dev/item/hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-c.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-c.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:09:24 GMT</pubDate>
+      <description>Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run </description>
+    </item>
+    <item>
+      <title>CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo</title>
+      <link>https://cveradar-ah3.pages.dev/item/cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-npm-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-npm-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 16:04:50 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single pac</description>
+    </item>
+    <item>
+      <title>Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic</title>
+      <link>https://cveradar-ah3.pages.dev/item/google-bans-use-of-gemini-to-crack-encryption-following-openai-a.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/google-bans-use-of-gemini-to-crack-encryption-following-openai-a.html</guid>
+      <pubDate>Mon, 28 Dec 2026 15:47:05 GMT</pubDate>
+      <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI P</description>
+    </item>
     <item>
       <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
       <link>https://cveradar-ah3.pages.dev/item/critical-cacti-flaw-lets-attackers-create-admin-accounts-without.html</link>
@@ -117,109 +238,6 @@
       <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped.html</guid>
       <pubDate>Fri, 25 Dec 2026 05:46:28 GMT</pubDate>
       <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher </description>
-    </item>
-    <item>
-      <title>PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers</title>
-      <link>https://cveradar-ah3.pages.dev/item/papercut-warns-of-active-exploitation-of-multiple-unpatched-flaw.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/papercut-warns-of-active-exploitation-of-multiple-unpatched-flaw.html</guid>
-      <pubDate>Thu, 24 Dec 2026 16:02:30 GMT</pubDate>
-      <description>PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf</description>
-    </item>
-    <item>
-      <title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-plant-card-skimming-loaders-on-300-payment-pages-includi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-plant-card-skimming-loaders-on-300-payment-pages-includi.html</guid>
-      <pubDate>Thu, 24 Dec 2026 14:09:37 GMT</pubDate>
-      <description>The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead </description>
-    </item>
-    <item>
-      <title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
-      <link>https://cveradar-ah3.pages.dev/item/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-cou.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-cou.html</guid>
-      <pubDate>Thu, 24 Dec 2026 14:06:20 GMT</pubDate>
-      <description>A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of</description>
-    </item>
-    <item>
-      <title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
-      <link>https://cveradar-ah3.pages.dev/item/researchers-uncover-40-hugging-face-repositories-used-to-test-at.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/researchers-uncover-40-hugging-face-repositories-used-to-test-at.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:24:19 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m</description>
-    </item>
-    <item>
-      <title>Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
-      <link>https://cveradar-ah3.pages.dev/item/attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-1.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-1.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:24:16 GMT</pubDate>
-      <description>Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-[phone] (CVSS score: 9.2) - An authentication bypass via host header injection vulnera</description>
-    </item>
-    <item>
-      <title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
-      <link>https://cveradar-ah3.pages.dev/item/microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-wi.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-wi.html</guid>
-      <pubDate>Thu, 24 Dec 2026 06:32:03 GMT</pubDate>
-      <description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-two-quantum-catdv-zero-days-to-create-admin-acco.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-two-quantum-catdv-zero-days-to-create-admin-acco.html</guid>
-      <pubDate>Thu, 24 Dec 2026 05:48:28 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-</description>
-    </item>
-    <item>
-      <title>CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-55560-wsgidav-intermediate-symlink-escape-bypasses-file.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-55560-wsgidav-intermediate-symlink-escape-bypasses-file.html</guid>
-      <pubDate>Wed, 23 Dec 2026 22:00:01 GMT</pubDate>
-      <description>Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbol</description>
-    </item>
-    <item>
-      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-      <link>https://cveradar-ah3.pages.dev/item/anthropic-says-open-source-maintainers-patched-21-337-flaws-foun.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/anthropic-says-open-source-maintainers-patched-21-337-flaws-foun.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:36:16 GMT</pubDate>
-      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a</description>
-    </item>
-    <item>
-      <title>GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows</title>
-      <link>https://cveradar-ah3.pages.dev/item/ghsa-f37j-mqhm-fvh9-novu-environment-scoped-api-keys-can-read-si.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ghsa-f37j-mqhm-fvh9-novu-environment-scoped-api-keys-can-read-si.html</guid>
-      <pubDate>Wed, 23 Dec 2026 19:16:05 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and do</description>
-    </item>
-    <item>
-      <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
-      <link>https://cveradar-ah3.pages.dev/item/new-wa-sync-malware-steals-whatsapp-web-sessions-browser-cookies.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-wa-sync-malware-steals-whatsapp-web-sessions-browser-cookies.html</guid>
-      <pubDate>Wed, 23 Dec 2026 16:50:51 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. "Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac</description>
-    </item>
-    <item>
-      <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
-      <link>https://cveradar-ah3.pages.dev/item/critical-mongodb-ops-manager-flaw-lets-unauthenticated-attackers.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/critical-mongodb-ops-manager-flaw-lets-unauthenticated-attackers.html</guid>
-      <pubDate>Wed, 23 Dec 2026 16:09:00 GMT</pubDate>
-      <description>A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-[phone], yesterday and says it affects installations that l</description>
-    </item>
-    <item>
-      <title>CVE-2026-112148: line/liff: DOM-based cross-site scripting</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-112148-line-liff-dom-based-cross-site-scripting.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-112148-line-liff-dom-based-cross-site-scripting.html</guid>
-      <pubDate>Wed, 23 Dec 2026 16:07:59 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-LIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may execute in the origin of the affected LIFF application's endpoint.
-
-### Impact</description>
-    </item>
-    <item>
-      <title>Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</title>
-      <link>https://cveradar-ah3.pages.dev/item/grafana-patches-critical-sql-expressions-flaw-that-could-let-vie.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/grafana-patches-critical-sql-expressions-flaw-that-could-let-vie.html</guid>
-      <pubDate>Wed, 23 Dec 2026 15:43:25 GMT</pubDate>
-      <description>Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, whic</description>
     </item>
   </channel>
 </rss>
