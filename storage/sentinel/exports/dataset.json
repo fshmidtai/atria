@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:40:12+00:00",
+  "generated_at": "2026-12-29T22:15:46+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -27,11 +27,11 @@
     },
     "by_topic": {
       "security": 122,
-      "ai": 78,
-      "dev": 72,
-      "hardware": 18,
-      "science": 14,
-      "crypto": 10,
+      "ai": 76,
+      "dev": 69,
+      "hardware": 19,
+      "crypto": 11,
+      "science": 10,
       "biz": 6
     },
     "top_domains": [
@@ -184,7 +184,7 @@
       "author": "nu.validator:validator",
       "summary": "Severity: critical. ### Impact\n\nWhen the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.\n\nThe service’s `schema` and `preset`",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "ai",
         "dev",
@@ -303,70 +303,87 @@
       "date": "2021-01-11"
     },
     {
-      "uid": "cve:GHSA-9qhm-wq3j-j774",
+      "uid": "cve:GHSA-6946-mq52-g438",
       "source": "cve",
-      "title": "CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName",
-      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
-      "ts": 1798494506.0,
+      "title": "CVE-2026-9147: Uproot: Code Injection via TStreamerInfo Metadata",
+      "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
+      "ts": 1798577983.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "uproot",
+      "summary": "Severity: high. Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as `repr()` / `!r`.\n\nAn attacker who can provide a crafted ROOT file can",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-qxp6-2fh7-hvwj",
+      "source": "cve",
+      "title": "CVE-2026-162048: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
+      "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj",
+      "ts": 1798575288.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ### Summary\n\nIn `codecStream`, the zlib `'data'` handler pushes into the output `ReadableStream` controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the error path closes th",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-q6pp-gp3x-fc7h",
+      "source": "cve",
+      "title": "CVE-2026-162092: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
+      "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h",
+      "ts": 1798574607.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: high. ## Summary\n\nIn tar 8.x, `ReadEntry.arrayBuffer()` (and `bytes()`) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small `Buffer` input it's Node's shared Buffer pool. A 3-byte e",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-3749-gxg9-4qm7",
+      "source": "cve",
+      "title": "CVE-2026-161318: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
+      "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7",
+      "ts": 1798569188.0,
       "points": 3500,
       "comments": 0,
       "author": "node-forge",
-      "summary": "Severity: high. ### Summary\nThe default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.\n\n### Det",
+      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` checks only the names in subjectAltName extensions with the OID `2.5.29.17` against name constraints, but node-forge also parses the deprecated OID `2.5.29.7` as `subjectAltName`, and `cert.getExtension('subjectAltName')` can return it. A name-constrained C",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
-        "dev",
         "security"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
-      "uid": "cve:GHSA-q5xr-2c22-5qfr",
+      "uid": "cve:GHSA-m29p-c7xq-xwj3",
       "source": "cve",
-      "title": "CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
-      "ts": 1798493377.0,
+      "title": "CVE-2026-161319: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
+      "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3",
+      "ts": 1798567594.0,
       "points": 3500,
       "comments": 0,
       "author": "node-forge",
-      "summary": "Severity: high. ### Summary\n`util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.\n\n### Details\n`util.decode64()`, which is",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-9q7f-p82q-6r7x",
-      "source": "cve",
-      "title": "CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload",
-      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
-      "ts": 1798484973.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@tapflowio/relay",
-      "summary": "Severity: high. ### Summary\nA client that can reach the relay port can stop the relay process without signing in, ending every session on it.\n\n### Impact\nUpload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the parser destroy th",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-x376-cmxx-85c7",
-      "source": "cve",
-      "title": "CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
-      "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
-      "ts": 1798484833.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "python-arango-async",
-      "summary": "Severity: high. ### Vendor advisory\n\n**Fixed in python-arango-async 1.2.4.**\n\nAffected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).\n\n### Details\n\n`StandardCollection._build_filter_conditions` in `arangoasync",
+      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without the anchor's cons",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
@@ -374,43 +391,120 @@
         "dev",
         "security"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
-      "uid": "cve:GHSA-jpf2-wjmq-x6cf",
+      "uid": "cve:GHSA-4f2g-8g52-xpr2",
       "source": "cve",
-      "title": "CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
-      "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
-      "ts": 1798484710.0,
+      "title": "CVE-2026-161320: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
+      "url": "https://github.com/advisories/GHSA-4f2g-8g52-xpr2",
+      "ts": 1798567497.0,
       "points": 3500,
       "comments": 0,
-      "author": "mantisbt/mantisbt",
-      "summary": "Severity: high. ### Summary\n\nA low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.\n\nHidden parent notes are also copied into the child i",
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first `basicConstraints` and `keyUsage` extensions allow it to act as a CA is accepted as one, even if later copies added by the issuing CA",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
+        "ai",
         "security"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
-      "uid": "cve:GHSA-3rhv-q43w-vpjg",
+      "uid": "cve:GHSA-r7jh-phfh-fm3q",
       "source": "cve",
-      "title": "CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit",
-      "url": "https://github.com/advisories/GHSA-3rhv-q43w-vpjg",
-      "ts": 1798483436.0,
+      "title": "CVE-2026-161188: Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
+      "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q",
+      "ts": 1798567342.0,
       "points": 3500,
       "comments": 0,
-      "author": "tapflow",
-      "summary": "Severity: high. ### Summary\n\nPOST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.\n\n### Details\n\n`Re",
+      "author": "github.com/0xJacky/Nginx-UI",
+      "summary": "Severity: high. ### Summary\nNginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-factor bodies. C",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
         "ai",
         "dev",
+        "crypto",
         "security"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-q7pr-3hx6-cgc4",
+      "source": "cve",
+      "title": "CVE-2026-161201: SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+      "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4",
+      "ts": 1798567019.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "smallvec",
+      "summary": "Severity: high. ## Details\n\n`From<Cow<'_, [Item]>> for SmallVec<Item, INLINE, Global>` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be used or dropped",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-g8j9-wcpg-fwqf",
+      "source": "cve",
+      "title": "CVE-2026-161965: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+      "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf",
+      "ts": 1798566480.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "rnrun",
+      "summary": "Severity: high. ### Impact\nreactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on `0.0.0.0:5200`, making it reachable directly from the",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-hfjj-rfm5-6x53",
+      "source": "cve",
+      "title": "CVE-2026-161194: Cube: SQL Injection in database drivers via a specially crafted request",
+      "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53",
+      "ts": 1798565967.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@cubejs-backend/prestodb-driver",
+      "summary": "Severity: high. ### Impact\n\nA specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to access, including",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-m65f-q5gj-hg46",
+      "source": "cve",
+      "title": "CVE-2026-73246: Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+      "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46",
+      "ts": 1798565624.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "io.kestra:kestra",
+      "summary": "Severity: high. ## Summary\n\nKestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`.\n\nThis remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-auth`) is enabled and correctly protects the main API on port",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-29"
     },
     {
       "uid": "hn:50172041",
@@ -430,156 +524,78 @@
       "date": "2026-10-20"
     },
     {
-      "uid": "cve:GHSA-wm65-64rq-rh8r",
+      "uid": "cve:GHSA-9qhm-wq3j-j774",
       "source": "cve",
-      "title": "CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
-      "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
-      "ts": 1798063201.0,
+      "title": "CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+      "ts": 1798494506.0,
       "points": 3500,
       "comments": 0,
-      "author": "wsgidav",
-      "summary": "Severity: high. WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks only whether the leaf path component is a symbolic link. If the",
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\nThe default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.\n\n### Det",
       "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "uid": "cve:GHSA-4pqj-3c56-5fqq",
-      "source": "cve",
-      "title": "CVE-2026-59261: OpenClaw : Workspace dotenv files could override provider credentials",
-      "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
-      "ts": 1797979614.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: high. ### Summary\n\nWorkspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary.\n\nThis advisory is scoped to the named feature and configuration. It doe",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-crg9-c62w-j2p5",
-      "source": "cve",
-      "title": "CVE-2026-100597: OpenClaw : OpenShell filesystem mutations could race path validation",
-      "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
-      "ts": 1797979583.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: high. ### Summary\n\nOpenShell filesystem mutations could race path validation. In affected versions, `remove`, `mkdir`, or `rename` could act on a different filesystem target after OpenClaw completed its sandbox path-safety check.\n\nThis advisory is scoped to OpenShell local mirror mutations during a concur",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-8xxh-v4vc-qvm4",
-      "source": "cve",
-      "title": "CVE-2026-100580: OpenClaw : Cron tool could accept mixed-case command payloads",
-      "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
-      "ts": 1797979516.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: high. ### Summary\n\nCron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job.\n\nThis advisory is scoped to cron jobs created or edited through the model-facing `cron` tool. Dir",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-4wvr-f35r-f8w4",
-      "source": "cve",
-      "title": "CVE-2026-100579: OpenClaw : message.action could trust spoofed requester provenance",
-      "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
-      "ts": 1797979484.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: high. ### Summary\n\n`message.action` could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks.\n\nThis advisory is scoped to Gateway authentication modes that honor",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-5mrc-77hj-xjxv",
-      "source": "cve",
-      "title": "CVE-2026-100570: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-      "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
-      "ts": 1797979427.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: high. ### Summary\n\nWorkspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher passed it as arguments to Python.\n\nThis advisory is scoped t",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-26xg-pprf-xrpv",
-      "source": "cve",
-      "title": "CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification",
-      "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
-      "ts": 1797968935.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "zeep",
-      "summary": "Severity: high. ### Summary\n\nzeep's WS-Security signature verification (`zeep.wsse.signature.Signature`,\n`MemorySignature`, `BinarySignature` and `verify_envelope()`) is vulnerable to\nXML Signature Wrapping (XSW). Verification checked that the signature was\ncryptographically valid for the elements it referenced, bu",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "ai",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-67qx-9g9r-35qr",
-      "source": "cve",
-      "title": "CVE-2026-145164: domutils: Nested feed items multiply media objects in getFeed()",
-      "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
-      "ts": 1797968932.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "domutils",
-      "summary": "Severity: high. ### Impact\n\nApplications that read RSS or Atom feeds from untrusted input with domutils' `getFeed()`, including through htmlparser2's `parseFeed()`, are affected. `getFeed()` collected `item` and `entry` elements at any depth, and the media elements at any depth below each of them. An item nested in",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-q5xr-2c22-5qfr",
+      "source": "cve",
+      "title": "CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+      "ts": 1798493377.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\n`util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.\n\n### Details\n`util.decode64()`, which is",
+      "recipe": "gh_advisories",
+      "buzz": 3530,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-9q7f-p82q-6r7x",
+      "source": "cve",
+      "title": "CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "ts": 1798484973.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@tapflowio/relay",
+      "summary": "Severity: high. ### Summary\nA client that can reach the relay port can stop the relay process without signing in, ending every session on it.\n\n### Impact\nUpload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the parser destroy th",
+      "recipe": "gh_advisories",
+      "buzz": 3530,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-x376-cmxx-85c7",
+      "source": "cve",
+      "title": "CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+      "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+      "ts": 1798484833.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "python-arango-async",
+      "summary": "Severity: high. ### Vendor advisory\n\n**Fixed in python-arango-async 1.2.4.**\n\nAffected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).\n\n### Details\n\n`StandardCollection._build_filter_conditions` in `arangoasync",
+      "recipe": "gh_advisories",
+      "buzz": 3530,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "hn:32148218",
@@ -875,113 +891,131 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-j9p8-jr9h-jf4f",
+      "uid": "cve:GHSA-c6fm-453r-fqww",
       "source": "cve",
-      "title": "CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
-      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
-      "ts": 1798494562.0,
+      "title": "CVE-2026-161964: LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
+      "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww",
+      "ts": 1798576207.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "librenms/librenms",
+      "summary": "Severity: medium. ### Summary\n\nThe device SLAs list view (includes/html/pages/device/slas.inc.php) renders the SNMP-sourced IP SLA `tag` and `owner` values without HTML escaping. Anyone who can set an IP SLA tag/owner on a monitored device can inject HTML/JavaScript that runs in the browser of any LibreNMS user (incl",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-5vw7-xqq4-x9hg",
+      "source": "cve",
+      "title": "CVE-2026-162093: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
+      "url": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg",
+      "ts": 1798574631.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: medium. ## Summary\n`node-tar` re-encodes tar entry headers without any bound on path length or depth. `Header.encode()` unconditionally calls `splitPrefix()`, whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length. A crafted",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-c2f4-jhh5-6jxf",
+      "source": "cve",
+      "title": "CVE-2026-161312: Forge: Prototype pollution in forge.form.serialize() via form field names",
+      "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf",
+      "ts": 1798570086.0,
       "points": 1800,
       "comments": 0,
       "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint",
+      "summary": "Severity: medium. ### Summary\n`forge.form.serialize()` built its result object from form field names without own-property checks, so a field named `__proto__[x]` or `constructor[prototype][x]` set `x` on `Object.prototype`. Someone who can add a named input to a form that a page serializes with `forge.form` can chang",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
-        "ai",
         "security"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
-      "uid": "cve:GHSA-98gj-8653-gqjx",
+      "uid": "cve:GHSA-7748-3pxh-4r6r",
       "source": "cve",
-      "title": "CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework",
-      "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
-      "ts": 1798493279.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "typo3/cms-form",
-      "summary": "Severity: medium. ### Problem\nFiles uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was s",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-v27q-xm59-5w47",
-      "source": "cve",
-      "title": "CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
-      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
-      "ts": 1798488490.0,
+      "title": "CVE-2026-161314: Forge: TLS crash on resuming a session whose handshake did not complete",
+      "url": "https://github.com/advisories/GHSA-7748-3pxh-4r6r",
+      "ts": 1798570035.0,
       "points": 1800,
       "comments": 0,
       "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\nIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.\n\n### Details\n`cert.setSubject()` and `cert.setIssuer(",
+      "summary": "Severity: medium. ### Summary\nA `forge.tls` connection with a `sessionCache` saves its session to the cache when it is closed, even if the handshake did not complete. Resuming such a session makes `connection.process()` throw an uncaught `TypeError`. A TLS client can use this to terminate a Node.js process that runs",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-mvv2-m5qf-cfcc",
+      "source": "cve",
+      "title": "CVE-2026-161315: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
+      "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc",
+      "ts": 1798569815.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nA `forge.tls` client on a TLS 1.1 connection throws an uncaught `Error` from `connection.process()` when it receives an encrypted record shorter than 16 bytes, before the record's MAC is checked. A malicious server or an on-path attacker can use this to terminate a Node.js process. Fixed",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-x728-49rf-gm68",
+      "source": "cve",
+      "title": "CVE-2026-161316: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
+      "url": "https://github.com/advisories/GHSA-x728-49rf-gm68",
+      "ts": 1798569644.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nThe AES-GCM mode of `forge.cipher` accepted an empty IV, and read IVs of unsupported types (such as arrays of bytes, numbers or `undefined`) as an empty IV. With an empty IV, the tag of an empty message is the GHASH key, which allows tags to be forged under that key, and all such message",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "crypto",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-fx9c-v7fv-x2gr",
+      "source": "cve",
+      "title": "CVE-2026-161317: Forge: X.509 name constraints bypass via directoryName string types",
+      "url": "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr",
+      "ts": 1798569497.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` compared directoryName attribute values without decoding them by their ASN.1 string type, so a name in a UniversalString, or a non-ASCII name in a BMPString or TeletexString, never matched a name constraint for the same name in a UTF8String, and was not exc",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
         "ai",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-6x7h-hm8p-xch9",
-      "source": "cve",
-      "title": "CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
-      "url": "https://github.com/advisories/GHSA-6x7h-hm8p-xch9",
-      "ts": 1798484768.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "mantisbt/mantisbt",
-      "summary": "Severity: medium. The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with `!$t_user_can_update_own_bugnote`, which always evaluates to false so the access denial cond",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-5xh9-366r-7965",
-      "source": "cve",
-      "title": "CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions",
-      "url": "https://github.com/advisories/GHSA-5xh9-366r-7965",
-      "ts": 1798483584.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "mantisbt/mantisbt",
-      "summary": "Severity: medium. The bulk group-action handler *bug_actiongroup.php* processes custom field update action (`CUSTOM`) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read access to, including t",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-jj96-5xwq-j8mx",
-      "source": "cve",
-      "title": "CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads",
-      "url": "https://github.com/advisories/GHSA-jj96-5xwq-j8mx",
-      "ts": 1798483391.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@tapflowio/relay",
-      "summary": "Severity: medium. ### Summary\n\nAny signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creating an app or upload",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "dev",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
       "uid": "hn:48166459",
@@ -1052,93 +1086,59 @@
       "date": "2016-12-15"
     },
     {
-      "uid": "cve:GHSA-f37j-mqhm-fvh9",
+      "uid": "cve:GHSA-j9p8-jr9h-jf4f",
       "source": "cve",
-      "title": "GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows",
-      "url": "https://github.com/advisories/GHSA-f37j-mqhm-fvh9",
-      "ts": 1798053365.0,
+      "title": "CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+      "ts": 1798494562.0,
       "points": 1800,
       "comments": 0,
-      "author": "@novu/application-generic",
-      "summary": "Severity: medium. ### Summary\nAn environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the e",
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 1830,
       "topics": [
-        "dev"
+        "ai",
+        "security"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-28"
     },
     {
-      "uid": "cve:GHSA-wppr-qmp4-w627",
+      "uid": "cve:GHSA-98gj-8653-gqjx",
       "source": "cve",
-      "title": "CVE-2026-112148: line/liff: DOM-based cross-site scripting",
-      "url": "https://github.com/advisories/GHSA-wppr-qmp4-w627",
-      "ts": 1798042079.0,
+      "title": "CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework",
+      "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+      "ts": 1798493279.0,
       "points": 1800,
       "comments": 0,
-      "author": "@line/liff",
-      "summary": "Severity: medium. ### Summary\n\nLIFF SDK versions 2.20.0 through 2.31.0 contain a DOM-based cross-site scripting (XSS) vulnerability. If a user opens a specially crafted URL in an external browser, arbitrary JavaScript may execute in the origin of the affected LIFF application's endpoint.\n\n### Impact\n\nDepending on the",
+      "author": "typo3/cms-form",
+      "summary": "Severity: medium. ### Problem\nFiles uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was s",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 1830,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-28"
     },
     {
-      "uid": "cve:GHSA-q9j5-4xr6-xqqw",
+      "uid": "cve:GHSA-v27q-xm59-5w47",
       "source": "cve",
-      "title": "CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization",
-      "url": "https://github.com/advisories/GHSA-q9j5-4xr6-xqqw",
-      "ts": 1797979548.0,
+      "title": "CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+      "ts": 1798488490.0,
       "points": 1800,
       "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: medium. ### Summary\n\nGroup activation changes could omit owner authorization. In affected versions, an authorized non-owner channel sender could change whether a group required mention-based activation.\n\nThis advisory is scoped to persistent `/activation` policy changes. It does not make session presence or",
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.\n\n### Details\n`cert.setSubject()` and `cert.setIssuer(",
       "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 1830,
       "topics": [
+        "ai",
         "security"
       ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-72p2-79fg-pvph",
-      "source": "cve",
-      "title": "CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses",
-      "url": "https://github.com/advisories/GHSA-72p2-79fg-pvph",
-      "ts": 1797979456.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "openclaw",
-      "summary": "Severity: medium. ### Summary\n\nTrusted-host DNS checks could admit unspecified addresses. In affected versions, a trusted hostname that resolved to `0.0.0.0` or `::` could connect to a loopback service despite OpenClaw's SSRF destination checks.\n\nThis advisory is scoped to fetches that use the trusted-host DNS rechec",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-5hp9-7522-fv96",
-      "source": "cve",
-      "title": "CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed",
-      "url": "https://github.com/advisories/GHSA-5hp9-7522-fv96",
-      "ts": 1797968925.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "@enclave-vm/core",
-      "summary": "Severity: medium. ### Summary\n\nWith the reference sidecar enabled and `allowComposites: false` (the default at `STRICT` and `SECURE`), a script could still make the host resolve a composite of stored references. The policy was applied where a composite is built by the `+` operator, not where it is resolved.\n\n### Deta",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
     },
     {
       "uid": "hn:25843874",
@@ -1313,6 +1313,61 @@
       "date": "2016-07-21"
     },
     {
+      "uid": "cve:GHSA-2h56-6pjq-xv8m",
+      "source": "cve",
+      "title": "CVE-2026-162021: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
+      "url": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m",
+      "ts": 1798575089.0,
+      "points": 700,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: low. ### Summary\n\nThe parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python `tarfile`. This package reads the digits and then the type byte after the field. If the type is a digit, such as `0` for a file,",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-hjrx-998g-jwmr",
+      "source": "cve",
+      "title": "CVE-2026-162095: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
+      "url": "https://github.com/advisories/GHSA-hjrx-998g-jwmr",
+      "ts": 1798573474.0,
+      "points": 700,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: low. ### Summary\n\nAffected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d[phone]ecaed7a2d014465a919a16898beb627). When an old-GNU sparse header (typeflag 'S') has isextended = 1 (offset 482), GNU tar places one or more 512-byte sparse-map continuation blocks between t",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-9pfw-68pj-348w",
+      "source": "cve",
+      "title": "CVE-2026-162094: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
+      "url": "https://github.com/advisories/GHSA-9pfw-68pj-348w",
+      "ts": 1798570131.0,
+      "points": 700,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: low. ## Summary\nnode-tar matches PAX record keys with an exact `switch(k)` after stripping only a `SCHILY.(dev|ino|nlink)` prefix; it never trims surrounding whitespace. A record `19  path=LEADSPACE\\n` (key = `\" path\"`, leading space) matches no `case` and is ignored, so node-tar (and Python `tarfile`) f",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "dev",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
       "uid": "cve:GHSA-cr65-7wx4-q5vw",
       "source": "cve",
       "title": "CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
@@ -1323,84 +1378,13 @@
       "author": "node-forge",
       "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6.\n\n### De",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
       "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-9p8q-vwgp-hx32",
-      "source": "cve",
-      "title": "CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
-      "url": "https://github.com/advisories/GHSA-9p8q-vwgp-hx32",
-      "ts": 1798484639.0,
-      "points": 700,
-      "comments": 0,
-      "author": "mantisbt/mantisbt",
-      "summary": "Severity: low. Because of incorrect access checks, when *$g_allow_delete_own_attachments* configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another project). \n\nThe",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-8vcw-c7rf-mfwq",
-      "source": "cve",
-      "title": "CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names",
-      "url": "https://github.com/advisories/GHSA-8vcw-c7rf-mfwq",
-      "ts": 1798481814.0,
-      "points": 700,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.\n\n### Details\nSmtpUTF8Mailbox (R",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-4f24-j528-49r3",
-      "source": "cve",
-      "title": "CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding",
-      "url": "https://github.com/advisories/GHSA-4f24-j528-49r3",
-      "ts": 1798477210.0,
-      "points": 700,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: low. ### Summary\nnode-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fixed in node-for",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "gh:Forgta/guidance-ai",
-      "source": "github",
-      "title": "Forgta/guidance-ai",
-      "url": "https://github.com/Forgta/guidance-ai",
-      "ts": 1797980313.0,
-      "points": 501,
-      "comments": 0,
-      "author": "Forgta",
-      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
-      "recipe": "github_sec",
-      "buzz": 511,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-22"
     },
     {
       "uid": "gh:Moreiramarilyn/cursor-rules",
@@ -1408,12 +1392,30 @@
       "title": "Moreiramarilyn/cursor-rules",
       "url": "https://github.com/Moreiramarilyn/cursor-rules",
       "ts": 1797979955.0,
-      "points": 495,
+      "points": 503,
       "comments": 0,
       "author": "Moreiramarilyn",
       "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
       "recipe": "github_sec",
-      "buzz": 505,
+      "buzz": 513,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "uid": "gh:Forgta/guidance-ai",
+      "source": "github",
+      "title": "Forgta/guidance-ai",
+      "url": "https://github.com/Forgta/guidance-ai",
+      "ts": 1797980313.0,
+      "points": 502,
+      "comments": 0,
+      "author": "Forgta",
+      "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
+      "recipe": "github_sec",
+      "buzz": 512,
       "topics": [
         "ai",
         "dev"
@@ -1426,12 +1428,12 @@
       "title": "manifold-security/chicane",
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
-      "points": 280,
+      "points": 282,
       "comments": 26,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 358,
+      "buzz": 360,
       "topics": [
         "ai",
         "dev",
@@ -1445,12 +1447,12 @@
       "title": "EynaExp/reva",
       "url": "https://github.com/EynaExp/reva",
       "ts": 1798150515.0,
-      "points": 233,
-      "comments": 37,
+      "points": 234,
+      "comments": 38,
       "author": "EynaExp",
       "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
       "recipe": "github_sec",
-      "buzz": 354,
+      "buzz": 358,
       "topics": [
         "ai"
       ],
@@ -1462,12 +1464,12 @@
       "title": "abdelrahmanwesamgad/agentaudit",
       "url": "https://github.com/abdelrahmanwesamgad/agentaudit",
       "ts": 1797877836.0,
-      "points": 265,
+      "points": 264,
       "comments": 23,
       "author": "abdelrahmanwesamgad",
       "summary": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
       "recipe": "github_sec",
-      "buzz": 334,
+      "buzz": 333,
       "topics": [
         "ai",
         "dev",
@@ -1505,7 +1507,7 @@
       "author": "bharinosha",
       "summary": "What is security-audit-skill?",
       "recipe": "github_sec",
-      "buzz": 268,
+      "buzz": 248,
       "topics": [
         "security"
       ],
@@ -1522,7 +1524,7 @@
       "author": "yyexee",
       "summary": "What is PyRIT?",
       "recipe": "github_sec",
-      "buzz": 267,
+      "buzz": 247,
       "topics": [],
       "date": "2026-12-26"
     },
@@ -1550,12 +1552,12 @@
       "title": "vzdr/cantic-maze",
       "url": "https://github.com/vzdr/cantic-maze",
       "ts": 1798145752.0,
-      "points": 113,
+      "points": 115,
       "comments": 16,
       "author": "vzdr",
       "summary": "Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.",
       "recipe": "github_sec",
-      "buzz": 171,
+      "buzz": 173,
       "topics": [
         "ai",
         "dev"
@@ -1568,12 +1570,12 @@
       "title": "gouzikit/claude-defender",
       "url": "https://github.com/gouzikit/claude-defender",
       "ts": 1797748793.0,
-      "points": 107,
+      "points": 110,
       "comments": 13,
       "author": "gouzikit",
       "summary": "Claude / Claude Code multi-account anti-ban & isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers & HTML audit dashboard). Claude多账号防封隔离工具",
       "recipe": "github_sec",
-      "buzz": 146,
+      "buzz": 149,
       "topics": [
         "ai",
         "dev"
@@ -1596,17 +1598,35 @@
       "date": "2026-12-25"
     },
     {
+      "uid": "gh:hemantpowell66/1password-individual-8",
+      "source": "github",
+      "title": "hemantpowell66/1password-individual-8",
+      "url": "https://github.com/hemantpowell66/1password-individual-8",
+      "ts": 1798331842.0,
+      "points": 85,
+      "comments": 0,
+      "author": "hemantpowell66",
+      "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
+      "recipe": "github_sec",
+      "buzz": 115,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
       "uid": "gh:olgatang/mcafee-plus-advanced",
       "source": "github",
       "title": "olgatang/mcafee-plus-advanced",
       "url": "https://github.com/olgatang/mcafee-plus-advanced",
       "ts": 1798332438.0,
-      "points": 73,
+      "points": 82,
       "comments": 0,
       "author": "olgatang",
       "summary": "For home users protecting their PCs, McAfee Plus Advanced is the Windows security suite that blocks malware, guards browsing, and covers devices with one subscription.",
       "recipe": "github_sec",
-      "buzz": 103,
+      "buzz": 112,
       "topics": [
         "dev",
         "security"
@@ -1614,102 +1634,20 @@
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:hemantpowell66/1password-individual-8",
+      "uid": "gh:loudfreebest2006/avast-secureline-vpn",
       "source": "github",
-      "title": "hemantpowell66/1password-individual-8",
-      "url": "https://github.com/hemantpowell66/1password-individual-8",
-      "ts": 1798331842.0,
-      "points": 71,
+      "title": "loudfreebest2006/avast-secureline-vpn",
+      "url": "https://github.com/loudfreebest2006/avast-secureline-vpn",
+      "ts": 1798332185.0,
+      "points": 74,
       "comments": 0,
-      "author": "hemantpowell66",
-      "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
+      "author": "loudfreebest2006",
+      "summary": "For remote workers and travelers, Avast Secureline VPN is the Windows app that encrypts internet traffic and masks your IP address through worldwide relay servers.",
       "recipe": "github_sec",
-      "buzz": 101,
+      "buzz": 104,
       "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:putraxu/comodo-antivirus-free",
-      "source": "github",
-      "title": "putraxu/comodo-antivirus-free",
-      "url": "https://github.com/putraxu/comodo-antivirus-free",
-      "ts": 1798332581.0,
-      "points": 66,
-      "comments": 0,
-      "author": "putraxu",
-      "summary": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
-      "recipe": "github_sec",
-      "buzz": 96,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:studio-deep/bitwarden-portable-desktop",
-      "source": "github",
-      "title": "studio-deep/bitwarden-portable-desktop",
-      "url": "https://github.com/studio-deep/bitwarden-portable-desktop",
-      "ts": 1798332930.0,
-      "points": 65,
-      "comments": 0,
-      "author": "studio-deep",
-      "summary": "Bitwarden Portable Desktop is a self-contained password manager that stores and syncs your vault from a USB drive without installing on Windows.",
-      "recipe": "github_sec",
-      "buzz": 95,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:simsekemeka/kaspersky-standard",
-      "source": "github",
-      "title": "simsekemeka/kaspersky-standard",
-      "url": "https://github.com/simsekemeka/kaspersky-standard",
-      "ts": 1798332847.0,
-      "points": 64,
-      "comments": 0,
-      "author": "simsekemeka",
-      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
-      "recipe": "github_sec",
-      "buzz": 94,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
-      "source": "github",
-      "title": "bongani-wibowo/norton-password-manager-standalone",
-      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
-      "ts": 1798331298.0,
-      "points": 64,
-      "comments": 0,
-      "author": "bongani-wibowo",
-      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
-      "recipe": "github_sec",
-      "buzz": 94,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:ikennaj0shi/kaspersky-antivirus-free-cloud",
-      "source": "github",
-      "title": "ikennaj0shi/kaspersky-antivirus-free-cloud",
-      "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
-      "ts": 1798331903.0,
-      "points": 64,
-      "comments": 0,
-      "author": "ikennaj0shi",
-      "summary": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
-      "recipe": "github_sec",
-      "buzz": 94,
-      "topics": [
-        "security"
+        "dev",
+        "hardware"
       ],
       "date": "2026-12-27"
     },
@@ -1719,14 +1657,32 @@
       "title": "Dan1-brooks/kaspersky-internet-security-2026-full",
       "url": "https://github.com/Dan1-brooks/kaspersky-internet-security-2026-full",
       "ts": 1798331492.0,
-      "points": 64,
+      "points": 74,
       "comments": 0,
       "author": "Dan1-brooks",
       "summary": "Kaspersky Internet Security 2026 Full is a security suite that protects against malware and online threats. Includes real-time antivirus scanning, firewall protection, and a hardened browser for safe banking on Windows.",
       "recipe": "github_sec",
-      "buzz": 94,
+      "buzz": 104,
       "topics": [
         "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:moon-git-dev1996/avg-ultimate-full",
+      "source": "github",
+      "title": "moon-git-dev1996/avg-ultimate-full",
+      "url": "https://github.com/moon-git-dev1996/avg-ultimate-full",
+      "ts": 1798332311.0,
+      "points": 73,
+      "comments": 0,
+      "author": "moon-git-dev1996",
+      "summary": "Avg Ultimate Full is the complete edition of AVG's security suite for Windows users, bundling antivirus, firewall, and a password manager alongside real-time threat protection.",
+      "recipe": "github_sec",
+      "buzz": 103,
+      "topics": [
+        "dev",
         "security"
       ],
       "date": "2026-12-27"
@@ -1737,67 +1693,14 @@
       "title": "westshortloop/norton-mobile-security-premium",
       "url": "https://github.com/westshortloop/norton-mobile-security-premium",
       "ts": 1798333136.0,
-      "points": 63,
+      "points": 72,
       "comments": 0,
       "author": "westshortloop",
       "summary": "Norton Mobile Security Premium; mobile threat protection for Android and iOS; app privacy controls, Wi-Fi security scanning and device theft recovery. Consumers and small business users.",
       "recipe": "github_sec",
-      "buzz": 93,
+      "buzz": 102,
       "topics": [
         "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:vadim-ozcan/f-secure-id-protection-pro",
-      "source": "github",
-      "title": "vadim-ozcan/f-secure-id-protection-pro",
-      "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
-      "ts": 1798333070.0,
-      "points": 62,
-      "comments": 0,
-      "author": "vadim-ozcan",
-      "summary": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
-      "recipe": "github_sec",
-      "buzz": 92,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
-      "source": "github",
-      "title": "tatianat40/iobit-malware-fighter-pro-11",
-      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
-      "ts": 1798332985.0,
-      "points": 61,
-      "comments": 0,
-      "author": "tatianat40",
-      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
-      "recipe": "github_sec",
-      "buzz": 91,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:Snehafedorov/securitykiss-vpn",
-      "source": "github",
-      "title": "Snehafedorov/securitykiss-vpn",
-      "url": "https://github.com/Snehafedorov/securitykiss-vpn",
-      "ts": 1798332871.0,
-      "points": 60,
-      "comments": 0,
-      "author": "Snehafedorov",
-      "summary": "For remote workers on public networks, Securitykiss VPN is the Windows client that routes traffic through encrypted tunnels to shield sessions from snooping.",
-      "recipe": "github_sec",
-      "buzz": 90,
-      "topics": [
         "security"
       ],
       "date": "2026-12-27"
@@ -1808,32 +1711,14 @@
       "title": "redidedebug/keeper-security-family",
       "url": "https://github.com/redidedebug/keeper-security-family",
       "ts": 1798332652.0,
-      "points": 60,
+      "points": 72,
       "comments": 0,
       "author": "redidedebug",
       "summary": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage, secure file sharing and dark web monitoring.",
       "recipe": "github_sec",
-      "buzz": 90,
+      "buzz": 102,
       "topics": [
         "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:taruncoleman/bitdefender-premium-security-plus",
-      "source": "github",
-      "title": "taruncoleman/bitdefender-premium-security-plus",
-      "url": "https://github.com/taruncoleman/bitdefender-premium-security-plus",
-      "ts": 1798332983.0,
-      "points": 60,
-      "comments": 0,
-      "author": "taruncoleman",
-      "summary": "Bitdefender Premium Security Plus is Bitdefender's consumer protection suite for Windows users, bundling multi-device antivirus with a VPN and dedicated support.",
-      "recipe": "github_sec",
-      "buzz": 90,
-      "topics": [
         "dev",
         "security"
       ],
@@ -1845,12 +1730,132 @@
       "title": "austinvargas6917/norton-private-browser",
       "url": "https://github.com/austinvargas6917/norton-private-browser",
       "ts": 1798331218.0,
-      "points": 60,
+      "points": 72,
       "comments": 0,
       "author": "austinvargas6917",
       "summary": "Norton Private Browser is a privacy-focused web browser for Windows. Includes tracker blocking, an integrated VPN and a password manager.",
       "recipe": "github_sec",
-      "buzz": 90,
+      "buzz": 102,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
+      "source": "github",
+      "title": "tatianat40/iobit-malware-fighter-pro-11",
+      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
+      "ts": 1798332985.0,
+      "points": 71,
+      "comments": 0,
+      "author": "tatianat40",
+      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
+      "recipe": "github_sec",
+      "buzz": 101,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:studio-deep/bitwarden-portable-desktop",
+      "source": "github",
+      "title": "studio-deep/bitwarden-portable-desktop",
+      "url": "https://github.com/studio-deep/bitwarden-portable-desktop",
+      "ts": 1798332930.0,
+      "points": 70,
+      "comments": 0,
+      "author": "studio-deep",
+      "summary": "Bitwarden Portable Desktop is a self-contained password manager that stores and syncs your vault from a USB drive without installing on Windows.",
+      "recipe": "github_sec",
+      "buzz": 100,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:putraxu/comodo-antivirus-free",
+      "source": "github",
+      "title": "putraxu/comodo-antivirus-free",
+      "url": "https://github.com/putraxu/comodo-antivirus-free",
+      "ts": 1798332581.0,
+      "points": 70,
+      "comments": 0,
+      "author": "putraxu",
+      "summary": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
+      "recipe": "github_sec",
+      "buzz": 100,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:ikennaj0shi/kaspersky-antivirus-free-cloud",
+      "source": "github",
+      "title": "ikennaj0shi/kaspersky-antivirus-free-cloud",
+      "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
+      "ts": 1798331903.0,
+      "points": 70,
+      "comments": 0,
+      "author": "ikennaj0shi",
+      "summary": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
+      "recipe": "github_sec",
+      "buzz": 100,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:simsekemeka/kaspersky-standard",
+      "source": "github",
+      "title": "simsekemeka/kaspersky-standard",
+      "url": "https://github.com/simsekemeka/kaspersky-standard",
+      "ts": 1798332847.0,
+      "points": 69,
+      "comments": 0,
+      "author": "simsekemeka",
+      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
+      "recipe": "github_sec",
+      "buzz": 99,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:vadim-ozcan/f-secure-id-protection-pro",
+      "source": "github",
+      "title": "vadim-ozcan/f-secure-id-protection-pro",
+      "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
+      "ts": 1798333070.0,
+      "points": 68,
+      "comments": 0,
+      "author": "vadim-ozcan",
+      "summary": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
+      "recipe": "github_sec",
+      "buzz": 98,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:aaronerdogan7/trend-micro-internet-security-2026",
+      "source": "github",
+      "title": "aaronerdogan7/trend-micro-internet-security-2026",
+      "url": "https://github.com/aaronerdogan7/trend-micro-internet-security-2026",
+      "ts": 1798331143.0,
+      "points": 68,
+      "comments": 0,
+      "author": "aaronerdogan7",
+      "summary": "Trend Micro Internet Security 2026; endpoint threat protection for the Windows desktop; real-time malware blocking, ransomware defence and phishing filters. Home and small office users.",
+      "recipe": "github_sec",
+      "buzz": 98,
       "topics": [
         "security"
       ],
@@ -1862,50 +1867,48 @@
       "title": "NikitinGerald/devolutions-password-hub-business",
       "url": "https://github.com/NikitinGerald/devolutions-password-hub-business",
       "ts": 1798332387.0,
-      "points": 59,
+      "points": 68,
       "comments": 0,
       "author": "NikitinGerald",
       "summary": "Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a single encrypted vault.",
       "recipe": "github_sec",
-      "buzz": 89,
+      "buzz": 98,
       "topics": [
         "dev"
       ],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:loudfreebest2006/avast-secureline-vpn",
+      "uid": "gh:emilioa1990/webroot-wifi-security",
       "source": "github",
-      "title": "loudfreebest2006/avast-secureline-vpn",
-      "url": "https://github.com/loudfreebest2006/avast-secureline-vpn",
-      "ts": 1798332185.0,
-      "points": 59,
+      "title": "emilioa1990/webroot-wifi-security",
+      "url": "https://github.com/emilioa1990/webroot-wifi-security",
+      "ts": 1798331622.0,
+      "points": 67,
       "comments": 0,
-      "author": "loudfreebest2006",
-      "summary": "For remote workers and travelers, Avast Secureline VPN is the Windows app that encrypts internet traffic and masks your IP address through worldwide relay servers.",
+      "author": "emilioa1990",
+      "summary": "Webroot Wifi Security is a network protection tool for securing home Wi-Fi on Windows. Supports rogue access point detection, device scanning and router vulnerability alerts.",
       "recipe": "github_sec",
-      "buzz": 89,
+      "buzz": 97,
       "topics": [
         "dev",
-        "hardware"
+        "security"
       ],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:jiedev2005/sticky-password-teams",
+      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
       "source": "github",
-      "title": "jiedev2005/sticky-password-teams",
-      "url": "https://github.com/jiedev2005/sticky-password-teams",
-      "ts": 1798331972.0,
-      "points": 59,
+      "title": "bongani-wibowo/norton-password-manager-standalone",
+      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
+      "ts": 1798331298.0,
+      "points": 67,
       "comments": 0,
-      "author": "jiedev2005",
-      "summary": "Stores and syncs team-wide credentials with shared folders and policy controls in the Windows desktop app Sticky Password Teams.",
+      "author": "bongani-wibowo",
+      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
       "recipe": "github_sec",
-      "buzz": 89,
-      "topics": [
-        "dev"
-      ],
+      "buzz": 97,
+      "topics": [],
       "date": "2026-12-27"
     },
     {
@@ -1940,6 +1943,132 @@
       "recipe": "schneier",
       "buzz": 80,
       "topics": [
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:fa49db782798b5",
+      "source": "rss",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "ts": 1798560708.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:f9ec291b18ab87",
+      "source": "rss",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "ts": 1798560705.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:067cc4b0c85ca9",
+      "source": "rss",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "ts": 1798560473.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "hardware"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:2eff037582f2ec",
+      "source": "rss",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "ts": 1798548399.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-[phone], needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:3e6d05a2f50622",
+      "source": "rss",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "ts": 1798547475.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:0c5a0935d6fefd",
+      "source": "rss",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "ts": 1798546511.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:6115310d38dd0e",
+      "source": "rss",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "ts": 1798545785.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "biz",
         "security"
       ],
       "date": "2026-12-29"
@@ -2112,7 +2241,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -2131,7 +2260,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -2150,7 +2279,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -2169,7 +2298,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -2188,7 +2317,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -2435,142 +2564,6 @@
         "security"
       ],
       "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:bfae15680a52a0",
-      "source": "rss",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "ts": 1798214027.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:f327cc72103ce0",
-      "source": "rss",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "ts": 1798192861.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:9eabc044e1f297",
-      "source": "rss",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "ts": 1798190138.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:ac79277a2c63e2",
-      "source": "rss",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "ts": 1798181614.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-[phone], on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:25a1a6db7c409d",
-      "source": "rss",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "ts": 1798178978.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "biz"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:6a6dfd8fe971d0",
-      "source": "rss",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "ts": 1798177588.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:fee3f48e39a2ac",
-      "source": "rss",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "ts": 1798128150.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
-        "science",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-24"
     },
     {
       "uid": "rss:e7069175cd37c0",

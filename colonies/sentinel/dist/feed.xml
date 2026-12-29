@@ -5,7 +5,228 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:40:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:15:46 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-9147: Uproot: Code Injection via TStreamerInfo Metadata</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-9147-uproot-code-injection-via-tstreamerinfo-metadata.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-9147-uproot-code-injection-via-tstreamerinfo-metadata.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:59:43 GMT</pubDate>
+      <description>Severity: high. Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as `repr()` / `!r`.
+
+An attacker who can provide a craft</description>
+    </item>
+    <item>
+      <title>CVE-2026-161964: LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161964-librenms-stored-xss-in-device-slas-list-view-via.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161964-librenms-stored-xss-in-device-slas-list-view-via.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:30:07 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+The device SLAs list view (includes/html/pages/device/slas.inc.php) renders the SNMP-sourced IP SLA `tag` and `owner` values without HTML escaping. Anyone who can set an IP SLA tag/owner on a monitored device can inject HTML/JavaScript that runs in the browser of any L</description>
+    </item>
+    <item>
+      <title>CVE-2026-162048: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162048-node-tar-extract-from-a-gzip-stream-that-fails-p.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162048-node-tar-extract-from-a-gzip-stream-that-fails-p.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:14:48 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+In `codecStream`, the zlib `'data'` handler pushes into the output `ReadableStream` controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the erro</description>
+    </item>
+    <item>
+      <title>CVE-2026-162021: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162021-node-tar-a-header-with-a-checksum-of-8-digits-fa.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162021-node-tar-a-header-with-a-checksum-of-8-digits-fa.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:11:29 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+The parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python `tarfile`. This package reads the digits and then the type byte after the field. If the type is a digit, such as </description>
+    </item>
+    <item>
+      <title>CVE-2026-162093: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162093-node-tar-quadratic-splitprefix-on-header-re-enco.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162093-node-tar-quadratic-splitprefix-on-header-re-enco.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:03:51 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+`node-tar` re-encodes tar entry headers without any bound on path length or depth. `Header.encode()` unconditionally calls `splitPrefix()`, whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path </description>
+    </item>
+    <item>
+      <title>CVE-2026-162092: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162092-node-tar-readentry-arraybuffer-returns-the-whole.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162092-node-tar-readentry-arraybuffer-returns-the-whole.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:03:27 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+In tar 8.x, `ReadEntry.arrayBuffer()` (and `bytes()`) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small `Buffer` input it's Node's shared Buffer </description>
+    </item>
+    <item>
+      <title>CVE-2026-162095: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162095-node-tar-does-not-consume-gnu-oldgnu-sparse-type.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162095-node-tar-does-not-consume-gnu-oldgnu-sparse-type.html</guid>
+      <pubDate>Tue, 29 Dec 2026 19:44:34 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+Affected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d[phone]ecaed7a2d014465a919a16898beb627). When an old-GNU sparse header (typeflag 'S') has isextended = 1 (offset 482), GNU tar places one or more 512-byte sparse-map continuation bl</description>
+    </item>
+    <item>
+      <title>CVE-2026-162094: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162094-node-tar-pax-record-key-with-leading-whitespace-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162094-node-tar-pax-record-key-with-leading-whitespace-.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:48:51 GMT</pubDate>
+      <description>Severity: low. ## Summary
+node-tar matches PAX record keys with an exact `switch(k)` after stripping only a `SCHILY.(dev|ino|nlink)` prefix; it never trims surrounding whitespace. A record `19  path=LEADSPACE\n` (key = `" path"`, leading space) matches no `case` and is ignored, so node-tar (and Pyth</description>
+    </item>
+    <item>
+      <title>CVE-2026-161312: Forge: Prototype pollution in forge.form.serialize() via form field names</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161312-forge-prototype-pollution-in-forge-form-serializ.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161312-forge-prototype-pollution-in-forge-form-serializ.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:48:06 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+`forge.form.serialize()` built its result object from form field names without own-property checks, so a field named `__proto__[x]` or `constructor[prototype][x]` set `x` on `Object.prototype`. Someone who can add a named input to a form that a page serializes with `for</description>
+    </item>
+    <item>
+      <title>CVE-2026-161314: Forge: TLS crash on resuming a session whose handshake did not complete</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161314-forge-tls-crash-on-resuming-a-session-whose-hand.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161314-forge-tls-crash-on-resuming-a-session-whose-hand.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:47:15 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+A `forge.tls` connection with a `sessionCache` saves its session to the cache when it is closed, even if the handshake did not complete. Resuming such a session makes `connection.process()` throw an uncaught `TypeError`. A TLS client can use this to terminate a Node.js </description>
+    </item>
+    <item>
+      <title>CVE-2026-161315: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161315-forge-tls-client-crash-on-a-tls-1-1-record-short.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161315-forge-tls-client-crash-on-a-tls-1-1-record-short.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:43:35 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+A `forge.tls` client on a TLS 1.1 connection throws an uncaught `Error` from `connection.process()` when it receives an encrypted record shorter than 16 bytes, before the record's MAC is checked. A malicious server or an on-path attacker can use this to terminate a Node</description>
+    </item>
+    <item>
+      <title>CVE-2026-161316: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161316-forge-aes-gcm-accepts-an-empty-iv-and-reads-unsu.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161316-forge-aes-gcm-accepts-an-empty-iv-and-reads-unsu.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:44 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+The AES-GCM mode of `forge.cipher` accepted an empty IV, and read IVs of unsupported types (such as arrays of bytes, numbers or `undefined`) as an empty IV. With an empty IV, the tag of an empty message is the GHASH key, which allows tags to be forged under that key, an</description>
+    </item>
+    <item>
+      <title>CVE-2026-161317: Forge: X.509 name constraints bypass via directoryName string types</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161317-forge-x-509-name-constraints-bypass-via-director.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161317-forge-x-509-name-constraints-bypass-via-director.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:38:17 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+`pki.verifyCertificateChain()` compared directoryName attribute values without decoding them by their ASN.1 string type, so a name in a UniversalString, or a non-ASCII name in a BMPString or TeletexString, never matched a name constraint for the same name in a UTF8Strin</description>
+    </item>
+    <item>
+      <title>CVE-2026-161318: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161318-forge-x-509-name-constraints-bypass-via-the-depr.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161318-forge-x-509-name-constraints-bypass-via-the-depr.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:33:08 GMT</pubDate>
+      <description>Severity: high. ### Summary
+`pki.verifyCertificateChain()` checks only the names in subjectAltName extensions with the OID `2.5.29.17` against name constraints, but node-forge also parses the deprecated OID `2.5.29.7` as `subjectAltName`, and `cert.getExtension('subjectAltName')` can return it. A na</description>
+    </item>
+    <item>
+      <title>CVE-2026-161319: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161319-forge-x-509-name-constraints-of-a-trust-anchor-n.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161319-forge-x-509-name-constraints-of-a-trust-anchor-n.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:06:34 GMT</pubDate>
+      <description>Severity: high. ### Summary
+`pki.verifyCertificateChain()` applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without t</description>
+    </item>
+    <item>
+      <title>CVE-2026-161320: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161320-forge-basicconstraints-bypass-via-duplicate-exte.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161320-forge-basicconstraints-bypass-via-duplicate-exte.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:04:57 GMT</pubDate>
+      <description>Severity: high. ### Summary
+`pki.verifyCertificateChain()` accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first `basicConstraints` and `keyUsage` extensions allow it to act as a CA is accepted as one, even if later copies added b</description>
+    </item>
+    <item>
+      <title>CVE-2026-161188: Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161188-nginx-ui-debug-request-trace-endpoints-leak-plai.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161188-nginx-ui-debug-request-trace-endpoints-leak-plai.html</guid>
+      <pubDate>Tue, 29 Dec 2026 18:02:22 GMT</pubDate>
+      <description>Severity: high. ### Summary
+Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-</description>
+    </item>
+    <item>
+      <title>CVE-2026-161201: SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161201-smallvec-safe-cow-owned-conversion-leaves-smallv.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161201-smallvec-safe-cow-owned-conversion-leaves-smallv.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:56:59 GMT</pubDate>
+      <description>Severity: high. ## Details
+
+`From&lt;Cow&lt;'_, [Item]&gt;&gt; for SmallVec&lt;Item, INLINE, Global&gt;` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be</description>
+    </item>
+    <item>
+      <title>CVE-2026-161965: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161965-reactnative-run-untrusted-npm-lifecycle-scripts-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161965-reactnative-run-untrusted-npm-lifecycle-scripts-.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:48:00 GMT</pubDate>
+      <description>Severity: high. ### Impact
+reactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on `0.0.0.0:5200`, making it reachable di</description>
+    </item>
+    <item>
+      <title>CVE-2026-161194: Cube: SQL Injection in database drivers via a specially crafted request</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161194-cube-sql-injection-in-database-drivers-via-a-spe.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161194-cube-sql-injection-in-database-drivers-via-a-spe.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:39:27 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to a</description>
+    </item>
+    <item>
+      <title>CVE-2026-73246: Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-73246-kestra-unauthenticated-management-worker-endpoint.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-73246-kestra-unauthenticated-management-worker-endpoint.html</guid>
+      <pubDate>Tue, 29 Dec 2026 17:33:44 GMT</pubDate>
+      <description>Severity: high. ## Summary
+
+Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`.
+
+This remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-auth`) is enabled and correctly protects the </description>
+    </item>
+    <item>
+      <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
+      <link>https://sentinel-post.pages.dev/item/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christma.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christma.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:11:48 GMT</pubDate>
+      <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ</description>
+    </item>
+    <item>
+      <title>Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
+      <link>https://sentinel-post.pages.dev/item/anthropic-removes-hidden-claude-desktop-fingerprinting-module-di.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/anthropic-removes-hidden-claude-desktop-fingerprinting-module-di.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:11:45 GMT</pubDate>
+      <description>Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as</description>
+    </item>
+    <item>
+      <title>QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough</title>
+      <link>https://sentinel-post.pages.dev/item/qemu-vm-escape-flaw-forces-vps-power-cycles-as-hosting-provider-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/qemu-vm-escape-flaw-forces-vps-power-cycles-as-hosting-provider-.html</guid>
+      <pubDate>Tue, 29 Dec 2026 16:07:53 GMT</pubDate>
+      <description>Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host ma</description>
+    </item>
+    <item>
+      <title>New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</title>
+      <link>https://sentinel-post.pages.dev/item/new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-services.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-services.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:46:39 GMT</pubDate>
+      <description>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-[phone], needs its own fix, separate fro</description>
+    </item>
+    <item>
+      <title>Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</title>
+      <link>https://sentinel-post.pages.dev/item/laravel-livewire-patches-critical-flaw-that-could-let-unauthenti.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/laravel-livewire-patches-critical-flaw-that-could-let-unauthenti.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:31:15 GMT</pubDate>
+      <description>Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77</description>
+    </item>
+    <item>
+      <title>A Defensive Framework to Mitigate Agentic Attacks</title>
+      <link>https://sentinel-post.pages.dev/item/a-defensive-framework-to-mitigate-agentic-attacks.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/a-defensive-framework-to-mitigate-agentic-attacks.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:15:11 GMT</pubDate>
+      <description>The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job</description>
+    </item>
     <item>
       <title>On the AI Cryptography “Crisis”</title>
       <link>https://sentinel-post.pages.dev/item/on-the-ai-cryptography-crisis.html</link>
@@ -14,250 +235,18 @@
       <description>&lt;p&gt;I am not very worried about AIs &amp;#8220;breaking&amp;#8221; the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results&amp;#8230;but conventional software security is so much worse.&lt;/p&gt; &lt;p&gt;Peter Gutmann wrote a &lt;a href="http</description>
     </item>
     <item>
+      <title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
+      <link>https://sentinel-post.pages.dev/item/cisa-warns-of-active-attacks-exploiting-sonicwall-movable-type-a.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cisa-warns-of-active-attacks-exploiting-sonicwall-movable-type-a.html</guid>
+      <pubDate>Tue, 29 Dec 2026 12:03:05 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog,</description>
+    </item>
+    <item>
       <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
       <link>https://sentinel-post.pages.dev/item/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched.html</link>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched.html</guid>
       <pubDate>Tue, 29 Dec 2026 07:50:25 GMT</pubDate>
       <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow </description>
-    </item>
-    <item>
-      <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
-      <link>https://sentinel-post.pages.dev/item/halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched-sel.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched-sel.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:18:04 GMT</pubDate>
-      <description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan</description>
-    </item>
-    <item>
-      <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
-      <link>https://sentinel-post.pages.dev/item/lantern-vpn-breach-exposed-android-and-linux-signing-keys-direct.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/lantern-vpn-breach-exposed-android-and-linux-signing-keys-direct.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:07:44 GMT</pubDate>
-      <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence </description>
-    </item>
-    <item>
-      <title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
-      <link>https://sentinel-post.pages.dev/item/citrix-says-hacker-stole-customer-data-in-endpoint-management-cl.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/citrix-says-hacker-stole-customer-data-in-endpoint-management-cl.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:48:40 GMT</pubDate>
-      <description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the </description>
-    </item>
-    <item>
-      <title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
-      <link>https://sentinel-post.pages.dev/item/papercut-ships-urgent-patches-after-attackers-chain-up-to-4-flaw.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/papercut-ships-urgent-patches-after-attackers-chain-up-to-4-flaw.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:36:54 GMT</pubDate>
-      <description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of </description>
-    </item>
-    <item>
-      <title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
-      <link>https://sentinel-post.pages.dev/item/what-happens-when-security-teams-give-ai-a-goal-instead-of-a-tas.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/what-happens-when-security-teams-give-ai-a-goal-instead-of-a-tas.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:18:00 GMT</pubDate>
-      <description>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostl</description>
-    </item>
-    <item>
-      <title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
-      <link>https://sentinel-post.pages.dev/item/hackers-breached-ansible-galaxy-and-planted-code-targeting-users.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hackers-breached-ansible-galaxy-and-planted-code-targeting-users.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:17:05 GMT</pubDate>
-      <description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub</description>
-    </item>
-    <item>
-      <title>Backdoor in Debian Linux</title>
-      <link>https://sentinel-post.pages.dev/item/backdoor-in-debian-linux.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/backdoor-in-debian-linux.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:13:57 GMT</pubDate>
-      <description>&lt;p&gt;Google just discovered a &lt;a href="https://www.openwall.com/lists/oss-security/2026/12/24/12"&gt;backdoor&lt;/a&gt; in Debian Linux:&lt;/p&gt; &lt;blockquote&gt;&lt;p&gt;During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a</description>
-    </item>
-    <item>
-      <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
-      <link>https://sentinel-post.pages.dev/item/mailcow-warns-of-attacks-targeting-sogo-flaw-that-can-expose-eve.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/mailcow-warns-of-attacks-targeting-sogo-flaw-that-can-expose-eve.html</guid>
-      <pubDate>Tue, 29 Dec 2026 03:01:25 GMT</pubDate>
-      <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the </description>
-    </item>
-    <item>
-      <title>CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159116-forge-restrictions-of-an-issuer-in-the-ca-store-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159116-forge-restrictions-of-an-issuer-in-the-ca-store-.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:49:22 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose </description>
-    </item>
-    <item>
-      <title>CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159117-forge-host-name-check-of-forge-http-ignores-the-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159117-forge-host-name-check-of-forge-http-ignores-the-.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:48:26 GMT</pubDate>
-      <description>Severity: high. ### Summary
-The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge</description>
-    </item>
-    <item>
-      <title>CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced "=" in base64 data</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161164-forge-certificates-can-be-changed-without-invali.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161164-forge-certificates-can-be-changed-without-invali.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:29:37 GMT</pubDate>
-      <description>Severity: high. ### Summary
-`util.decode64()` decoded a misplaced "=" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.
-
-### Details
-`util.decode</description>
-    </item>
-    <item>
-      <title>CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159118-forge-x-509-name-constraints-bypass-via-multi-va.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159118-forge-x-509-name-constraints-bypass-via-multi-va.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:28:48 GMT</pubDate>
-      <description>Severity: low. ### Summary
-`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge</description>
-    </item>
-    <item>
-      <title>CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-125160-typo3-cms-information-disclosure-in-form-framewo.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-125160-typo3-cms-information-disclosure-in-form-framewo.html</guid>
-      <pubDate>Mon, 28 Dec 2026 21:27:59 GMT</pubDate>
-      <description>Severity: medium. ### Problem
-Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw e</description>
-    </item>
-    <item>
-      <title>CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161211-validator-has-remote-code-execution-in-the-check.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161211-validator-has-remote-code-execution-in-the-check.html</guid>
-      <pubDate>Mon, 28 Dec 2026 20:30:37 GMT</pubDate>
-      <description>Severity: critical. ### Impact
-
-When the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.
-
-The service’s `s</description>
-    </item>
-    <item>
-      <title>CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159119-forge-certificates-can-be-issued-for-a-different.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159119-forge-certificates-can-be-issued-for-a-different.html</guid>
-      <pubDate>Mon, 28 Dec 2026 20:08:10 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-If a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for "adm\u0169n" was issued for "admin". Fixed in node-forge 1.4.6.
-
-### Details
-`cert.setSubject()` an</description>
-    </item>
-    <item>
-      <title>CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161183-tapflow-unauthenticated-relay-crash-from-a-trunc.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161183-tapflow-unauthenticated-relay-crash-from-a-trunc.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:09:33 GMT</pubDate>
-      <description>Severity: high. ### Summary
-A client that can reach the relay port can stop the relay process without signing in, ending every session on it.
-
-### Impact
-Upload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the p</description>
-    </item>
-    <item>
-      <title>CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:07:13 GMT</pubDate>
-      <description>Severity: high. ### Vendor advisory
-
-**Fixed in python-arango-async 1.2.4.**
-
-Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).
-
-### Details
-
-`StandardCollection._build_filter_conditions`</description>
-    </item>
-    <item>
-      <title>CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161173-mantisbt-authorization-bypass-in-mc-issue-note-u.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161173-mantisbt-authorization-bypass-in-mc-issue-note-u.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:06:08 GMT</pubDate>
-      <description>Severity: medium. The mc_issue_note_update() function in the SOAP API has a broken authorization check. The code retrieves _bugnote_user_edit_threshold_ using config_get() as an integer, then uses it in a boolean context with `!$t_user_can_update_own_bugnote`, which always evaluates to false so the </description>
-    </item>
-    <item>
-      <title>CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161167-mantisbt-private-bugnote-files-disclosure-via-is.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161167-mantisbt-private-bugnote-files-disclosure-via-is.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:05:10 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become public.
-
-Hidden parent notes are also copied </description>
-    </item>
-    <item>
-      <title>CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161172-mantisbt-unauthorized-attachments-deletion-by-ow.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161172-mantisbt-unauthorized-attachments-deletion-by-ow.html</guid>
-      <pubDate>Mon, 28 Dec 2026 19:03:59 GMT</pubDate>
-      <description>Severity: low. Because of incorrect access checks, when *$g_allow_delete_own_attachments* configuration is ON, an attachment's owner (i.e. the user who uploaded it) is able to delete their file, even after having lost access to the parent Issue (e.g. if it has been made private or moved to another p</description>
-    </item>
-    <item>
-      <title>CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161168-mantisbt-custom-field-write-access-control-bypas.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161168-mantisbt-custom-field-write-access-control-bypas.html</guid>
-      <pubDate>Mon, 28 Dec 2026 18:46:24 GMT</pubDate>
-      <description>Severity: medium. The bulk group-action handler *bug_actiongroup.php* processes custom field update action (`CUSTOM`) without verifying that the actor has write access to the targeted custom field, allowing any user to overwrite the value of any custom field attached to any issue they have read acce</description>
-    </item>
-    <item>
-      <title>CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161176-tapflow-unauthenticated-memory-exhaustion-via-po.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161176-tapflow-unauthenticated-memory-exhaustion-via-po.html</guid>
-      <pubDate>Mon, 28 Dec 2026 18:43:56 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-POST /api/v1/auth/login reads the complete request body into memory before checking credentials, without a body size limit. In a test with a 768 MiB memory limit, an unauthenticated request caused the relay process to be killed and its HTTP endpoint to stop responding.
-
-</description>
-    </item>
-    <item>
-      <title>CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161177-tapflow-authenticated-users-can-exhaust-relay-di.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161177-tapflow-authenticated-users-can-exhaust-relay-di.html</guid>
-      <pubDate>Mon, 28 Dec 2026 18:43:11 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Any signed-in user, including a Viewer, can upload recordings of unlimited size to the relay, and no upload route checks the free space left on the data volume. Repeated uploads can fill the volume that also holds the SQLite database, after which writes such as creatin</description>
-    </item>
-    <item>
-      <title>CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159084-forge-x-509-name-constraints-are-not-applied-to-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159084-forge-x-509-name-constraints-are-not-applied-to-.html</guid>
-      <pubDate>Mon, 28 Dec 2026 18:16:54 GMT</pubDate>
-      <description>Severity: low. ### Summary
-`pki.verifyCertificateChain()` didn't apply rfc822Name name constraints to mail addresses in SmtpUTF8Mailbox names in subjectAltName. A CA that is constrained to some mail domains could issue certificates for addresses in others. Fixed in node-forge 1.5.0.
-
-### Details
-Smt</description>
-    </item>
-    <item>
-      <title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</title>
-      <link>https://sentinel-post.pages.dev/item/recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-co.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-co.html</guid>
-      <pubDate>Mon, 28 Dec 2026 17:00:39 GMT</pubDate>
-      <description>Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w</description>
-    </item>
-    <item>
-      <title>CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159115-forge-certificates-can-be-changed-without-invali.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159115-forge-certificates-can-be-changed-without-invali.html</guid>
-      <pubDate>Mon, 28 Dec 2026 17:00:10 GMT</pubDate>
-      <description>Severity: low. ### Summary
-node-forge verified the signature of a certificate over a new DER encoding of the parsed certificate instead of the received bytes. Without any key, an attacker could change the encoding of a certificate, including its `serialNumber`, while the signature still verified. Fi</description>
-    </item>
-    <item>
-      <title>React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</title>
-      <link>https://sentinel-post.pages.dev/item/react2shell-attacker-steals-litellm-master-key-creates-virtual-k.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/react2shell-attacker-steals-litellm-master-key-creates-virtual-k.html</guid>
-      <pubDate>Mon, 28 Dec 2026 16:27:40 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry </description>
-    </item>
-    <item>
-      <title>kathaleenprahm/Sentinel-edr-lite</title>
-      <link>https://sentinel-post.pages.dev/item/kathaleenprahm-sentinel-edr-lite.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/kathaleenprahm-sentinel-edr-lite.html</guid>
-      <pubDate>Mon, 28 Dec 2026 16:19:21 GMT</pubDate>
-      <description>Lightweight behavioral Endpoint Detection &amp; Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.</description>
     </item>
   </channel>
 </rss>

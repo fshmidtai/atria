@@ -1,31 +1,31 @@
 cve_id,severity,package,title,url,date
 CVE-2026-161211,critical,nu.validator:validator,CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas,https://github.com/advisories/GHSA-h42g-x9f9-rgvr,2026-12-28
+CVE-2026-9147,high,uproot,CVE-2026-9147: Uproot: Code Injection via TStreamerInfo Metadata,https://github.com/advisories/GHSA-6946-mq52-g438,2026-12-29
+CVE-2026-162048,high,tar,CVE-2026-162048: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process,https://github.com/advisories/GHSA-qxp6-2fh7-hvwj,2026-12-29
+CVE-2026-162092,high,tar,"CVE-2026-162092: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",https://github.com/advisories/GHSA-q6pp-gp3x-fc7h,2026-12-29
+CVE-2026-161318,high,node-forge,CVE-2026-161318: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID,https://github.com/advisories/GHSA-3749-gxg9-4qm7,2026-12-29
+CVE-2026-161319,high,node-forge,CVE-2026-161319: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate,https://github.com/advisories/GHSA-m29p-c7xq-xwj3,2026-12-29
+CVE-2026-161320,high,node-forge,CVE-2026-161320: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain(),https://github.com/advisories/GHSA-4f2g-8g52-xpr2,2026-12-29
+CVE-2026-161188,high,github.com/0xJacky/Nginx-UI,CVE-2026-161188: Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens,https://github.com/advisories/GHSA-r7jh-phfh-fm3q,2026-12-29
+CVE-2026-161201,high,smallvec,CVE-2026-161201: SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory,https://github.com/advisories/GHSA-q7pr-3hx6-cgc4,2026-12-29
+CVE-2026-161965,high,rnrun,CVE-2026-161965: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm,https://github.com/advisories/GHSA-g8j9-wcpg-fwqf,2026-12-29
+CVE-2026-161194,high,@cubejs-backend/prestodb-driver,CVE-2026-161194: Cube: SQL Injection in database drivers via a specially crafted request,https://github.com/advisories/GHSA-hfjj-rfm5-6x53,2026-12-29
+CVE-2026-73246,high,io.kestra:kestra,CVE-2026-73246: Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials,https://github.com/advisories/GHSA-m65f-q5gj-hg46,2026-12-29
 CVE-2026-159117,high,node-forge,CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName,https://github.com/advisories/GHSA-9qhm-wq3j-j774,2026-12-28
 CVE-2026-161164,high,node-forge,"CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced ""="" in base64 data",https://github.com/advisories/GHSA-q5xr-2c22-5qfr,2026-12-28
 CVE-2026-161183,high,@tapflowio/relay,CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload,https://github.com/advisories/GHSA-9q7f-p82q-6r7x,2026-12-28
 CVE-2026-161175,high,python-arango-async,"CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",https://github.com/advisories/GHSA-x376-cmxx-85c7,2026-12-28
-CVE-2026-161167,high,mantisbt/mantisbt,CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying,https://github.com/advisories/GHSA-jpf2-wjmq-x6cf,2026-12-28
-CVE-2026-161176,high,tapflow,CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit,https://github.com/advisories/GHSA-3rhv-q43w-vpjg,2026-12-28
-CVE-2026-55560,high,wsgidav,CVE-2026-55560: WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment,https://github.com/advisories/GHSA-wm65-64rq-rh8r,2026-12-23
-CVE-2026-59261,high,openclaw,CVE-2026-59261: OpenClaw : Workspace dotenv files could override provider credentials,https://github.com/advisories/GHSA-4pqj-3c56-5fqq,2026-12-22
-CVE-2026-100597,high,openclaw,CVE-2026-100597: OpenClaw : OpenShell filesystem mutations could race path validation,https://github.com/advisories/GHSA-crg9-c62w-j2p5,2026-12-22
-CVE-2026-100580,high,openclaw,CVE-2026-100580: OpenClaw : Cron tool could accept mixed-case command payloads,https://github.com/advisories/GHSA-8xxh-v4vc-qvm4,2026-12-22
-CVE-2026-100579,high,openclaw,CVE-2026-100579: OpenClaw : message.action could trust spoofed requester provenance,https://github.com/advisories/GHSA-4wvr-f35r-f8w4,2026-12-22
-CVE-2026-100570,high,openclaw,CVE-2026-100570: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup,https://github.com/advisories/GHSA-5mrc-77hj-xjxv,2026-12-22
-CVE-2026-150361,high,zeep,CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification,https://github.com/advisories/GHSA-26xg-pprf-xrpv,2026-12-22
-CVE-2026-145164,high,domutils,CVE-2026-145164: domutils: Nested feed items multiply media objects in getFeed(),https://github.com/advisories/GHSA-67qx-9g9r-35qr,2026-12-22
+CVE-2026-161964,medium,librenms/librenms,CVE-2026-161964: LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner,https://github.com/advisories/GHSA-c6fm-453r-fqww,2026-12-29
+CVE-2026-162093,medium,tar,CVE-2026-162093: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes,https://github.com/advisories/GHSA-5vw7-xqq4-x9hg,2026-12-29
+CVE-2026-161312,medium,node-forge,CVE-2026-161312: Forge: Prototype pollution in forge.form.serialize() via form field names,https://github.com/advisories/GHSA-c2f4-jhh5-6jxf,2026-12-29
+CVE-2026-161314,medium,node-forge,CVE-2026-161314: Forge: TLS crash on resuming a session whose handshake did not complete,https://github.com/advisories/GHSA-7748-3pxh-4r6r,2026-12-29
+CVE-2026-161315,medium,node-forge,CVE-2026-161315: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV,https://github.com/advisories/GHSA-mvv2-m5qf-cfcc,2026-12-29
+CVE-2026-161316,medium,node-forge,CVE-2026-161316: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty,https://github.com/advisories/GHSA-x728-49rf-gm68,2026-12-29
+CVE-2026-161317,medium,node-forge,CVE-2026-161317: Forge: X.509 name constraints bypass via directoryName string types,https://github.com/advisories/GHSA-fx9c-v7fv-x2gr,2026-12-29
 CVE-2026-159116,medium,node-forge,CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain(),https://github.com/advisories/GHSA-j9p8-jr9h-jf4f,2026-12-28
 CVE-2026-125160,medium,typo3/cms-form,CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework,https://github.com/advisories/GHSA-98gj-8653-gqjx,2026-12-28
 CVE-2026-159119,medium,node-forge,CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF,https://github.com/advisories/GHSA-v27q-xm59-5w47,2026-12-28
-CVE-2026-161173,medium,mantisbt/mantisbt,CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold,https://github.com/advisories/GHSA-6x7h-hm8p-xch9,2026-12-28
-CVE-2026-161168,medium,mantisbt/mantisbt,CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions,https://github.com/advisories/GHSA-5xh9-366r-7965,2026-12-28
-CVE-2026-161177,medium,@tapflowio/relay,CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads,https://github.com/advisories/GHSA-jj96-5xwq-j8mx,2026-12-28
-GHSA-f37j-mqhm-fvh9,medium,@novu/application-generic,GHSA-f37j-mqhm-fvh9: Novu: Environment-scoped API keys can read sibling-environment workflows,https://github.com/advisories/GHSA-f37j-mqhm-fvh9,2026-12-23
-CVE-2026-112148,medium,@line/liff,CVE-2026-112148: line/liff: DOM-based cross-site scripting,https://github.com/advisories/GHSA-wppr-qmp4-w627,2026-12-23
-CVE-2026-100593,medium,openclaw,CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization,https://github.com/advisories/GHSA-q9j5-4xr6-xqqw,2026-12-22
-CVE-2026-100574,medium,openclaw,CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses,https://github.com/advisories/GHSA-72p2-79fg-pvph,2026-12-22
-CVE-2026-129313,medium,@enclave-vm/core,CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed,https://github.com/advisories/GHSA-5hp9-7522-fv96,2026-12-22
+CVE-2026-162021,low,tar,"CVE-2026-162021: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",https://github.com/advisories/GHSA-2h56-6pjq-xv8m,2026-12-29
+CVE-2026-162095,low,tar,"CVE-2026-162095: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",https://github.com/advisories/GHSA-hjrx-998g-jwmr,2026-12-29
+CVE-2026-162094,low,tar,"CVE-2026-162094: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",https://github.com/advisories/GHSA-9pfw-68pj-348w,2026-12-29
 CVE-2026-159118,low,node-forge,CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names,https://github.com/advisories/GHSA-cr65-7wx4-q5vw,2026-12-28
-CVE-2026-161172,low,mantisbt/mantisbt,CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue,https://github.com/advisories/GHSA-9p8q-vwgp-hx32,2026-12-28
-CVE-2026-159084,low,node-forge,CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names,https://github.com/advisories/GHSA-8vcw-c7rf-mfwq,2026-12-28
-CVE-2026-159115,low,node-forge,CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding,https://github.com/advisories/GHSA-4f24-j528-49r3,2026-12-28
