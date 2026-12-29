@@ -5,7 +5,83 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:08:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:00:36 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159116-forge-restrictions-of-an-issuer-in-the-ca-store-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159116-forge-restrictions-of-an-issuer-in-the-ca-store-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:49:22 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose </description>
+    </item>
+    <item>
+      <title>CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159117-forge-host-name-check-of-forge-http-ignores-the-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159117-forge-host-name-check-of-forge-http-ignores-the-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:26 GMT</pubDate>
+      <description>Severity: high. ### Summary
+The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge</description>
+    </item>
+    <item>
+      <title>CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced "=" in base64 data</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161164-forge-certificates-can-be-changed-without-invali.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161164-forge-certificates-can-be-changed-without-invali.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:29:37 GMT</pubDate>
+      <description>Severity: high. ### Summary
+`util.decode64()` decoded a misplaced "=" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.
+
+### Details
+`util.decode</description>
+    </item>
+    <item>
+      <title>CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159118-forge-x-509-name-constraints-bypass-via-multi-va.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159118-forge-x-509-name-constraints-bypass-via-multi-va.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:28:48 GMT</pubDate>
+      <description>Severity: low. ### Summary
+`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge</description>
+    </item>
+    <item>
+      <title>CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-125160-typo3-cms-information-disclosure-in-form-framewo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-125160-typo3-cms-information-disclosure-in-form-framewo.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:59 GMT</pubDate>
+      <description>Severity: medium. ### Problem
+Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw e</description>
+    </item>
+    <item>
+      <title>CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161211-validator-has-remote-code-execution-in-the-check.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161211-validator-has-remote-code-execution-in-the-check.html</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:37 GMT</pubDate>
+      <description>Severity: critical. ### Impact
+
+When the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.
+
+The service’s `s</description>
+    </item>
+    <item>
+      <title>CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159119-forge-certificates-can-be-issued-for-a-different.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159119-forge-certificates-can-be-issued-for-a-different.html</guid>
+      <pubDate>Mon, 28 Dec 2026 20:08:10 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+If a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for "adm\u0169n" was issued for "admin". Fixed in node-forge 1.4.6.
+
+### Details
+`cert.setSubject()` an</description>
+    </item>
+    <item>
+      <title>CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161183-tapflow-unauthenticated-relay-crash-from-a-trunc.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161183-tapflow-unauthenticated-relay-crash-from-a-trunc.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:09:33 GMT</pubDate>
+      <description>Severity: high. ### Summary
+A client that can reach the relay port can stop the relay process without signing in, ending every session on it.
+
+### Impact
+Upload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the p</description>
+    </item>
     <item>
       <title>CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match</title>
       <link>https://cveradar-ah3.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</link>
@@ -182,62 +258,6 @@ node-forge verified the signature of a certificate over a new DER encoding of th
       <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/interpol-led-cyber-fraud-operation-seizes-142-million-identifies.html</guid>
       <pubDate>Fri, 25 Dec 2026 22:10:54 GMT</pubDate>
       <description>A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 an</description>
-    </item>
-    <item>
-      <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
-      <link>https://cveradar-ah3.pages.dev/item/attacker-abuses-university-s-firewall-in-wordpress-campaign-that.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/attacker-abuses-university-s-firewall-in-wordpress-campaign-that.html</guid>
-      <pubDate>Fri, 25 Dec 2026 18:28:52 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers</description>
-    </item>
-    <item>
-      <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-coinbase-deposit-processing-bug-to-steal-corpora.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-coinbase-deposit-processing-bug-to-steal-corpora.html</guid>
-      <pubDate>Fri, 25 Dec 2026 17:19:21 GMT</pubDate>
-      <description>Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w</description>
-    </item>
-    <item>
-      <title>Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</title>
-      <link>https://cveradar-ah3.pages.dev/item/adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-ima.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-ima.html</guid>
-      <pubDate>Fri, 25 Dec 2026 15:53:47 GMT</pubDate>
-      <description>Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor</description>
-    </item>
-    <item>
-      <title>Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</title>
-      <link>https://cveradar-ah3.pages.dev/item/lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chro.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chro.html</guid>
-      <pubDate>Fri, 25 Dec 2026 10:01:01 GMT</pubDate>
-      <description>Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. "It keeps the command set and response formats of earlier builds, but its co</description>
-    </item>
-    <item>
-      <title>Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</title>
-      <link>https://cveradar-ah3.pages.dev/item/researcher-finds-3-wolfssl-client-certificate-bypasses-all-patch.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/researcher-finds-3-wolfssl-client-certificate-bypasses-all-patch.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:15:38 GMT</pubDate>
-      <description>An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa</description>
-    </item>
-    <item>
-      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
-      <link>https://cveradar-ah3.pages.dev/item/ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to.html</guid>
-      <pubDate>Fri, 25 Dec 2026 06:53:34 GMT</pubDate>
-      <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-[phone], on Monday in iOS 27.3.1. The adviso</description>
-    </item>
-    <item>
-      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
-      <link>https://cveradar-ah3.pages.dev/item/leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-.html</guid>
-      <pubDate>Fri, 25 Dec 2026 06:09:38 GMT</pubDate>
-      <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against</description>
-    </item>
-    <item>
-      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
-      <link>https://cveradar-ah3.pages.dev/item/google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped.html</guid>
-      <pubDate>Fri, 25 Dec 2026 05:46:28 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher </description>
     </item>
   </channel>
 </rss>

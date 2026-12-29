@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:08:59+00:00",
+  "generated_at": "2026-12-29T03:01:22+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -26,12 +26,12 @@
       "krebs": 10
     },
     "by_topic": {
-      "security": 113,
-      "ai": 76,
-      "dev": 68,
-      "hardware": 18,
-      "science": 16,
-      "crypto": 12,
+      "security": 118,
+      "ai": 80,
+      "dev": 71,
+      "hardware": 15,
+      "science": 15,
+      "crypto": 10,
       "biz": 5
     },
     "top_domains": [
@@ -174,6 +174,26 @@
       "date": "2025-03-24"
     },
     {
+      "uid": "cve:GHSA-h42g-x9f9-rgvr",
+      "source": "cve",
+      "title": "CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas",
+      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+      "ts": 1798489837.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "nu.validator:validator",
+      "summary": "Severity: critical. ### Impact\n\nWhen the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.\n\nThe service’s `schema` and `preset`",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-28"
+    },
+    {
       "uid": "hn:48997548",
       "source": "hn",
       "title": "OpenAI and Hugging Face address security incident during model evaluation",
@@ -281,6 +301,61 @@
         "security"
       ],
       "date": "2021-01-11"
+    },
+    {
+      "uid": "cve:GHSA-9qhm-wq3j-j774",
+      "source": "cve",
+      "title": "CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+      "ts": 1798494506.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\nThe default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.\n\n### Det",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-q5xr-2c22-5qfr",
+      "source": "cve",
+      "title": "CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+      "ts": 1798493377.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\n`util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.\n\n### Details\n`util.decode64()`, which is",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-9q7f-p82q-6r7x",
+      "source": "cve",
+      "title": "CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "ts": 1798484973.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@tapflowio/relay",
+      "summary": "Severity: high. ### Summary\nA client that can reach the relay port can stop the relay process without signing in, ending every session on it.\n\n### Impact\nUpload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the parser destroy th",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "cve:GHSA-x376-cmxx-85c7",
@@ -502,43 +577,6 @@
       "topics": [
         "ai",
         "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-qcqm-7432-wg7r",
-      "source": "cve",
-      "title": "CVE-2026-104878: OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-      "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
-      "ts": 1797968828.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-federation-library",
-      "summary": "Severity: high. ## Summary\n\nOpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller. With the default configuration these requests are not required to be signed, so",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-q57w-g8rw-8595",
-      "source": "cve",
-      "title": "CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation",
-      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
-      "ts": 1797968753.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "snowflake-sdk",
-      "summary": "Severity: high. In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fre",
-      "recipe": "gh_advisories",
-      "buzz": 3510,
-      "topics": [
-        "dev",
-        "crypto",
-        "science",
         "security"
       ],
       "date": "2026-12-22"
@@ -837,6 +875,61 @@
       "date": "2020-09-30"
     },
     {
+      "uid": "cve:GHSA-j9p8-jr9h-jf4f",
+      "source": "cve",
+      "title": "CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+      "ts": 1798494562.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-98gj-8653-gqjx",
+      "source": "cve",
+      "title": "CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework",
+      "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+      "ts": 1798493279.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "typo3/cms-form",
+      "summary": "Severity: medium. ### Problem\nFiles uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was s",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-v27q-xm59-5w47",
+      "source": "cve",
+      "title": "CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+      "ts": 1798488490.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.\n\n### Details\n`cert.setSubject()` and `cert.setIssuer(",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
       "uid": "cve:GHSA-6x7h-hm8p-xch9",
       "source": "cve",
       "title": "CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold",
@@ -1048,97 +1141,6 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-8g6g-w2rq-xcmc",
-      "source": "cve",
-      "title": "CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
-      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
-      "ts": 1797968879.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "sanitize-html",
-      "summary": "Severity: medium. ### Summary\n\nsanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `<animate>` or `<set>` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set whe",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-97x5-8pm7-xfp7",
-      "source": "cve",
-      "title": "CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-      "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
-      "ts": 1797968854.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.opendj:opendj-dsml-servlet",
-      "summary": "Severity: medium. ### Impact\n\nThe DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9).\n\nThat c",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-xq25-2x9w-94w9",
-      "source": "cve",
-      "title": "CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
-      "ts": 1797968844.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-shared",
-      "summary": "Severity: medium. ## Summary\n\nOpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL registered thro",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-6jpj-522x-53vv",
-      "source": "cve",
-      "title": "CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
-      "ts": 1797968795.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-entitlements",
-      "summary": "Severity: medium. ## Summary\n\nThe entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, statically initialis",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-28q5-j9qm-gx35",
-      "source": "cve",
-      "title": "CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-      "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
-      "ts": 1797968723.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/netbirdio/netbird",
-      "summary": "Severity: medium. ### Summary\n\nAny unprivileged local user can make the NetBird daemon read arbitrary files as root.\n\nThe daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attacker can cause the",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "uid": "hn:25843874",
       "source": "hn",
       "title": "Kids find a security flaw in Linux Mint by mashing keys",
@@ -1311,6 +1313,25 @@
       "date": "2016-07-21"
     },
     {
+      "uid": "cve:GHSA-cr65-7wx4-q5vw",
+      "source": "cve",
+      "title": "CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+      "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+      "ts": 1798493328.0,
+      "points": 700,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6.\n\n### De",
+      "recipe": "gh_advisories",
+      "buzz": 780,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
       "uid": "cve:GHSA-9p8q-vwgp-hx32",
       "source": "cve",
       "title": "CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue",
@@ -1364,35 +1385,17 @@
       "date": "2026-12-28"
     },
     {
-      "uid": "cve:GHSA-m62h-gqp7-9jrw",
-      "source": "cve",
-      "title": "CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent",
-      "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw",
-      "ts": 1797968714.0,
-      "points": 700,
-      "comments": 0,
-      "author": "github.com/l3montree-dev/devguard",
-      "summary": "Severity: low. ### Impact\n\nThe organization “change role” endpoint grants a role to any user ID passed in the\nURL path without verifying that the user was ever invited to, or is already a member\nof, the organization:\n\n```\nPUT /api/v1/organizations/{org}/members/{userID}\n```\n\n\n`OrgController.ChangeRole` (controller",
-      "recipe": "gh_advisories",
-      "buzz": 710,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "uid": "gh:Forgta/guidance-ai",
       "source": "github",
       "title": "Forgta/guidance-ai",
       "url": "https://github.com/Forgta/guidance-ai",
       "ts": 1797980313.0,
-      "points": 464,
+      "points": 480,
       "comments": 0,
       "author": "Forgta",
       "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
       "recipe": "github_sec",
-      "buzz": 474,
+      "buzz": 490,
       "topics": [
         "ai",
         "dev"
@@ -1405,17 +1408,34 @@
       "title": "Moreiramarilyn/cursor-rules",
       "url": "https://github.com/Moreiramarilyn/cursor-rules",
       "ts": 1797979955.0,
-      "points": 463,
+      "points": 478,
       "comments": 0,
       "author": "Moreiramarilyn",
       "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
       "recipe": "github_sec",
-      "buzz": 473,
+      "buzz": 488,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-12-22"
+    },
+    {
+      "uid": "gh:kathaleenprahm/Sentinel-edr-lite",
+      "source": "github",
+      "title": "kathaleenprahm/Sentinel-edr-lite",
+      "url": "https://github.com/kathaleenprahm/Sentinel-edr-lite",
+      "ts": 1798474761.0,
+      "points": 242,
+      "comments": 26,
+      "author": "kathaleenprahm",
+      "summary": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
+      "recipe": "github_sec",
+      "buzz": 400,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "gh:manifold-security/chicane",
@@ -1424,11 +1444,11 @@
       "url": "https://github.com/manifold-security/chicane",
       "ts": 1797504699.0,
       "points": 278,
-      "comments": 24,
+      "comments": 25,
       "author": "manifold-security",
       "summary": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "recipe": "github_sec",
-      "buzz": 350,
+      "buzz": 353,
       "topics": [
         "ai",
         "dev",
@@ -1442,12 +1462,12 @@
       "title": "EynaExp/reva",
       "url": "https://github.com/EynaExp/reva",
       "ts": 1798150515.0,
-      "points": 221,
-      "comments": 36,
+      "points": 228,
+      "comments": 37,
       "author": "EynaExp",
       "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
       "recipe": "github_sec",
-      "buzz": 339,
+      "buzz": 349,
       "topics": [
         "ai"
       ],
@@ -1492,23 +1512,6 @@
       "date": "2026-12-18"
     },
     {
-      "uid": "gh:midudev/brechas.es",
-      "source": "github",
-      "title": "midudev/brechas.es",
-      "url": "https://github.com/midudev/brechas.es",
-      "ts": 1797328973.0,
-      "points": 152,
-      "comments": 42,
-      "author": "midudev",
-      "summary": "Registro ciudadano de brechas de seguridad y datos personales en España. Historial de empresas, fuentes y manifiesto.",
-      "recipe": "github_sec",
-      "buzz": 278,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-15"
-    },
-    {
       "uid": "gh:bharinosha/security-audit-skill",
       "source": "github",
       "title": "bharinosha/security-audit-skill",
@@ -1541,19 +1544,20 @@
       "date": "2026-12-26"
     },
     {
-      "uid": "gh:kathaleenprahm/Sentinel-edr-lite",
+      "uid": "gh:kathaleenprahm/auth-bypass-shield",
       "source": "github",
-      "title": "kathaleenprahm/Sentinel-edr-lite",
-      "url": "https://github.com/kathaleenprahm/Sentinel-edr-lite",
-      "ts": 1798474761.0,
-      "points": 134,
-      "comments": 14,
+      "title": "kathaleenprahm/auth-bypass-shield",
+      "url": "https://github.com/kathaleenprahm/auth-bypass-shield",
+      "ts": 1798467616.0,
+      "points": 47,
+      "comments": 21,
       "author": "kathaleenprahm",
-      "summary": "Lightweight behavioral Endpoint Detection & Response (EDR) agent for Windows that monitors suspicious process execution, LOLBins, and encoded PowerShell attacks in real time.",
+      "summary": "Automated CLI tool to audit and remediate Authentication Bypass (CWE-287) vulnerabilities in OS configs and web tokens.",
       "recipe": "github_sec",
-      "buzz": 256,
+      "buzz": 190,
       "topics": [
-        "ai"
+        "crypto",
+        "security"
       ],
       "date": "2026-12-28"
     },
@@ -1581,35 +1585,17 @@
       "title": "vzdr/cantic-maze",
       "url": "https://github.com/vzdr/cantic-maze",
       "ts": 1798145752.0,
-      "points": 108,
+      "points": 109,
       "comments": 16,
       "author": "vzdr",
       "summary": "Logs attackers out of your website without telling them, then leads them into a made-up company. Free middleware for Next.js, Express, Node, Cloudflare Workers, WordPress and PHP, and a container in front of Python, Ruby, Java, Go, .NET and the rest.",
       "recipe": "github_sec",
-      "buzz": 166,
+      "buzz": 167,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-12-24"
-    },
-    {
-      "uid": "gh:nomukii/Mitmora",
-      "source": "github",
-      "title": "nomukii/Mitmora",
-      "url": "https://github.com/nomukii/Mitmora",
-      "ts": 1797334681.0,
-      "points": 111,
-      "comments": 11,
-      "author": "nomukii",
-      "summary": "Cross-platform interactive HTTP(S), WebSocket & TCP debugging proxy in Rust — native desktop UI, CLI, plugin sandbox, and MCP server.",
-      "recipe": "github_sec",
-      "buzz": 144,
-      "topics": [
-        "dev",
-        "hardware"
-      ],
-      "date": "2026-12-15"
     },
     {
       "uid": "gh:zackedys95/bit-warden-prem",
@@ -1632,12 +1618,12 @@
       "title": "gouzikit/claude-defender",
       "url": "https://github.com/gouzikit/claude-defender",
       "ts": 1797748793.0,
-      "points": 101,
+      "points": 104,
       "comments": 13,
       "author": "gouzikit",
       "summary": "Claude / Claude Code multi-account anti-ban & isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers & HTML audit dashboard). Claude多账号防封隔离工具",
       "recipe": "github_sec",
-      "buzz": 140,
+      "buzz": 143,
       "topics": [
         "ai",
         "dev"
@@ -1645,22 +1631,22 @@
       "date": "2026-12-20"
     },
     {
-      "uid": "gh:NitpickCode/Nitpick",
+      "uid": "gh:hemantpowell66/1password-individual-8",
       "source": "github",
-      "title": "NitpickCode/Nitpick",
-      "url": "https://github.com/NitpickCode/Nitpick",
-      "ts": 1797366220.0,
-      "points": 61,
-      "comments": 13,
-      "author": "NitpickCode",
-      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "title": "hemantpowell66/1password-individual-8",
+      "url": "https://github.com/hemantpowell66/1password-individual-8",
+      "ts": 1798331842.0,
+      "points": 54,
+      "comments": 0,
+      "author": "hemantpowell66",
+      "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
       "recipe": "github_sec",
-      "buzz": 100,
+      "buzz": 84,
       "topics": [
         "ai",
         "security"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-27"
     },
     {
       "uid": "gh:Mr-xn/mitmcap-CVE-2026-114015",
@@ -1696,6 +1682,24 @@
         "security"
       ],
       "date": "2026-12-28"
+    },
+    {
+      "uid": "gh:olgatang/mcafee-plus-advanced",
+      "source": "github",
+      "title": "olgatang/mcafee-plus-advanced",
+      "url": "https://github.com/olgatang/mcafee-plus-advanced",
+      "ts": 1798332438.0,
+      "points": 50,
+      "comments": 0,
+      "author": "olgatang",
+      "summary": "For home users protecting their PCs, McAfee Plus Advanced is the Windows security suite that blocks malware, guards browsing, and covers devices with one subscription.",
+      "recipe": "github_sec",
+      "buzz": 80,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
     },
     {
       "uid": "rss:257aeb3a1b682c",
@@ -1894,12 +1898,12 @@
       "title": "simsekemeka/kaspersky-standard",
       "url": "https://github.com/simsekemeka/kaspersky-standard",
       "ts": 1798332847.0,
-      "points": 39,
+      "points": 48,
       "comments": 0,
       "author": "simsekemeka",
       "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
       "recipe": "github_sec",
-      "buzz": 69,
+      "buzz": 78,
       "topics": [
         "ai",
         "security"
@@ -1907,19 +1911,157 @@
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:hemantpowell66/1password-individual-8",
+      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
       "source": "github",
-      "title": "hemantpowell66/1password-individual-8",
-      "url": "https://github.com/hemantpowell66/1password-individual-8",
-      "ts": 1798331842.0,
-      "points": 39,
+      "title": "bongani-wibowo/norton-password-manager-standalone",
+      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
+      "ts": 1798331298.0,
+      "points": 47,
       "comments": 0,
-      "author": "hemantpowell66",
-      "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
+      "author": "bongani-wibowo",
+      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
       "recipe": "github_sec",
-      "buzz": 69,
+      "buzz": 77,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:moon-git-dev1996/avg-ultimate-full",
+      "source": "github",
+      "title": "moon-git-dev1996/avg-ultimate-full",
+      "url": "https://github.com/moon-git-dev1996/avg-ultimate-full",
+      "ts": 1798332311.0,
+      "points": 47,
+      "comments": 0,
+      "author": "moon-git-dev1996",
+      "summary": "Avg Ultimate Full is the complete edition of AVG's security suite for Windows users, bundling antivirus, firewall, and a password manager alongside real-time threat protection.",
+      "recipe": "github_sec",
+      "buzz": 77,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:putraxu/comodo-antivirus-free",
+      "source": "github",
+      "title": "putraxu/comodo-antivirus-free",
+      "url": "https://github.com/putraxu/comodo-antivirus-free",
+      "ts": 1798332581.0,
+      "points": 46,
+      "comments": 0,
+      "author": "putraxu",
+      "summary": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
+      "recipe": "github_sec",
+      "buzz": 76,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:westshortloop/norton-mobile-security-premium",
+      "source": "github",
+      "title": "westshortloop/norton-mobile-security-premium",
+      "url": "https://github.com/westshortloop/norton-mobile-security-premium",
+      "ts": 1798333136.0,
+      "points": 45,
+      "comments": 0,
+      "author": "westshortloop",
+      "summary": "Norton Mobile Security Premium; mobile threat protection for Android and iOS; app privacy controls, Wi-Fi security scanning and device theft recovery. Consumers and small business users.",
+      "recipe": "github_sec",
+      "buzz": 75,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:taruncoleman/bitdefender-premium-security-plus",
+      "source": "github",
+      "title": "taruncoleman/bitdefender-premium-security-plus",
+      "url": "https://github.com/taruncoleman/bitdefender-premium-security-plus",
+      "ts": 1798332983.0,
+      "points": 44,
+      "comments": 0,
+      "author": "taruncoleman",
+      "summary": "Bitdefender Premium Security Plus is Bitdefender's consumer protection suite for Windows users, bundling multi-device antivirus with a VPN and dedicated support.",
+      "recipe": "github_sec",
+      "buzz": 74,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
+      "source": "github",
+      "title": "tatianat40/iobit-malware-fighter-pro-11",
+      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
+      "ts": 1798332985.0,
+      "points": 43,
+      "comments": 0,
+      "author": "tatianat40",
+      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
+      "recipe": "github_sec",
+      "buzz": 73,
       "topics": [
         "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:jiedev2005/sticky-password-teams",
+      "source": "github",
+      "title": "jiedev2005/sticky-password-teams",
+      "url": "https://github.com/jiedev2005/sticky-password-teams",
+      "ts": 1798331972.0,
+      "points": 42,
+      "comments": 0,
+      "author": "jiedev2005",
+      "summary": "Stores and syncs team-wide credentials with shared folders and policy controls in the Windows desktop app Sticky Password Teams.",
+      "recipe": "github_sec",
+      "buzz": 72,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:redidedebug/keeper-security-family",
+      "source": "github",
+      "title": "redidedebug/keeper-security-family",
+      "url": "https://github.com/redidedebug/keeper-security-family",
+      "ts": 1798332652.0,
+      "points": 41,
+      "comments": 0,
+      "author": "redidedebug",
+      "summary": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage, secure file sharing and dark web monitoring.",
+      "recipe": "github_sec",
+      "buzz": 71,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:emilioa1990/webroot-wifi-security",
+      "source": "github",
+      "title": "emilioa1990/webroot-wifi-security",
+      "url": "https://github.com/emilioa1990/webroot-wifi-security",
+      "ts": 1798331622.0,
+      "points": 41,
+      "comments": 0,
+      "author": "emilioa1990",
+      "summary": "Webroot Wifi Security is a network protection tool for securing home Wi-Fi on Windows. Supports rogue access point detection, device scanning and router vulnerability alerts.",
+      "recipe": "github_sec",
+      "buzz": 71,
+      "topics": [
+        "dev",
         "security"
       ],
       "date": "2026-12-27"
@@ -1942,106 +2084,6 @@
       "date": "2026-12-20"
     },
     {
-      "uid": "gh:olgatang/mcafee-plus-advanced",
-      "source": "github",
-      "title": "olgatang/mcafee-plus-advanced",
-      "url": "https://github.com/olgatang/mcafee-plus-advanced",
-      "ts": 1798332438.0,
-      "points": 34,
-      "comments": 0,
-      "author": "olgatang",
-      "summary": "For home users protecting their PCs, McAfee Plus Advanced is the Windows security suite that blocks malware, guards browsing, and covers devices with one subscription.",
-      "recipe": "github_sec",
-      "buzz": 64,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:westshortloop/norton-mobile-security-premium",
-      "source": "github",
-      "title": "westshortloop/norton-mobile-security-premium",
-      "url": "https://github.com/westshortloop/norton-mobile-security-premium",
-      "ts": 1798333136.0,
-      "points": 33,
-      "comments": 0,
-      "author": "westshortloop",
-      "summary": "Norton Mobile Security Premium; mobile threat protection for Android and iOS; app privacy controls, Wi-Fi security scanning and device theft recovery. Consumers and small business users.",
-      "recipe": "github_sec",
-      "buzz": 63,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
-      "source": "github",
-      "title": "bongani-wibowo/norton-password-manager-standalone",
-      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
-      "ts": 1798331298.0,
-      "points": 32,
-      "comments": 0,
-      "author": "bongani-wibowo",
-      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
-      "recipe": "github_sec",
-      "buzz": 62,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:Cachebignet8552/eset-nod32-antivirus-18",
-      "source": "github",
-      "title": "Cachebignet8552/eset-nod32-antivirus-18",
-      "url": "https://github.com/Cachebignet8552/eset-nod32-antivirus-18",
-      "ts": 1798331365.0,
-      "points": 32,
-      "comments": 0,
-      "author": "Cachebignet8552",
-      "summary": "Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.",
-      "recipe": "github_sec",
-      "buzz": 62,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:greenpixel346/avg-secure-vpn",
-      "source": "github",
-      "title": "greenpixel346/avg-secure-vpn",
-      "url": "https://github.com/greenpixel346/avg-secure-vpn",
-      "ts": 1798331779.0,
-      "points": 31,
-      "comments": 0,
-      "author": "greenpixel346",
-      "summary": "Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.",
-      "recipe": "github_sec",
-      "buzz": 61,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:marselnenaj/agentwall",
-      "source": "github",
-      "title": "marselnenaj/agentwall",
-      "url": "https://github.com/marselnenaj/agentwall",
-      "ts": 1797971177.0,
-      "points": 35,
-      "comments": 5,
-      "author": "marselnenaj",
-      "summary": "Zero-dependency defensive firewall, stealth HMAC honeytokens, distributed anti-recon, unsolvable passive LLM tarpit, host sentinel & break-glass CLI for any web stack (Caddy, Nginx, Traefik, Cloudflare Workers, Next.js, Node, Python, Go).",
-      "recipe": "github_sec",
-      "buzz": 60,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "uid": "gh:svviitzerland/nginr",
       "source": "github",
       "title": "svviitzerland/nginr",
@@ -2061,72 +2103,22 @@
       "date": "2026-12-20"
     },
     {
-      "uid": "gh:leverage-computer/lacuna",
-      "source": "github",
-      "title": "leverage-computer/lacuna",
-      "url": "https://github.com/leverage-computer/lacuna",
-      "ts": 1798024425.0,
-      "points": 36,
-      "comments": 1,
-      "author": "leverage-computer",
-      "summary": "Secret scanning, built for AI agents. One tiny trained model checks every turn in about 11 ms. Native Agent support for Codex, Claude, OpenCode",
-      "recipe": "github_sec",
-      "buzz": 49,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-23"
-    },
-    {
       "uid": "gh:likeslines-maker/SymFSM",
       "source": "github",
       "title": "likeslines-maker/SymFSM",
       "url": "https://github.com/likeslines-maker/SymFSM",
       "ts": 1797423207.0,
-      "points": 47,
+      "points": 53,
       "comments": 0,
       "author": "likeslines-maker",
       "summary": "SymFSM — ultra-fast .NET library for analyzing finite automata and transition graphs. Binary lifting gives O(log N) jumps, plus O(1) reachability, attractor, and CTL model-checking indexes. Supports functional and nondeterministic systems, Aho-Corasick, and defense models.",
       "recipe": "github_sec",
-      "buzz": 47,
+      "buzz": 53,
       "topics": [
         "ai",
         "dev"
       ],
       "date": "2026-12-16"
-    },
-    {
-      "uid": "gh:Alameen1433/canary-lite",
-      "source": "github",
-      "title": "Alameen1433/canary-lite",
-      "url": "https://github.com/Alameen1433/canary-lite",
-      "ts": 1797948998.0,
-      "points": 32,
-      "comments": 0,
-      "author": "Alameen1433",
-      "summary": "A minimal self-hosted canary token server",
-      "recipe": "github_sec",
-      "buzz": 42,
-      "topics": [
-        "crypto",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "rss:234148664ced89",
-      "source": "rss",
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-      "ts": 1798236105.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>",
-      "recipe": "schneier",
-      "buzz": 30,
-      "topics": [],
-      "date": "2026-12-25"
     },
     {
       "uid": "rss:1c070819cdf95d",
@@ -2165,39 +2157,19 @@
       "date": "2026-12-26"
     },
     {
-      "uid": "rss:eebd3e4ceaf553",
+      "uid": "rss:234148664ced89",
       "source": "rss",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "ts": 1798236654.0,
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "ts": 1798236105.0,
       "points": 0,
       "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:e7069175cd37c0",
-      "source": "rss",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "ts": 1797894356.0,
-      "points": 0,
-      "comments": 0,
-      "author": "BrianKrebs",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
-      "recipe": "krebs",
+      "author": "Bruce Schneier",
+      "summary": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>",
+      "recipe": "schneier",
       "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-21"
+      "topics": [],
+      "date": "2026-12-25"
     },
     {
       "uid": "rss:c82471f0767a31",
@@ -2236,6 +2208,23 @@
         "science"
       ],
       "date": "2026-12-23"
+    },
+    {
+      "uid": "rss:eebd3e4ceaf553",
+      "source": "rss",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "ts": 1798236654.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-25"
     },
     {
       "uid": "rss:85ef2fcf0e5823",
@@ -2557,6 +2546,24 @@
         "security"
       ],
       "date": "2026-12-23"
+    },
+    {
+      "uid": "rss:e7069175cd37c0",
+      "source": "rss",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "ts": 1797894356.0,
+      "points": 0,
+      "comments": 0,
+      "author": "BrianKrebs",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
+      "recipe": "krebs",
+      "buzz": 0,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-21"
     },
     {
       "uid": "rss:5158dc35015154",

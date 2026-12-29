@@ -5,7 +5,83 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:08:59 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:01:22 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-159116-forge-restrictions-of-an-issuer-in-the-ca-store-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159116-forge-restrictions-of-an-issuer-in-the-ca-store-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:49:22 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose </description>
+    </item>
+    <item>
+      <title>CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-159117-forge-host-name-check-of-forge-http-ignores-the-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159117-forge-host-name-check-of-forge-http-ignores-the-.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:26 GMT</pubDate>
+      <description>Severity: high. ### Summary
+The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge</description>
+    </item>
+    <item>
+      <title>CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced "=" in base64 data</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161164-forge-certificates-can-be-changed-without-invali.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161164-forge-certificates-can-be-changed-without-invali.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:29:37 GMT</pubDate>
+      <description>Severity: high. ### Summary
+`util.decode64()` decoded a misplaced "=" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.
+
+### Details
+`util.decode</description>
+    </item>
+    <item>
+      <title>CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-159118-forge-x-509-name-constraints-bypass-via-multi-va.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159118-forge-x-509-name-constraints-bypass-via-multi-va.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:28:48 GMT</pubDate>
+      <description>Severity: low. ### Summary
+`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge</description>
+    </item>
+    <item>
+      <title>CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-125160-typo3-cms-information-disclosure-in-form-framewo.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-125160-typo3-cms-information-disclosure-in-form-framewo.html</guid>
+      <pubDate>Mon, 28 Dec 2026 21:27:59 GMT</pubDate>
+      <description>Severity: medium. ### Problem
+Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw e</description>
+    </item>
+    <item>
+      <title>CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161211-validator-has-remote-code-execution-in-the-check.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161211-validator-has-remote-code-execution-in-the-check.html</guid>
+      <pubDate>Mon, 28 Dec 2026 20:30:37 GMT</pubDate>
+      <description>Severity: critical. ### Impact
+
+When the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.
+
+The service’s `s</description>
+    </item>
+    <item>
+      <title>CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-159119-forge-certificates-can-be-issued-for-a-different.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159119-forge-certificates-can-be-issued-for-a-different.html</guid>
+      <pubDate>Mon, 28 Dec 2026 20:08:10 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+If a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for "adm\u0169n" was issued for "admin". Fixed in node-forge 1.4.6.
+
+### Details
+`cert.setSubject()` an</description>
+    </item>
+    <item>
+      <title>CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-161183-tapflow-unauthenticated-relay-crash-from-a-trunc.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161183-tapflow-unauthenticated-relay-crash-from-a-trunc.html</guid>
+      <pubDate>Mon, 28 Dec 2026 19:09:33 GMT</pubDate>
+      <description>Severity: high. ### Summary
+A client that can reach the relay port can stop the relay process without signing in, ending every session on it.
+
+### Impact
+Upload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the p</description>
+    </item>
     <item>
       <title>CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match</title>
       <link>https://sentinel-post.pages.dev/item/cve-2026-161175-python-arango-async-aql-injection-via-unsanitize.html</link>
@@ -135,6 +211,13 @@ node-forge verified the signature of a certificate over a new DER encoding of th
       <description>Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI P</description>
     </item>
     <item>
+      <title>kathaleenprahm/auth-bypass-shield</title>
+      <link>https://sentinel-post.pages.dev/item/kathaleenprahm-auth-bypass-shield.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/kathaleenprahm-auth-bypass-shield.html</guid>
+      <pubDate>Mon, 28 Dec 2026 14:20:16 GMT</pubDate>
+      <description>Automated CLI tool to audit and remediate Authentication Bypass (CWE-287) vulnerabilities in OS configs and web tokens.</description>
+    </item>
+    <item>
       <title>Backdoor in Debian Linux</title>
       <link>https://sentinel-post.pages.dev/item/backdoor-in-debian-linux.html</link>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/backdoor-in-debian-linux.html</guid>
@@ -175,69 +258,6 @@ node-forge verified the signature of a certificate over a new DER encoding of th
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/vim-flaw-can-run-commands-when-users-open-a-text-file-despite-st.html</guid>
       <pubDate>Mon, 28 Dec 2026 03:04:29 GMT</pubDate>
       <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.</description>
-    </item>
-    <item>
-      <title>westshortloop/norton-mobile-security-premium</title>
-      <link>https://sentinel-post.pages.dev/item/westshortloop-norton-mobile-security-premium.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/westshortloop-norton-mobile-security-premium.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:58:56 GMT</pubDate>
-      <description>Norton Mobile Security Premium; mobile threat protection for Android and iOS; app privacy controls, Wi-Fi security scanning and device theft recovery. Consumers and small business users.</description>
-    </item>
-    <item>
-      <title>simsekemeka/kaspersky-standard</title>
-      <link>https://sentinel-post.pages.dev/item/simsekemeka-kaspersky-standard.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/simsekemeka-kaspersky-standard.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:54:07 GMT</pubDate>
-      <description>For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.</description>
-    </item>
-    <item>
-      <title>olgatang/mcafee-plus-advanced</title>
-      <link>https://sentinel-post.pages.dev/item/olgatang-mcafee-plus-advanced.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/olgatang-mcafee-plus-advanced.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:47:18 GMT</pubDate>
-      <description>For home users protecting their PCs, McAfee Plus Advanced is the Windows security suite that blocks malware, guards browsing, and covers devices with one subscription.</description>
-    </item>
-    <item>
-      <title>hemantpowell66/1password-individual-8</title>
-      <link>https://sentinel-post.pages.dev/item/hemantpowell66-1password-individual-8.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hemantpowell66-1password-individual-8.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:37:22 GMT</pubDate>
-      <description>1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.</description>
-    </item>
-    <item>
-      <title>greenpixel346/avg-secure-vpn</title>
-      <link>https://sentinel-post.pages.dev/item/greenpixel346-avg-secure-vpn.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/greenpixel346-avg-secure-vpn.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:36:19 GMT</pubDate>
-      <description>Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.</description>
-    </item>
-    <item>
-      <title>Cachebignet8552/eset-nod32-antivirus-18</title>
-      <link>https://sentinel-post.pages.dev/item/cachebignet8552-eset-nod32-antivirus-18.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cachebignet8552-eset-nod32-antivirus-18.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:29:25 GMT</pubDate>
-      <description>Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.</description>
-    </item>
-    <item>
-      <title>bongani-wibowo/norton-password-manager-standalone</title>
-      <link>https://sentinel-post.pages.dev/item/bongani-wibowo-norton-password-manager-standalone.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/bongani-wibowo-norton-password-manager-standalone.html</guid>
-      <pubDate>Sun, 27 Dec 2026 00:28:18 GMT</pubDate>
-      <description>Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.</description>
-    </item>
-    <item>
-      <title>bharinosha/security-audit-skill</title>
-      <link>https://sentinel-post.pages.dev/item/bharinosha-security-audit-skill.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/bharinosha-security-audit-skill.html</guid>
-      <pubDate>Sat, 26 Dec 2026 20:19:41 GMT</pubDate>
-      <description>What is security-audit-skill?</description>
-    </item>
-    <item>
-      <title>yyexee/pyrit</title>
-      <link>https://sentinel-post.pages.dev/item/yyexee-pyrit.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/yyexee-pyrit.html</guid>
-      <pubDate>Sat, 26 Dec 2026 20:18:58 GMT</pubDate>
-      <description>What is PyRIT?</description>
     </item>
   </channel>
 </rss>

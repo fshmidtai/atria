@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:08:34+00:00",
+  "generated_at": "2026-12-29T03:00:36+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -19,11 +19,11 @@
     },
     "by_topic": {
       "security": 53,
-      "dev": 38,
-      "ai": 37,
-      "science": 11,
-      "hardware": 10,
-      "crypto": 4,
+      "ai": 42,
+      "dev": 39,
+      "science": 10,
+      "hardware": 9,
+      "crypto": 3,
       "biz": 1
     },
     "top_domains": [
@@ -38,6 +38,81 @@
     ]
   },
   "items": [
+    {
+      "uid": "cve:GHSA-h42g-x9f9-rgvr",
+      "source": "cve",
+      "title": "CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas",
+      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+      "ts": 1798489837.0,
+      "points": 6000,
+      "comments": 0,
+      "author": "nu.validator:validator",
+      "summary": "Severity: critical. ### Impact\n\nWhen the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.\n\nThe service’s `schema` and `preset`",
+      "recipe": "gh_advisories",
+      "buzz": 6080,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-9qhm-wq3j-j774",
+      "source": "cve",
+      "title": "CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName",
+      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+      "ts": 1798494506.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\nThe default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.\n\n### Det",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-q5xr-2c22-5qfr",
+      "source": "cve",
+      "title": "CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
+      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+      "ts": 1798493377.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\n`util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.\n\n### Details\n`util.decode64()`, which is",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-9q7f-p82q-6r7x",
+      "source": "cve",
+      "title": "CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload",
+      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+      "ts": 1798484973.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@tapflowio/relay",
+      "summary": "Severity: high. ### Summary\nA client that can reach the relay port can stop the relay process without signing in, ending every session on it.\n\n### Impact\nUpload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the parser destroy th",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
+    },
     {
       "uid": "cve:GHSA-x376-cmxx-85c7",
       "source": "cve",
@@ -246,41 +321,59 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-qcqm-7432-wg7r",
+      "uid": "cve:GHSA-j9p8-jr9h-jf4f",
       "source": "cve",
-      "title": "CVE-2026-104878: OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
-      "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
-      "ts": 1797968828.0,
-      "points": 3500,
+      "title": "CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
+      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
+      "ts": 1798494562.0,
+      "points": 1800,
       "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-federation-library",
-      "summary": "Severity: high. ## Summary\n\nOpenAM's legacy Liberty ID-FF (Liberty Alliance 1.x) federation endpoints — the SOAP receiver and the HTTP-Redirect binding servlets — accept federation-management requests without authenticating the caller. With the default configuration these requests are not required to be signed, so",
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
+        "ai",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
     },
     {
-      "uid": "cve:GHSA-q57w-g8rw-8595",
+      "uid": "cve:GHSA-98gj-8653-gqjx",
       "source": "cve",
-      "title": "CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation",
-      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
-      "ts": 1797968753.0,
-      "points": 3500,
+      "title": "CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework",
+      "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
+      "ts": 1798493279.0,
+      "points": 1800,
       "comments": 0,
-      "author": "snowflake-sdk",
-      "summary": "Severity: high. In affected Snowflake drivers, WORKLOAD_IDENTITY authentication requests a cloud workload-identity token and attaches it to the login request without verifying that the configured host is a Snowflake endpoint. An attacker who can modify the connection configuration can cause the driver to mint a fre",
+      "author": "typo3/cms-form",
+      "summary": "Severity: medium. ### Problem\nFiles uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was s",
       "recipe": "gh_advisories",
-      "buzz": 3510,
+      "buzz": 1880,
       "topics": [
+        "ai",
         "dev",
-        "crypto",
-        "science",
         "security"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
+    },
+    {
+      "uid": "cve:GHSA-v27q-xm59-5w47",
+      "source": "cve",
+      "title": "CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
+      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
+      "ts": 1798488490.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.\n\n### Details\n`cert.setSubject()` and `cert.setIssuer(",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "cve:GHSA-6x7h-hm8p-xch9",
@@ -426,95 +519,23 @@
       "date": "2026-12-22"
     },
     {
-      "uid": "cve:GHSA-8g6g-w2rq-xcmc",
+      "uid": "cve:GHSA-cr65-7wx4-q5vw",
       "source": "cve",
-      "title": "CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. \"xlink:href:x\") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",
-      "url": "https://github.com/advisories/GHSA-8g6g-w2rq-xcmc",
-      "ts": 1797968879.0,
-      "points": 1800,
+      "title": "CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
+      "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
+      "ts": 1798493328.0,
+      "points": 700,
       "comments": 0,
-      "author": "sanitize-html",
-      "summary": "Severity: medium. ### Summary\n\nsanitize-html 2.18.0 and 2.18.1 (latest) still let a SMIL `<animate>` or `<set>` element animate a link's `xlink:href` to a `javascript:` URL when `attributeName` has an extra colon, for example `attributeName=\"xlink:href:x\"`. The 2.18.0 fix (GHSA-374f-7chj-9948) removes animate/set whe",
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6.\n\n### De",
       "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-97x5-8pm7-xfp7",
-      "source": "cve",
-      "title": "CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass",
-      "url": "https://github.com/advisories/GHSA-97x5-8pm7-xfp7",
-      "ts": 1797968854.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.opendj:opendj-dsml-servlet",
-      "summary": "Severity: medium. ### Impact\n\nThe DSMLv2 gateway (`opendj-dsml-servlet`) can fetch `xsd:anyURI` values server-side. Since 5.1.2 this feature is disabled by default, and when it is enabled the gateway refuses URIs whose host resolves to a loopback, link-local, private or reserved address (GHSA-68r5-9hpg-7qw9).\n\nThat c",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
+      "buzz": 780,
       "topics": [
         "ai",
         "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-xq25-2x9w-94w9",
-      "source": "cve",
-      "title": "CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo)",
-      "url": "https://github.com/advisories/GHSA-xq25-2x9w-94w9",
-      "ts": 1797968844.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-shared",
-      "summary": "Severity: medium. ## Summary\n\nOpenAM 16.1.2 added a URL validator that is meant to stop server-side request forgery (SSRF) through URLs that OpenAM fetches on a client's behalf: the `sector_identifier_uri` supplied during OpenID Connect dynamic client registration (CVE-[phone]) and the callback URL registered thro",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-6jpj-522x-53vv",
-      "source": "cve",
-      "title": "CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint",
-      "url": "https://github.com/advisories/GHSA-6jpj-522x-53vv",
-      "ts": 1797968795.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "org.openidentityplatform.openam:openam-entitlements",
-      "summary": "Severity: medium. ## Summary\n\nThe entitlement *applications* (policy set) REST endpoint under `/json/{realm}/applications` lets the caller configure several extension points of a policy set by Java class name. Before OpenAM 16.1.3 those class names are used as supplied: the named class is loaded, statically initialis",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
         "security"
       ],
-      "date": "2026-12-22"
-    },
-    {
-      "uid": "cve:GHSA-28q5-j9qm-gx35",
-      "source": "cve",
-      "title": "CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket",
-      "url": "https://github.com/advisories/GHSA-28q5-j9qm-gx35",
-      "ts": 1797968723.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/netbirdio/netbird",
-      "summary": "Severity: medium. ### Summary\n\nAny unprivileged local user can make the NetBird daemon read arbitrary files as root.\n\nThe daemon socket at `/var/run/netbird.sock` accepts unauthenticated local requests. By setting an arbitrary path through `RegisterUILog` and then requesting a debug bundle, an attacker can cause the",
-      "recipe": "gh_advisories",
-      "buzz": 1810,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-22"
+      "date": "2026-12-28"
     },
     {
       "uid": "cve:GHSA-9p8q-vwgp-hx32",
@@ -568,24 +589,6 @@
         "security"
       ],
       "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-m62h-gqp7-9jrw",
-      "source": "cve",
-      "title": "CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent",
-      "url": "https://github.com/advisories/GHSA-m62h-gqp7-9jrw",
-      "ts": 1797968714.0,
-      "points": 700,
-      "comments": 0,
-      "author": "github.com/l3montree-dev/devguard",
-      "summary": "Severity: low. ### Impact\n\nThe organization “change role” endpoint grants a role to any user ID passed in the\nURL path without verifying that the user was ever invited to, or is already a member\nof, the organization:\n\n```\nPUT /api/v1/organizations/{org}/members/{userID}\n```\n\n\n`OrgController.ChangeRole` (controller",
-      "recipe": "gh_advisories",
-      "buzz": 710,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-22"
     },
     {
       "uid": "rss:257aeb3a1b682c",
@@ -825,7 +828,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "dev"
       ],

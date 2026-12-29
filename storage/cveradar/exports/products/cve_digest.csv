@@ -1,4 +1,8 @@
 cve_id,severity,package,title,url,date
+CVE-2026-161211,critical,nu.validator:validator,CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas,https://github.com/advisories/GHSA-h42g-x9f9-rgvr,2026-12-28
+CVE-2026-159117,high,node-forge,CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName,https://github.com/advisories/GHSA-9qhm-wq3j-j774,2026-12-28
+CVE-2026-161164,high,node-forge,"CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced ""="" in base64 data",https://github.com/advisories/GHSA-q5xr-2c22-5qfr,2026-12-28
+CVE-2026-161183,high,@tapflowio/relay,CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload,https://github.com/advisories/GHSA-9q7f-p82q-6r7x,2026-12-28
 CVE-2026-161175,high,python-arango-async,"CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",https://github.com/advisories/GHSA-x376-cmxx-85c7,2026-12-28
 CVE-2026-161167,high,mantisbt/mantisbt,CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying,https://github.com/advisories/GHSA-jpf2-wjmq-x6cf,2026-12-28
 CVE-2026-161176,high,tapflow,CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit,https://github.com/advisories/GHSA-3rhv-q43w-vpjg,2026-12-28
@@ -10,8 +14,9 @@ CVE-2026-100579,high,openclaw,CVE-2026-100579: OpenClaw : message.action could t
 CVE-2026-100570,high,openclaw,CVE-2026-100570: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup,https://github.com/advisories/GHSA-5mrc-77hj-xjxv,2026-12-22
 CVE-2026-150361,high,zeep,CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification,https://github.com/advisories/GHSA-26xg-pprf-xrpv,2026-12-22
 CVE-2026-145164,high,domutils,CVE-2026-145164: domutils: Nested feed items multiply media objects in getFeed(),https://github.com/advisories/GHSA-67qx-9g9r-35qr,2026-12-22
-CVE-2026-104878,high,org.openidentityplatform.openam:openam-federation-library,CVE-2026-104878: OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints,https://github.com/advisories/GHSA-qcqm-7432-wg7r,2026-12-22
-CVE-2026-86600,high,snowflake-sdk,CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation,https://github.com/advisories/GHSA-q57w-g8rw-8595,2026-12-22
+CVE-2026-159116,medium,node-forge,CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain(),https://github.com/advisories/GHSA-j9p8-jr9h-jf4f,2026-12-28
+CVE-2026-125160,medium,typo3/cms-form,CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework,https://github.com/advisories/GHSA-98gj-8653-gqjx,2026-12-28
+CVE-2026-159119,medium,node-forge,CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF,https://github.com/advisories/GHSA-v27q-xm59-5w47,2026-12-28
 CVE-2026-161173,medium,mantisbt/mantisbt,CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold,https://github.com/advisories/GHSA-6x7h-hm8p-xch9,2026-12-28
 CVE-2026-161168,medium,mantisbt/mantisbt,CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions,https://github.com/advisories/GHSA-5xh9-366r-7965,2026-12-28
 CVE-2026-161177,medium,@tapflowio/relay,CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads,https://github.com/advisories/GHSA-jj96-5xwq-j8mx,2026-12-28
@@ -20,12 +25,7 @@ CVE-2026-112148,medium,@line/liff,CVE-2026-112148: line/liff: DOM-based cross-si
 CVE-2026-100593,medium,openclaw,CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization,https://github.com/advisories/GHSA-q9j5-4xr6-xqqw,2026-12-22
 CVE-2026-100574,medium,openclaw,CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses,https://github.com/advisories/GHSA-72p2-79fg-pvph,2026-12-22
 CVE-2026-129313,medium,@enclave-vm/core,CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed,https://github.com/advisories/GHSA-5hp9-7522-fv96,2026-12-22
-CVE-2026-145156,medium,sanitize-html,"CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. ""xlink:href:x"") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",https://github.com/advisories/GHSA-8g6g-w2rq-xcmc,2026-12-22
-CVE-2026-102648,medium,org.openidentityplatform.opendj:opendj-dsml-servlet,CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass,https://github.com/advisories/GHSA-97x5-8pm7-xfp7,2026-12-22
-CVE-2026-102689,medium,org.openidentityplatform.openam:openam-shared,CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo),https://github.com/advisories/GHSA-xq25-2x9w-94w9,2026-12-22
-CVE-2026-104197,medium,org.openidentityplatform.openam:openam-entitlements,CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint,https://github.com/advisories/GHSA-6jpj-522x-53vv,2026-12-22
-CVE-2026-149154,medium,github.com/netbirdio/netbird,CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket,https://github.com/advisories/GHSA-28q5-j9qm-gx35,2026-12-22
+CVE-2026-159118,low,node-forge,CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names,https://github.com/advisories/GHSA-cr65-7wx4-q5vw,2026-12-28
 CVE-2026-161172,low,mantisbt/mantisbt,CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue,https://github.com/advisories/GHSA-9p8q-vwgp-hx32,2026-12-28
 CVE-2026-159084,low,node-forge,CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names,https://github.com/advisories/GHSA-8vcw-c7rf-mfwq,2026-12-28
 CVE-2026-159115,low,node-forge,CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding,https://github.com/advisories/GHSA-4f24-j528-49r3,2026-12-28
-CVE-2026-77565,low,github.com/l3montree-dev/devguard,CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent,https://github.com/advisories/GHSA-m62h-gqp7-9jrw,2026-12-22

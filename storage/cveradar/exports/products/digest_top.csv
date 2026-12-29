@@ -1,4 +1,8 @@
 uid,source,title,url,buzz,date,topics
+cve:GHSA-h42g-x9f9-rgvr,cve,CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas,https://github.com/advisories/GHSA-h42g-x9f9-rgvr,6080,2026-12-28,ai|dev|security|hardware
+cve:GHSA-9qhm-wq3j-j774,cve,CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName,https://github.com/advisories/GHSA-9qhm-wq3j-j774,3580,2026-12-28,ai|dev|security
+cve:GHSA-q5xr-2c22-5qfr,cve,"CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced ""="" in base64 data",https://github.com/advisories/GHSA-q5xr-2c22-5qfr,3580,2026-12-28,ai|security
+cve:GHSA-9q7f-p82q-6r7x,cve,CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload,https://github.com/advisories/GHSA-9q7f-p82q-6r7x,3580,2026-12-28,dev|security
 cve:GHSA-x376-cmxx-85c7,cve,"CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",https://github.com/advisories/GHSA-x376-cmxx-85c7,3580,2026-12-28,ai|dev|security
 cve:GHSA-jpf2-wjmq-x6cf,cve,CVE-2026-161167: MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying,https://github.com/advisories/GHSA-jpf2-wjmq-x6cf,3580,2026-12-28,security
 cve:GHSA-3rhv-q43w-vpjg,cve,CVE-2026-161176: Tapflow: Unauthenticated memory exhaustion via POST /api/v1/auth/login: the request body has no size limit,https://github.com/advisories/GHSA-3rhv-q43w-vpjg,3580,2026-12-28,ai|dev|security
@@ -10,8 +14,9 @@ cve:GHSA-4wvr-f35r-f8w4,cve,CVE-2026-100579: OpenClaw : message.action could tru
 cve:GHSA-5mrc-77hj-xjxv,cve,CVE-2026-100570: OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup,https://github.com/advisories/GHSA-5mrc-77hj-xjxv,3510,2026-12-22,ai|dev|science|security
 cve:GHSA-26xg-pprf-xrpv,cve,CVE-2026-150361: zeep: XML Signature Wrapping in WS-Security signature verification,https://github.com/advisories/GHSA-26xg-pprf-xrpv,3510,2026-12-22,ai|crypto|security
 cve:GHSA-67qx-9g9r-35qr,cve,CVE-2026-145164: domutils: Nested feed items multiply media objects in getFeed(),https://github.com/advisories/GHSA-67qx-9g9r-35qr,3510,2026-12-22,ai|dev|security
-cve:GHSA-qcqm-7432-wg7r,cve,CVE-2026-104878: OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints,https://github.com/advisories/GHSA-qcqm-7432-wg7r,3510,2026-12-22,security
-cve:GHSA-q57w-g8rw-8595,cve,CVE-2026-86600: Snowflake drivers: Workload identity attestation generated before login host validation,https://github.com/advisories/GHSA-q57w-g8rw-8595,3510,2026-12-22,dev|crypto|science|security
+cve:GHSA-j9p8-jr9h-jf4f,cve,CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain(),https://github.com/advisories/GHSA-j9p8-jr9h-jf4f,1880,2026-12-28,ai|security
+cve:GHSA-98gj-8653-gqjx,cve,CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework,https://github.com/advisories/GHSA-98gj-8653-gqjx,1880,2026-12-28,ai|dev|security
+cve:GHSA-v27q-xm59-5w47,cve,CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF,https://github.com/advisories/GHSA-v27q-xm59-5w47,1880,2026-12-28,ai|security
 cve:GHSA-6x7h-hm8p-xch9,cve,CVE-2026-161173: MantisBT: Authorization bypass in mc_issue_note_update due to boolean coercion of Integer threshold,https://github.com/advisories/GHSA-6x7h-hm8p-xch9,1880,2026-12-28,dev|security
 cve:GHSA-5xh9-366r-7965,cve,CVE-2026-161168: MantisBT: Custom-field write-access control bypass via group actions,https://github.com/advisories/GHSA-5xh9-366r-7965,1880,2026-12-28,security
 cve:GHSA-jj96-5xwq-j8mx,cve,CVE-2026-161177: Tapflow: Authenticated users can exhaust relay disk space through unbounded recording uploads,https://github.com/advisories/GHSA-jj96-5xwq-j8mx,1880,2026-12-28,dev|science|security
@@ -20,15 +25,10 @@ cve:GHSA-wppr-qmp4-w627,cve,CVE-2026-112148: line/liff: DOM-based cross-site scr
 cve:GHSA-q9j5-4xr6-xqqw,cve,CVE-2026-100593: OpenClaw: Group activation changes could omit owner authorization,https://github.com/advisories/GHSA-q9j5-4xr6-xqqw,1810,2026-12-22,security
 cve:GHSA-72p2-79fg-pvph,cve,CVE-2026-100574: OpenClaw: Trusted-host DNS checks could admit unspecified addresses,https://github.com/advisories/GHSA-72p2-79fg-pvph,1810,2026-12-22,dev|security
 cve:GHSA-5hp9-7522-fv96,cve,CVE-2026-129313: @enclave-vm/core: Sidecar policy allowComposites: false can be bypassed,https://github.com/advisories/GHSA-5hp9-7522-fv96,1810,2026-12-22,dev|security
-cve:GHSA-8g6g-w2rq-xcmc,cve,"CVE-2026-145156: sanitize-html: SMIL attributeName extra-colon bypass (e.g. ""xlink:href:x"") allows javascript: URI injection (XSS); incomplete fix of GHSA-374f-7chj-9948",https://github.com/advisories/GHSA-8g6g-w2rq-xcmc,1810,2026-12-22,ai|security
-cve:GHSA-97x5-8pm7-xfp7,cve,CVE-2026-102648: OpenDJ isInternalAddress IPv6 Transition Address Bypass,https://github.com/advisories/GHSA-97x5-8pm7-xfp7,1810,2026-12-22,ai|dev|security|hardware
-cve:GHSA-xq25-2x9w-94w9,cve,CVE-2026-102689: OpenAM: Stored/pre-auth SSRF bypass via IPv6 transition addresses (NAT64/6to4/Teredo),https://github.com/advisories/GHSA-xq25-2x9w-94w9,1810,2026-12-22,dev|security|hardware
-cve:GHSA-6jpj-522x-53vv,cve,CVE-2026-104197: OpenAM: arbitrary class loading and instantiation via the entitlement applications REST endpoint,https://github.com/advisories/GHSA-6jpj-522x-53vv,1810,2026-12-22,security
-cve:GHSA-28q5-j9qm-gx35,cve,CVE-2026-149154: NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket,https://github.com/advisories/GHSA-28q5-j9qm-gx35,1810,2026-12-22,security
+cve:GHSA-cr65-7wx4-q5vw,cve,CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names,https://github.com/advisories/GHSA-cr65-7wx4-q5vw,780,2026-12-28,ai|dev|security
 cve:GHSA-9p8q-vwgp-hx32,cve,CVE-2026-161172: MantisBT: Unauthorized attachments deletion by owner without access to the Issue,https://github.com/advisories/GHSA-9p8q-vwgp-hx32,780,2026-12-28,security
 cve:GHSA-8vcw-c7rf-mfwq,cve,CVE-2026-159084: Forge: X.509 name constraints are not applied to SmtpUTF8Mailbox names,https://github.com/advisories/GHSA-8vcw-c7rf-mfwq,780,2026-12-28,ai|security
 cve:GHSA-4f24-j528-49r3,cve,CVE-2026-159115: Forge: Certificates can be changed without invalidating their signature through another encoding,https://github.com/advisories/GHSA-4f24-j528-49r3,780,2026-12-28,dev|security
-cve:GHSA-m62h-gqp7-9jrw,cve,CVE-2026-77565: DevGuard may allow adding arbitrary users to an organization without their consent,https://github.com/advisories/GHSA-m62h-gqp7-9jrw,710,2026-12-22,dev|security
 rss:257aeb3a1b682c,rss,"⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html,80,2026-12-28,ai|dev|security
 rss:e03e8ba4c53380,rss,"React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html,80,2026-12-28,ai|security
 rss:3dae958e581fb2,rss,Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation,https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html,80,2026-12-28,ai|dev|security
@@ -41,7 +41,7 @@ rss:f9ba21a1198056,rss,Halo Takes Its Entire Hosted PSA Platform Offline After a
 rss:b7039e684f7c6e,rss,Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks,https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html,80,2026-12-28,ai|dev|security
 rss:1c070819cdf95d,rss,"Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html,30,2026-12-26,ai|dev|security
 rss:cca98724b1e598,rss,"WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html,30,2026-12-26,ai
-rss:eebd3e4ceaf553,rss,"INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html,30,2026-12-25,dev
+rss:eebd3e4ceaf553,rss,"INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html,10,2026-12-25,dev
 rss:85ef2fcf0e5823,rss,"Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html,10,2026-12-25,ai|security
 rss:72d25f67027f44,rss,Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds,https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html,10,2026-12-25,ai|crypto|security
 rss:bfae15680a52a0,rss,"Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html,10,2026-12-25,ai|dev|security|hardware
