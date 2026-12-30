@@ -5,7 +5,187 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:12:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:11:34 GMT</lastBuildDate>
+    <item>
+      <title>CVE-2026-15978: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-15978-sglang-unauthenticated-model-weight-exfiltration-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-15978-sglang-unauthenticated-model-weight-exfiltration-.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:44:40 GMT</pubDate>
+      <description>Severity: critical. ### Summary
+
+SGLang's weight-transfer endpoints let an HTTP caller do two things:
+
+- enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it;
+- push weights into the served model.
+
+Before 1.0.0 these </description>
+    </item>
+    <item>
+      <title>CVE-2026-15977: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-15977-sglang-server-info-discloses-the-configured-api-k.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-15977-sglang-server-info-discloses-the-configured-api-k.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:36:24 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+SGLang's `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.
+
+From 0.5.20, the response also included the original launch command, which could contain thes</description>
+    </item>
+    <item>
+      <title>CVE-2026-162270: Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162270-glob-includechildmatches-false-ignore-pattern-bu.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162270-glob-includechildmatches-false-ignore-pattern-bu.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:25:41 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+In glob 15.0.3, `src/walker.ts` `#matchEmit` builds the internal ignore pattern for `includeChildMatches:false` by interpolating the literal directory name without escaping glob magic:
+
+```ts
+const ign = `${e.relativePosix()}/**`
+this.#ignore.add(ign)
+```
+
+A directory wh</description>
+    </item>
+    <item>
+      <title>CVE-2026-162279: debug: Remote debugger cookie is not checked for some kinds of clients</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162279-debug-remote-debugger-cookie-is-not-checked-for-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162279-debug-remote-debugger-cookie-is-not-checked-for-.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:23:36 GMT</pubDate>
+      <description>Severity: critical. ### Impact
+
+When the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), the cookie is not checked for some kinds of clients. Such a client can connect without the cookie and execute arbitrary Ruby co</description>
+    </item>
+    <item>
+      <title>CVE-2026-162280: debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162280-debug-remote-rdbg-cookie-can-be-bypassed-by-send.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162280-debug-remote-rdbg-cookie-can-be-bypassed-by-send.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:22:44 GMT</pubDate>
+      <description>Severity: critical. ### Impact
+
+When the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), a client can connect without knowing the cookie because of an improper check of the greeting message. The connected client gets</description>
+    </item>
+    <item>
+      <title>CVE-2026-162252: ws: DoS via uncaught TypeError when parsing WebSocket frames</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162252-ws-dos-via-uncaught-typeerror-when-parsing-webso.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162252-ws-dos-via-uncaught-typeerror-when-parsing-webso.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:17:40 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+A peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught `TypeError`.
+
+### Proof of concept
+
+```js
+import http from 'node:http';
+import zlib from 'node:zlib';
+import { Sender, WebSocketServer } from 'ws';
+
+cons</description>
+    </item>
+    <item>
+      <title>CVE-2026-162253: ws: Memory exhaustion DoS via retained backing buffers</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162253-ws-memory-exhaustion-dos-via-retained-backing-bu.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162253-ws-memory-exhaustion-dos-via-retained-backing-bu.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:10:48 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+A peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward `maxPayload`, keeping those buffers alive until the message completes or memory is exhausted.
+
+### Proof</description>
+    </item>
+    <item>
+      <title>CVE-2026-162274: Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162274-glob-absolute-ignore-pattern-silently-bypassed-w.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162274-glob-absolute-ignore-pattern-silently-bypassed-w.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:09:16 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+`glob` builds absolute `ignore` matchers by rewriting the resolved `root` path into a glob string and re-parsing it with minimatch. That rewrite unconditionally converts every `\` in the root path to `/`. On POSIX, `\` is a valid filename character, so a root path cont</description>
+    </item>
+    <item>
+      <title>CVE-2026-162211: minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162211-minimatch-cache-poisoning-via-optionskey-json-st.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162211-minimatch-cache-poisoning-via-optionskey-json-st.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:08:19 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+`minimatch()` keeps compiled `Minimatch` objects in a module-global cache keyed by the pattern and by `optionsKey(options)`. For a non-default `braceExpandMax` or `maxGlobstarRecursion`, `optionsKey()` returns `JSON.stringify(copyOptions(options))` (`src/index.ts:232`, `s</description>
+    </item>
+    <item>
+      <title>CVE-2026-162249: minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162249-minimatch-cache-poisoning-through-defaults-optio.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162249-minimatch-cache-poisoning-through-defaults-optio.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:07:08 GMT</pubDate>
+      <description>Severity: low. ## Summary
+
+11.0.10 fixed GHSA-3924-r96c-gp9w by giving the matcher a null-prototype copy of the options. That closes the path where an object holding an own `__proto__` key goes to `minimatch()` directly. A function returned by `minimatch.defaults()` can still poison the module-globa</description>
+    </item>
+    <item>
+      <title>CVE-2026-162277: Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162277-glob-incomplete-fix-for-cve-2026-144291-still-dr.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162277-glob-incomplete-fix-for-cve-2026-144291-still-dr.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:04:49 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+The fix for GHSA-c6wh-w8c3-cv3g (CVE-[phone]) is incomplete when `windowsPathsNoEscape` (or `allowWindowsEscape: false`) is set. An absolute `ignore` pattern is still silently dropped when the `root`/`cwd` path contains braces, so the excluded file is returned.
+
+`src/ig</description>
+    </item>
+    <item>
+      <title>CVE-2026-162278: js-yaml: Uncontrolled Resource Consumption</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162278-js-yaml-uncontrolled-resource-consumption.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162278-js-yaml-uncontrolled-resource-consumption.html</guid>
+      <pubDate>Wed, 30 Dec 2026 21:02:36 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+Unbounded CPU and memory amplification (quadratic in input size, leading to an uncatchable process crash) when loading a YAML document that uses alias fan-out inside complex (sequence) mapping keys. The key-normalization step stringifies such keys by joining the sequence</description>
+    </item>
+    <item>
+      <title>CVE-2026-162295: kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162295-kamal-proxy-has-no-client-connection-timeouts-al.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162295-kamal-proxy-has-no-client-connection-timeouts-al.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:57:22 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+kamal-proxy is the internet-facing edge proxy for Kamal 2 deployments. Through version 0.10.1, its HTTP and HTTPS listeners (and the optional metrics listener) set no timeouts on client connections. An unauthenticated remote client that stalls while sending request header</description>
+    </item>
+    <item>
+      <title>CVE-2026-162296: Kamal Proxy: Path‑based routing bypass</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162296-kamal-proxy-path-based-routing-bypass.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162296-kamal-proxy-path-based-routing-bypass.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:43:24 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+kamal-proxy selects a backend service by matching the configured `--path-prefix` against the request path exactly as the client sent it. It performs no URI normalization first, and it forwards that same unnormalized path upstream. A request whose path contains empty seg</description>
+    </item>
+    <item>
+      <title>CVE-2022-28355: Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2022-28355-scala-js-java-util-uuid-randomuuid-uses-an-insecu.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2022-28355-scala-js-java-util-uuid-randomuuid-uses-an-insecu.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:45:15 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+Generation of insufficiently random numbers in `java.util.UUID.randomUUID()` allows attackers to predict future generated UUIDs via observation of previously generated UUIDs (observing a single generated UUID may be sufficient). Depending on whether and how particular app</description>
+    </item>
+    <item>
+      <title>CVE-2026-64625: AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c "…"`</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-64625-avideo-has-an-incomplete-fix-for-cve-2026-45578-e.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-64625-avideo-has-an-incomplete-fix-for-cve-2026-45578-e.html</guid>
+      <pubDate>Wed, 30 Dec 2026 19:18:29 GMT</pubDate>
+      <description>Severity: critical. # Responsible-disclosure draft — AVideo
+
+**Title:** Incomplete fix for CVE-[phone]: `execAsync()` re-wrapping in `sh -c "…"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()`
+
+**Summary**
+
+The remediation for CVE-[phone] (GHSA-xw67-cg5f-4m2r) replaced </description>
+    </item>
+    <item>
+      <title>monteiro531/ferrous-scan</title>
+      <link>https://sentinel-post.pages.dev/item/monteiro531-ferrous-scan.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/monteiro531-ferrous-scan.html</guid>
+      <pubDate>Wed, 30 Dec 2026 17:17:22 GMT</pubDate>
+      <description>🦀 Blazingly fast, zero-dependency concurrent TCP port &amp; latency scanner written in Rust.</description>
+    </item>
     <item>
       <title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
       <link>https://sentinel-post.pages.dev/item/hacker-exploits-critical-citrix-netscaler-flaw-to-obtain-94-unau.html</link>
@@ -19,6 +199,13 @@
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ubiquiti-patches-critical-authentication-bypass-flaw-in-unifi-ro.html</guid>
       <pubDate>Wed, 30 Dec 2026 15:07:26 GMT</pubDate>
       <description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-[phone] (CVSS score: 9.6) - An external control of fil</description>
+    </item>
+    <item>
+      <title>garden-36/cybervault-cli</title>
+      <link>https://sentinel-post.pages.dev/item/garden-36-cybervault-cli.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/garden-36-cybervault-cli.html</guid>
+      <pubDate>Wed, 30 Dec 2026 14:45:56 GMT</pubDate>
+      <description>🔐 Zero-knowledge cyberpunk CLI password generator &amp; encrypted vault for developers.</description>
     </item>
     <item>
       <title>New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
@@ -100,180 +287,6 @@ A `forge.tls` server with `verifyClient` set to `true` resumed sessions that wer
 
 ### Details
 When a server resumes a session, the client doesn't send a certificate. The session cache didn't store whe</description>
-    </item>
-    <item>
-      <title>CVE-2026-161284: Forge: TLS server certificate verification bypass via sessions of other hosts</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161284-forge-tls-server-certificate-verification-bypass.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161284-forge-tls-server-certificate-verification-bypass.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:46:16 GMT</pubDate>
-      <description>Severity: high. ### Summary
-A `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6.
-
-### Details
-If `handshak</description>
-    </item>
-    <item>
-      <title>CVE-2026-161286: Forge: TLS certificate verification bypass when replies are processed synchronously</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161286-forge-tls-certificate-verification-bypass-when-r.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161286-forge-tls-certificate-verification-bypass-when-r.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:45:55 GMT</pubDate>
-      <description>Severity: high. ### Summary
-When a `forge.tls` connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to `process()` before its `tlsDataReady` handler returns, a server with an untrusted certificate can ignor</description>
-    </item>
-    <item>
-      <title>CVE-2026-161287: Forge: Denial of service via long host names in X.509 name constraint checks</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161287-forge-denial-of-service-via-long-host-names-in-x.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161287-forge-denial-of-service-via-long-host-names-in-x.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:45:06 GMT</pubDate>
-      <description>Severity: high. ### Summary
-In node-forge 1.4.5, `pki.verifyCertificateChain()` can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an unauthenticated TLS peer can send one. Fixed i</description>
-    </item>
-    <item>
-      <title>CVE-2026-161966: node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161966-node-tar-on-windows-extract-writes-a-file-throug.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161966-node-tar-on-windows-extract-writes-a-file-throug.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:44:21 GMT</pubDate>
-      <description>Severity: low. ### Summary
-
-Since 8.2.0, `extract()` and `extractSync()` make each file with an open that has `O_EXCL`, and call `lstat` only when that open fails with `EEXIST`. On Windows this open follows a symbolic link whose target does not exist. The target is created, the content is written th</description>
-    </item>
-    <item>
-      <title>CVE-2026-162106: HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162106-html-minifier-default-ignorecustomfragment-s-all.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162106-html-minifier-default-ignorecustomfragment-s-all.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:43:42 GMT</pubDate>
-      <description>Severity: medium. **Fixed in html-minifier 5.6.2.** Users of html-minifier-next should move to html-minifier 5.6.2 or later; users of html-minifier-terser can do so at their discretion, if there is no fix for html-minifier-terser.
-
-Beyond what’s reported below:
-
-* `&lt;!-- htmlmin:ignore --&gt;` comments </description>
-    </item>
-    <item>
-      <title>CVE-2026-162207: minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162207-minimatch-superlinear-compile-time-cpu-dos-in-me.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162207-minimatch-superlinear-compile-time-cpu-dos-in-me.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:40:10 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Under default options (`optimizationLevel: 1`, `noext: false`), `Minimatch.mergeRows()` recomputes the full prefix/suffix key matrix via `this.#mergeKeys()` inside the per-column loop (`for (let k = 0; k &lt; len; k++)`) on every column `k` that merges even a single pair </description>
-    </item>
-    <item>
-      <title>CVE-2026-161970: node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161970-node-tar-windows-drive-root-bypasses-preservepat.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161970-node-tar-windows-drive-root-bypasses-preservepat.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:37:53 GMT</pubDate>
-      <description>Severity: low. ### Summary
-
-When packing files or directories from disk with `platform: 'win32'` and default `preservePaths: false`, `PackBase.#finish()` in `src/pack.ts` calls `winchars.decode()` after `stripAbsolutePath()`. A source filename or directory starting with a drive letter followed by `U</description>
-    </item>
-    <item>
-      <title>CVE-2026-162118: Vite+: Code execution via project registry settings forwarded by npm</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162118-vite-code-execution-via-project-registry-setting.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162118-vite-code-execution-via-project-registry-setting.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:21:53 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-When npm launches Vite+ inside a project, it can pass the project's registry settings to Vite+ through environment variables.
-
-Vite+ trusted these settings when downloading managed package managers. A malicious repository could therefore redirect a package manager downlo</description>
-    </item>
-    <item>
-      <title>CVE-2026-161198: Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161198-cube-sql-injection-in-the-pinot-dremio-and-jdbc-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161198-cube-sql-injection-in-the-pinot-dremio-and-jdbc-.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:21:02 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Apache Pinot or Dremio as a data source, or that connect to Amazon Athena through the JDBC driver. Depending on the data source and configuration, this may by</description>
-    </item>
-    <item>
-      <title>CVE-2026-161196: Cube: SQL Injection in the Athena driver via a specially crafted request</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161196-cube-sql-injection-in-the-athena-driver-via-a-sp.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161196-cube-sql-injection-in-the-athena-driver-via-a-sp.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:18:35 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Amazon Athena as a data source. Depending on the configuration, this may bypass row-level security and disclose data the user is not authorized to access, inc</description>
-    </item>
-    <item>
-      <title>CVE-2026-162116: Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162116-mongoose-own-proto-keys-in-query-and-aggregate-o.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162116-mongoose-own-proto-keys-in-query-and-aggregate-o.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:15:59 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Three Mongoose methods copy user-supplied options with plain assignment: `Query.prototype.setOptions()`, `Query.prototype.tailable()` and `Aggregate.prototype.option()`. If the options object has an own `__proto__` key, as objects produced by `JSON.parse()` can, the co</description>
-    </item>
-    <item>
-      <title>CVE-2026-162107: HTML Minifier: XSS through malformed markup read differently than in browsers</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162107-html-minifier-xss-through-malformed-markup-read-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162107-html-minifier-xss-through-malformed-markup-read-.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:14:11 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-HTML Minifier read some malformed markup differently than browsers do. Text that browsers treat as part of a tag, a comment, or an attribute value could therefore become a tag in the output, and run scripts. Default options are affected.
-
-### Details
-
-With default opti</description>
-    </item>
-    <item>
-      <title>CVE-2026-162109: HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162109-html-minifier-xss-through-content-of-noscript-no.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162109-html-minifier-xss-through-content-of-noscript-no.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:10:01 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Browsers read the content of `noscript` (with scripting enabled), `noframes`, and `noembed` elements as text that ends at the first matching end tag, even one in an attribute value, comment, script, or style sheet. HTML Minifier processed this content as markup, withou</description>
-    </item>
-    <item>
-      <title>CVE-2026-162110: HTML Minifier: Denial of service through quadratic processing time on crafted input</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162110-html-minifier-denial-of-service-through-quadrati.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162110-html-minifier-denial-of-service-through-quadrati.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:08:48 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-Several regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options.
-
-### Details
-
-Doubling the input takes abo</description>
-    </item>
-    <item>
-      <title>CVE-2026-162112: HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162112-html-minifier-minifyurls-origin-confusion-same-o.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162112-html-minifier-minifyurls-origin-confusion-same-o.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:08:12 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-`createUrlMinifier(site)` in `src/lib/urls.js` uses the WHATWG `URL` parser to decide whether a URL is same-origin, then shortens same-origin URLs to a path-relative or root-relative string. The parser operates on the raw HTML attribute text, not on the value a browser </description>
-    </item>
-    <item>
-      <title>CVE-2026-162111: HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162111-html-minifier-xss-through-processscripts-templat.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162111-html-minifier-xss-through-processscripts-templat.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:06:35 GMT</pubDate>
-      <description>Severity: medium. ## Summary
-
-`processScripts` (documented for client-side template types such as `text/ng-template` and `text/x-handlebars-template`) minifies the body of a matching `&lt;script&gt;` as HTML and writes the result back between `&lt;script …&gt;` and `&lt;/script&gt;`. That body is HTML raw text: the b</description>
-    </item>
-    <item>
-      <title>CVE-2026-162142: Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162142-vite-repository-npmrc-can-plant-a-shared-pnpm-bi.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162142-vite-repository-npmrc-can-plant-a-shared-pnpm-bi.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:01:01 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-Since 1.5.1 (#3400, the fix for GHSA-5qr3-w62x-jmwx), a pinned package-manager install is verified and stored in a directory keyed by its pin and, for native managers, its registry origin. An **unpinned** install is still downloaded from whatever registry the current dire</description>
-    </item>
-    <item>
-      <title>CVE-2026-162119: Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162119-vite-untrusted-repository-code-execution-detectp.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162119-vite-untrusted-repository-code-execution-detectp.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:58:50 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-The Vite+ CLI reads package metadata with `detectPackageMetadata()` in `packages/cli/src/utils/package.ts`. When the requested package cannot be resolved from `node_modules`, the function searches upward from the project directory for a `.pnp.cjs` file and then executes </description>
     </item>
   </channel>
 </rss>
