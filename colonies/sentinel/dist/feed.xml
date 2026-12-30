@@ -5,7 +5,35 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:38:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:12:58 GMT</lastBuildDate>
+    <item>
+      <title>Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</title>
+      <link>https://sentinel-post.pages.dev/item/hacker-exploits-critical-citrix-netscaler-flaw-to-obtain-94-unau.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/hacker-exploits-critical-citrix-netscaler-flaw-to-obtain-94-unau.html</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:58 GMT</pubDate>
+      <description>A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries fo</description>
+    </item>
+    <item>
+      <title>Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</title>
+      <link>https://sentinel-post.pages.dev/item/ubiquiti-patches-critical-authentication-bypass-flaw-in-unifi-ro.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ubiquiti-patches-critical-authentication-bypass-flaw-in-unifi-ro.html</guid>
+      <pubDate>Wed, 30 Dec 2026 15:07:26 GMT</pubDate>
+      <description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-[phone] (CVSS score: 9.6) - An external control of fil</description>
+    </item>
+    <item>
+      <title>New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
+      <link>https://sentinel-post.pages.dev/item/new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:42:48 GMT</pubDate>
+      <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c</description>
+    </item>
+    <item>
+      <title>Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</title>
+      <link>https://sentinel-post.pages.dev/item/thousands-of-iphones-infected-with-malware-that-reads-c2-address.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/thousands-of-iphones-infected-with-malware-that-reads-c2-address.html</guid>
+      <pubDate>Wed, 30 Dec 2026 07:57:59 GMT</pubDate>
+      <description>An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal pass</description>
+    </item>
     <item>
       <title>CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
       <link>https://sentinel-post.pages.dev/item/cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-valid.html</link>
@@ -246,46 +274,6 @@ Since 1.5.1 (#3400, the fix for GHSA-5qr3-w62x-jmwx), a pinned package-manager i
       <description>Severity: high. ### Summary
 
 The Vite+ CLI reads package metadata with `detectPackageMetadata()` in `packages/cli/src/utils/package.ts`. When the requested package cannot be resolved from `node_modules`, the function searches upward from the project directory for a `.pnp.cjs` file and then executes </description>
-    </item>
-    <item>
-      <title>CVE-2026-162180: Vite+: Code execution via unverified user-selected package manager download from a repository-named registry</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162180-vite-code-execution-via-unverified-user-selected.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162180-vite-code-execution-via-unverified-user-selected.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:57:21 GMT</pubDate>
-      <description>Severity: high. ## Summary
-
-The global `vp` CLI provisions and runs the package manager a project selects through its `packageManager` field. When `vp` resolves and downloads that package manager, it takes the registry from an `.npmrc` inside the project directory. A cloned repository therefore name</description>
-    </item>
-    <item>
-      <title>CVE-2026-162169: Vite+: Repository-controlled vite-plus package executes during shell completion</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162169-vite-repository-controlled-vite-plus-package-exe.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162169-vite-repository-controlled-vite-plus-package-exe.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:54:58 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-Vite+ 1.6.0 dynamically completes task names by launching the project-local `vite-plus` CLI. A repository can commit a minimal `node_modules/vite-plus/package.json` and `node_modules/vite-plus/dist/bin.js`; after a user clones the repository, pressing Tab after `vp run` </description>
-    </item>
-    <item>
-      <title>CVE-2026-161190: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161190-python-arango-aql-injection-via-unsanitized-filt.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161190-python-arango-aql-injection-via-unsanitized-filt.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:53:56 GMT</pubDate>
-      <description>Severity: high. ### Vendor advisory
-
-**Fixed in python-arango 8.3.4.**
-
-Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, `Collection.find` sends the filters to `PUT /_api/simple/by-example` and no AQL is built from the keys, so those versions are not affected. python-arango-async h</description>
-    </item>
-    <item>
-      <title>CVE-2026-162009: node-tar creates a symlink pointing outside the extraction directory on Linux and macOS</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162009-node-tar-creates-a-symlink-pointing-outside-the-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162009-node-tar-creates-a-symlink-pointing-outside-the-.html</guid>
-      <pubDate>Tue, 29 Dec 2026 23:48:59 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-Attacker model: the victim extracts an attacker-supplied archive with the default API (`tar.x` / `tar.extractSync`) on a non-Windows host. No `preservePaths`, no second process, no `platform`/`fs` mismatch.
-
-The fix for GHSA-hqgx-p3r3-2cfg (8.0.0, commit `23b3681`) is </description>
     </item>
   </channel>
 </rss>
