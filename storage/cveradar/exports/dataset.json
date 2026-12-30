@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:15:18+00:00",
+  "generated_at": "2026-12-30T06:37:51+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -19,12 +19,12 @@
     },
     "by_topic": {
       "security": 54,
-      "ai": 41,
+      "ai": 42,
       "dev": 39,
-      "hardware": 13,
+      "hardware": 14,
       "science": 5,
-      "crypto": 5,
-      "biz": 2
+      "biz": 2,
+      "crypto": 2
     },
     "top_domains": [
       [
@@ -39,313 +39,458 @@
   },
   "items": [
     {
-      "uid": "cve:GHSA-h42g-x9f9-rgvr",
+      "uid": "cve:GHSA-fqqw-8w82-9whr",
       "source": "cve",
-      "title": "CVE-2026-161211: Validator has remote code execution in the checker service through request-supplied schemas",
-      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
-      "ts": 1798489837.0,
-      "points": 6000,
+      "title": "CVE-2026-162103: HTML Minifier: Template injection through escaped template delimiters that minification decodes",
+      "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
+      "ts": 1798591940.0,
+      "points": 3500,
       "comments": 0,
-      "author": "nu.validator:validator",
-      "summary": "Severity: critical. ### Impact\n\nWhen the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any file that user can read.\n\nThe service’s `schema` and `preset`",
+      "author": "html-minifier",
+      "summary": "Severity: high. ### Summary\n\nHTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `&lt;%` or `\\x3c%` as `<%`. If the output then goes through a template engine, untrusted text that was correctly esc",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-6jp5-wpxx-g65c",
+      "source": "cve",
+      "title": "CVE-2026-159083: Forge: Denial of service via many signature checks in certificate chain verification",
+      "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
+      "ts": 1798591771.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with long directory na",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-wh4r-fjr5-fj52",
+      "source": "cve",
+      "title": "CVE-2026-161284: Forge: TLS server certificate verification bypass via sessions of other hosts",
+      "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52",
+      "ts": 1798591576.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\nA `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6.\n\n### Details\nIf `handshake()` was called",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-7v6x-962f-pq9p",
+      "source": "cve",
+      "title": "CVE-2026-161286: Forge: TLS certificate verification bypass when replies are processed synchronously",
+      "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
+      "ts": 1798591555.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\nWhen a `forge.tls` connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to `process()` before its `tlsDataReady` handler returns, a server with an untrusted certificate can ignore the alert, com",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
       "topics": [
         "ai",
         "dev",
         "security",
         "hardware"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-30"
     },
     {
-      "uid": "cve:GHSA-6946-mq52-g438",
+      "uid": "cve:GHSA-54mv-5qqw-jjmg",
       "source": "cve",
-      "title": "CVE-2026-9147: Uproot: Code Injection via TStreamerInfo Metadata",
-      "url": "https://github.com/advisories/GHSA-6946-mq52-g438",
-      "ts": 1798577983.0,
+      "title": "CVE-2026-161287: Forge: Denial of service via long host names in X.509 name constraint checks",
+      "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
+      "ts": 1798591506.0,
       "points": 3500,
       "comments": 0,
-      "author": "uproot",
-      "summary": "Severity: high. Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as `repr()` / `!r`.\n\nAn attacker who can provide a crafted ROOT file can",
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\nIn node-forge 1.4.5, `pki.verifyCertificateChain()` can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an unauthenticated TLS peer can send one. Fixed in node-forge 1.4",
       "recipe": "gh_advisories",
       "buzz": 3580,
       "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-wjh6-3hx9-jchm",
+      "source": "cve",
+      "title": "CVE-2026-162118: Vite+: Code execution via project registry settings forwarded by npm",
+      "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm",
+      "ts": 1798590113.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "vite-plus",
+      "summary": "Severity: high. ### Summary\n\nWhen npm launches Vite+ inside a project, it can pass the project's registry settings to Vite+ through environment variables.\n\nVite+ trusted these settings when downloading managed package managers. A malicious repository could therefore redirect a package manager download to a registry",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-q3h3-j3ww-q67p",
+      "source": "cve",
+      "title": "CVE-2026-161198: Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request",
+      "url": "https://github.com/advisories/GHSA-q3h3-j3ww-q67p",
+      "ts": 1798590062.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@cubejs-backend/pinot-driver",
+      "summary": "Severity: high. ### Impact\n\nA specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Apache Pinot or Dremio as a data source, or that connect to Amazon Athena through the JDBC driver. Depending on the data source and configuration, this may bypass row-level s",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-2292-gf72-4xc6",
+      "source": "cve",
+      "title": "CVE-2026-161196: Cube: SQL Injection in the Athena driver via a specially crafted request",
+      "url": "https://github.com/advisories/GHSA-2292-gf72-4xc6",
+      "ts": 1798589915.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "@cubejs-backend/athena-driver",
+      "summary": "Severity: high. ### Impact\n\nA specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Amazon Athena as a data source. Depending on the configuration, this may bypass row-level security and disclose data the user is not authorized to access, including data belo",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-8hjf-fpv2-qp3w",
+      "source": "cve",
+      "title": "CVE-2026-162110: HTML Minifier: Denial of service through quadratic processing time on crafted input",
+      "url": "https://github.com/advisories/GHSA-8hjf-fpv2-qp3w",
+      "ts": 1798589328.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "html-minifier",
+      "summary": "Severity: high. ### Summary\n\nSeveral regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options.\n\n### Details\n\nDoubling the input takes about four times as",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "science",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-ff83-cvp9-h5h3",
+      "source": "cve",
+      "title": "CVE-2026-162142: Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute",
+      "url": "https://github.com/advisories/GHSA-ff83-cvp9-h5h3",
+      "ts": 1798588861.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "vite-plus",
+      "summary": "Severity: high. ## Summary\n\nSince 1.5.1 (#3400, the fix for GHSA-5qr3-w62x-jmwx), a pinned package-manager install is verified and stored in a directory keyed by its pin and, for native managers, its registry origin. An **unpinned** install is still downloaded from whatever registry the current directory's npm conf",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-w3fr-4c3g-xhw3",
+      "source": "cve",
+      "title": "CVE-2026-162119: Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`",
+      "url": "https://github.com/advisories/GHSA-w3fr-4c3g-xhw3",
+      "ts": 1798588730.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "vite-plus",
+      "summary": "Severity: high. ### Summary\n\nThe Vite+ CLI reads package metadata with `detectPackageMetadata()` in `packages/cli/src/utils/package.ts`. When the requested package cannot be resolved from `node_modules`, the function searches upward from the project directory for a `.pnp.cjs` file and then executes it with `createR",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-9hp4-wvx6-pwcw",
+      "source": "cve",
+      "title": "CVE-2026-162180: Vite+: Code execution via unverified user-selected package manager download from a repository-named registry",
+      "url": "https://github.com/advisories/GHSA-9hp4-wvx6-pwcw",
+      "ts": 1798588641.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "vite-plus",
+      "summary": "Severity: high. ## Summary\n\nThe global `vp` CLI provisions and runs the package manager a project selects through its `packageManager` field. When `vp` resolves and downloads that package manager, it takes the registry from an `.npmrc` inside the project directory. A cloned repository therefore names the server tha",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-h9gv-f842-2hfx",
+      "source": "cve",
+      "title": "CVE-2026-162169: Vite+: Repository-controlled vite-plus package executes during shell completion",
+      "url": "https://github.com/advisories/GHSA-h9gv-f842-2hfx",
+      "ts": 1798588498.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "vite-plus",
+      "summary": "Severity: high. ### Summary\n\nVite+ 1.6.0 dynamically completes task names by launching the project-local `vite-plus` CLI. A repository can commit a minimal `node_modules/vite-plus/package.json` and `node_modules/vite-plus/dist/bin.js`; after a user clones the repository, pressing Tab after `vp run` or `vpr` execute",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-p3g4-mcgr-866r",
+      "source": "cve",
+      "title": "CVE-2026-161190: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`",
+      "url": "https://github.com/advisories/GHSA-p3g4-mcgr-866r",
+      "ts": 1798588436.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "python-arango",
+      "summary": "Severity: high. ### Vendor advisory\n\n**Fixed in python-arango 8.3.4.**\n\nAffected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, `Collection.find` sends the filters to `PUT /_api/simple/by-example` and no AQL is built from the keys, so those versions are not affected. python-arango-async has the same defe",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-g43v-85q5-vxpx",
+      "source": "cve",
+      "title": "CVE-2026-161290:  Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+      "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx",
+      "ts": 1798587384.0,
+      "points": 3500,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as `evil.com.`, is the same host as `evil.com` for host name matching, but it was not matched by an excluded subtree for `evil.com`. A name-constraine",
+      "recipe": "gh_advisories",
+      "buzz": 3580,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-xj2w-hgmw-33h3",
+      "source": "cve",
+      "title": "CVE-2026-162104: HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values",
+      "url": "https://github.com/advisories/GHSA-xj2w-hgmw-33h3",
+      "ts": 1798591888.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "html-minifier",
+      "summary": "Severity: medium. With `minifyJS` or `minifyCSS`, HTML Minifier could write escaped ampersands in attribute values (e.g., `\\u0026#34;` in event handlers) as character references, which browsers decode, so that untrusted text could end the string it’s in and run as code.\n\nThe same problem affects scripts (`minifyJS`)",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-gf9w-p28v-g2cc",
+      "source": "cve",
+      "title": "CVE-2026-161285: Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs",
+      "url": "https://github.com/advisories/GHSA-gf9w-p28v-g2cc",
+      "ts": 1798591695.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nnode-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although the parsed data d",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-w9q8-q27m-pgqx",
+      "source": "cve",
+      "title": "CVE-2026-161283: Forge: TLS client certificate requirement bypass via session resumption",
+      "url": "https://github.com/advisories/GHSA-w9q8-q27m-pgqx",
+      "ts": 1798591624.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "node-forge",
+      "summary": "Severity: medium. ### Summary\nA `forge.tls` server with `verifyClient` set to `true` resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.\n\n### Details\nWhen a server resumes a session, the client doesn't send a certificate. The session cache didn't store whether the client ha",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-xwg2-h89f-j6f4",
+      "source": "cve",
+      "title": "CVE-2026-162106: HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block",
+      "url": "https://github.com/advisories/GHSA-xwg2-h89f-j6f4",
+      "ts": 1798591422.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "html-minifier",
+      "summary": "Severity: medium. **Fixed in html-minifier 5.6.2.** Users of html-minifier-next should move to html-minifier 5.6.2 or later; users of html-minifier-terser can do so at their discretion, if there is no fix for html-minifier-terser.\n\nBeyond what’s reported below:\n\n* `<!-- htmlmin:ignore -->` comments in untrusted text",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-p9q2-3w37-w9wr",
+      "source": "cve",
+      "title": "CVE-2026-162207: minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation",
+      "url": "https://github.com/advisories/GHSA-p9q2-3w37-w9wr",
+      "ts": 1798591210.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "minimatch",
+      "summary": "Severity: medium. ### Summary\n\nUnder default options (`optimizationLevel: 1`, `noext: false`), `Minimatch.mergeRows()` recomputes the full prefix/suffix key matrix via `this.#mergeKeys()` inside the per-column loop (`for (let k = 0; k < len; k++)`) on every column `k` that merges even a single pair of rows. This is a",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security",
+        "hardware"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-5cx5-32j5-vrmm",
+      "source": "cve",
+      "title": "CVE-2026-162116: Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering",
+      "url": "https://github.com/advisories/GHSA-5cx5-32j5-vrmm",
+      "ts": 1798589759.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "mongoose",
+      "summary": "Severity: medium. ### Summary\n\nThree Mongoose methods copy user-supplied options with plain assignment: `Query.prototype.setOptions()`, `Query.prototype.tailable()` and `Aggregate.prototype.option()`. If the options object has an own `__proto__` key, as objects produced by `JSON.parse()` can, the copy calls the `__pr",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-8qm5-hj8f-2jcg",
+      "source": "cve",
+      "title": "CVE-2026-162107: HTML Minifier: XSS through malformed markup read differently than in browsers",
+      "url": "https://github.com/advisories/GHSA-8qm5-hj8f-2jcg",
+      "ts": 1798589651.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "html-minifier",
+      "summary": "Severity: medium. ### Summary\n\nHTML Minifier read some malformed markup differently than browsers do. Text that browsers treat as part of a tag, a comment, or an attribute value could therefore become a tag in the output, and run scripts. Default options are affected.\n\n### Details\n\nWith default options:\n\n1. **End tag",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-rhj3-8v7v-9x9v",
+      "source": "cve",
+      "title": "CVE-2026-162109: HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements",
+      "url": "https://github.com/advisories/GHSA-rhj3-8v7v-9x9v",
+      "ts": 1798589401.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "html-minifier",
+      "summary": "Severity: medium. ### Summary\n\nBrowsers read the content of `noscript` (with scripting enabled), `noframes`, and `noembed` elements as text that ends at the first matching end tag, even one in an attribute value, comment, script, or style sheet. HTML Minifier processed this content as markup, without regard for such",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-64vc-xmc6-68xc",
+      "source": "cve",
+      "title": "CVE-2026-162112: HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts",
+      "url": "https://github.com/advisories/GHSA-64vc-xmc6-68xc",
+      "ts": 1798589292.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "html-minifier-next",
+      "summary": "Severity: medium. ## Summary\n\n`createUrlMinifier(site)` in `src/lib/urls.js` uses the WHATWG `URL` parser to decide whether a URL is same-origin, then shortens same-origin URLs to a path-relative or root-relative string. The parser operates on the raw HTML attribute text, not on the value a browser sees after HTML ch",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
         "dev",
         "science",
         "security"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
-      "uid": "cve:GHSA-qxp6-2fh7-hvwj",
+      "uid": "cve:GHSA-w94h-pxwq-2r67",
       "source": "cve",
-      "title": "CVE-2026-162048: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process",
-      "url": "https://github.com/advisories/GHSA-qxp6-2fh7-hvwj",
-      "ts": 1798575288.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tar",
-      "summary": "Severity: high. ### Summary\n\nIn `codecStream`, the zlib `'data'` handler pushes into the output `ReadableStream` controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the error path closes th",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-q6pp-gp3x-fc7h",
-      "source": "cve",
-      "title": "CVE-2026-162092: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory",
-      "url": "https://github.com/advisories/GHSA-q6pp-gp3x-fc7h",
-      "ts": 1798574607.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "tar",
-      "summary": "Severity: high. ## Summary\n\nIn tar 8.x, `ReadEntry.arrayBuffer()` (and `bytes()`) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small `Buffer` input it's Node's shared Buffer pool. A 3-byte e",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-3749-gxg9-4qm7",
-      "source": "cve",
-      "title": "CVE-2026-161318: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID",
-      "url": "https://github.com/advisories/GHSA-3749-gxg9-4qm7",
-      "ts": 1798569188.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` checks only the names in subjectAltName extensions with the OID `2.5.29.17` against name constraints, but node-forge also parses the deprecated OID `2.5.29.7` as `subjectAltName`, and `cert.getExtension('subjectAltName')` can return it. A name-constrained C",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-m29p-c7xq-xwj3",
-      "source": "cve",
-      "title": "CVE-2026-161319: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate",
-      "url": "https://github.com/advisories/GHSA-m29p-c7xq-xwj3",
-      "ts": 1798567594.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without the anchor's cons",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-4f2g-8g52-xpr2",
-      "source": "cve",
-      "title": "CVE-2026-161320: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()",
-      "url": "https://github.com/advisories/GHSA-4f2g-8g52-xpr2",
-      "ts": 1798567497.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first `basicConstraints` and `keyUsage` extensions allow it to act as a CA is accepted as one, even if later copies added by the issuing CA",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-r7jh-phfh-fm3q",
-      "source": "cve",
-      "title": "CVE-2026-161188: Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
-      "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q",
-      "ts": 1798567342.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "github.com/0xJacky/Nginx-UI",
-      "summary": "Severity: high. ### Summary\nNginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-factor bodies. C",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-q7pr-3hx6-cgc4",
-      "source": "cve",
-      "title": "CVE-2026-161201: SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
-      "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4",
-      "ts": 1798567019.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "smallvec",
-      "summary": "Severity: high. ## Details\n\n`From<Cow<'_, [Item]>> for SmallVec<Item, INLINE, Global>` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be used or dropped",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-g8j9-wcpg-fwqf",
-      "source": "cve",
-      "title": "CVE-2026-161965: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
-      "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf",
-      "ts": 1798566480.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "rnrun",
-      "summary": "Severity: high. ### Impact\nreactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on `0.0.0.0:5200`, making it reachable directly from the",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-hfjj-rfm5-6x53",
-      "source": "cve",
-      "title": "CVE-2026-161194: Cube: SQL Injection in database drivers via a specially crafted request",
-      "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53",
-      "ts": 1798565967.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@cubejs-backend/prestodb-driver",
-      "summary": "Severity: high. ### Impact\n\nA specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to access, including",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-m65f-q5gj-hg46",
-      "source": "cve",
-      "title": "CVE-2026-73246: Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
-      "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46",
-      "ts": 1798565624.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "io.kestra:kestra",
-      "summary": "Severity: high. ## Summary\n\nKestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`.\n\nThis remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-auth`) is enabled and correctly protects the main API on port",
-      "recipe": "gh_advisories",
-      "buzz": 3580,
-      "topics": [
-        "ai",
-        "dev",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-9qhm-wq3j-j774",
-      "source": "cve",
-      "title": "CVE-2026-159117: Forge: Host name check of forge.http ignores the names in subjectAltName",
-      "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
-      "ts": 1798494506.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: high. ### Summary\nThe default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host outside of its constraints. Fixed in node-forge 1.5.0.\n\n### Det",
-      "recipe": "gh_advisories",
-      "buzz": 3530,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-q5xr-2c22-5qfr",
-      "source": "cve",
-      "title": "CVE-2026-161164:  Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-      "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
-      "ts": 1798493377.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: high. ### Summary\n`util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed in node-forge 1.4.6.\n\n### Details\n`util.decode64()`, which is",
-      "recipe": "gh_advisories",
-      "buzz": 3530,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-9q7f-p82q-6r7x",
-      "source": "cve",
-      "title": "CVE-2026-161183: Tapflow: Unauthenticated relay crash from a truncated multipart upload",
-      "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
-      "ts": 1798484973.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "@tapflowio/relay",
-      "summary": "Severity: high. ### Summary\nA client that can reach the relay port can stop the relay process without signing in, ending every session on it.\n\n### Impact\nUpload handlers listened for errors on the multipart parser but not on each file's stream. A request body that ends inside a file part makes the parser destroy th",
-      "recipe": "gh_advisories",
-      "buzz": 3530,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-x376-cmxx-85c7",
-      "source": "cve",
-      "title": "CVE-2026-161175: python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
-      "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
-      "ts": 1798484833.0,
-      "points": 3500,
-      "comments": 0,
-      "author": "python-arango-async",
-      "summary": "Severity: high. ### Vendor advisory\n\n**Fixed in python-arango-async 1.2.4.**\n\nAffected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4).\n\n### Details\n\n`StandardCollection._build_filter_conditions` in `arangoasync",
-      "recipe": "gh_advisories",
-      "buzz": 3530,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-c6fm-453r-fqww",
-      "source": "cve",
-      "title": "CVE-2026-161964: LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner",
-      "url": "https://github.com/advisories/GHSA-c6fm-453r-fqww",
-      "ts": 1798576207.0,
+      "title": "CVE-2026-162111: HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled",
+      "url": "https://github.com/advisories/GHSA-w94h-pxwq-2r67",
+      "ts": 1798589195.0,
       "points": 1800,
       "comments": 0,
-      "author": "librenms/librenms",
-      "summary": "Severity: medium. ### Summary\n\nThe device SLAs list view (includes/html/pages/device/slas.inc.php) renders the SNMP-sourced IP SLA `tag` and `owner` values without HTML escaping. Anyone who can set an IP SLA tag/owner on a monitored device can inject HTML/JavaScript that runs in the browser of any LibreNMS user (incl",
+      "author": "html-minifier-next",
+      "summary": "Severity: medium. ## Summary\n\n`processScripts` (documented for client-side template types such as `text/ng-template` and `text/x-handlebars-template`) minifies the body of a matching `<script>` as HTML and writes the result back between `<script …>` and `</script>`. That body is HTML raw text: the browser ends it at",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
@@ -353,244 +498,135 @@
         "dev",
         "security"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
-      "uid": "cve:GHSA-5vw7-xqq4-x9hg",
+      "uid": "cve:GHSA-4fq2-59rh-c7cw",
       "source": "cve",
-      "title": "CVE-2026-162093: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes",
-      "url": "https://github.com/advisories/GHSA-5vw7-xqq4-x9hg",
-      "ts": 1798574631.0,
+      "title": "CVE-2026-162009: node-tar creates a symlink pointing outside the extraction directory on Linux and macOS",
+      "url": "https://github.com/advisories/GHSA-4fq2-59rh-c7cw",
+      "ts": 1798588139.0,
       "points": 1800,
       "comments": 0,
       "author": "tar",
-      "summary": "Severity: medium. ## Summary\n`node-tar` re-encodes tar entry headers without any bound on path length or depth. `Header.encode()` unconditionally calls `splitPrefix()`, whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path length. A crafted",
+      "summary": "Severity: medium. ### Summary\n\nAttacker model: the victim extracts an attacker-supplied archive with the default API (`tar.x` / `tar.extractSync`) on a non-Windows host. No `preservePaths`, no second process, no `platform`/`fs` mismatch.\n\nThe fix for GHSA-hqgx-p3r3-2cfg (8.0.0, commit `23b3681`) is incomplete. The sy",
       "recipe": "gh_advisories",
       "buzz": 1880,
       "topics": [
+        "ai",
         "dev",
+        "security"
+      ],
+      "date": "2026-12-29"
+    },
+    {
+      "uid": "cve:GHSA-fv35-hr65-fh5c",
+      "source": "cve",
+      "title": "CVE-2026-161993: node-tar: Archive paths of repeated `c:` roots cost quadratic CPU on extraction",
+      "url": "https://github.com/advisories/GHSA-fv35-hr65-fh5c",
+      "ts": 1798587713.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "tar",
+      "summary": "Severity: medium. ### Summary\n\nExtraction strips leading roots from each entry path. Up to 7.5.24, `stripAbsolutePath` re-parses the whole remaining path for every 1-2 character root it removes, so a PAX `path` of repeated `c:` roots costs time quadratic in its length. On 7.5.22 a 414-byte gzipped archive blocked the",
+      "recipe": "gh_advisories",
+      "buzz": 1880,
+      "topics": [
+        "ai",
         "security",
         "hardware"
       ],
       "date": "2026-12-29"
     },
     {
-      "uid": "cve:GHSA-c2f4-jhh5-6jxf",
+      "uid": "cve:GHSA-2c5r-wgj8-9fr5",
       "source": "cve",
-      "title": "CVE-2026-161312: Forge: Prototype pollution in forge.form.serialize() via form field names",
-      "url": "https://github.com/advisories/GHSA-c2f4-jhh5-6jxf",
-      "ts": 1798570086.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\n`forge.form.serialize()` built its result object from form field names without own-property checks, so a field named `__proto__[x]` or `constructor[prototype][x]` set `x` on `Object.prototype`. Someone who can add a named input to a form that a page serializes with `forge.form` can chang",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-7748-3pxh-4r6r",
-      "source": "cve",
-      "title": "CVE-2026-161314: Forge: TLS crash on resuming a session whose handshake did not complete",
-      "url": "https://github.com/advisories/GHSA-7748-3pxh-4r6r",
-      "ts": 1798570035.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\nA `forge.tls` connection with a `sessionCache` saves its session to the cache when it is closed, even if the handshake did not complete. Resuming such a session makes `connection.process()` throw an uncaught `TypeError`. A TLS client can use this to terminate a Node.js process that runs",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-mvv2-m5qf-cfcc",
-      "source": "cve",
-      "title": "CVE-2026-161315: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV",
-      "url": "https://github.com/advisories/GHSA-mvv2-m5qf-cfcc",
-      "ts": 1798569815.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\nA `forge.tls` client on a TLS 1.1 connection throws an uncaught `Error` from `connection.process()` when it receives an encrypted record shorter than 16 bytes, before the record's MAC is checked. A malicious server or an on-path attacker can use this to terminate a Node.js process. Fixed",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-x728-49rf-gm68",
-      "source": "cve",
-      "title": "CVE-2026-161316: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty",
-      "url": "https://github.com/advisories/GHSA-x728-49rf-gm68",
-      "ts": 1798569644.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\nThe AES-GCM mode of `forge.cipher` accepted an empty IV, and read IVs of unsupported types (such as arrays of bytes, numbers or `undefined`) as an empty IV. With an empty IV, the tag of an empty message is the GHASH key, which allows tags to be forged under that key, and all such message",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "crypto",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-fx9c-v7fv-x2gr",
-      "source": "cve",
-      "title": "CVE-2026-161317: Forge: X.509 name constraints bypass via directoryName string types",
-      "url": "https://github.com/advisories/GHSA-fx9c-v7fv-x2gr",
-      "ts": 1798569497.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` compared directoryName attribute values without decoding them by their ASN.1 string type, so a name in a UniversalString, or a non-ASCII name in a BMPString or TeletexString, never matched a name constraint for the same name in a UTF8String, and was not exc",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-j9p8-jr9h-jf4f",
-      "source": "cve",
-      "title": "CVE-2026-159116: Forge: Restrictions of an issuer in the CA store are not enforced by verifyCertificateChain()",
-      "url": "https://github.com/advisories/GHSA-j9p8-jr9h-jf4f",
-      "ts": 1798494562.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\n`pki.verifyCertificateChain()` ignored the basicConstraints and keyUsage extensions of a certificate in the CA store if it issued the last certificate of a chain and was not in the chain itself. Certificates issued by a certificate that is not a CA, or below a CA whose pathLenConstraint",
-      "recipe": "gh_advisories",
-      "buzz": 1830,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-98gj-8653-gqjx",
-      "source": "cve",
-      "title": "CVE-2026-125160: TYPO3 CMS: Information Disclosure in Form Framework",
-      "url": "https://github.com/advisories/GHSA-98gj-8653-gqjx",
-      "ts": 1798493279.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "typo3/cms-form",
-      "summary": "Severity: medium. ### Problem\nFiles uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was s",
-      "recipe": "gh_advisories",
-      "buzz": 1830,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-v27q-xm59-5w47",
-      "source": "cve",
-      "title": "CVE-2026-159119: Forge: Certificates can be issued for a different name if a name has characters above 0xFF",
-      "url": "https://github.com/advisories/GHSA-v27q-xm59-5w47",
-      "ts": 1798488490.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: medium. ### Summary\nIf a subject, issuer or alternative name had a character above 0xFF, node-forge wrote only the low byte of that character to a certificate. For example, a certificate for \"adm\\u0169n\" was issued for \"admin\". Fixed in node-forge 1.4.6.\n\n### Details\n`cert.setSubject()` and `cert.setIssuer(",
-      "recipe": "gh_advisories",
-      "buzz": 1830,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "uid": "cve:GHSA-2h56-6pjq-xv8m",
-      "source": "cve",
-      "title": "CVE-2026-162021: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show",
-      "url": "https://github.com/advisories/GHSA-2h56-6pjq-xv8m",
-      "ts": 1798575089.0,
+      "title": "CVE-2026-159085: Forge: pem.decode() reads a different PEM message than other parsers",
+      "url": "https://github.com/advisories/GHSA-2c5r-wgj8-9fr5",
+      "ts": 1798591851.0,
       "points": 700,
       "comments": 0,
-      "author": "tar",
-      "summary": "Severity: low. ### Summary\n\nThe parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python `tarfile`. This package reads the digits and then the type byte after the field. If the type is a digit, such as `0` for a file,",
-      "recipe": "gh_advisories",
-      "buzz": 780,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "cve:GHSA-hjrx-998g-jwmr",
-      "source": "cve",
-      "title": "CVE-2026-162095: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential",
-      "url": "https://github.com/advisories/GHSA-hjrx-998g-jwmr",
-      "ts": 1798573474.0,
-      "points": 700,
-      "comments": 0,
-      "author": "tar",
-      "summary": "Severity: low. ### Summary\n\nAffected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d[phone]ecaed7a2d014465a919a16898beb627). When an old-GNU sparse header (typeflag 'S') has isextended = 1 (offset 482), GNU tar places one or more 512-byte sparse-map continuation blocks between t",
+      "author": "node-forge",
+      "summary": "Severity: low. ### Summary\nFor some PEM strings with more than one message or body, `pem.decode()` skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the same PEM strin",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
         "security"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
-      "uid": "cve:GHSA-9pfw-68pj-348w",
+      "uid": "cve:GHSA-h4px-73qx-fmc4",
       "source": "cve",
-      "title": "CVE-2026-162094: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential",
-      "url": "https://github.com/advisories/GHSA-9pfw-68pj-348w",
-      "ts": 1798570131.0,
+      "title": "CVE-2026-161966: node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist",
+      "url": "https://github.com/advisories/GHSA-h4px-73qx-fmc4",
+      "ts": 1798591461.0,
       "points": 700,
       "comments": 0,
       "author": "tar",
-      "summary": "Severity: low. ## Summary\nnode-tar matches PAX record keys with an exact `switch(k)` after stripping only a `SCHILY.(dev|ino|nlink)` prefix; it never trims surrounding whitespace. A record `19  path=LEADSPACE\\n` (key = `\" path\"`, leading space) matches no `case` and is ignored, so node-tar (and Python `tarfile`) f",
+      "summary": "Severity: low. ### Summary\n\nSince 8.2.0, `extract()` and `extractSync()` make each file with an open that has `O_EXCL`, and call `lstat` only when that open fails with `EEXIST`. On Windows this open follows a symbolic link whose target does not exist. The target is created, the content is written there, and the li",
       "recipe": "gh_advisories",
       "buzz": 780,
       "topics": [
-        "dev",
-        "science",
+        "ai",
         "security"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
-      "uid": "cve:GHSA-cr65-7wx4-q5vw",
+      "uid": "cve:GHSA-q375-c72j-q2hj",
       "source": "cve",
-      "title": "CVE-2026-159118: Forge: X.509 name constraints bypass via multi-valued RDNs in directory names",
-      "url": "https://github.com/advisories/GHSA-cr65-7wx4-q5vw",
-      "ts": 1798493328.0,
+      "title": "CVE-2026-161970: node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()",
+      "url": "https://github.com/advisories/GHSA-q375-c72j-q2hj",
+      "ts": 1798591073.0,
       "points": 700,
       "comments": 0,
-      "author": "node-forge",
-      "summary": "Severity: low. ### Summary\n`pki.verifyCertificateChain()` compared directory names with name constraints without the boundaries of their relative distinguished names (RDNs). A certificate with a name outside of a permitted subtree, or inside of an excluded one, could be accepted. Fixed in node-forge 1.4.6.\n\n### De",
+      "author": "tar",
+      "summary": "Severity: low. ### Summary\n\nWhen packing files or directories from disk with `platform: 'win32'` and default `preservePaths: false`, `PackBase.#finish()` in `src/pack.ts` calls `winchars.decode()` after `stripAbsolutePath()`. A source filename or directory starting with a drive letter followed by `U+F03A` (the `wi",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 780,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "rss:1bf721edab2f39",
+      "source": "rss",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "ts": 1798607925.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-[phone] (CVSS score: 7.4) - A files or directories accessible to external",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "rss:e71254ce6b4376",
+      "source": "rss",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "ts": 1798598322.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
     },
     {
       "uid": "rss:fa49db782798b5",
@@ -748,7 +784,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -768,7 +804,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "dev",
         "biz",
@@ -787,7 +823,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -806,7 +842,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "science",
@@ -826,7 +862,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -845,7 +881,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -866,7 +902,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -1117,43 +1153,6 @@
       "buzz": 10,
       "topics": [
         "dev"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:85ef2fcf0e5823",
-      "source": "rss",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "ts": 1798223332.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "uid": "rss:72d25f67027f44",
-      "source": "rss",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "ts": 1798219161.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "crypto",
-        "security"
       ],
       "date": "2026-12-25"
     }

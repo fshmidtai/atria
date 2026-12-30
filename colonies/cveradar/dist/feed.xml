@@ -5,248 +5,287 @@
     <link>https://cveradar-ah3.pages.dev</link>
     <description>Живые CVE и уязвимости на русском: автономный перевод угроз в понятные дайджесты для DevOps и небольшого SecOps</description>
     <language>ru</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:15:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:37:51 GMT</lastBuildDate>
     <item>
-      <title>CVE-2026-9147: Uproot: Code Injection via TStreamerInfo Metadata</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-9147-uproot-code-injection-via-tstreamerinfo-metadata.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-9147-uproot-code-injection-via-tstreamerinfo-metadata.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:59:43 GMT</pubDate>
-      <description>Severity: high. Uproot dynamically generates Python class source from ROOT TStreamerInfo records and compiles it at runtime. Some file-controlled streamer metadata fields are interpolated into generated Python source without safe quoting, such as `repr()` / `!r`.
-
-An attacker who can provide a craft</description>
+      <title>CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
+      <link>https://cveradar-ah3.pages.dev/item/cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-valid.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-valid.html</guid>
+      <pubDate>Wed, 30 Dec 2026 05:18:45 GMT</pubDate>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are </description>
     </item>
     <item>
-      <title>CVE-2026-161964: LibreNMS: Stored XSS in device SLAs list view via IP SLA tag/owner</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161964-librenms-stored-xss-in-device-slas-list-view-via.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161964-librenms-stored-xss-in-device-slas-list-view-via.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:30:07 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-
-The device SLAs list view (includes/html/pages/device/slas.inc.php) renders the SNMP-sourced IP SLA `tag` and `owner` values without HTML escaping. Anyone who can set an IP SLA tag/owner on a monitored device can inject HTML/JavaScript that runs in the browser of any L</description>
+      <title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
+      <link>https://cveradar-ah3.pages.dev/item/apache-software-foundation-breached-via-public-syncope-demo-expo.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/apache-software-foundation-breached-via-public-syncope-demo-expo.html</guid>
+      <pubDate>Wed, 30 Dec 2026 02:38:42 GMT</pubDate>
+      <description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the int</description>
     </item>
     <item>
-      <title>CVE-2026-162048: node-tar: extract() from a gzip stream that fails partway throws from codecStream's 'data' handler and exits the process</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162048-node-tar-extract-from-a-gzip-stream-that-fails-p.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162048-node-tar-extract-from-a-gzip-stream-that-fails-p.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:14:48 GMT</pubDate>
+      <title>CVE-2026-162103: HTML Minifier: Template injection through escaped template delimiters that minification decodes</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162103-html-minifier-template-injection-through-escaped.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162103-html-minifier-template-injection-through-escaped.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:52:20 GMT</pubDate>
       <description>Severity: high. ### Summary
 
-In `codecStream`, the zlib `'data'` handler pushes into the output `ReadableStream` controller without checking whether it's already finished. When the input of a gzip archive errors partway (an upload cut short and reset, or an origin that resets mid-download), the erro</description>
+HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `&amp;lt;%` or `\x3c%` as `&lt;%`. If the output then goes through a template engine, untrusted text that w</description>
     </item>
     <item>
-      <title>CVE-2026-162021: node-tar: A header with a checksum of 8 digits fails, so the parser reads the body of the entry as headers and shows entries that other tar programs do not show</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162021-node-tar-a-header-with-a-checksum-of-8-digits-fa.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162021-node-tar-a-header-with-a-checksum-of-8-digits-fa.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:11:29 GMT</pubDate>
+      <title>CVE-2026-162104: HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162104-html-minifier-cross-site-scripting-through-css-a.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162104-html-minifier-cross-site-scripting-through-css-a.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:51:28 GMT</pubDate>
+      <description>Severity: medium. With `minifyJS` or `minifyCSS`, HTML Minifier could write escaped ampersands in attribute values (e.g., `\u0026#34;` in event handlers) as character references, which browsers decode, so that untrusted text could end the string it’s in and run as code.
+
+The same problem affects scr</description>
+    </item>
+    <item>
+      <title>CVE-2026-159085: Forge: pem.decode() reads a different PEM message than other parsers</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159085-forge-pem-decode-reads-a-different-pem-message-t.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159085-forge-pem-decode-reads-a-different-pem-message-t.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:50:51 GMT</pubDate>
+      <description>Severity: low. ### Summary
+For some PEM strings with more than one message or body, `pem.decode()` skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the</description>
+    </item>
+    <item>
+      <title>CVE-2026-159083: Forge: Denial of service via many signature checks in certificate chain verification</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-159083-forge-denial-of-service-via-many-signature-check.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-159083-forge-denial-of-service-via-many-signature-check.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:49:31 GMT</pubDate>
+      <description>Severity: high. ### Summary
+`pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with l</description>
+    </item>
+    <item>
+      <title>CVE-2026-161285: Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161285-forge-pkcs-12-and-x-509-authentication-bypass-vi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161285-forge-pkcs-12-and-x-509-authentication-bypass-vi.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:48:15 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+node-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although</description>
+    </item>
+    <item>
+      <title>CVE-2026-161283: Forge: TLS client certificate requirement bypass via session resumption</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161283-forge-tls-client-certificate-requirement-bypass-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161283-forge-tls-client-certificate-requirement-bypass-.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:47:04 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+A `forge.tls` server with `verifyClient` set to `true` resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.
+
+### Details
+When a server resumes a session, the client doesn't send a certificate. The session cache didn't store whe</description>
+    </item>
+    <item>
+      <title>CVE-2026-161284: Forge: TLS server certificate verification bypass via sessions of other hosts</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161284-forge-tls-server-certificate-verification-bypass.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161284-forge-tls-server-certificate-verification-bypass.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:46:16 GMT</pubDate>
+      <description>Severity: high. ### Summary
+A `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6.
+
+### Details
+If `handshak</description>
+    </item>
+    <item>
+      <title>CVE-2026-161286: Forge: TLS certificate verification bypass when replies are processed synchronously</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161286-forge-tls-certificate-verification-bypass-when-r.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161286-forge-tls-certificate-verification-bypass-when-r.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:45:55 GMT</pubDate>
+      <description>Severity: high. ### Summary
+When a `forge.tls` connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to `process()` before its `tlsDataReady` handler returns, a server with an untrusted certificate can ignor</description>
+    </item>
+    <item>
+      <title>CVE-2026-161287: Forge: Denial of service via long host names in X.509 name constraint checks</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161287-forge-denial-of-service-via-long-host-names-in-x.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161287-forge-denial-of-service-via-long-host-names-in-x.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:45:06 GMT</pubDate>
+      <description>Severity: high. ### Summary
+In node-forge 1.4.5, `pki.verifyCertificateChain()` can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an unauthenticated TLS peer can send one. Fixed i</description>
+    </item>
+    <item>
+      <title>CVE-2026-161966: node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161966-node-tar-on-windows-extract-writes-a-file-throug.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161966-node-tar-on-windows-extract-writes-a-file-throug.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:44:21 GMT</pubDate>
       <description>Severity: low. ### Summary
 
-The parser reads the 8-byte checksum field of a tar header as 12 bytes. A checksum of 8 octal digits with no end byte is valid for bsdtar, GNU tar, and Python `tarfile`. This package reads the digits and then the type byte after the field. If the type is a digit, such as </description>
+Since 8.2.0, `extract()` and `extractSync()` make each file with an open that has `O_EXCL`, and call `lstat` only when that open fails with `EEXIST`. On Windows this open follows a symbolic link whose target does not exist. The target is created, the content is written th</description>
     </item>
     <item>
-      <title>CVE-2026-162093: node-tar: Quadratic splitPrefix() on header re-encode (delete / create @archive) enables O(N^2) CPU-amplification DoS from untrusted archive bytes</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162093-node-tar-quadratic-splitprefix-on-header-re-enco.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162093-node-tar-quadratic-splitprefix-on-header-re-enco.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:03:51 GMT</pubDate>
+      <title>CVE-2026-162106: HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162106-html-minifier-default-ignorecustomfragment-s-all.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162106-html-minifier-default-ignorecustomfragment-s-all.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:43:42 GMT</pubDate>
+      <description>Severity: medium. **Fixed in html-minifier 5.6.2.** Users of html-minifier-next should move to html-minifier 5.6.2 or later; users of html-minifier-terser can do so at their discretion, if there is no fix for html-minifier-terser.
+
+Beyond what’s reported below:
+
+* `&lt;!-- htmlmin:ignore --&gt;` comments </description>
+    </item>
+    <item>
+      <title>CVE-2026-162207: minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162207-minimatch-superlinear-compile-time-cpu-dos-in-me.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162207-minimatch-superlinear-compile-time-cpu-dos-in-me.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:40:10 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Under default options (`optimizationLevel: 1`, `noext: false`), `Minimatch.mergeRows()` recomputes the full prefix/suffix key matrix via `this.#mergeKeys()` inside the per-column loop (`for (let k = 0; k &lt; len; k++)`) on every column `k` that merges even a single pair </description>
+    </item>
+    <item>
+      <title>CVE-2026-161970: node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode()</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161970-node-tar-windows-drive-root-bypasses-preservepat.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161970-node-tar-windows-drive-root-bypasses-preservepat.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:37:53 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+When packing files or directories from disk with `platform: 'win32'` and default `preservePaths: false`, `PackBase.#finish()` in `src/pack.ts` calls `winchars.decode()` after `stripAbsolutePath()`. A source filename or directory starting with a drive letter followed by `U</description>
+    </item>
+    <item>
+      <title>CVE-2026-162118: Vite+: Code execution via project registry settings forwarded by npm</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162118-vite-code-execution-via-project-registry-setting.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162118-vite-code-execution-via-project-registry-setting.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:21:53 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+When npm launches Vite+ inside a project, it can pass the project's registry settings to Vite+ through environment variables.
+
+Vite+ trusted these settings when downloading managed package managers. A malicious repository could therefore redirect a package manager downlo</description>
+    </item>
+    <item>
+      <title>CVE-2026-161198: Cube: SQL Injection in the Pinot, Dremio and JDBC drivers via a specially crafted request</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161198-cube-sql-injection-in-the-pinot-dremio-and-jdbc-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161198-cube-sql-injection-in-the-pinot-dremio-and-jdbc-.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:21:02 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Apache Pinot or Dremio as a data source, or that connect to Amazon Athena through the JDBC driver. Depending on the data source and configuration, this may by</description>
+    </item>
+    <item>
+      <title>CVE-2026-161196: Cube: SQL Injection in the Athena driver via a specially crafted request</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161196-cube-sql-injection-in-the-athena-driver-via-a-sp.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161196-cube-sql-injection-in-the-athena-driver-via-a-sp.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:18:35 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments that use Amazon Athena as a data source. Depending on the configuration, this may bypass row-level security and disclose data the user is not authorized to access, inc</description>
+    </item>
+    <item>
+      <title>CVE-2026-162116: Mongoose: Own `__proto__` keys in query and aggregate options inject inherited options, bypassing application-side option filtering</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162116-mongoose-own-proto-keys-in-query-and-aggregate-o.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162116-mongoose-own-proto-keys-in-query-and-aggregate-o.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:15:59 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Three Mongoose methods copy user-supplied options with plain assignment: `Query.prototype.setOptions()`, `Query.prototype.tailable()` and `Aggregate.prototype.option()`. If the options object has an own `__proto__` key, as objects produced by `JSON.parse()` can, the co</description>
+    </item>
+    <item>
+      <title>CVE-2026-162107: HTML Minifier: XSS through malformed markup read differently than in browsers</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162107-html-minifier-xss-through-malformed-markup-read-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162107-html-minifier-xss-through-malformed-markup-read-.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:14:11 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+HTML Minifier read some malformed markup differently than browsers do. Text that browsers treat as part of a tag, a comment, or an attribute value could therefore become a tag in the output, and run scripts. Default options are affected.
+
+### Details
+
+With default opti</description>
+    </item>
+    <item>
+      <title>CVE-2026-162109: HTML Minifier: XSS through content of `noscript`, `noframes`, and `noembed` elements</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162109-html-minifier-xss-through-content-of-noscript-no.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162109-html-minifier-xss-through-content-of-noscript-no.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:10:01 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Browsers read the content of `noscript` (with scripting enabled), `noframes`, and `noembed` elements as text that ends at the first matching end tag, even one in an attribute value, comment, script, or style sheet. HTML Minifier processed this content as markup, withou</description>
+    </item>
+    <item>
+      <title>CVE-2026-162110: HTML Minifier: Denial of service through quadratic processing time on crafted input</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162110-html-minifier-denial-of-service-through-quadrati.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162110-html-minifier-denial-of-service-through-quadrati.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:08:48 GMT</pubDate>
+      <description>Severity: high. ### Summary
+
+Several regular expressions in HTML Minifier take quadratic time on long runs of whitespace and other characters. Small crafted documents can block the process for seconds, and larger ones for minutes, even with default options.
+
+### Details
+
+Doubling the input takes abo</description>
+    </item>
+    <item>
+      <title>CVE-2026-162112: HTML Minifier: `minifyURLs` origin confusion: same-origin URLs rewritten to `javascript:` (XSS) or cross-origin hosts</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162112-html-minifier-minifyurls-origin-confusion-same-o.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162112-html-minifier-minifyurls-origin-confusion-same-o.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:08:12 GMT</pubDate>
       <description>Severity: medium. ## Summary
-`node-tar` re-encodes tar entry headers without any bound on path length or depth. `Header.encode()` unconditionally calls `splitPrefix()`, whose component-splitting loop re-normalizes the entire growing path string on every iteration, giving O(N^2) CPU cost in the path </description>
+
+`createUrlMinifier(site)` in `src/lib/urls.js` uses the WHATWG `URL` parser to decide whether a URL is same-origin, then shortens same-origin URLs to a path-relative or root-relative string. The parser operates on the raw HTML attribute text, not on the value a browser </description>
     </item>
     <item>
-      <title>CVE-2026-162092: node-tar: ReadEntry.arrayBuffer() returns the whole zlib output buffer or shared Buffer pool behind a small entry, disclosing other process memory</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162092-node-tar-readentry-arraybuffer-returns-the-whole.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162092-node-tar-readentry-arraybuffer-returns-the-whole.html</guid>
-      <pubDate>Tue, 29 Dec 2026 20:03:27 GMT</pubDate>
+      <title>CVE-2026-162111: HTML Minifier: XSS through `processScripts` templates when `decodeEntities` or `minifyCSS` is enabled</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162111-html-minifier-xss-through-processscripts-templat.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162111-html-minifier-xss-through-processscripts-templat.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:06:35 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+`processScripts` (documented for client-side template types such as `text/ng-template` and `text/x-handlebars-template`) minifies the body of a matching `&lt;script&gt;` as HTML and writes the result back between `&lt;script …&gt;` and `&lt;/script&gt;`. That body is HTML raw text: the b</description>
+    </item>
+    <item>
+      <title>CVE-2026-162142: Vite+: Repository .npmrc can plant a shared pnpm binary that the global shim and other projects later execute</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162142-vite-repository-npmrc-can-plant-a-shared-pnpm-bi.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162142-vite-repository-npmrc-can-plant-a-shared-pnpm-bi.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:01 GMT</pubDate>
       <description>Severity: high. ## Summary
 
-In tar 8.x, `ReadEntry.arrayBuffer()` (and `bytes()`) can return the whole memory block behind the input chunk instead of a copy of the entry body. For gzip, brotli and zstd archives that's zlib's 64 KiB output buffer. For a small `Buffer` input it's Node's shared Buffer </description>
+Since 1.5.1 (#3400, the fix for GHSA-5qr3-w62x-jmwx), a pinned package-manager install is verified and stored in a directory keyed by its pin and, for native managers, its registry origin. An **unpinned** install is still downloaded from whatever registry the current dire</description>
     </item>
     <item>
-      <title>CVE-2026-162095: node-tar does not consume GNU oldgnu sparse (typeflag 'S') continuation blocks, causing an entry-framing differential</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162095-node-tar-does-not-consume-gnu-oldgnu-sparse-type.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162095-node-tar-does-not-consume-gnu-oldgnu-sparse-type.html</guid>
-      <pubDate>Tue, 29 Dec 2026 19:44:34 GMT</pubDate>
-      <description>Severity: low. ### Summary
+      <title>CVE-2026-162119: Vite+: Untrusted repository code execution —  `detectPackageMetadata()` unconditionally requires a repository-controlled `.pnp.cjs`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162119-vite-untrusted-repository-code-execution-detectp.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162119-vite-untrusted-repository-code-execution-detectp.html</guid>
+      <pubDate>Tue, 29 Dec 2026 23:58:50 GMT</pubDate>
+      <description>Severity: high. ### Summary
 
-Affected package: npm tar (node-tar). Runtime-tested: 4.4.19, 5.0.11, 6.1.15, 8.1.0 (HEAD d[phone]ecaed7a2d014465a919a16898beb627). When an old-GNU sparse header (typeflag 'S') has isextended = 1 (offset 482), GNU tar places one or more 512-byte sparse-map continuation bl</description>
+The Vite+ CLI reads package metadata with `detectPackageMetadata()` in `packages/cli/src/utils/package.ts`. When the requested package cannot be resolved from `node_modules`, the function searches upward from the project directory for a `.pnp.cjs` file and then executes </description>
     </item>
     <item>
-      <title>CVE-2026-162094: node-tar: PAX record key with leading whitespace is honored by GNU tar but ignored by node-tar, causing an entry-name differential</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162094-node-tar-pax-record-key-with-leading-whitespace-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162094-node-tar-pax-record-key-with-leading-whitespace-.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:48:51 GMT</pubDate>
-      <description>Severity: low. ## Summary
-node-tar matches PAX record keys with an exact `switch(k)` after stripping only a `SCHILY.(dev|ino|nlink)` prefix; it never trims surrounding whitespace. A record `19  path=LEADSPACE\n` (key = `" path"`, leading space) matches no `case` and is ignored, so node-tar (and Pyth</description>
-    </item>
-    <item>
-      <title>CVE-2026-161312: Forge: Prototype pollution in forge.form.serialize() via form field names</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161312-forge-prototype-pollution-in-forge-form-serializ.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161312-forge-prototype-pollution-in-forge-form-serializ.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:48:06 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-`forge.form.serialize()` built its result object from form field names without own-property checks, so a field named `__proto__[x]` or `constructor[prototype][x]` set `x` on `Object.prototype`. Someone who can add a named input to a form that a page serializes with `for</description>
-    </item>
-    <item>
-      <title>CVE-2026-161314: Forge: TLS crash on resuming a session whose handshake did not complete</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161314-forge-tls-crash-on-resuming-a-session-whose-hand.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161314-forge-tls-crash-on-resuming-a-session-whose-hand.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:47:15 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-A `forge.tls` connection with a `sessionCache` saves its session to the cache when it is closed, even if the handshake did not complete. Resuming such a session makes `connection.process()` throw an uncaught `TypeError`. A TLS client can use this to terminate a Node.js </description>
-    </item>
-    <item>
-      <title>CVE-2026-161315: Forge: TLS client crash on a TLS 1.1 record shorter than the explicit IV</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161315-forge-tls-client-crash-on-a-tls-1-1-record-short.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161315-forge-tls-client-crash-on-a-tls-1-1-record-short.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:43:35 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-A `forge.tls` client on a TLS 1.1 connection throws an uncaught `Error` from `connection.process()` when it receives an encrypted record shorter than 16 bytes, before the record's MAC is checked. A malicious server or an on-path attacker can use this to terminate a Node</description>
-    </item>
-    <item>
-      <title>CVE-2026-161316: Forge: AES-GCM accepts an empty IV and reads unsupported IV types as empty</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161316-forge-aes-gcm-accepts-an-empty-iv-and-reads-unsu.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161316-forge-aes-gcm-accepts-an-empty-iv-and-reads-unsu.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:44 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-The AES-GCM mode of `forge.cipher` accepted an empty IV, and read IVs of unsupported types (such as arrays of bytes, numbers or `undefined`) as an empty IV. With an empty IV, the tag of an empty message is the GHASH key, which allows tags to be forged under that key, an</description>
-    </item>
-    <item>
-      <title>CVE-2026-161317: Forge: X.509 name constraints bypass via directoryName string types</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161317-forge-x-509-name-constraints-bypass-via-director.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161317-forge-x-509-name-constraints-bypass-via-director.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:38:17 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-`pki.verifyCertificateChain()` compared directoryName attribute values without decoding them by their ASN.1 string type, so a name in a UniversalString, or a non-ASCII name in a BMPString or TeletexString, never matched a name constraint for the same name in a UTF8Strin</description>
-    </item>
-    <item>
-      <title>CVE-2026-161318: Forge: X.509 name constraints bypass via the deprecated subjectAltName extension OID</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161318-forge-x-509-name-constraints-bypass-via-the-depr.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161318-forge-x-509-name-constraints-bypass-via-the-depr.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:33:08 GMT</pubDate>
-      <description>Severity: high. ### Summary
-`pki.verifyCertificateChain()` checks only the names in subjectAltName extensions with the OID `2.5.29.17` against name constraints, but node-forge also parses the deprecated OID `2.5.29.7` as `subjectAltName`, and `cert.getExtension('subjectAltName')` can return it. A na</description>
-    </item>
-    <item>
-      <title>CVE-2026-161319: Forge: X.509 name constraints of a trust anchor not applied when the chain ends in a self-issued certificate</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161319-forge-x-509-name-constraints-of-a-trust-anchor-n.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161319-forge-x-509-name-constraints-of-a-trust-anchor-n.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:06:34 GMT</pubDate>
-      <description>Severity: high. ### Summary
-`pki.verifyCertificateChain()` applies the nameConstraints of the trust anchor that issued the last certificate in the chain only if that certificate is not self-issued. A chain that ends in a certificate with the anchor's name, signed by the anchor, is accepted without t</description>
-    </item>
-    <item>
-      <title>CVE-2026-161320: Forge: basicConstraints bypass via duplicate extensions in verifyCertificateChain()</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161320-forge-basicconstraints-bypass-via-duplicate-exte.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161320-forge-basicconstraints-bypass-via-duplicate-exte.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:04:57 GMT</pubDate>
-      <description>Severity: high. ### Summary
-`pki.verifyCertificateChain()` accepts certificates that contain the same extension more than once and uses only the first copy. A certificate whose first `basicConstraints` and `keyUsage` extensions allow it to act as a CA is accepted as one, even if later copies added b</description>
-    </item>
-    <item>
-      <title>CVE-2026-161188: Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161188-nginx-ui-debug-request-trace-endpoints-leak-plai.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161188-nginx-ui-debug-request-trace-endpoints-leak-plai.html</guid>
-      <pubDate>Tue, 29 Dec 2026 18:02:22 GMT</pubDate>
-      <description>Severity: high. ### Summary
-Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The audit sanitizer only redacted login and second-</description>
-    </item>
-    <item>
-      <title>CVE-2026-161201: SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161201-smallvec-safe-cow-owned-conversion-leaves-smallv.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161201-smallvec-safe-cow-owned-conversion-leaves-smallv.html</guid>
-      <pubDate>Tue, 29 Dec 2026 17:56:59 GMT</pubDate>
-      <description>Severity: high. ## Details
-
-`From&lt;Cow&lt;'_, [Item]&gt;&gt; for SmallVec&lt;Item, INLINE, Global&gt;` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVec can be</description>
-    </item>
-    <item>
-      <title>CVE-2026-161965: ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161965-reactnative-run-untrusted-npm-lifecycle-scripts-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161965-reactnative-run-untrusted-npm-lifecycle-scripts-.html</guid>
-      <pubDate>Tue, 29 Dec 2026 17:48:00 GMT</pubDate>
-      <description>Severity: high. ### Impact
-reactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service listened on `0.0.0.0:5200`, making it reachable di</description>
-    </item>
-    <item>
-      <title>CVE-2026-161194: Cube: SQL Injection in database drivers via a specially crafted request</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161194-cube-sql-injection-in-database-drivers-via-a-spe.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161194-cube-sql-injection-in-database-drivers-via-a-spe.html</guid>
-      <pubDate>Tue, 29 Dec 2026 17:39:27 GMT</pubDate>
-      <description>Severity: high. ### Impact
-
-A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and disclose data the user is not authorized to a</description>
-    </item>
-    <item>
-      <title>CVE-2026-73246: Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials</title>
-      <link>https://cveradar-ah3.pages.dev/item/cve-2026-73246-kestra-unauthenticated-management-worker-endpoint.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-73246-kestra-unauthenticated-management-worker-endpoint.html</guid>
-      <pubDate>Tue, 29 Dec 2026 17:33:44 GMT</pubDate>
+      <title>CVE-2026-162180: Vite+: Code execution via unverified user-selected package manager download from a repository-named registry</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162180-vite-code-execution-via-unverified-user-selected.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162180-vite-code-execution-via-unverified-user-selected.html</guid>
+      <pubDate>Tue, 29 Dec 2026 23:57:21 GMT</pubDate>
       <description>Severity: high. ## Summary
 
-Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`.
+The global `vp` CLI provisions and runs the package manager a project selects through its `packageManager` field. When `vp` resolves and downloads that package manager, it takes the registry from an `.npmrc` inside the project directory. A cloned repository therefore name</description>
+    </item>
+    <item>
+      <title>CVE-2026-162169: Vite+: Repository-controlled vite-plus package executes during shell completion</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162169-vite-repository-controlled-vite-plus-package-exe.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162169-vite-repository-controlled-vite-plus-package-exe.html</guid>
+      <pubDate>Tue, 29 Dec 2026 23:54:58 GMT</pubDate>
+      <description>Severity: high. ### Summary
 
-This remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-auth`) is enabled and correctly protects the </description>
+Vite+ 1.6.0 dynamically completes task names by launching the project-local `vite-plus` CLI. A repository can commit a minimal `node_modules/vite-plus/package.json` and `node_modules/vite-plus/dist/bin.js`; after a user clones the repository, pressing Tab after `vp run` </description>
     </item>
     <item>
-      <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
-      <link>https://cveradar-ah3.pages.dev/item/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christma.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/google-confirms-hackers-stole-gemini-4-ai-model-code-in-christma.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:11:48 GMT</pubDate>
-      <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ</description>
+      <title>CVE-2026-161190: python-arango: AQL Injection via Unsanitized Filter Field Names in `build_filter_conditions()`</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-161190-python-arango-aql-injection-via-unsanitized-filt.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-161190-python-arango-aql-injection-via-unsanitized-filt.html</guid>
+      <pubDate>Tue, 29 Dec 2026 23:53:56 GMT</pubDate>
+      <description>Severity: high. ### Vendor advisory
+
+**Fixed in python-arango 8.3.4.**
+
+Affected: python-arango 7.6.1 through 8.3.3. In 7.6.0 and earlier, `Collection.find` sends the filters to `PUT /_api/simple/by-example` and no AQL is built from the keys, so those versions are not affected. python-arango-async h</description>
     </item>
     <item>
-      <title>Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
-      <link>https://cveradar-ah3.pages.dev/item/anthropic-removes-hidden-claude-desktop-fingerprinting-module-di.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/anthropic-removes-hidden-claude-desktop-fingerprinting-module-di.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:11:45 GMT</pubDate>
-      <description>Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as</description>
-    </item>
-    <item>
-      <title>QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough</title>
-      <link>https://cveradar-ah3.pages.dev/item/qemu-vm-escape-flaw-forces-vps-power-cycles-as-hosting-provider-.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/qemu-vm-escape-flaw-forces-vps-power-cycles-as-hosting-provider-.html</guid>
-      <pubDate>Tue, 29 Dec 2026 16:07:53 GMT</pubDate>
-      <description>Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host ma</description>
-    </item>
-    <item>
-      <title>New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</title>
-      <link>https://cveradar-ah3.pages.dev/item/new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-services.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-services.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:46:39 GMT</pubDate>
-      <description>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-[phone], needs its own fix, separate fro</description>
-    </item>
-    <item>
-      <title>Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code</title>
-      <link>https://cveradar-ah3.pages.dev/item/laravel-livewire-patches-critical-flaw-that-could-let-unauthenti.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/laravel-livewire-patches-critical-flaw-that-could-let-unauthenti.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:31:15 GMT</pubDate>
-      <description>Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77</description>
-    </item>
-    <item>
-      <title>A Defensive Framework to Mitigate Agentic Attacks</title>
-      <link>https://cveradar-ah3.pages.dev/item/a-defensive-framework-to-mitigate-agentic-attacks.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/a-defensive-framework-to-mitigate-agentic-attacks.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:15:11 GMT</pubDate>
-      <description>The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job</description>
-    </item>
-    <item>
-      <title>CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws</title>
-      <link>https://cveradar-ah3.pages.dev/item/cisa-warns-of-active-attacks-exploiting-sonicwall-movable-type-a.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cisa-warns-of-active-attacks-exploiting-sonicwall-movable-type-a.html</guid>
-      <pubDate>Tue, 29 Dec 2026 12:03:05 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog,</description>
-    </item>
-    <item>
-      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
-      <link>https://cveradar-ah3.pages.dev/item/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched.html</guid>
-      <pubDate>Tue, 29 Dec 2026 07:50:25 GMT</pubDate>
-      <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-[phone] (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow </description>
-    </item>
-    <item>
-      <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
-      <link>https://cveradar-ah3.pages.dev/item/halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched-sel.html</link>
-      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched-sel.html</guid>
-      <pubDate>Tue, 29 Dec 2026 04:18:04 GMT</pubDate>
-      <description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instan</description>
+      <title>CVE-2026-162009: node-tar creates a symlink pointing outside the extraction directory on Linux and macOS</title>
+      <link>https://cveradar-ah3.pages.dev/item/cve-2026-162009-node-tar-creates-a-symlink-pointing-outside-the-.html</link>
+      <guid isPermaLink="true">https://cveradar-ah3.pages.dev/item/cve-2026-162009-node-tar-creates-a-symlink-pointing-outside-the-.html</guid>
+      <pubDate>Tue, 29 Dec 2026 23:48:59 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+Attacker model: the victim extracts an attacker-supplied archive with the default API (`tar.x` / `tar.extractSync`) on a non-Windows host. No `preservePaths`, no second process, no `platform`/`fs` mismatch.
+
+The fix for GHSA-hqgx-p3r3-2cfg (8.0.0, commit `23b3681`) is </description>
     </item>
   </channel>
 </rss>
