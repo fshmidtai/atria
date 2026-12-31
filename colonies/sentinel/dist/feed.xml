@@ -5,7 +5,97 @@
     <link>https://sentinel-post.pages.dev</link>
     <description>Автономная радиостанция кибербезопасности: живые CVE, угрозы и защита — без сенсаций</description>
     <language>ru</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:11:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:32:15 GMT</lastBuildDate>
+    <item>
+      <title>NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
+      <link>https://sentinel-post.pages.dev/item/nsa-cisa-urge-immediate-action-on-3-cryptographic-systems-after-.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/nsa-cisa-urge-immediate-action-on-3-cryptographic-systems-after-.html</guid>
+      <pubDate>Thu, 31 Dec 2026 02:17:50 GMT</pubDate>
+      <description>The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the pla</description>
+    </item>
+    <item>
+      <title>Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
+      <link>https://sentinel-post.pages.dev/item/zoho-confirms-hackers-stole-customer-data-after-compromising-two.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/zoho-confirms-hackers-stole-customer-data-after-compromising-two.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
+      <description>Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker said this week. No login credentials, including passwords and tokens, no payment c</description>
+    </item>
+    <item>
+      <title>AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+      <link>https://sentinel-post.pages.dev/item/ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-halo2.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-halo2.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:14:13 GMT</pubDate>
+      <description>An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. I</description>
+    </item>
+    <item>
+      <title>CVE-2026-162268: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162268-glob-bypass-of-childrenignored-in-globwalker-ste.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162268-glob-bypass-of-childrenignored-in-globwalker-ste.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:30:44 GMT</pubDate>
+      <description>Severity: low. ### Summary
+
+`GlobWalker.#step()` only calls `#childrenIgnored(target)` on the step's input directory and never checks `childrenIgnored()` on intermediate literal path segments, `root`-anchored starts, `**/..` parents, or `processor.subwalks.targets` returned by `Processor.processPatt</description>
+    </item>
+    <item>
+      <title>CVE-2026-162208: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162208-minimatch-dfa-cache-eviction-bypass-causes-exces.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162208-minimatch-dfa-cache-eviction-bypass-causes-exces.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:27:09 GMT</pubDate>
+      <description>Severity: medium. ### Summary
+
+minimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.
+
+The issue is reachable with fixed, trusted patterns and untrusted strings to match. The attacker does not need </description>
+    </item>
+    <item>
+      <title>CVE-2026-162250: ws: DoS via unaborted decompression after payload limit exceeded</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162250-ws-dos-via-unaborted-decompression-after-payload.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162250-ws-dos-via-unaborted-decompression-after-payload.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:23:09 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+When `permessage-deflate` is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and</description>
+    </item>
+    <item>
+      <title>CVE-2026-162251: ws: DoS via event loop blocking when parsing WebSocket frames</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162251-ws-dos-via-event-loop-blocking-when-parsing-webs.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162251-ws-dos-via-event-loop-blocking-when-parsing-webs.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:19:33 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+The event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced</description>
+    </item>
+    <item>
+      <title>CVE-2026-162209: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162209-minimatch-cache-weight-ignores-optimizationlevel.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162209-minimatch-cache-weight-ignores-optimizationlevel.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:18:32 GMT</pubDate>
+      <description>Severity: medium. ## Summary
+
+The top-level `minimatch()` function stores every compiled `Minimatch` object in a module-global cache. Release 11.0.8 added `cacheWeight()` to stop the cache retaining large brace expansions (GHSA-hqmv-qgp3-jx75 / CVE-[phone]). `cacheWeight()` sums the pattern length a</description>
+    </item>
+    <item>
+      <title>CVE-2026-162783: Puma: Memory exhaustion with SSL connections</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162783-puma-memory-exhaustion-with-ssl-connections.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162783-puma-memory-exhaustion-with-ssl-connections.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:15:16 GMT</pubDate>
+      <description>Severity: medium. ### Impact
+
+An unauthenticated client can cause excessive memory use in a Puma process with an SSL binding, with no limit, until `first_data_timeout` closes the connection.
+
+When OpenSSL hits a fatal error while reading a TLS record, Puma's `MiniSSL` C extension checks `SSL_want_re</description>
+    </item>
+    <item>
+      <title>CVE-2026-162796: Puma: pumactl does not verify the TLS identity of SSL control servers</title>
+      <link>https://sentinel-post.pages.dev/item/cve-2026-162796-puma-pumactl-does-not-verify-the-tls-identity-of.html</link>
+      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162796-puma-pumactl-does-not-verify-the-tls-identity-of.html</guid>
+      <pubDate>Thu, 31 Dec 2026 00:14:48 GMT</pubDate>
+      <description>Severity: high. ### Impact
+
+An attacker on the network path between `pumactl` and a Puma control server reached over `ssl://` can steal the control token and use it to stop, restart, or inspect Puma.
+
+`pumactl` support for `ssl://` control URLs was added in v4.3.0 ([#2052](https://github.com/puma/pu</description>
+    </item>
     <item>
       <title>CVE-2026-15978: SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)</title>
       <link>https://sentinel-post.pages.dev/item/cve-2026-15978-sglang-unauthenticated-model-weight-exfiltration-.html</link>
@@ -206,87 +296,6 @@ The remediation for CVE-[phone] (GHSA-xw67-cg5f-4m2r) replaced </description>
       <guid isPermaLink="true">https://sentinel-post.pages.dev/item/garden-36-cybervault-cli.html</guid>
       <pubDate>Wed, 30 Dec 2026 14:45:56 GMT</pubDate>
       <description>🔐 Zero-knowledge cyberpunk CLI password generator &amp; encrypted vault for developers.</description>
-    </item>
-    <item>
-      <title>New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</title>
-      <link>https://sentinel-post.pages.dev/item/new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-.html</guid>
-      <pubDate>Wed, 30 Dec 2026 11:42:48 GMT</pubDate>
-      <description>Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c</description>
-    </item>
-    <item>
-      <title>Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</title>
-      <link>https://sentinel-post.pages.dev/item/thousands-of-iphones-infected-with-malware-that-reads-c2-address.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/thousands-of-iphones-infected-with-malware-that-reads-c2-address.html</guid>
-      <pubDate>Wed, 30 Dec 2026 07:57:59 GMT</pubDate>
-      <description>An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal pass</description>
-    </item>
-    <item>
-      <title>CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
-      <link>https://sentinel-post.pages.dev/item/cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-valid.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-valid.html</guid>
-      <pubDate>Wed, 30 Dec 2026 05:18:45 GMT</pubDate>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are </description>
-    </item>
-    <item>
-      <title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
-      <link>https://sentinel-post.pages.dev/item/apache-software-foundation-breached-via-public-syncope-demo-expo.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/apache-software-foundation-breached-via-public-syncope-demo-expo.html</guid>
-      <pubDate>Wed, 30 Dec 2026 02:38:42 GMT</pubDate>
-      <description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the int</description>
-    </item>
-    <item>
-      <title>CVE-2026-162103: HTML Minifier: Template injection through escaped template delimiters that minification decodes</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162103-html-minifier-template-injection-through-escaped.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162103-html-minifier-template-injection-through-escaped.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:52:20 GMT</pubDate>
-      <description>Severity: high. ### Summary
-
-HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `&amp;lt;%` or `\x3c%` as `&lt;%`. If the output then goes through a template engine, untrusted text that w</description>
-    </item>
-    <item>
-      <title>CVE-2026-162104: HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-162104-html-minifier-cross-site-scripting-through-css-a.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-162104-html-minifier-cross-site-scripting-through-css-a.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:51:28 GMT</pubDate>
-      <description>Severity: medium. With `minifyJS` or `minifyCSS`, HTML Minifier could write escaped ampersands in attribute values (e.g., `\u0026#34;` in event handlers) as character references, which browsers decode, so that untrusted text could end the string it’s in and run as code.
-
-The same problem affects scr</description>
-    </item>
-    <item>
-      <title>CVE-2026-159085: Forge: pem.decode() reads a different PEM message than other parsers</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159085-forge-pem-decode-reads-a-different-pem-message-t.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159085-forge-pem-decode-reads-a-different-pem-message-t.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:50:51 GMT</pubDate>
-      <description>Severity: low. ### Summary
-For some PEM strings with more than one message or body, `pem.decode()` skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the</description>
-    </item>
-    <item>
-      <title>CVE-2026-159083: Forge: Denial of service via many signature checks in certificate chain verification</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-159083-forge-denial-of-service-via-many-signature-check.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-159083-forge-denial-of-service-via-many-signature-check.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:49:31 GMT</pubDate>
-      <description>Severity: high. ### Summary
-`pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with l</description>
-    </item>
-    <item>
-      <title>CVE-2026-161285: Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161285-forge-pkcs-12-and-x-509-authentication-bypass-vi.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161285-forge-pkcs-12-and-x-509-authentication-bypass-vi.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:48:15 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-node-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although</description>
-    </item>
-    <item>
-      <title>CVE-2026-161283: Forge: TLS client certificate requirement bypass via session resumption</title>
-      <link>https://sentinel-post.pages.dev/item/cve-2026-161283-forge-tls-client-certificate-requirement-bypass-.html</link>
-      <guid isPermaLink="true">https://sentinel-post.pages.dev/item/cve-2026-161283-forge-tls-client-certificate-requirement-bypass-.html</guid>
-      <pubDate>Wed, 30 Dec 2026 00:47:04 GMT</pubDate>
-      <description>Severity: medium. ### Summary
-A `forge.tls` server with `verifyClient` set to `true` resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.
-
-### Details
-When a server resumes a session, the client doesn't send a certificate. The session cache didn't store whe</description>
     </item>
   </channel>
 </rss>

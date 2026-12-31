@@ -3,6 +3,9 @@ CVE-2026-15978,critical,sglang,CVE-2026-15978: SGLang: Unauthenticated model wei
 CVE-2026-162279,critical,debug,CVE-2026-162279: debug: Remote debugger cookie is not checked for some kinds of clients,https://github.com/advisories/GHSA-7r39-x8rp-x2hf,2026-12-30
 CVE-2026-162280,critical,debug,CVE-2026-162280: debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel,https://github.com/advisories/GHSA-wg5r-4h8f-3w25,2026-12-30
 CVE-2026-64625,critical,wwbn/avideo,"CVE-2026-64625: AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c ""…""`",https://github.com/advisories/GHSA-rc5x-vh5v-473f,2026-12-30
+CVE-2026-162250,high,ws,CVE-2026-162250: ws: DoS via unaborted decompression after payload limit exceeded,https://github.com/advisories/GHSA-8862-65x6-997w,2026-12-31
+CVE-2026-162251,high,ws,CVE-2026-162251: ws: DoS via event loop blocking when parsing WebSocket frames,https://github.com/advisories/GHSA-25qv-j4h4-x525,2026-12-31
+CVE-2026-162796,high,puma,CVE-2026-162796: Puma: pumactl does not verify the TLS identity of SSL control servers,https://github.com/advisories/GHSA-86xc-wrr9-xmmq,2026-12-31
 CVE-2026-15977,high,sglang,CVE-2026-15977: SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977),https://github.com/advisories/GHSA-r8xv-p3w3-58q4,2026-12-30
 CVE-2026-162252,high,ws,CVE-2026-162252: ws: DoS via uncaught TypeError when parsing WebSocket frames,https://github.com/advisories/GHSA-w7p6-25gg-jppr,2026-12-30
 CVE-2026-162253,high,ws,CVE-2026-162253: ws: Memory exhaustion DoS via retained backing buffers,https://github.com/advisories/GHSA-rx28-c24h-x234,2026-12-30
@@ -12,9 +15,9 @@ CVE-2022-28355,high,org.scala-js:scalajs-library_2.13,CVE-2022-28355: Scala.js: 
 CVE-2026-162103,high,html-minifier,CVE-2026-162103: HTML Minifier: Template injection through escaped template delimiters that minification decodes,https://github.com/advisories/GHSA-fqqw-8w82-9whr,2026-12-30
 CVE-2026-159083,high,node-forge,CVE-2026-159083: Forge: Denial of service via many signature checks in certificate chain verification,https://github.com/advisories/GHSA-6jp5-wpxx-g65c,2026-12-30
 CVE-2026-161284,high,node-forge,CVE-2026-161284: Forge: TLS server certificate verification bypass via sessions of other hosts,https://github.com/advisories/GHSA-wh4r-fjr5-fj52,2026-12-30
-CVE-2026-161286,high,node-forge,CVE-2026-161286: Forge: TLS certificate verification bypass when replies are processed synchronously,https://github.com/advisories/GHSA-7v6x-962f-pq9p,2026-12-30
-CVE-2026-161287,high,node-forge,CVE-2026-161287: Forge: Denial of service via long host names in X.509 name constraint checks,https://github.com/advisories/GHSA-54mv-5qqw-jjmg,2026-12-30
-CVE-2026-162118,high,vite-plus,CVE-2026-162118: Vite+: Code execution via project registry settings forwarded by npm,https://github.com/advisories/GHSA-wjh6-3hx9-jchm,2026-12-30
+CVE-2026-162208,medium,minimatch,CVE-2026-162208: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns,https://github.com/advisories/GHSA-69rp-mmxg-f33g,2026-12-31
+CVE-2026-162209,medium,minimatch,"CVE-2026-162209: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",https://github.com/advisories/GHSA-x3pc-7mcg-p4r2,2026-12-31
+CVE-2026-162783,medium,puma,CVE-2026-162783: Puma: Memory exhaustion with SSL connections,https://github.com/advisories/GHSA-4v6q-hvv7-49h9,2026-12-31
 CVE-2026-162270,medium,glob,CVE-2026-162270: Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings,https://github.com/advisories/GHSA-ph72-6qx5-m2gq,2026-12-30
 CVE-2026-162274,medium,glob,CVE-2026-162274: Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX,https://github.com/advisories/GHSA-c2rc-mfgr-7g6v,2026-12-30
 CVE-2026-162277,medium,glob,CVE-2026-162277: Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set,https://github.com/advisories/GHSA-hp5p-9wvv-f553,2026-12-30
@@ -22,10 +25,7 @@ CVE-2026-162296,medium,github.com/basecamp/kamal-proxy,CVE-2026-162296: Kamal Pr
 CVE-2026-162104,medium,html-minifier,CVE-2026-162104: HTML Minifier: Cross-site scripting through CSS and JavaScript escapes in attribute values,https://github.com/advisories/GHSA-xj2w-hgmw-33h3,2026-12-30
 CVE-2026-161285,medium,node-forge,CVE-2026-161285: Forge: PKCS#12 and X.509 authentication bypass via ASN.1 BMPString values accepted as OCTET STRINGs,https://github.com/advisories/GHSA-gf9w-p28v-g2cc,2026-12-30
 CVE-2026-161283,medium,node-forge,CVE-2026-161283: Forge: TLS client certificate requirement bypass via session resumption,https://github.com/advisories/GHSA-w9q8-q27m-pgqx,2026-12-30
-CVE-2026-162106,medium,html-minifier,CVE-2026-162106: HTML Minifier: Default `ignoreCustomFragment`s allows XSS by matching text in separate values as one template block,https://github.com/advisories/GHSA-xwg2-h89f-j6f4,2026-12-30
-CVE-2026-162207,medium,minimatch,CVE-2026-162207: minimatch: Superlinear Compile-Time CPU DoS in mergeRows via Repeated #mergeKeys Recomputation,https://github.com/advisories/GHSA-p9q2-3w37-w9wr,2026-12-30
+CVE-2026-162268,low,glob,CVE-2026-162268: Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes,https://github.com/advisories/GHSA-w4g8-mp59-hhc3,2026-12-31
 CVE-2026-162211,low,minimatch,"CVE-2026-162211: minimatch: Cache poisoning via `optionsKey()`: `JSON.stringify` maps `null`, `NaN`, and `±Infinity` to the same key for `maxGlobstarRecursion` and `braceExpandMax`",https://github.com/advisories/GHSA-49wm-jrhm-7jr8,2026-12-30
 CVE-2026-162249,low,minimatch,CVE-2026-162249: minimatch: Cache poisoning through `defaults()`: `optionsKey()`'s JSON key omits inherited options that `copyOptions()` passes to the matcher,https://github.com/advisories/GHSA-2mvf-44v5-7m6v,2026-12-30
 CVE-2026-159085,low,node-forge,CVE-2026-159085: Forge: pem.decode() reads a different PEM message than other parsers,https://github.com/advisories/GHSA-2c5r-wgj8-9fr5,2026-12-30
-CVE-2026-161966,low,tar,"CVE-2026-161966: node-tar: On Windows, extract() writes a file through a symbolic link whose target does not exist",https://github.com/advisories/GHSA-h4px-73qx-fmc4,2026-12-30
-CVE-2026-161970,low,tar,CVE-2026-161970: node-tar: Windows Drive Root Bypasses preservePaths False in PackBase.#finish() via Post-Strip winchars.decode(),https://github.com/advisories/GHSA-q375-c72j-q2hj,2026-12-30
