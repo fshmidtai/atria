@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:29:20+00:00",
+  "generated_at": "2027-01-01T01:27:01+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -22,16 +22,16 @@
       "gh_advisories": 30,
       "github_sec": 30,
       "hackersnews": 30,
-      "krebs": 10,
-      "schneier": 10
+      "schneier": 10,
+      "krebs": 10
     },
     "by_topic": {
-      "security": 117,
-      "ai": 69,
-      "dev": 61,
-      "hardware": 22,
-      "crypto": 13,
-      "science": 11,
+      "security": 119,
+      "ai": 68,
+      "dev": 60,
+      "hardware": 21,
+      "crypto": 11,
+      "science": 9,
       "biz": 5
     },
     "top_domains": [
@@ -184,7 +184,7 @@
       "author": "sglang",
       "summary": "Severity: critical. ### Summary\n\nSGLang's weight-transfer endpoints let an HTTP caller do two things:\n\n- enroll an address it controls as a member of the distributed process group, and then have the server broadcast every model weight to it;\n- push weights into the served model.\n\nBefore 1.0.0 these endpoints needed no",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "ai",
         "security",
@@ -203,7 +203,7 @@
       "author": "debug",
       "summary": "Severity: critical. ### Impact\n\nWhen the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), the cookie is not checked for some kinds of clients. Such a client can connect without the cookie and execute arbitrary Ruby code in the debuggee p",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "security"
@@ -221,7 +221,7 @@
       "author": "debug",
       "summary": "Severity: critical. ### Impact\n\nWhen the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), a client can connect without knowing the cookie because of an improper check of the greeting message. The connected client gets a full debugger ses",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "security"
@@ -239,7 +239,7 @@
       "author": "wwbn/avideo",
       "summary": "Severity: critical. # Responsible-disclosure draft — AVideo\n\n**Title:** Incomplete fix for CVE-[phone]: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()`\n\n**Summary**\n\nThe remediation for CVE-[phone] (GHSA-xw67-cg5f-4m2r) replaced unsafe single-",
       "recipe": "gh_advisories",
-      "buzz": 6080,
+      "buzz": 6030,
       "topics": [
         "dev",
         "security"
@@ -356,6 +356,23 @@
       "date": "2021-01-11"
     },
     {
+      "uid": "hn:50172041",
+      "source": "hn",
+      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
+      "ts": 1792527350.0,
+      "points": 1561,
+      "comments": 659,
+      "author": "xd",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
+      "recipe": "hn_sec",
+      "buzz": 3538,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-10-20"
+    },
+    {
       "uid": "cve:GHSA-8862-65x6-997w",
       "source": "cve",
       "title": "CVE-2026-162250: ws: DoS via unaborted decompression after payload limit exceeded",
@@ -366,7 +383,7 @@
       "author": "ws",
       "summary": "Severity: high. ### Impact\n\nWhen `permessage-deflate` is enabled, a peer can send compact frames (under 5% in wire bytes sent of the maximum allowed message size) whose zlib inflation continues after the limit is exceeded, triggering gigabytes of work per frame, holding shared concurrency slots, and starving other",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
@@ -383,7 +400,7 @@
       "author": "ws",
       "summary": "Severity: high. ### Impact\n\nThe event loop of a receiving peer can be blocked for multiple seconds by another peer by exploiting quadratic time complexity when processing a large number of tiny buffered chunks. The attack is easier to carry out over TLS because TLS records are decrypted and surfaced individually as",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security"
       ],
@@ -400,7 +417,7 @@
       "author": "puma",
       "summary": "Severity: high. ### Impact\n\nAn attacker on the network path between `pumactl` and a Puma control server reached over `ssl://` can steal the control token and use it to stop, restart, or inspect Puma.\n\n`pumactl` support for `ssl://` control URLs was added in v4.3.0 ([#2052](https://github.com/puma/puma/pull/2052)).",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "dev",
         "crypto",
@@ -420,7 +437,7 @@
       "author": "sglang",
       "summary": "Severity: high. ### Summary\n\nSGLang's `/server_info` and deprecated `/get_server_info` endpoints returned sensitive configuration values, including API keys and, when configured, the SSL key-file password.\n\nFrom 0.5.20, the response also included the original launch command, which could contain these credentials.",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -440,7 +457,7 @@
       "author": "ws",
       "summary": "Severity: high. ### Impact\n\nA peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught `TypeError`.\n\n### Proof of concept\n\n```js\nimport http from 'node:http';\nimport zlib from 'node:zlib';\nimport { Sender, WebSocketServer } from 'ws';\n\nconst wss = new WebS",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security",
         "hardware"
@@ -458,7 +475,7 @@
       "author": "ws",
       "summary": "Severity: high. ### Impact\n\nA peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward `maxPayload`, keeping those buffers alive until the message completes or memory is exhausted.\n\n### Proof of concept\n\n```",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "security"
@@ -476,7 +493,7 @@
       "author": "js-yaml",
       "summary": "Severity: high. ### Summary\n\nUnbounded CPU and memory amplification (quadratic in input size, leading to an uncatchable process crash) when loading a YAML document that uses alias fan-out inside complex (sequence) mapping keys. The key-normalization step stringifies such keys by joining the sequence, and the existi",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "ai",
         "dev",
@@ -496,7 +513,7 @@
       "author": "github.com/basecamp/kamal-proxy",
       "summary": "Severity: high. ### Impact\n\nkamal-proxy is the internet-facing edge proxy for Kamal 2 deployments. Through version 0.10.1, its HTTP and HTTPS listeners (and the optional metrics listener) set no timeouts on client connections. An unauthenticated remote client that stalls while sending request headers, completing a",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "security",
         "hardware"
@@ -514,29 +531,12 @@
       "author": "org.scala-js:scalajs-library_2.13",
       "summary": "Severity: high. ### Impact\n\nGeneration of insufficiently random numbers in `java.util.UUID.randomUUID()` allows attackers to predict future generated UUIDs via observation of previously generated UUIDs (observing a single generated UUID may be sufficient). Depending on whether and how particular applications expose",
       "recipe": "gh_advisories",
-      "buzz": 3580,
+      "buzz": 3530,
       "topics": [
         "science",
         "security"
       ],
       "date": "2026-12-30"
-    },
-    {
-      "uid": "hn:50172041",
-      "source": "hn",
-      "title": "Security advisory: Critical remote code execution vulnerabilities, update now",
-      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
-      "ts": 1792527350.0,
-      "points": 1561,
-      "comments": 659,
-      "author": "xd",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-018&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a><p><a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=[phone]</a>",
-      "recipe": "hn_sec",
-      "buzz": 3538,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-10-20"
     },
     {
       "uid": "cve:GHSA-fqqw-8w82-9whr",
@@ -889,133 +889,6 @@
       "date": "2020-09-30"
     },
     {
-      "uid": "cve:GHSA-69rp-mmxg-f33g",
-      "source": "cve",
-      "title": "CVE-2026-162208: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
-      "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
-      "ts": 1798676829.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "minimatch",
-      "summary": "Severity: medium. ### Summary\n\nminimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.\n\nThe issue is reachable with fixed, trusted patterns and untrusted strings to match. The attacker does not need to control pattern",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "uid": "cve:GHSA-x3pc-7mcg-p4r2",
-      "source": "cve",
-      "title": "CVE-2026-162209: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
-      "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
-      "ts": 1798676312.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "minimatch",
-      "summary": "Severity: medium. ## Summary\n\nThe top-level `minimatch()` function stores every compiled `Minimatch` object in a module-global cache. Release 11.0.8 added `cacheWeight()` to stop the cache retaining large brace expansions (GHSA-hqmv-qgp3-jx75 / CVE-[phone]). `cacheWeight()` sums the pattern length and the lengths",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "uid": "cve:GHSA-4v6q-hvv7-49h9",
-      "source": "cve",
-      "title": "CVE-2026-162783: Puma: Memory exhaustion with SSL connections",
-      "url": "https://github.com/advisories/GHSA-4v6q-hvv7-49h9",
-      "ts": 1798676116.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "puma",
-      "summary": "Severity: medium. ### Impact\n\nAn unauthenticated client can cause excessive memory use in a Puma process with an SSL binding, with no limit, until `first_data_timeout` closes the connection.\n\nWhen OpenSSL hits a fatal error while reading a TLS record, Puma's `MiniSSL` C extension checks `SSL_want_read()` before `SSL_",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "uid": "cve:GHSA-ph72-6qx5-m2gq",
-      "source": "cve",
-      "title": "CVE-2026-162270: Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
-      "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
-      "ts": 1798665941.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "glob",
-      "summary": "Severity: medium. ## Summary\nIn glob 15.0.3, `src/walker.ts` `#matchEmit` builds the internal ignore pattern for `includeChildMatches:false` by interpolating the literal directory name without escaping glob magic:\n\n```ts\nconst ign = `${e.relativePosix()}/**`\nthis.#ignore.add(ign)\n```\n\nA directory whose name contains",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "uid": "cve:GHSA-c2rc-mfgr-7g6v",
-      "source": "cve",
-      "title": "CVE-2026-162274: Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
-      "url": "https://github.com/advisories/GHSA-c2rc-mfgr-7g6v",
-      "ts": 1798664956.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "glob",
-      "summary": "Severity: medium. ### Summary\n\n`glob` builds absolute `ignore` matchers by rewriting the resolved `root` path into a glob string and re-parsing it with minimatch. That rewrite unconditionally converts every `\\` in the root path to `/`. On POSIX, `\\` is a valid filename character, so a root path containing one is rewr",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "uid": "cve:GHSA-hp5p-9wvv-f553",
-      "source": "cve",
-      "title": "CVE-2026-162277: Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
-      "url": "https://github.com/advisories/GHSA-hp5p-9wvv-f553",
-      "ts": 1798664689.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "glob",
-      "summary": "Severity: medium. ## Summary\n\nThe fix for GHSA-c6wh-w8c3-cv3g (CVE-[phone]) is incomplete when `windowsPathsNoEscape` (or `allowWindowsEscape: false`) is set. An absolute `ignore` pattern is still silently dropped when the `root`/`cwd` path contains braces, so the excluded file is returned.\n\n`src/ignore.ts` now e",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "uid": "cve:GHSA-g5gj-723m-2f9x",
-      "source": "cve",
-      "title": "CVE-2026-162296: Kamal Proxy: Path‑based routing bypass",
-      "url": "https://github.com/advisories/GHSA-g5gj-723m-2f9x",
-      "ts": 1798663404.0,
-      "points": 1800,
-      "comments": 0,
-      "author": "github.com/basecamp/kamal-proxy",
-      "summary": "Severity: medium. ### Summary\nkamal-proxy selects a backend service by matching the configured `--path-prefix` against the request path exactly as the client sent it. It performs no URI normalization first, and it forwards that same unnormalized path upstream. A request whose path contains empty segments (`//`) or do",
-      "recipe": "gh_advisories",
-      "buzz": 1880,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-30"
-    },
-    {
       "uid": "hn:48166459",
       "source": "hn",
       "title": "Mozilla to UK regulators: VPNs are essential privacy and security tools",
@@ -1082,6 +955,133 @@
         "security"
       ],
       "date": "2016-12-15"
+    },
+    {
+      "uid": "cve:GHSA-69rp-mmxg-f33g",
+      "source": "cve",
+      "title": "CVE-2026-162208: minimatch: DFA cache eviction bypass causes excessive memory retention in minimatch with fixed patterns",
+      "url": "https://github.com/advisories/GHSA-69rp-mmxg-f33g",
+      "ts": 1798676829.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "minimatch",
+      "summary": "Severity: medium. ### Summary\n\nminimatch's matching engine retains attacker-controlled Unicode characters in its DFA transition cache across calls, bypassing the intended eviction budget.\n\nThe issue is reachable with fixed, trusted patterns and untrusted strings to match. The attacker does not need to control pattern",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "uid": "cve:GHSA-x3pc-7mcg-p4r2",
+      "source": "cve",
+      "title": "CVE-2026-162209: minimatch cache weight ignores optimizationLevel:2 row expansion, retaining about 50 MB per 144-byte pattern and exhausting the Node.js heap",
+      "url": "https://github.com/advisories/GHSA-x3pc-7mcg-p4r2",
+      "ts": 1798676312.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "minimatch",
+      "summary": "Severity: medium. ## Summary\n\nThe top-level `minimatch()` function stores every compiled `Minimatch` object in a module-global cache. Release 11.0.8 added `cacheWeight()` to stop the cache retaining large brace expansions (GHSA-hqmv-qgp3-jx75 / CVE-[phone]). `cacheWeight()` sums the pattern length and the lengths",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "uid": "cve:GHSA-4v6q-hvv7-49h9",
+      "source": "cve",
+      "title": "CVE-2026-162783: Puma: Memory exhaustion with SSL connections",
+      "url": "https://github.com/advisories/GHSA-4v6q-hvv7-49h9",
+      "ts": 1798676116.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "puma",
+      "summary": "Severity: medium. ### Impact\n\nAn unauthenticated client can cause excessive memory use in a Puma process with an SSL binding, with no limit, until `first_data_timeout` closes the connection.\n\nWhen OpenSSL hits a fatal error while reading a TLS record, Puma's `MiniSSL` C extension checks `SSL_want_read()` before `SSL_",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "uid": "cve:GHSA-ph72-6qx5-m2gq",
+      "source": "cve",
+      "title": "CVE-2026-162270: Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings",
+      "url": "https://github.com/advisories/GHSA-ph72-6qx5-m2gq",
+      "ts": 1798665941.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "glob",
+      "summary": "Severity: medium. ## Summary\nIn glob 15.0.3, `src/walker.ts` `#matchEmit` builds the internal ignore pattern for `includeChildMatches:false` by interpolating the literal directory name without escaping glob magic:\n\n```ts\nconst ign = `${e.relativePosix()}/**`\nthis.#ignore.add(ign)\n```\n\nA directory whose name contains",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-c2rc-mfgr-7g6v",
+      "source": "cve",
+      "title": "CVE-2026-162274: Glob: Absolute `ignore` pattern silently bypassed when the `root` path contains a literal backslash on POSIX",
+      "url": "https://github.com/advisories/GHSA-c2rc-mfgr-7g6v",
+      "ts": 1798664956.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "glob",
+      "summary": "Severity: medium. ### Summary\n\n`glob` builds absolute `ignore` matchers by rewriting the resolved `root` path into a glob string and re-parsing it with minimatch. That rewrite unconditionally converts every `\\` in the root path to `/`. On POSIX, `\\` is a valid filename character, so a root path containing one is rewr",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-hp5p-9wvv-f553",
+      "source": "cve",
+      "title": "CVE-2026-162277: Glob: Incomplete fix for CVE-2026-144291 still drops absolute ignore in bundled build when root has braces and windowsPathsNoEscape is set",
+      "url": "https://github.com/advisories/GHSA-hp5p-9wvv-f553",
+      "ts": 1798664689.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "glob",
+      "summary": "Severity: medium. ## Summary\n\nThe fix for GHSA-c6wh-w8c3-cv3g (CVE-[phone]) is incomplete when `windowsPathsNoEscape` (or `allowWindowsEscape: false`) is set. An absolute `ignore` pattern is still silently dropped when the `root`/`cwd` path contains braces, so the excluded file is returned.\n\n`src/ignore.ts` now e",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "cve:GHSA-g5gj-723m-2f9x",
+      "source": "cve",
+      "title": "CVE-2026-162296: Kamal Proxy: Path‑based routing bypass",
+      "url": "https://github.com/advisories/GHSA-g5gj-723m-2f9x",
+      "ts": 1798663404.0,
+      "points": 1800,
+      "comments": 0,
+      "author": "github.com/basecamp/kamal-proxy",
+      "summary": "Severity: medium. ### Summary\nkamal-proxy selects a backend service by matching the configured `--path-prefix` against the request path exactly as the client sent it. It performs no URI normalization first, and it forwards that same unnormalized path upstream. A request whose path contains empty segments (`//`) or do",
+      "recipe": "gh_advisories",
+      "buzz": 1830,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-30"
     },
     {
       "uid": "cve:GHSA-xj2w-hgmw-33h3",
@@ -1321,7 +1321,7 @@
       "author": "glob",
       "summary": "Severity: low. ### Summary\n\n`GlobWalker.#step()` only calls `#childrenIgnored(target)` on the step's input directory and never checks `childrenIgnored()` on intermediate literal path segments, `root`-anchored starts, `**/..` parents, or `processor.subwalks.targets` returned by `Processor.processPatterns()`. When a",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -1338,7 +1338,7 @@
       "author": "minimatch",
       "summary": "Severity: low. ### Summary\n\n`minimatch()` keeps compiled `Minimatch` objects in a module-global cache keyed by the pattern and by `optionsKey(options)`. For a non-default `braceExpandMax` or `maxGlobstarRecursion`, `optionsKey()` returns `JSON.stringify(copyOptions(options))` (`src/index.ts:232`, `src/index.ts:277",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -1355,7 +1355,7 @@
       "author": "minimatch",
       "summary": "Severity: low. ## Summary\n\n11.0.10 fixed GHSA-3924-r96c-gp9w by giving the matcher a null-prototype copy of the options. That closes the path where an object holding an own `__proto__` key goes to `minimatch()` directly. A function returned by `minimatch.defaults()` can still poison the module-global matcher cache",
       "recipe": "gh_advisories",
-      "buzz": 780,
+      "buzz": 730,
       "topics": [
         "security"
       ],
@@ -1384,12 +1384,12 @@
       "title": "Moreiramarilyn/cursor-rules",
       "url": "https://github.com/Moreiramarilyn/cursor-rules",
       "ts": 1797979955.0,
-      "points": 583,
+      "points": 598,
       "comments": 0,
       "author": "Moreiramarilyn",
       "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
       "recipe": "github_sec",
-      "buzz": 583,
+      "buzz": 598,
       "topics": [
         "ai",
         "dev"
@@ -1402,12 +1402,12 @@
       "title": "Forgta/guidance-ai",
       "url": "https://github.com/Forgta/guidance-ai",
       "ts": 1797980313.0,
-      "points": 576,
+      "points": 582,
       "comments": 0,
       "author": "Forgta",
       "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
       "recipe": "github_sec",
-      "buzz": 576,
+      "buzz": 582,
       "topics": [
         "ai",
         "dev"
@@ -1425,7 +1425,7 @@
       "author": "EynaExp",
       "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
       "recipe": "github_sec",
-      "buzz": 370,
+      "buzz": 360,
       "topics": [
         "ai"
       ],
@@ -1450,24 +1450,6 @@
         "hardware"
       ],
       "date": "2026-12-21"
-    },
-    {
-      "uid": "gh:ur4ix/SolOS",
-      "source": "github",
-      "title": "ur4ix/SolOS",
-      "url": "https://github.com/ur4ix/SolOS",
-      "ts": 1797629444.0,
-      "points": 295,
-      "comments": 1,
-      "author": "ur4ix",
-      "summary": "Hardened Debian 13 desktop for Solana memecoin traders. Phishing shield, clipboard guard, post-quantum HTTPS.",
-      "recipe": "github_sec",
-      "buzz": 298,
-      "topics": [
-        "crypto",
-        "science"
-      ],
-      "date": "2026-12-18"
     },
     {
       "uid": "gh:bharinosha/security-audit-skill",
@@ -1502,23 +1484,6 @@
       "date": "2026-12-26"
     },
     {
-      "uid": "gh:monteiro531/ferrous-scan",
-      "source": "github",
-      "title": "monteiro531/ferrous-scan",
-      "url": "https://github.com/monteiro531/ferrous-scan",
-      "ts": 1798651042.0,
-      "points": 147,
-      "comments": 0,
-      "author": "monteiro531",
-      "summary": "🦀 Blazingly fast, zero-dependency concurrent TCP port & latency scanner written in Rust.",
-      "recipe": "github_sec",
-      "buzz": 227,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-30"
-    },
-    {
       "uid": "gh:kamalyes/ransom-guard",
       "source": "github",
       "title": "kamalyes/ransom-guard",
@@ -1537,37 +1502,17 @@
       "date": "2026-12-19"
     },
     {
-      "uid": "gh:garden-36/cybervault-cli",
-      "source": "github",
-      "title": "garden-36/cybervault-cli",
-      "url": "https://github.com/garden-36/cybervault-cli",
-      "ts": 1798641956.0,
-      "points": 145,
-      "comments": 0,
-      "author": "garden-36",
-      "summary": "🔐 Zero-knowledge cyberpunk CLI password generator & encrypted vault for developers.",
-      "recipe": "github_sec",
-      "buzz": 175,
-      "topics": [
-        "dev",
-        "crypto",
-        "science",
-        "hardware"
-      ],
-      "date": "2026-12-30"
-    },
-    {
       "uid": "gh:hemantpowell66/1password-individual-8",
       "source": "github",
       "title": "hemantpowell66/1password-individual-8",
       "url": "https://github.com/hemantpowell66/1password-individual-8",
       "ts": 1798331842.0,
-      "points": 163,
+      "points": 173,
       "comments": 0,
       "author": "hemantpowell66",
       "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
       "recipe": "github_sec",
-      "buzz": 173,
+      "buzz": 183,
       "topics": [
         "ai",
         "security"
@@ -1580,12 +1525,12 @@
       "title": "app-hub-studio/lastpass-premium",
       "url": "https://github.com/app-hub-studio/lastpass-premium",
       "ts": 1798331140.0,
-      "points": 158,
+      "points": 171,
       "comments": 0,
       "author": "app-hub-studio",
       "summary": "Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium.",
       "recipe": "github_sec",
-      "buzz": 168,
+      "buzz": 181,
       "topics": [
         "dev"
       ],
@@ -1597,31 +1542,13 @@
       "title": "ikennaj0shi/kaspersky-antivirus-free-cloud",
       "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
       "ts": 1798331903.0,
-      "points": 155,
+      "points": 169,
       "comments": 0,
       "author": "ikennaj0shi",
       "summary": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
       "recipe": "github_sec",
-      "buzz": 165,
+      "buzz": 179,
       "topics": [
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:vadim-ozcan/f-secure-id-protection-pro",
-      "source": "github",
-      "title": "vadim-ozcan/f-secure-id-protection-pro",
-      "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
-      "ts": 1798333070.0,
-      "points": 154,
-      "comments": 0,
-      "author": "vadim-ozcan",
-      "summary": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
-      "recipe": "github_sec",
-      "buzz": 164,
-      "topics": [
-        "dev",
         "security"
       ],
       "date": "2026-12-27"
@@ -1632,99 +1559,27 @@
       "title": "putraxu/comodo-antivirus-free",
       "url": "https://github.com/putraxu/comodo-antivirus-free",
       "ts": 1798332581.0,
-      "points": 153,
+      "points": 168,
       "comments": 0,
       "author": "putraxu",
       "summary": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
       "recipe": "github_sec",
-      "buzz": 163,
+      "buzz": 178,
       "topics": [],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:NikitinGerald/devolutions-password-hub-business",
+      "uid": "gh:vadim-ozcan/f-secure-id-protection-pro",
       "source": "github",
-      "title": "NikitinGerald/devolutions-password-hub-business",
-      "url": "https://github.com/NikitinGerald/devolutions-password-hub-business",
-      "ts": 1798332387.0,
-      "points": 149,
+      "title": "vadim-ozcan/f-secure-id-protection-pro",
+      "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
+      "ts": 1798333070.0,
+      "points": 168,
       "comments": 0,
-      "author": "NikitinGerald",
-      "summary": "Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a single encrypted vault.",
+      "author": "vadim-ozcan",
+      "summary": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
       "recipe": "github_sec",
-      "buzz": 159,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
-      "source": "github",
-      "title": "tatianat40/iobit-malware-fighter-pro-11",
-      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
-      "ts": 1798332985.0,
-      "points": 149,
-      "comments": 0,
-      "author": "tatianat40",
-      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
-      "recipe": "github_sec",
-      "buzz": 159,
-      "topics": [
-        "ai",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:redidedebug/keeper-security-family",
-      "source": "github",
-      "title": "redidedebug/keeper-security-family",
-      "url": "https://github.com/redidedebug/keeper-security-family",
-      "ts": 1798332652.0,
-      "points": 145,
-      "comments": 0,
-      "author": "redidedebug",
-      "summary": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage, secure file sharing and dark web monitoring.",
-      "recipe": "github_sec",
-      "buzz": 155,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:taruncoleman/bitdefender-premium-security-plus",
-      "source": "github",
-      "title": "taruncoleman/bitdefender-premium-security-plus",
-      "url": "https://github.com/taruncoleman/bitdefender-premium-security-plus",
-      "ts": 1798332983.0,
-      "points": 145,
-      "comments": 0,
-      "author": "taruncoleman",
-      "summary": "Bitdefender Premium Security Plus is Bitdefender's consumer protection suite for Windows users, bundling multi-device antivirus with a VPN and dedicated support.",
-      "recipe": "github_sec",
-      "buzz": 155,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:longnovikov93/sophos-home-premium-windows",
-      "source": "github",
-      "title": "longnovikov93/sophos-home-premium-windows",
-      "url": "https://github.com/longnovikov93/sophos-home-premium-windows",
-      "ts": 1798332167.0,
-      "points": 145,
-      "comments": 0,
-      "author": "longnovikov93",
-      "summary": "Blocks malware, ransomware and phishing while managing device protection from a dashboard in Sophos Home Premium for Windows.",
-      "recipe": "github_sec",
-      "buzz": 155,
+      "buzz": 178,
       "topics": [
         "dev",
         "security"
@@ -1737,66 +1592,14 @@
       "title": "Git-deV-cache-466/sygate-personal-firewall-pro",
       "url": "https://github.com/Git-deV-cache-466/sygate-personal-firewall-pro",
       "ts": 1798331745.0,
-      "points": 144,
+      "points": 161,
       "comments": 0,
       "author": "Git-deV-cache-466",
       "summary": "Filters inbound and outbound network traffic with rule-based access controls in the Windows desktop app Sygate Personal Firewall Pro.",
       "recipe": "github_sec",
-      "buzz": 154,
+      "buzz": 171,
       "topics": [
         "dev"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:jiedev2005/sticky-password-teams",
-      "source": "github",
-      "title": "jiedev2005/sticky-password-teams",
-      "url": "https://github.com/jiedev2005/sticky-password-teams",
-      "ts": 1798331972.0,
-      "points": 142,
-      "comments": 0,
-      "author": "jiedev2005",
-      "summary": "Stores and syncs team-wide credentials with shared folders and policy controls in the Windows desktop app Sticky Password Teams.",
-      "recipe": "github_sec",
-      "buzz": 152,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:studio-deep/bitwarden-portable-desktop",
-      "source": "github",
-      "title": "studio-deep/bitwarden-portable-desktop",
-      "url": "https://github.com/studio-deep/bitwarden-portable-desktop",
-      "ts": 1798332930.0,
-      "points": 142,
-      "comments": 0,
-      "author": "studio-deep",
-      "summary": "Bitwarden Portable Desktop is a self-contained password manager that stores and syncs your vault from a USB drive without installing on Windows.",
-      "recipe": "github_sec",
-      "buzz": 152,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:simsekemeka/kaspersky-standard",
-      "source": "github",
-      "title": "simsekemeka/kaspersky-standard",
-      "url": "https://github.com/simsekemeka/kaspersky-standard",
-      "ts": 1798332847.0,
-      "points": 141,
-      "comments": 0,
-      "author": "simsekemeka",
-      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
-      "recipe": "github_sec",
-      "buzz": 151,
-      "topics": [
-        "ai",
-        "security"
       ],
       "date": "2026-12-27"
     },
@@ -1806,61 +1609,12 @@
       "title": "greenpixel346/avg-secure-vpn",
       "url": "https://github.com/greenpixel346/avg-secure-vpn",
       "ts": 1798331779.0,
-      "points": 141,
+      "points": 160,
       "comments": 0,
       "author": "greenpixel346",
       "summary": "Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.",
       "recipe": "github_sec",
-      "buzz": 151,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:rojas49/zonealarm-anti-ransomware",
-      "source": "github",
-      "title": "rojas49/zonealarm-anti-ransomware",
-      "url": "https://github.com/rojas49/zonealarm-anti-ransomware",
-      "ts": 1798332708.0,
-      "points": 140,
-      "comments": 0,
-      "author": "rojas49",
-      "summary": "Zonealarm Anti Ransomware is a ransomware protection tool that guards files and folders on Windows. Includes real-time file monitoring, honeypot decoy folders and automatic backup of protected documents.",
-      "recipe": "github_sec",
-      "buzz": 150,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:Huda-bailey/avast-secure-browser-desktop",
-      "source": "github",
-      "title": "Huda-bailey/avast-secure-browser-desktop",
-      "url": "https://github.com/Huda-bailey/avast-secure-browser-desktop",
-      "ts": 1798331879.0,
-      "points": 140,
-      "comments": 0,
-      "author": "Huda-bailey",
-      "summary": "Avast Secure Browser Desktop is built by Avast for everyday browsing on Windows, combining a built-in ad blocker with a password manager and bank mode for safer logins.",
-      "recipe": "github_sec",
-      "buzz": 150,
-      "topics": [
-        "ai"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
-      "source": "github",
-      "title": "bongani-wibowo/norton-password-manager-standalone",
-      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
-      "ts": 1798331298.0,
-      "points": 139,
-      "comments": 0,
-      "author": "bongani-wibowo",
-      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
-      "recipe": "github_sec",
-      "buzz": 149,
+      "buzz": 170,
       "topics": [],
       "date": "2026-12-27"
     },
@@ -1870,13 +1624,221 @@
       "title": "Cachebignet8552/eset-nod32-antivirus-18",
       "url": "https://github.com/Cachebignet8552/eset-nod32-antivirus-18",
       "ts": 1798331365.0,
-      "points": 137,
+      "points": 158,
       "comments": 0,
       "author": "Cachebignet8552",
       "summary": "Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.",
       "recipe": "github_sec",
-      "buzz": 147,
+      "buzz": 168,
       "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:longnovikov93/sophos-home-premium-windows",
+      "source": "github",
+      "title": "longnovikov93/sophos-home-premium-windows",
+      "url": "https://github.com/longnovikov93/sophos-home-premium-windows",
+      "ts": 1798332167.0,
+      "points": 158,
+      "comments": 0,
+      "author": "longnovikov93",
+      "summary": "Blocks malware, ransomware and phishing while managing device protection from a dashboard in Sophos Home Premium for Windows.",
+      "recipe": "github_sec",
+      "buzz": 168,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:NikitinGerald/devolutions-password-hub-business",
+      "source": "github",
+      "title": "NikitinGerald/devolutions-password-hub-business",
+      "url": "https://github.com/NikitinGerald/devolutions-password-hub-business",
+      "ts": 1798332387.0,
+      "points": 157,
+      "comments": 0,
+      "author": "NikitinGerald",
+      "summary": "Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a single encrypted vault.",
+      "recipe": "github_sec",
+      "buzz": 167,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:redidedebug/keeper-security-family",
+      "source": "github",
+      "title": "redidedebug/keeper-security-family",
+      "url": "https://github.com/redidedebug/keeper-security-family",
+      "ts": 1798332652.0,
+      "points": 157,
+      "comments": 0,
+      "author": "redidedebug",
+      "summary": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage, secure file sharing and dark web monitoring.",
+      "recipe": "github_sec",
+      "buzz": 167,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:jiedev2005/sticky-password-teams",
+      "source": "github",
+      "title": "jiedev2005/sticky-password-teams",
+      "url": "https://github.com/jiedev2005/sticky-password-teams",
+      "ts": 1798331972.0,
+      "points": 156,
+      "comments": 0,
+      "author": "jiedev2005",
+      "summary": "Stores and syncs team-wide credentials with shared folders and policy controls in the Windows desktop app Sticky Password Teams.",
+      "recipe": "github_sec",
+      "buzz": 166,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:Huda-bailey/avast-secure-browser-desktop",
+      "source": "github",
+      "title": "Huda-bailey/avast-secure-browser-desktop",
+      "url": "https://github.com/Huda-bailey/avast-secure-browser-desktop",
+      "ts": 1798331879.0,
+      "points": 155,
+      "comments": 0,
+      "author": "Huda-bailey",
+      "summary": "Avast Secure Browser Desktop is built by Avast for everyday browsing on Windows, combining a built-in ad blocker with a password manager and bank mode for safer logins.",
+      "recipe": "github_sec",
+      "buzz": 165,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
+      "source": "github",
+      "title": "tatianat40/iobit-malware-fighter-pro-11",
+      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
+      "ts": 1798332985.0,
+      "points": 155,
+      "comments": 0,
+      "author": "tatianat40",
+      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
+      "recipe": "github_sec",
+      "buzz": 165,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:Om4rb1997/security-reviver-pro",
+      "source": "github",
+      "title": "Om4rb1997/security-reviver-pro",
+      "url": "https://github.com/Om4rb1997/security-reviver-pro",
+      "ts": 1798332439.0,
+      "points": 155,
+      "comments": 0,
+      "author": "Om4rb1997",
+      "summary": "Security Reviver Pro is a system utility from ReviverSoft for Windows that scans for malware and leftover files, with scheduled scans and a real-time protection toggle.",
+      "recipe": "github_sec",
+      "buzz": 165,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:studio-deep/bitwarden-portable-desktop",
+      "source": "github",
+      "title": "studio-deep/bitwarden-portable-desktop",
+      "url": "https://github.com/studio-deep/bitwarden-portable-desktop",
+      "ts": 1798332930.0,
+      "points": 154,
+      "comments": 0,
+      "author": "studio-deep",
+      "summary": "Bitwarden Portable Desktop is a self-contained password manager that stores and syncs your vault from a USB drive without installing on Windows.",
+      "recipe": "github_sec",
+      "buzz": 164,
+      "topics": [
+        "ai"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:fyakovlev/avira-password-manager-pro",
+      "source": "github",
+      "title": "fyakovlev/avira-password-manager-pro",
+      "url": "https://github.com/fyakovlev/avira-password-manager-pro",
+      "ts": 1798331699.0,
+      "points": 154,
+      "comments": 0,
+      "author": "fyakovlev",
+      "summary": "For individuals managing credentials across devices, Avira Password Manager Pro stores logins in an encrypted vault and syncs them automatically.",
+      "recipe": "github_sec",
+      "buzz": 164,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:simsekemeka/kaspersky-standard",
+      "source": "github",
+      "title": "simsekemeka/kaspersky-standard",
+      "url": "https://github.com/simsekemeka/kaspersky-standard",
+      "ts": 1798332847.0,
+      "points": 153,
+      "comments": 0,
+      "author": "simsekemeka",
+      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
+      "recipe": "github_sec",
+      "buzz": 163,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
+      "source": "github",
+      "title": "bongani-wibowo/norton-password-manager-standalone",
+      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
+      "ts": 1798331298.0,
+      "points": 152,
+      "comments": 0,
+      "author": "bongani-wibowo",
+      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
+      "recipe": "github_sec",
+      "buzz": 162,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:taruncoleman/bitdefender-premium-security-plus",
+      "source": "github",
+      "title": "taruncoleman/bitdefender-premium-security-plus",
+      "url": "https://github.com/taruncoleman/bitdefender-premium-security-plus",
+      "ts": 1798332983.0,
+      "points": 152,
+      "comments": 0,
+      "author": "taruncoleman",
+      "summary": "Bitdefender Premium Security Plus is Bitdefender's consumer protection suite for Windows users, bundling multi-device antivirus with a VPN and dedicated support.",
+      "recipe": "github_sec",
+      "buzz": 162,
+      "topics": [
+        "dev",
+        "security"
+      ],
       "date": "2026-12-27"
     },
     {
@@ -1885,17 +1847,69 @@
       "title": "emilioa1990/webroot-wifi-security",
       "url": "https://github.com/emilioa1990/webroot-wifi-security",
       "ts": 1798331622.0,
-      "points": 137,
+      "points": 151,
       "comments": 0,
       "author": "emilioa1990",
       "summary": "Webroot Wifi Security is a network protection tool for securing home Wi-Fi on Windows. Supports rogue access point detection, device scanning and router vulnerability alerts.",
       "recipe": "github_sec",
-      "buzz": 147,
+      "buzz": 161,
       "topics": [
         "dev",
         "security"
       ],
       "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:pichowdhury86/keeper-security-personal",
+      "source": "github",
+      "title": "pichowdhury86/keeper-security-personal",
+      "url": "https://github.com/pichowdhury86/keeper-security-personal",
+      "ts": 1798332510.0,
+      "points": 150,
+      "comments": 0,
+      "author": "pichowdhury86",
+      "summary": "Keeper Security Personal is the company's password manager for Windows users, storing credentials in an encrypted vault with autofill and secure password generation.",
+      "recipe": "github_sec",
+      "buzz": 160,
+      "topics": [
+        "science",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:rojas49/zonealarm-anti-ransomware",
+      "source": "github",
+      "title": "rojas49/zonealarm-anti-ransomware",
+      "url": "https://github.com/rojas49/zonealarm-anti-ransomware",
+      "ts": 1798332708.0,
+      "points": 150,
+      "comments": 0,
+      "author": "rojas49",
+      "summary": "Zonealarm Anti Ransomware is a ransomware protection tool that guards files and folders on Windows. Includes real-time file monitoring, honeypot decoy folders and automatic backup of protected documents.",
+      "recipe": "github_sec",
+      "buzz": 160,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "rss:548b5a1b3a285d",
+      "source": "rss",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "ts": 1798736589.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>A Dutch court <a href=\"https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands\">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>",
+      "recipe": "schneier",
+      "buzz": 80,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-31"
     },
     {
       "uid": "rss:4c48a9f63eff3d",
@@ -2013,42 +2027,6 @@
       "date": "2026-12-31"
     },
     {
-      "uid": "rss:0febf70992bc04",
-      "source": "rss",
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "ts": 1798679924.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "crypto"
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "uid": "rss:5134ccda29c2d3",
-      "source": "rss",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "ts": 1798679653.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "recipe": "hackersnews",
-      "buzz": 80,
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "date": "2026-12-31"
-    },
-    {
       "uid": "rss:0f204de7a40623",
       "source": "rss",
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -2100,6 +2078,42 @@
         "security"
       ],
       "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:0febf70992bc04",
+      "source": "rss",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "ts": 1798679924.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "crypto"
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "uid": "rss:5134ccda29c2d3",
+      "source": "rss",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "ts": 1798679653.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "recipe": "hackersnews",
+      "buzz": 30,
+      "topics": [
+        "ai",
+        "dev"
+      ],
+      "date": "2026-12-31"
     },
     {
       "uid": "rss:607c8b9a6c3e38",
@@ -2498,25 +2512,6 @@
       "date": "2026-12-29"
     },
     {
-      "uid": "rss:257aeb3a1b682c",
-      "source": "rss",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "ts": 1798477239.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-28"
-    },
-    {
       "uid": "rss:234148664ced89",
       "source": "rss",
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
@@ -2530,6 +2525,25 @@
       "buzz": 10,
       "topics": [],
       "date": "2026-12-25"
+    },
+    {
+      "uid": "rss:257aeb3a1b682c",
+      "source": "rss",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "ts": 1798477239.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-28"
     },
     {
       "uid": "rss:e7069175cd37c0",
@@ -2808,25 +2822,6 @@
         "science"
       ],
       "date": "2026-12-17"
-    },
-    {
-      "uid": "rss:6d1f8f15a19ef3",
-      "source": "rss",
-      "title": "Hacking the Law",
-      "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-      "ts": 1797422616.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p> <p>Someone <a href=\"https://lexifina.com/blog/searching-the-tax-code-for-loopholes\">just</a> <a href=\"https://lexifina.com/blog/formalizing-the-us-tax-code\">compiled</a>",
-      "recipe": "schneier",
-      "buzz": 0,
-      "topics": [
-        "ai",
-        "science",
-        "security"
-      ],
-      "date": "2026-12-16"
     }
   ]
 }
