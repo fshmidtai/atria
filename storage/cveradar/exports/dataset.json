@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:18:25+00:00",
+  "generated_at": "2027-01-02T06:31:18+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -20,8 +20,8 @@
     "by_topic": {
       "security": 52,
       "ai": 38,
-      "dev": 29,
-      "hardware": 14,
+      "dev": 28,
+      "hardware": 13,
       "crypto": 6,
       "science": 4,
       "biz": 1
@@ -288,7 +288,7 @@
       "author": "html-minifier",
       "summary": "Severity: high. ### Summary\n\nHTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `&lt;%` or `\\x3c%` as `<%`. If the output then goes through a template engine, untrusted text that was correctly esc",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -307,7 +307,7 @@
       "author": "node-forge",
       "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with long directory na",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -326,7 +326,7 @@
       "author": "node-forge",
       "summary": "Severity: high. ### Summary\nA `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6.\n\n### Details\nIf `handshake()` was called",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "security",
@@ -472,7 +472,7 @@
       "author": "html-minifier",
       "summary": "Severity: medium. With `minifyJS` or `minifyCSS`, HTML Minifier could write escaped ampersands in attribute values (e.g., `\\u0026#34;` in event handlers) as character references, which browsers decode, so that untrusted text could end the string it’s in and run as code.\n\nThe same problem affects scripts (`minifyJS`)",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -491,7 +491,7 @@
       "author": "node-forge",
       "summary": "Severity: medium. ### Summary\nnode-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although the parsed data d",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -508,7 +508,7 @@
       "author": "node-forge",
       "summary": "Severity: medium. ### Summary\nA `forge.tls` server with `verifyClient` set to `true` resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.\n\n### Details\nWhen a server resumes a session, the client doesn't send a certificate. The session cache didn't store whether the client ha",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security",
@@ -578,11 +578,29 @@
       "author": "node-forge",
       "summary": "Severity: low. ### Summary\nFor some PEM strings with more than one message or body, `pem.decode()` skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the same PEM strin",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "security"
       ],
       "date": "2026-12-30"
+    },
+    {
+      "uid": "rss:ad4dde2640c908",
+      "source": "rss",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "ts": 1798854778.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-[phone] that was",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2027-01-02"
     },
     {
       "uid": "rss:52d6acb3ab9be0",
@@ -688,7 +706,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-[phone] (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "security"
       ],
@@ -705,7 +723,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "recipe": "the_hacker_news",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
@@ -950,7 +968,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-[phone] (CVSS score: 7.4) - A files or directories accessible to external",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -969,7 +987,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
       "recipe": "the_hacker_news",
-      "buzz": 30,
+      "buzz": 10,
       "topics": [
         "ai",
         "dev",
@@ -1117,26 +1135,6 @@
       "buzz": 10,
       "topics": [
         "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "rss:97e45b52d05feb",
-      "source": "rss",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "ts": 1798517884.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
         "security",
         "hardware"
       ],

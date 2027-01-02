@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:18:49+00:00",
+  "generated_at": "2027-01-02T06:31:44+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -27,9 +27,9 @@
     },
     "by_topic": {
       "security": 118,
-      "ai": 68,
-      "dev": 57,
-      "hardware": 19,
+      "ai": 69,
+      "dev": 56,
+      "hardware": 18,
       "crypto": 10,
       "science": 7,
       "biz": 4
@@ -549,7 +549,7 @@
       "author": "html-minifier",
       "summary": "Severity: high. ### Summary\n\nHTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example `&lt;%` or `\\x3c%` as `<%`. If the output then goes through a template engine, untrusted text that was correctly esc",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -568,7 +568,7 @@
       "author": "node-forge",
       "summary": "Severity: high. ### Summary\n`pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seconds or more. Checking name constraints with long directory na",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "dev",
@@ -587,7 +587,7 @@
       "author": "node-forge",
       "summary": "Severity: high. ### Summary\nA `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed in node-forge 1.4.6.\n\n### Details\nIf `handshake()` was called",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "ai",
         "security",
@@ -1094,7 +1094,7 @@
       "author": "html-minifier",
       "summary": "Severity: medium. With `minifyJS` or `minifyCSS`, HTML Minifier could write escaped ampersands in attribute values (e.g., `\\u0026#34;` in event handlers) as character references, which browsers decode, so that untrusted text could end the string it’s in and run as code.\n\nThe same problem affects scripts (`minifyJS`)",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "dev",
@@ -1113,7 +1113,7 @@
       "author": "node-forge",
       "summary": "Severity: medium. ### Summary\nnode-forge accepted an ASN.1 BMPString in three places that require an OCTET STRING: chunked PKCS#7 data in a PKCS#12 file, the value of an X.509 certificate or CSR extension, and the certificate in a PKCS#12 certificate bag. A MAC or signature could then match although the parsed data d",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "security"
       ],
@@ -1130,7 +1130,7 @@
       "author": "node-forge",
       "summary": "Severity: medium. ### Summary\nA `forge.tls` server with `verifyClient` set to `true` resumed sessions that were established without a client certificate. Fixed in node-forge 1.4.6.\n\n### Details\nWhen a server resumes a session, the client doesn't send a certificate. The session cache didn't store whether the client ha",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security",
@@ -1372,7 +1372,7 @@
       "author": "node-forge",
       "summary": "Severity: low. ### Summary\nFor some PEM strings with more than one message or body, `pem.decode()` skipped the first message and returned a later one with the same label, while OpenSSL and Node.js read the first one. An application that checks a certificate or CSR with node-forge and then passes the same PEM strin",
       "recipe": "gh_advisories",
-      "buzz": 730,
+      "buzz": 710,
       "topics": [
         "security"
       ],
@@ -1384,12 +1384,12 @@
       "title": "Moreiramarilyn/cursor-rules",
       "url": "https://github.com/Moreiramarilyn/cursor-rules",
       "ts": 1797979955.0,
-      "points": 687,
+      "points": 702,
       "comments": 0,
       "author": "Moreiramarilyn",
       "summary": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
       "recipe": "github_sec",
-      "buzz": 687,
+      "buzz": 702,
       "topics": [
         "ai",
         "dev"
@@ -1402,12 +1402,12 @@
       "title": "Forgta/guidance-ai",
       "url": "https://github.com/Forgta/guidance-ai",
       "ts": 1797980313.0,
-      "points": 663,
+      "points": 683,
       "comments": 0,
       "author": "Forgta",
       "summary": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
       "recipe": "github_sec",
-      "buzz": 663,
+      "buzz": 683,
       "topics": [
         "ai",
         "dev"
@@ -1420,16 +1420,34 @@
       "title": "EynaExp/reva",
       "url": "https://github.com/EynaExp/reva",
       "ts": 1798150515.0,
-      "points": 243,
+      "points": 244,
       "comments": 40,
       "author": "EynaExp",
       "summary": "REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and MCP toolchain.",
       "recipe": "github_sec",
-      "buzz": 363,
+      "buzz": 364,
       "topics": [
         "ai"
       ],
       "date": "2026-12-24"
+    },
+    {
+      "uid": "gh:forgoneops/blood-craft-anything",
+      "source": "github",
+      "title": "forgoneops/blood-craft-anything",
+      "url": "https://github.com/forgoneops/blood-craft-anything",
+      "ts": 1798639781.0,
+      "points": 246,
+      "comments": 24,
+      "author": "forgoneops",
+      "summary": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
+      "recipe": "github_sec",
+      "buzz": 348,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-30"
     },
     {
       "uid": "gh:abdelrahmanwesamgad/agentaudit",
@@ -1457,12 +1475,12 @@
       "title": "hemantpowell66/1password-individual-8",
       "url": "https://github.com/hemantpowell66/1password-individual-8",
       "ts": 1798331842.0,
-      "points": 260,
+      "points": 278,
       "comments": 0,
       "author": "hemantpowell66",
       "summary": "1Password Individual 8; password manager for Windows desktop; vault storage, passkey support and breach alerts. Individual users and small teams.",
       "recipe": "github_sec",
-      "buzz": 270,
+      "buzz": 288,
       "topics": [
         "ai",
         "security"
@@ -1475,29 +1493,29 @@
       "title": "putraxu/comodo-antivirus-free",
       "url": "https://github.com/putraxu/comodo-antivirus-free",
       "ts": 1798332581.0,
-      "points": 259,
+      "points": 270,
       "comments": 0,
       "author": "putraxu",
       "summary": "Scans files, downloads and running processes in real time and blocks threats on Windows with Comodo Antivirus Free.",
       "recipe": "github_sec",
-      "buzz": 269,
+      "buzz": 280,
       "topics": [],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:vadim-ozcan/f-secure-id-protection-pro",
+      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
       "source": "github",
-      "title": "vadim-ozcan/f-secure-id-protection-pro",
-      "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
-      "ts": 1798333070.0,
-      "points": 249,
+      "title": "tatianat40/iobit-malware-fighter-pro-11",
+      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
+      "ts": 1798332985.0,
+      "points": 269,
       "comments": 0,
-      "author": "vadim-ozcan",
-      "summary": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
+      "author": "tatianat40",
+      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
       "recipe": "github_sec",
-      "buzz": 259,
+      "buzz": 279,
       "topics": [
-        "dev",
+        "ai",
         "security"
       ],
       "date": "2026-12-27"
@@ -1508,63 +1526,31 @@
       "title": "ikennaj0shi/kaspersky-antivirus-free-cloud",
       "url": "https://github.com/ikennaj0shi/kaspersky-antivirus-free-cloud",
       "ts": 1798331903.0,
-      "points": 248,
+      "points": 266,
       "comments": 0,
       "author": "ikennaj0shi",
       "summary": "Kaspersky Antivirus Free Cloud is a cloud-based security tool that scans Windows systems for malware and blocks threats in real time.",
       "recipe": "github_sec",
-      "buzz": 258,
+      "buzz": 276,
       "topics": [
         "security"
       ],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
+      "uid": "gh:vadim-ozcan/f-secure-id-protection-pro",
       "source": "github",
-      "title": "bongani-wibowo/norton-password-manager-standalone",
-      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
-      "ts": 1798331298.0,
-      "points": 246,
+      "title": "vadim-ozcan/f-secure-id-protection-pro",
+      "url": "https://github.com/vadim-ozcan/f-secure-id-protection-pro",
+      "ts": 1798333070.0,
+      "points": 264,
       "comments": 0,
-      "author": "bongani-wibowo",
-      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
+      "author": "vadim-ozcan",
+      "summary": "Monitors identity exposure and alerts on breaches with the Windows security suite F Secure Id Protection Pro.",
       "recipe": "github_sec",
-      "buzz": 256,
-      "topics": [],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:app-hub-studio/lastpass-premium",
-      "source": "github",
-      "title": "app-hub-studio/lastpass-premium",
-      "url": "https://github.com/app-hub-studio/lastpass-premium",
-      "ts": 1798331140.0,
-      "points": 246,
-      "comments": 0,
-      "author": "app-hub-studio",
-      "summary": "Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium.",
-      "recipe": "github_sec",
-      "buzz": 256,
+      "buzz": 274,
       "topics": [
-        "dev"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:tatianat40/iobit-malware-fighter-pro-11",
-      "source": "github",
-      "title": "tatianat40/iobit-malware-fighter-pro-11",
-      "url": "https://github.com/tatianat40/iobit-malware-fighter-pro-11",
-      "ts": 1798332985.0,
-      "points": 246,
-      "comments": 0,
-      "author": "tatianat40",
-      "summary": "IObit Malware Fighter Pro 11 is the company's anti-malware suite for Windows, pairing real-time virus scanning with a browser guard and ransomware protection.",
-      "recipe": "github_sec",
-      "buzz": 256,
-      "topics": [
-        "ai",
+        "dev",
         "security"
       ],
       "date": "2026-12-27"
@@ -1575,12 +1561,12 @@
       "title": "NikitinGerald/devolutions-password-hub-business",
       "url": "https://github.com/NikitinGerald/devolutions-password-hub-business",
       "ts": 1798332387.0,
-      "points": 244,
+      "points": 262,
       "comments": 0,
       "author": "NikitinGerald",
       "summary": "Devolutions Password Hub Business is a cloud password manager that stores and shares team credentials in a single encrypted vault.",
       "recipe": "github_sec",
-      "buzz": 254,
+      "buzz": 272,
       "topics": [
         "dev"
       ],
@@ -1592,31 +1578,16 @@
       "title": "longnovikov93/sophos-home-premium-windows",
       "url": "https://github.com/longnovikov93/sophos-home-premium-windows",
       "ts": 1798332167.0,
-      "points": 244,
+      "points": 261,
       "comments": 0,
       "author": "longnovikov93",
       "summary": "Blocks malware, ransomware and phishing while managing device protection from a dashboard in Sophos Home Premium for Windows.",
       "recipe": "github_sec",
-      "buzz": 254,
+      "buzz": 271,
       "topics": [
         "dev",
         "security"
       ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:Cachebignet8552/eset-nod32-antivirus-18",
-      "source": "github",
-      "title": "Cachebignet8552/eset-nod32-antivirus-18",
-      "url": "https://github.com/Cachebignet8552/eset-nod32-antivirus-18",
-      "ts": 1798331365.0,
-      "points": 243,
-      "comments": 0,
-      "author": "Cachebignet8552",
-      "summary": "Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.",
-      "recipe": "github_sec",
-      "buzz": 253,
-      "topics": [],
       "date": "2026-12-27"
     },
     {
@@ -1625,14 +1596,82 @@
       "title": "redidedebug/keeper-security-family",
       "url": "https://github.com/redidedebug/keeper-security-family",
       "ts": 1798332652.0,
-      "points": 241,
+      "points": 260,
       "comments": 0,
       "author": "redidedebug",
       "summary": "Keeper Security Family is a password manager and digital vault for individuals and families on Windows. Supports encrypted password storage, secure file sharing and dark web monitoring.",
       "recipe": "github_sec",
-      "buzz": 251,
+      "buzz": 270,
       "topics": [
         "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:app-hub-studio/lastpass-premium",
+      "source": "github",
+      "title": "app-hub-studio/lastpass-premium",
+      "url": "https://github.com/app-hub-studio/lastpass-premium",
+      "ts": 1798331140.0,
+      "points": 260,
+      "comments": 0,
+      "author": "app-hub-studio",
+      "summary": "Stores and autofills encrypted passwords, payment cards and secure notes across browsers and devices with Lastpass Premium.",
+      "recipe": "github_sec",
+      "buzz": 270,
+      "topics": [
+        "dev"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:simsekemeka/kaspersky-standard",
+      "source": "github",
+      "title": "simsekemeka/kaspersky-standard",
+      "url": "https://github.com/simsekemeka/kaspersky-standard",
+      "ts": 1798332847.0,
+      "points": 258,
+      "comments": 0,
+      "author": "simsekemeka",
+      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
+      "recipe": "github_sec",
+      "buzz": 268,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:bongani-wibowo/norton-password-manager-standalone",
+      "source": "github",
+      "title": "bongani-wibowo/norton-password-manager-standalone",
+      "url": "https://github.com/bongani-wibowo/norton-password-manager-standalone",
+      "ts": 1798331298.0,
+      "points": 258,
+      "comments": 0,
+      "author": "bongani-wibowo",
+      "summary": "Norton Password Manager Standalone is a credential vault that stores and autofills your logins for websites and apps on Windows.",
+      "recipe": "github_sec",
+      "buzz": 268,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:taruncoleman/bitdefender-premium-security-plus",
+      "source": "github",
+      "title": "taruncoleman/bitdefender-premium-security-plus",
+      "url": "https://github.com/taruncoleman/bitdefender-premium-security-plus",
+      "ts": 1798332983.0,
+      "points": 258,
+      "comments": 0,
+      "author": "taruncoleman",
+      "summary": "Bitdefender Premium Security Plus is Bitdefender's consumer protection suite for Windows users, bundling multi-device antivirus with a VPN and dedicated support.",
+      "recipe": "github_sec",
+      "buzz": 268,
+      "topics": [
         "dev",
         "security"
       ],
@@ -1644,29 +1683,12 @@
       "title": "fyakovlev/avira-password-manager-pro",
       "url": "https://github.com/fyakovlev/avira-password-manager-pro",
       "ts": 1798331699.0,
-      "points": 241,
+      "points": 257,
       "comments": 0,
       "author": "fyakovlev",
       "summary": "For individuals managing credentials across devices, Avira Password Manager Pro stores logins in an encrypted vault and syncs them automatically.",
       "recipe": "github_sec",
-      "buzz": 251,
-      "topics": [
-        "dev"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:Git-deV-cache-466/sygate-personal-firewall-pro",
-      "source": "github",
-      "title": "Git-deV-cache-466/sygate-personal-firewall-pro",
-      "url": "https://github.com/Git-deV-cache-466/sygate-personal-firewall-pro",
-      "ts": 1798331745.0,
-      "points": 241,
-      "comments": 0,
-      "author": "Git-deV-cache-466",
-      "summary": "Filters inbound and outbound network traffic with rule-based access controls in the Windows desktop app Sygate Personal Firewall Pro.",
-      "recipe": "github_sec",
-      "buzz": 251,
+      "buzz": 267,
       "topics": [
         "dev"
       ],
@@ -1678,31 +1700,77 @@
       "title": "studio-deep/bitwarden-portable-desktop",
       "url": "https://github.com/studio-deep/bitwarden-portable-desktop",
       "ts": 1798332930.0,
-      "points": 240,
+      "points": 256,
       "comments": 0,
       "author": "studio-deep",
       "summary": "Bitwarden Portable Desktop is a self-contained password manager that stores and syncs your vault from a USB drive without installing on Windows.",
       "recipe": "github_sec",
-      "buzz": 250,
+      "buzz": 266,
       "topics": [
         "ai"
       ],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:simsekemeka/kaspersky-standard",
+      "uid": "gh:Git-deV-cache-466/sygate-personal-firewall-pro",
       "source": "github",
-      "title": "simsekemeka/kaspersky-standard",
-      "url": "https://github.com/simsekemeka/kaspersky-standard",
-      "ts": 1798332847.0,
-      "points": 239,
+      "title": "Git-deV-cache-466/sygate-personal-firewall-pro",
+      "url": "https://github.com/Git-deV-cache-466/sygate-personal-firewall-pro",
+      "ts": 1798331745.0,
+      "points": 256,
       "comments": 0,
-      "author": "simsekemeka",
-      "summary": "For home users protecting their PCs, Kaspersky Standard is the Windows security suite that blocks malware and shields daily browsing.",
+      "author": "Git-deV-cache-466",
+      "summary": "Filters inbound and outbound network traffic with rule-based access controls in the Windows desktop app Sygate Personal Firewall Pro.",
       "recipe": "github_sec",
-      "buzz": 249,
+      "buzz": 266,
       "topics": [
-        "ai",
+        "dev"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:greenpixel346/avg-secure-vpn",
+      "source": "github",
+      "title": "greenpixel346/avg-secure-vpn",
+      "url": "https://github.com/greenpixel346/avg-secure-vpn",
+      "ts": 1798331779.0,
+      "points": 255,
+      "comments": 0,
+      "author": "greenpixel346",
+      "summary": "Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.",
+      "recipe": "github_sec",
+      "buzz": 265,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:Cachebignet8552/eset-nod32-antivirus-18",
+      "source": "github",
+      "title": "Cachebignet8552/eset-nod32-antivirus-18",
+      "url": "https://github.com/Cachebignet8552/eset-nod32-antivirus-18",
+      "ts": 1798331365.0,
+      "points": 254,
+      "comments": 0,
+      "author": "Cachebignet8552",
+      "summary": "Scans files, memory, and network traffic in real time with signature and behavior-based detection in the Windows antivirus ESET NOD32 Antivirus 18.",
+      "recipe": "github_sec",
+      "buzz": 264,
+      "topics": [],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:Om4rb1997/security-reviver-pro",
+      "source": "github",
+      "title": "Om4rb1997/security-reviver-pro",
+      "url": "https://github.com/Om4rb1997/security-reviver-pro",
+      "ts": 1798332439.0,
+      "points": 254,
+      "comments": 0,
+      "author": "Om4rb1997",
+      "summary": "Security Reviver Pro is a system utility from ReviverSoft for Windows that scans for malware and leftover files, with scheduled scans and a real-time protection toggle.",
+      "recipe": "github_sec",
+      "buzz": 264,
+      "topics": [
         "security"
       ],
       "date": "2026-12-27"
@@ -1713,49 +1781,14 @@
       "title": "Huda-bailey/avast-secure-browser-desktop",
       "url": "https://github.com/Huda-bailey/avast-secure-browser-desktop",
       "ts": 1798331879.0,
-      "points": 239,
+      "points": 253,
       "comments": 0,
       "author": "Huda-bailey",
       "summary": "Avast Secure Browser Desktop is built by Avast for everyday browsing on Windows, combining a built-in ad blocker with a password manager and bank mode for safer logins.",
       "recipe": "github_sec",
-      "buzz": 249,
+      "buzz": 263,
       "topics": [
         "ai"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:taruncoleman/bitdefender-premium-security-plus",
-      "source": "github",
-      "title": "taruncoleman/bitdefender-premium-security-plus",
-      "url": "https://github.com/taruncoleman/bitdefender-premium-security-plus",
-      "ts": 1798332983.0,
-      "points": 239,
-      "comments": 0,
-      "author": "taruncoleman",
-      "summary": "Bitdefender Premium Security Plus is Bitdefender's consumer protection suite for Windows users, bundling multi-device antivirus with a VPN and dedicated support.",
-      "recipe": "github_sec",
-      "buzz": 249,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:Om4rb1997/security-reviver-pro",
-      "source": "github",
-      "title": "Om4rb1997/security-reviver-pro",
-      "url": "https://github.com/Om4rb1997/security-reviver-pro",
-      "ts": 1798332439.0,
-      "points": 238,
-      "comments": 0,
-      "author": "Om4rb1997",
-      "summary": "Security Reviver Pro is a system utility from ReviverSoft for Windows that scans for malware and leftover files, with scheduled scans and a real-time protection toggle.",
-      "recipe": "github_sec",
-      "buzz": 248,
-      "topics": [
-        "security"
       ],
       "date": "2026-12-27"
     },
@@ -1765,31 +1798,14 @@
       "title": "rojas49/zonealarm-anti-ransomware",
       "url": "https://github.com/rojas49/zonealarm-anti-ransomware",
       "ts": 1798332708.0,
-      "points": 236,
+      "points": 252,
       "comments": 0,
       "author": "rojas49",
       "summary": "Zonealarm Anti Ransomware is a ransomware protection tool that guards files and folders on Windows. Includes real-time file monitoring, honeypot decoy folders and automatic backup of protected documents.",
       "recipe": "github_sec",
-      "buzz": 246,
+      "buzz": 262,
       "topics": [
         "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:bansal-gregory/norton-360-advanced",
-      "source": "github",
-      "title": "bansal-gregory/norton-360-advanced",
-      "url": "https://github.com/bansal-gregory/norton-360-advanced",
-      "ts": 1798331220.0,
-      "points": 236,
-      "comments": 0,
-      "author": "bansal-gregory",
-      "summary": "For home users protecting personal devices, Norton 360 Advanced is the subscription that bundles antivirus, VPN, and identity monitoring under one license.",
-      "recipe": "github_sec",
-      "buzz": 246,
-      "topics": [
-        "dev"
       ],
       "date": "2026-12-27"
     },
@@ -1799,47 +1815,68 @@
       "title": "jiedev2005/sticky-password-teams",
       "url": "https://github.com/jiedev2005/sticky-password-teams",
       "ts": 1798331972.0,
-      "points": 236,
+      "points": 252,
       "comments": 0,
       "author": "jiedev2005",
       "summary": "Stores and syncs team-wide credentials with shared folders and policy controls in the Windows desktop app Sticky Password Teams.",
       "recipe": "github_sec",
-      "buzz": 246,
+      "buzz": 262,
       "topics": [
         "dev"
       ],
       "date": "2026-12-27"
     },
     {
-      "uid": "gh:bharinosha/security-audit-skill",
+      "uid": "gh:bansal-gregory/norton-360-advanced",
       "source": "github",
-      "title": "bharinosha/security-audit-skill",
-      "url": "https://github.com/bharinosha/security-audit-skill",
-      "ts": 1798316381.0,
-      "points": 204,
-      "comments": 10,
-      "author": "bharinosha",
-      "summary": "What is security-audit-skill?",
+      "title": "bansal-gregory/norton-360-advanced",
+      "url": "https://github.com/bansal-gregory/norton-360-advanced",
+      "ts": 1798331220.0,
+      "points": 251,
+      "comments": 0,
+      "author": "bansal-gregory",
+      "summary": "For home users protecting personal devices, Norton 360 Advanced is the subscription that bundles antivirus, VPN, and identity monitoring under one license.",
       "recipe": "github_sec",
-      "buzz": 244,
+      "buzz": 261,
       "topics": [
-        "security"
+        "dev"
       ],
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     {
-      "uid": "gh:greenpixel346/avg-secure-vpn",
+      "uid": "gh:emilioa1990/webroot-wifi-security",
       "source": "github",
-      "title": "greenpixel346/avg-secure-vpn",
-      "url": "https://github.com/greenpixel346/avg-secure-vpn",
-      "ts": 1798331779.0,
-      "points": 233,
+      "title": "emilioa1990/webroot-wifi-security",
+      "url": "https://github.com/emilioa1990/webroot-wifi-security",
+      "ts": 1798331622.0,
+      "points": 251,
       "comments": 0,
-      "author": "greenpixel346",
-      "summary": "Avg Secure Vpn is built by Avg for Windows users protecting everyday browsing, with encrypted tunnels and a kill switch that blocks traffic if the connection drops.",
+      "author": "emilioa1990",
+      "summary": "Webroot Wifi Security is a network protection tool for securing home Wi-Fi on Windows. Supports rogue access point detection, device scanning and router vulnerability alerts.",
       "recipe": "github_sec",
-      "buzz": 243,
-      "topics": [],
+      "buzz": 261,
+      "topics": [
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "uid": "gh:pichowdhury86/keeper-security-personal",
+      "source": "github",
+      "title": "pichowdhury86/keeper-security-personal",
+      "url": "https://github.com/pichowdhury86/keeper-security-personal",
+      "ts": 1798332510.0,
+      "points": 244,
+      "comments": 0,
+      "author": "pichowdhury86",
+      "summary": "Keeper Security Personal is the company's password manager for Windows users, storing credentials in an encrypted vault with autofill and secure password generation.",
+      "recipe": "github_sec",
+      "buzz": 254,
+      "topics": [
+        "science",
+        "security"
+      ],
       "date": "2026-12-27"
     },
     {
@@ -1858,42 +1895,6 @@
       "date": "2026-12-26"
     },
     {
-      "uid": "gh:emilioa1990/webroot-wifi-security",
-      "source": "github",
-      "title": "emilioa1990/webroot-wifi-security",
-      "url": "https://github.com/emilioa1990/webroot-wifi-security",
-      "ts": 1798331622.0,
-      "points": 229,
-      "comments": 0,
-      "author": "emilioa1990",
-      "summary": "Webroot Wifi Security is a network protection tool for securing home Wi-Fi on Windows. Supports rogue access point detection, device scanning and router vulnerability alerts.",
-      "recipe": "github_sec",
-      "buzz": 239,
-      "topics": [
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "uid": "gh:pichowdhury86/keeper-security-personal",
-      "source": "github",
-      "title": "pichowdhury86/keeper-security-personal",
-      "url": "https://github.com/pichowdhury86/keeper-security-personal",
-      "ts": 1798332510.0,
-      "points": 228,
-      "comments": 0,
-      "author": "pichowdhury86",
-      "summary": "Keeper Security Personal is the company's password manager for Windows users, storing credentials in an encrypted vault with autofill and secure password generation.",
-      "recipe": "github_sec",
-      "buzz": 238,
-      "topics": [
-        "science",
-        "security"
-      ],
-      "date": "2026-12-27"
-    },
-    {
       "uid": "rss:07a1aac69cf5b4",
       "source": "rss",
       "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
@@ -1910,6 +1911,24 @@
         "security"
       ],
       "date": "2027-01-01"
+    },
+    {
+      "uid": "rss:ad4dde2640c908",
+      "source": "rss",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "ts": 1798854778.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-[phone] that was",
+      "recipe": "hackersnews",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "security"
+      ],
+      "date": "2027-01-02"
     },
     {
       "uid": "rss:52d6acb3ab9be0",
@@ -2005,6 +2024,23 @@
       "date": "2027-01-01"
     },
     {
+      "uid": "rss:548b5a1b3a285d",
+      "source": "rss",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "ts": 1798736589.0,
+      "points": 0,
+      "comments": 0,
+      "author": "Bruce Schneier",
+      "summary": "<p>A Dutch court <a href=\"https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands\">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>",
+      "recipe": "schneier",
+      "buzz": 30,
+      "topics": [
+        "security"
+      ],
+      "date": "2026-12-31"
+    },
+    {
       "uid": "rss:8127244192977b",
       "source": "rss",
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -2015,7 +2051,7 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-[phone] (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "security"
       ],
@@ -2032,47 +2068,13 @@
       "author": "info@thehackernews.com (The Hacker News)",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "recipe": "hackersnews",
-      "buzz": 80,
+      "buzz": 30,
       "topics": [
         "ai",
         "dev",
         "security"
       ],
       "date": "2027-01-01"
-    },
-    {
-      "uid": "rss:0f204de7a40623",
-      "source": "rss",
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "ts": 1798586241.0,
-      "points": 0,
-      "comments": 0,
-      "author": "BrianKrebs",
-      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
-      "recipe": "krebs",
-      "buzz": 30,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "rss:548b5a1b3a285d",
-      "source": "rss",
-      "title": "Dutch Court Bans Meta Smart Glasses",
-      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
-      "ts": 1798736589.0,
-      "points": 0,
-      "comments": 0,
-      "author": "Bruce Schneier",
-      "summary": "<p>A Dutch court <a href=\"https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands\">banned</a> Meta&#8217;s smart glasses in Netherlands on privacy grounds.</p>",
-      "recipe": "schneier",
-      "buzz": 30,
-      "topics": [
-        "security"
-      ],
-      "date": "2026-12-31"
     },
     {
       "uid": "rss:4c48a9f63eff3d",
@@ -2301,42 +2303,21 @@
       "date": "2026-12-30"
     },
     {
-      "uid": "rss:1bf721edab2f39",
+      "uid": "rss:0f204de7a40623",
       "source": "rss",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "ts": 1798607925.0,
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "ts": 1798586241.0,
       "points": 0,
       "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-[phone] (CVSS score: 7.4) - A files or directories accessible to external",
-      "recipe": "hackersnews",
-      "buzz": 30,
+      "author": "BrianKrebs",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+      "recipe": "krebs",
+      "buzz": 10,
       "topics": [
-        "ai",
-        "dev",
         "security"
       ],
-      "date": "2026-12-30"
-    },
-    {
-      "uid": "rss:e71254ce6b4376",
-      "source": "rss",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "ts": 1798598322.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-      "recipe": "hackersnews",
-      "buzz": 30,
-      "topics": [
-        "ai",
-        "dev",
-        "security"
-      ],
-      "date": "2026-12-30"
+      "date": "2026-12-29"
     },
     {
       "uid": "rss:94db6cc5c33d69",
@@ -2373,6 +2354,44 @@
         "security"
       ],
       "date": "2026-12-29"
+    },
+    {
+      "uid": "rss:1bf721edab2f39",
+      "source": "rss",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "ts": 1798607925.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-[phone] (CVSS score: 7.4) - A files or directories accessible to external",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "uid": "rss:e71254ce6b4376",
+      "source": "rss",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "ts": 1798598322.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "recipe": "hackersnews",
+      "buzz": 10,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2026-12-30"
     },
     {
       "uid": "rss:fa49db782798b5",
@@ -2514,26 +2533,6 @@
       "buzz": 10,
       "topics": [
         "ai",
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "rss:97e45b52d05feb",
-      "source": "rss",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "ts": 1798517884.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "recipe": "hackersnews",
-      "buzz": 10,
-      "topics": [
-        "ai",
-        "dev",
         "security",
         "hardware"
       ],
