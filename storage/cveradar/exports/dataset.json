@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:24:09+00:00",
+  "generated_at": "2027-01-02T20:47:44+00:00",
   "sources_used": [
     "github_advisories",
     "rss",
@@ -19,11 +19,12 @@
     },
     "by_topic": {
       "security": 52,
-      "ai": 39,
-      "dev": 27,
-      "hardware": 12,
+      "ai": 41,
+      "dev": 28,
+      "hardware": 11,
       "crypto": 8,
-      "science": 4
+      "science": 4,
+      "biz": 1
     },
     "top_domains": [
       [
@@ -103,7 +104,7 @@
       "author": "wwbn/avideo",
       "summary": "Severity: critical. # Responsible-disclosure draft — AVideo\n\n**Title:** Incomplete fix for CVE-[phone]: `execAsync()` re-wrapping in `sh -c \"…\"` re-enables OS command injection via `$()`/backtick despite `escapeshellarg()`\n\n**Summary**\n\nThe remediation for CVE-[phone] (GHSA-xw67-cg5f-4m2r) replaced unsafe single-",
       "recipe": "gh_advisories",
-      "buzz": 6030,
+      "buzz": 6010,
       "topics": [
         "dev",
         "security"
@@ -269,7 +270,7 @@
       "author": "org.scala-js:scalajs-library_2.13",
       "summary": "Severity: high. ### Impact\n\nGeneration of insufficiently random numbers in `java.util.UUID.randomUUID()` allows attackers to predict future generated UUIDs via observation of previously generated UUIDs (observing a single generated UUID may be sufficient). Depending on whether and how particular applications expose",
       "recipe": "gh_advisories",
-      "buzz": 3530,
+      "buzz": 3510,
       "topics": [
         "science",
         "security"
@@ -453,7 +454,7 @@
       "author": "github.com/basecamp/kamal-proxy",
       "summary": "Severity: medium. ### Summary\nkamal-proxy selects a backend service by matching the configured `--path-prefix` against the request path exactly as the client sent it. It performs no URI normalization first, and it forwards that same unnormalized path upstream. A request whose path contains empty segments (`//`) or do",
       "recipe": "gh_advisories",
-      "buzz": 1830,
+      "buzz": 1810,
       "topics": [
         "ai",
         "security"
@@ -584,6 +585,45 @@
       "date": "2026-12-30"
     },
     {
+      "uid": "rss:f47dce87be1501",
+      "source": "rss",
+      "title": "ProjectDiscovery Reveals How Its AI Agents Chained GitHub Actions Flaws to Gain Cloud RCE",
+      "url": "https://thehackernews.com/2027/01/projectdiscovery-reveals-how-its-ai.html",
+      "ts": 1798909818.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "ProjectDiscovery has disclosed that artificial intelligence (AI) agents associated with its Neo autonomous AI security platform identified and exploited a number of security vulnerabilities to obtain code execution and push malicious code into \"nuclei-templates.\" In a post-mortem report published on January 1, 2027, ProjectDiscovery said it ran a red team test against its own infrastructure on",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "security"
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "uid": "rss:d18f3fd443afb4",
+      "source": "rss",
+      "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+      "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+      "ts": 1798904093.0,
+      "points": 0,
+      "comments": 0,
+      "author": "info@thehackernews.com (The Hacker News)",
+      "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account, and certain internal systems, in addition to Foxit Admin Console. The scope of the breach is below - Sign-on configuration information for about 11,000 customer",
+      "recipe": "the_hacker_news",
+      "buzz": 80,
+      "topics": [
+        "ai",
+        "dev",
+        "biz",
+        "security"
+      ],
+      "date": "2027-01-02"
+    },
+    {
       "uid": "rss:75550547051903",
       "source": "rss",
       "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
@@ -648,7 +688,7 @@
       "points": 0,
       "comments": 0,
       "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-[phone] that was",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree separate iOS 27 clustehas been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit",
       "recipe": "the_hacker_news",
       "buzz": 80,
       "topics": [
@@ -1100,42 +1140,6 @@
       "topics": [
         "dev",
         "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "rss:2eff037582f2ec",
-      "source": "rss",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "ts": 1798548399.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-[phone], needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "security",
-        "hardware"
-      ],
-      "date": "2026-12-29"
-    },
-    {
-      "uid": "rss:3e6d05a2f50622",
-      "source": "rss",
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "ts": 1798547475.0,
-      "points": 0,
-      "comments": 0,
-      "author": "info@thehackernews.com (The Hacker News)",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
-      "recipe": "the_hacker_news",
-      "buzz": 10,
-      "topics": [
-        "dev",
-        "security"
       ],
       "date": "2026-12-29"
     }
